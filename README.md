@@ -4,7 +4,11 @@ Aplicativo de estudo com histórias, mapas e professora virtual.
 
 **Site:** https://marxb50.github.io/concursos/
 
-A interface se adapta automaticamente à largura disponível: celular, tablet e computador. Os controles também consideram interação por toque. Você pode alternar entre dois visuais — **Circuitos** (painéis de quadrinhos, circuitos e ações em verde/coral) e **Caderno** (papel creme) — sem perder a posição ou a rodada atual. Não há cadastro; posição, atividades e revisão ficam no navegador.
+Em [Parnamirim](https://marxb50.github.io/concursos/#parnamirim), use **Treino de hoje** para responder a seis questões, duas de cada matéria. O treino prioriza erros e revisões agendadas. O resultado indica o material para reforçar cada assunto.
+
+O estudo guiado reúne 55 metas, 500 fichas e 1.500 questões autorais de Português, Matemática e Informática. Você pode buscar nas três matérias, acompanhar o progresso e abrir as atividades e os vídeos de cada assunto. [Guia de uso](src/README.md#estudo-guiado-de-parnamirim) · [Provas de referência e aulas](src/PARNAMIRIM_YOUTUBE.md).
+
+A interface se adapta automaticamente à largura disponível: celular, tablet e computador. Os controles também consideram interação por toque. O programa usa o visual claro Caderno. Não há cadastro; posição, atividades e revisão ficam no navegador.
 
 Inclui 41 histórias com 30 cenas cada (1.230 cenas), 56 infográficos e 28 concursos/trilhas. Há referências a 12 cadernos reais, com 630 questões classificadas por tema; essa classificação não constitui um banco de questões oficiais transcritas.
 

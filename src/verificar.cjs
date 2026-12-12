@@ -1,8 +1,135 @@
 /* Verifica o conteúdo, todas as figuras e a retomada das histórias. */
 const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path'),assert=require('node:assert/strict');
 const context={URL};
-vm.runInNewContext(Object.values(require('./build-manifest.json').scripts).map(name=>fs.readFileSync(path.join(__dirname,name),'utf8')).join('\n')+'\nthis.material={JOURNEYS,CONTESTS,ContestCore,INFOGRAPHICS,InfographicUI,Catalog,Art,LessonCore,ReviewCore,ReviewUI,GeneralScenes,SearchCore,CustomContestCore,RouteCore,LabCore,LabUI,ProfessorCore,PROFESSOR_AUDIO,ScoringCore,ActivityBank,ActivityCore,ThemeCore,StoryExpansion};',context);
+vm.runInNewContext(Object.values(require('./build-manifest.json').scripts).map(name=>fs.readFileSync(path.join(__dirname,name),'utf8')).join('\n')+'\nthis.material={JOURNEYS,CONTESTS,ContestCore,INFOGRAPHICS,InfographicUI,Catalog,Art,LessonCore,ReviewCore,ReviewUI,GeneralScenes,SearchCore,CustomContestCore,RouteCore,LabCore,LabUI,ProfessorCore,PROFESSOR_AUDIO,ScoringCore,ActivityBank,ActivityCore,StoryExpansion,ParnamirimUI,ParnamirimPlano,ParnamirimQuestoes,ParnamirimVideos};',context);
 const {JOURNEYS,CONTESTS,ContestCore,INFOGRAPHICS,InfographicUI,Catalog,Art,LessonCore,ReviewCore,ReviewUI,GeneralScenes,SearchCore,CustomContestCore,RouteCore,LabCore,LabUI,ProfessorCore,PROFESSOR_AUDIO}=context.material;
+
+{
+  const {ParnamirimUI,ParnamirimPlano,ParnamirimQuestoes,ParnamirimVideos}=context.material;
+  const diagnosed=new Set(), videos=new Set(), channels=new Set();
+  const exams={
+    prefeitura:[2015,'Agente Administrativo','prefeitura_parnamirim_201501/provas/101.pdf'],
+    camara:[2019,'Agente Administrativo','camara_parnamirim_201901/provas/101.pdf'],
+    tecnico:[2019,'Técnico de Informática','camara_parnamirim_201901/provas/104.pdf'],
+    analista:[2019,'Analista de Informática','camara_parnamirim_201901/provas/202.pdf']
+  };
+  assert.deepEqual(Object.keys(ParnamirimPlano.perfis),Object.keys(exams));
+  ParnamirimUI.open();
+  assert.equal(ParnamirimUI.currentRoute(),'#parnamirim/estudo/portugues/proposito-comunicativo');
+  const roteiro=vm.runInNewContext('ParnamirimRoteiro',context);
+  const fichas=vm.runInNewContext('ParnamirimFichasUI',context);
+  const metas=new Set(), treino=new Set();
+  for (const [materia,total] of Object.entries({portugues:30,matematica:10,informatica:15})) {
+    ParnamirimUI.open('estudo',materia);
+    const menu=fichas.render().match(/<select id="pnf-assunto"[^>]*>(.*?)<\/select>/s)[1];
+    const assuntos=[...menu.matchAll(/<option value="([^"]+)"/g)].map(m=>m[1]);
+    assert.equal(assuntos.length,total);
+    for (const assunto of assuntos) {
+      ParnamirimUI.open('estudo',materia,assunto);
+      const html=fichas.render();
+      const id=html.match(/data-pnf-read="([^"]+)"/)[1];
+      assert(!metas.has(id) && html.includes('value="'+id+'" selected'));
+      metas.add(id);
+      const lista=html.match(/data-pnf-item="questao"[^>]*><optgroup label="Meta deste assunto">(.*?)<\/optgroup>/s)[1];
+      const ids=[...lista.matchAll(/<option value="([^"]+)"/g)].map(m=>m[1]);
+      assert(ids.length>=1 && ids.length<=3 && html.includes('data-pnf-question="'+ids[0]+'"'));
+      for(const q of ids){assert(!treino.has(q));treino.add(q);}
+      for (const [,n] of html.matchAll(/\bQ(\d+)\b/g)) assert(!ParnamirimPlano.perfis.prefeitura.anuladas.includes(+n));
+    }
+  }
+  assert.equal(metas.size,55);
+  assert.equal(treino.size,163);
+  const modelo={ficha:{cards:[{titulo:'A'},{titulo:'B'},{titulo:'GABARITO',texto:'B · Correta'}]}};
+  const pratica=vm.runInNewContext('ParnamirimPratica',context);
+  const materiais=vm.runInNewContext('ParnamirimFichasDados',context);
+  for(const [id,total] of Object.entries({portugues:300,matematica:49,informatica:20})){
+    const questoes=materiais[id].lotes.filter(l=>l.tipo==='questoes').flatMap(l=>l.fichas);
+    let comDados=0;
+    for(const q of questoes){
+      const {dados,pistas}=pratica.separarApoio(q);
+      assert.equal(dados.length+pistas.length,q.bloco_lateral.itens.length);
+      if(!dados.length)continue;
+      comDados++;
+      assert.equal(dados.length,['1149','1267','1268','1269'].includes(q.numero)?3:4);
+    }
+    assert.equal(comDados,total);
+  }
+  const acertar=(anterior,dia,duvida=false)=>pratica.registrar(modelo,anterior,1,duvida,dia);
+  const inicial=acertar(null,'2026-12-30');
+  assert.equal(inicial.proxima,'2026-12-31');
+  assert(!pratica.venceu(inicial,'2026-12-30'));
+  assert(pratica.venceu(inicial,'2026-12-31'));
+  const segundaVez=acertar(inicial,inicial.proxima);
+  assert.equal(segundaVez.proxima,'2027-01-03');
+  assert.equal(acertar(segundaVez,'2027-01-01').proxima,segundaVez.proxima);
+  assert.equal(acertar(segundaVez,'2027-01-03',true).proxima,'2027-01-04');
+  const terceiraVez=acertar(segundaVez,segundaVez.proxima);
+  assert.equal(terceiraVez.proxima,'2027-01-10');
+  const quartaVez=acertar(terceiraVez,terceiraVez.proxima);
+  assert.equal(quartaVez.proxima,'2027-01-25');
+  assert.equal(acertar(quartaVez,quartaVez.proxima).proxima,null);
+  const erro=pratica.registrar(modelo,quartaVez,0,false,'2027-01-25');
+  assert.equal(erro.erros,1);
+  assert.equal(erro.proxima,null);
+  assert.equal(acertar(erro,'2027-01-25').proxima,'2027-01-26');
+  assert.equal(acertar({escolha:1},'2028-02-28').proxima,'2028-02-29');
+  const meta={ficha:{},treino:[{...modelo},{...modelo}]};
+  const [primeira,segunda]=meta.treino;
+  const parcial=roteiro.progresso(meta,()=> 'lido',q=>q===segunda?{escolha:0}:null);
+  assert.equal(parcial.proxima,segunda);
+  assert.equal(parcial.acertos,0);
+  assert(!roteiro.progresso(meta,()=> 'lido',()=>({escolha:1})).concluida);
+  assert(roteiro.progresso(meta,()=> 'finalizado',()=>({escolha:1})).concluida);
+  let longest=0;
+  for(const [profile,[year,job,paper]] of Object.entries(exams)){
+    const exam=ParnamirimPlano.perfis[profile], subjects=ParnamirimUI.subjectsFor(profile);
+    assert.equal(exam.ano,year);
+    assert.equal(exam.cargo,job);
+    assert.equal(exam.caderno,'https://comperve.ufrn.br/conteudo/concursos/'+paper);
+    assert.equal(new URL(exam.edital).origin,'https://comperve.ufrn.br');
+    assert.equal(exam.questoes,35);
+    assert.equal(subjects.length,new Set(subjects.map(s=>s.id)).size);
+    const profileTopics=new Set();
+    for(const s of subjects){
+      assert.equal(s.topics.length,new Set(s.topics.map(t=>t.id)).size);
+      for(const t of s.topics){
+        const key=t.bank+'/'+t.id, playlist=ParnamirimVideos[t.bank]?.[t.id];
+        profileTopics.add(key);
+        assert(playlist?.length,'Aula direta ausente: '+key);
+        const [question,options,correct,explanation]=t.question;
+        assert(t.name.trim()&&question?.trim()&&explanation?.trim()&&options.length===3&&options.every(option=>option.trim())&&new Set(options).size===3&&[0,1,2].includes(correct),'Atividade inválida: '+key);
+        assert.equal(new Set(playlist.map(video=>video[0])).size,playlist.length,'Vídeo repetido no mesmo assunto: '+key);
+        for(const [id,title,channel,channelUrl,seconds,language] of playlist){
+          assert(/^[A-Za-z0-9_-]{11}$/.test(id)&&title.trim()&&channel.trim(),key);
+          const url=new URL(channelUrl);
+          assert(url.origin==='https://www.youtube.com'&&/^\/(?:@[^/]+|channel\/[\w-]+)\/?$/.test(url.pathname)&&!url.search&&!url.hash,'Canal inválido: '+key);
+          assert(Number.isInteger(seconds)&&seconds>0&&seconds<=1800,'Duração inválida: '+key);
+          assert(language===undefined||['en','es'].includes(language),'Idioma inválido: '+key);
+          longest=Math.max(longest,seconds);videos.add(id);channels.add(channelUrl);
+        }
+        ParnamirimUI.open(profile,s.id,t.id);
+        assert.equal(ParnamirimUI.currentRoute(),'#parnamirim/'+profile+'/'+s.id+'/'+t.id);
+        assert.equal(RouteCore.parse(ParnamirimUI.currentRoute()).topic,t.id);
+        diagnosed.add(key);
+      }
+    }
+    const mappedQuestions=[];
+    for(const [bank,topics] of Object.entries(exam.exemplos)){
+      for(const [id,numbers] of Object.entries(topics)){
+        assert(profileTopics.has(bank+'/'+id),'Questão de prova sem conteúdo: '+profile+' '+bank+'/'+id);
+        mappedQuestions.push(...numbers);
+      }
+    }
+    assert.deepEqual(mappedQuestions.sort((a,b)=>a-b),Array.from({length:exam.questoes},(_,i)=>i+1));
+    assert(exam.anuladas.every(number=>mappedQuestions.includes(number))&&new Set(exam.anuladas).size===exam.anuladas.length);
+    if(!process.argv.includes('--json'))console.log('Parnamirim '+profile+': '+subjects.length+' matérias, '+profileTopics.size+' conteúdos e '+mappedQuestions.length+' questões mapeadas.');
+  }
+  for(const bank of [ParnamirimQuestoes,ParnamirimVideos]){
+    const recorded=Object.entries(bank).flatMap(([subject,topics])=>Object.keys(topics).map(id=>subject+'/'+id));
+    assert.deepEqual(new Set(recorded),diagnosed,'Conteúdo órfão ou ausente nas trilhas de Parnamirim');
+  }
+  if(!process.argv.includes('--json'))console.log('Parnamirim: '+diagnosed.size+' atividades, '+videos.size+' vídeos distintos, '+channels.size+' links de canais. Maior duração: '+longest+' s.');
+}
 assert.equal(JOURNEYS.length,41);
 assert.equal(JOURNEYS.reduce((n,topic)=>n+topic.steps.length,0),1230);
 assert(JOURNEYS.every(topic=>topic.steps.length===30&&topic.baseCount>=5&&topic.baseCount<=7),'Cada história deve ter 30 cenas e preservar sua introdução');

@@ -142,7 +142,7 @@ if(typeof document!=='undefined') (()=>{
   let activeInfoArea=selection.infoArea||INFOGRAPHICS.find(m=>m.id===activeInfographic).area,infoQuery='';
   if(activeInfoArea!=='Todas'&&!INFOGRAPHICS.some(m=>m.area===activeInfoArea))activeInfoArea='Todas';
   const views=RouteCore.views;
-  function currentHash(){return RouteCore.hash(state.view,['historia','mapa'].includes(state.view)?state.topic:state.view==='infograficos'?activeInfographic:['concurso','materia','atividades'].includes(state.view)?catalogState.contest:null,catalogState.subject);}
+  function currentHash(){if(state.view==='parnamirim')return ParnamirimUI.currentRoute();return RouteCore.hash(state.view,['historia','mapa'].includes(state.view)?state.topic:state.view==='infograficos'?activeInfographic:['concurso','materia','atividades'].includes(state.view)?catalogState.contest:null,catalogState.subject);}
   function writeHash(replace=false){const hash=currentHash();if(location.hash!==hash)history[replace?'replaceState':'pushState'](null,'',hash);}
   function renderInfographics(updateRoute=false){const visible=SearchCore.maps(activeInfoArea,infoQuery);if(visible.length&&!visible.some(m=>m.id===activeInfographic))activeInfographic=visible[0].id;$('#view-infograficos').innerHTML=InfographicUI.render(activeInfographic,activeInfoArea,infoQuery);saveSelection();if(updateRoute)writeHash(true);ProfessorUI.refresh();}
   function readRoute(){
@@ -151,7 +151,10 @@ if(typeof document!=='undefined') (()=>{
     if(['historia','mapa'].includes(r.view)&&r.id){state.topic=r.id;state.focus='row';if(!SearchCore.journeys(journeyArea,journeyQuery).some(t=>t.id===r.id)){journeyArea='Todas';journeyQuery='';$('#journey-search').value='';}save();renderLesson();}
     if(r.view==='infograficos'&&r.id){const area=INFOGRAPHICS.find(m=>m.id===r.id).area;const keepArea=activeInfographic===r.id&&(activeInfoArea==='Todas'||activeInfoArea===area);activeInfographic=r.id;if(!keepArea)activeInfoArea=area;infoQuery='';}
     if(['concurso','materia','atividades'].includes(r.view)&&r.id){catalogState.contest=r.id;catalogState.subject=r.subject||null;}
+    const returningToParnamirim=state.view==='parnamirim'&&r.view==='parnamirim';
+    if(r.view==='parnamirim')ParnamirimUI.open(r.id,r.subject,r.topic);
     saveSelection();setView(r.view,false);writeHash(true);revealCurrentTopic();
+    if(returningToParnamirim)ParnamirimUI.focusRoute();
   }
   function updateCalculator(){
     const total=Number($('#calc-total').value),select=$('#calc-eliminated');
@@ -181,6 +184,7 @@ if(typeof document!=='undefined') (()=>{
     if(view==='concurso')$('#view-concurso').innerHTML=Catalog.contest(currentContest());
     if(view==='materia')$('#view-materia').innerHTML=Catalog.subject(currentContest(),currentSubject());
     if(view==='atividades'){const selected=ActivityUI.render(catalogState.contest,catalogState.subject);catalogState.contest=selected.contest;catalogState.subject=selected.subject;saveSelection();}
+    if(view==='parnamirim')ParnamirimUI.render();
     if(view==='estrategia'){$('#view-estrategia').innerHTML=Catalog.strategy();updateCalculator();}
     if(view==='infograficos')renderInfographics();
     if(view==='revisao')renderReview();
@@ -300,6 +304,7 @@ if(typeof document!=='undefined') (()=>{
   window.addEventListener('afterprint',()=>document.body.classList.remove('print-infographic','print-current-view','print-map'));
   $('#lia-avatar').innerHTML=`<svg viewBox="-46 -34 92 135">${Art.lia(0,10,.88)}</svg>`;
   ActivityUI.mount({navigate:(contest,subject)=>{catalogState.contest=contest;catalogState.subject=subject;setView('atividades');},review:ref=>saveReview(ReviewCore.add(reviewItems,ref.type,ref.id,localDate())),notify});
+  ParnamirimUI.mount();
   hydrate();renderLesson();
   readRoute();
   ProfessorUI.mount({

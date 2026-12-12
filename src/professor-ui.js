@@ -30,7 +30,7 @@ const ProfessorUI = (() => {
     $('#professor-next').disabled=position===lesson.parts.length-1;
     $('#professor-next').textContent=lesson.parts[position].hold?'Conferir →':'Próximo →';
     $('#professor-review').hidden=!lesson.review;
-    $('#professor-voice').textContent=native?`Voz do navegador: ${voice?.name||'indisponível'}`:track?'Thalita Neural · áudio incluído':'Thalita Neural · gravação pendente';
+    $('#professor-voice').textContent=native?`Voz do navegador: ${voice?.name||'indisponível'}`:track?'Thalita Neural · áudio incluído':lesson.id.startsWith('ficha-parnamirim/')?'Explicação da ficha · texto':'Thalita Neural · gravação pendente';
     $('#professor-speed').value=String(rate);
   }
   function showPart(index){
@@ -111,7 +111,12 @@ const ProfessorUI = (() => {
       const token=serial;try{await media.play();if(token===serial)tick(token);}catch(_){if(token===serial)fail('Toque em Ouvir trecho para iniciar o áudio.');}return;
     }
     stop();const token=serial;
-    if(!track&&!native){voice=nativeVoice();if(voice)native=true;else{fail('O áudio Thalita deste roteiro não está disponível. Use o pacote completo ou escolha a voz em português do navegador.');return;}}
+    if(!track&&!native){
+      const ficha=lesson.id.startsWith('ficha-parnamirim/');
+      voice=nativeVoice(ficha);
+      if(voice)native=true;
+      else{fail(ficha?'Acompanhe pelo texto. A leitura em voz alta depende de uma voz em português no navegador.':'O áudio Thalita deste roteiro não está disponível. Use o pacote completo ou escolha a voz em português do navegador.');return;}
+    }
     playing=true;updateControls();status('Preparando a explicação…');
     if(native){try{speakNative(token);if(playing)status('Explicação em andamento.');}catch(_){fail('A voz do navegador não pôde iniciar. A explicação completa continua no texto.');}return;}
     preparing=true;
@@ -167,9 +172,10 @@ const ProfessorUI = (() => {
   }
   function refresh(){
     if(!options)return;
-    const c=options.getContext(),key=[c.view,c.topic,c.index,c.infographic,c.contest,c.subject,c.activity].join('|');
+    const c=options.getContext(),key=c.view==='parnamirim'?'parnamirim/'+(document.querySelector('#view-parnamirim [data-professor-id]')?.dataset.professorId||''):[c.view,c.topic,c.index,c.infographic,c.contest,c.subject,c.activity].join('|');
     if(lastContext&&key!==lastContext)close(false);
     lastContext=key;
+    if(c.view==='parnamirim')return;
     const view=document.querySelector('#view-'+c.view);if(!view)return;
     if(!view.querySelector(':scope > .professor-page-bar'))view.insertAdjacentHTML('afterbegin',`<div class="professor-page-bar"><div><span class="professor-mini-mark" aria-hidden="true">✦</span><span>Entenda com uma professora<small>Ouça, acompanhe e explique com suas palavras.</small></span></div>${button('current')}</div>`);
     if(c.view==='infograficos'){

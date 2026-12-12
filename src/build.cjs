@@ -2,7 +2,9 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const manifest = require('./build-manifest.json');
+const {gerar: gerarFichasParnamirim} = require('./gerar-parnamirim-fichas.cjs');
 function build(root = __dirname) {
+  gerarFichasParnamirim(root);
   const read = filename => fs.readFileSync(path.join(root, filename), 'utf8').replace(/\r\n?/g, '\n');
   let html = read('index.template.html');
   for (const [marker, filename] of Object.entries({...manifest.styles, ...manifest.scripts})) {

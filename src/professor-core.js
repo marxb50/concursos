@@ -152,7 +152,22 @@ const ProfessorCore = (() => {
       ...reflect('Qual ação ajuda a verificar se você consegue lembrar, além de apenas reconhecer o texto?','Fechar a explicação e tentar reconstruir a ideia com suas palavras. Depois conferir e corrigir. Essa tentativa orienta a próxima revisão.')]);
     const item=config[view]||config.concursos;return lesson('pagina/'+(config[view]?view:'concursos'),item[0],item[1]);
   }
+  function fichaParnamirim(id){
+    const [materia,numero]=id.split('/');
+    const lotes=ParnamirimFichasDados[materia]?.lotes;
+    const ficha=lotes?.filter(l=>l.tipo==='teoria').flatMap(l=>l.fichas).find(f=>f.numero===numero);
+    if(!ficha)return null;
+    const [exemplo,pista,tema,comparacao,observacao]=ficha.cards;
+    return lesson('ficha-parnamirim/'+id,ficha.titulo,[
+      part('Conceito principal',ficha.conceito_chave),
+      part('Exemplo',exemplo.texto),
+      ...reflect('Qual pista do exemplo ajuda a aplicar a ideia da ficha?',pista.texto),
+      part('Compare com outro caso',tema.texto+'. '+comparacao.texto+' '+observacao.texto),
+      part('Na hora da prova',ficha.pegadinha+' '+ficha.como_cai)
+    ]);
+  }
   function resolve(kind,id='',extra=''){
+    if(kind==='ficha-parnamirim')return fichaParnamirim(id);
     if(kind==='questao')return question(id);
     if(kind==='historia')return scene(id,extra);
     if(kind==='mapa')return mindmap(id);

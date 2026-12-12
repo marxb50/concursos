@@ -2,8 +2,10 @@
 import json
 import re
 from pathlib import Path
+from gerar_parnamirim_fichas import gerar as gerar_fichas_parnamirim
 
 root = Path(__file__).resolve().parent
+gerar_fichas_parnamirim(root)
 manifest = json.loads((root / 'build-manifest.json').read_text(encoding='utf-8'))
 template = (root / 'index.template.html').read_text(encoding='utf-8')
 for marker, filename in {**manifest['styles'], **manifest['scripts']}.items():

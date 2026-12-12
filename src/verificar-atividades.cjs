@@ -1,5 +1,5 @@
 'use strict';
-module.exports=({ActivityBank:bank,ActivityCore:core,CONTESTS,ProfessorCore,LabCore,ThemeCore,JOURNEYS})=>{
+module.exports=({ActivityBank:bank,ActivityCore:core,CONTESTS,ProfessorCore,LabCore,JOURNEYS})=>{
  const assert=require('node:assert/strict'),all=bank.flatMap(m=>m.questions),canonical=new Set(all.map(q=>q.canonical));
  assert.equal(canonical.size,all.length);assert(all.length>=1200);
  for(const m of bank){assert(JOURNEYS.some(j=>j.id===m.journey),'Fundamento válido: '+m.id);for(const q of m.questions){
@@ -44,6 +44,5 @@ module.exports=({ActivityBank:bank,ActivityCore:core,CONTESTS,ProfessorCore,LabC
  assert.equal(core.missions('invalido','invalido').length,0);
  const counts={INNER:3,LEFT:4,RIGHT:4,FULL:5};for(const q of bank.find(m=>m.id==='resgate-sql').questions){const rows=LabCore.joinRows(q.answer);assert.equal(rows.length,counts[q.answer]);if(['LEFT','FULL'].includes(q.answer))assert(rows.some(r=>r.client==='Caio'&&r.order===null));if(['RIGHT','FULL'].includes(q.answer))assert(rows.some(r=>r.client===null&&r.order===104));}
  for(const q of all.filter(q=>q.type==='logic'))assert(core.grade(q,[[true,true],[true,false],[false,true],[false,false]].map(([p,r])=>LabCore.truth(p,r)[q.op])));
- assert.equal(ThemeCore.normalize('caderno'),'caderno');assert.equal(ThemeCore.normalize('<script>'),'circuitos');
  if(!process.argv.includes('--json'))console.log(`Atividades: ${all.length} questões únicas; ${rows.reduce((a,b)=>a+b,0)} nas trilhas; 140 matérias entre 40 e 100.`);
 };

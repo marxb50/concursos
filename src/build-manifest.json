@@ -8,12 +8,11 @@
     "/*__PROFESSOR_CSS__*/": "professor.css",
     "/*__RESPONSIVE_CSS__*/": "responsivo.css",
     "/*__FONTES_CSS__*/": "fontes-central.css",
-    "/*__CENTRAL_CSS__*/": "central.css",
     "/*__ATIVIDADES_CSS__*/": "atividades.css",
-    "/*__HISTORIAS_EXPANSION_CSS__*/": "historias-ampliadas.css"
+    "/*__HISTORIAS_EXPANSION_CSS__*/": "historias-ampliadas.css",
+    "/*__PARNAMIRIM_CSS__*/": "parnamirim.css"
   },
   "scripts": {
-    "/*__TEMA__*/": "tema.js",
     "/*__DATA__*/": "conteudo.js",
     "/*__MATERIAS__*/": "materias.js",
     "/*__CONCURSOS__*/": "concursos.js",
@@ -43,6 +42,14 @@
     "/*__PROFESSOR_AUDIO__*/": "professor-audios.js",
     "/*__PROFESSOR_UI__*/": "professor-ui.js",
     "/*__GAME_UI__*/": "atividades-ui.js",
+    "/*__PARNAMIRIM_VIDEOS__*/": "parnamirim-videos.js",
+    "/*__PARNAMIRIM_QUESTOES__*/": "parnamirim-questoes.js",
+    "/*__PARNAMIRIM_DETALHES__*/": "parnamirim-detalhes.js",
+    "/*__PARNAMIRIM_FICHAS_DATA__*/": "parnamirim-fichas-dados.js",
+    "/*__PARNAMIRIM_ROTEIRO__*/": "parnamirim-roteiro.js",
+    "/*__PARNAMIRIM_PRATICA__*/": "parnamirim-pratica.js",
+    "/*__PARNAMIRIM_FICHAS_UI__*/": "parnamirim-fichas-ui.js",
+    "/*__PARNAMIRIM_UI__*/": "parnamirim-ui.js",
     "/*__LAYOUT__*/": "layout.js",
     "/*__APP__*/": "app.js"
   }

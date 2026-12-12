@@ -1,0 +1,37 @@
+{
+  "portugues": {
+    "nome": "Português",
+    "arquivos": [
+      ["01-portugues-leitura-e-generos.json", "Leitura e gêneros"],
+      ["02-portugues-coesao-e-classes.json", "Coesão e classes de palavras"],
+      ["03-portugues-sintaxe-e-norma-padrao.json", "Sintaxe e norma-padrão"],
+      ["04-portugues-leitura-de-textos-argumentativos.json", "Leitura de textos argumentativos"],
+      ["05-portugues-leitura-de-generos-cotidianos.json", "Gêneros do cotidiano"],
+      ["06-portugues-gramatica-e-reescrita-em-contexto.json", "Gramática e reescrita em contexto"],
+      ["07-portugues-concordancia-regencia-e-crase.json", "Concordância, regência e crase"],
+      ["08-portugues-sintaxe-e-pontuacao.json", "Sintaxe e pontuação"],
+      ["09-portugues-ortografia-acentuacao-e-registros.json", "Ortografia, acentuação e registros"],
+      ["10-portugues-simulados-comentados.json", "Simulados comentados"]
+    ]
+  },
+  "matematica": {
+    "nome": "Matemática",
+    "arquivos": [
+      ["01-matematica-teoria-do-programa.json", "Teoria do programa"],
+      ["02-matematica-numeros-e-proporcionalidade.json", "Números e proporcionalidade"],
+      ["03-matematica-algebra-e-funcoes.json", "Álgebra e funções"],
+      ["04-matematica-geometria-e-medidas.json", "Geometria e medidas"],
+      ["05-matematica-estatistica-e-probabilidade.json", "Estatística e probabilidade"]
+    ]
+  },
+  "informatica": {
+    "nome": "Informática",
+    "arquivos": [
+      ["01-informatica-teoria-do-programa.json", "Teoria do programa"],
+      ["02-informatica-sistemas-arquivos-e-editores.json", "Sistemas, arquivos e editores"],
+      ["03-informatica-planilhas-e-apresentacoes.json", "Planilhas e apresentações"],
+      ["04-informatica-redes-navegacao-e-comunicacao.json", "Redes, navegação e comunicação"],
+      ["05-informatica-seguranca-backup-e-nuvem.json", "Segurança, backup e nuvem"]
+    ]
+  }
+}

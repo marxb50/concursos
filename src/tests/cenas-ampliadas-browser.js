@@ -49,8 +49,8 @@ async page=>{
   passed.push('Posição antiga, seletor, áudio Thalita, fonte, recarga, revisão oculta e mapa por teclado');
   const all=await p.evaluate(()=>JOURNEYS.map(t=>({id:t.id,count:t.steps.length,base:t.baseCount,sections:StoryExpansion.sections(t).length,review:t.steps.filter(s=>s.recall).length})));
   check(all.length===41&&all.every(t=>t.count===30&&t.sections===6&&t.review>=3),'Todas as histórias têm 30 cenas e revisão');
-  for(const theme of ['circuitos','caderno'])for(const width of [320,390,768,1440]){
-   await p.setViewportSize({width,height:900});await p.getByRole('combobox',{name:'Escolher visual'}).selectOption(theme);
+  for(const theme of ['caderno'])for(const width of [320,390,768,1440]){
+   await p.setViewportSize({width,height:900});
    for(const position of ['0','12','25']){
     await p.locator('#scene-jump').selectOption(position);
     const info=await p.evaluate(()=>({scroll:document.documentElement.scrollWidth,width:innerWidth,font:parseFloat(getComputedStyle(document.querySelector('#scene-jump')).fontSize)}));
