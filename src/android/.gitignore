@@ -1,0 +1,7 @@
+*.apk
+*.apk.idsig
+build/
+*.keystore
+*.jks
+*.sha256
+password.txt
