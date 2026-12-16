@@ -70,7 +70,7 @@ function inicio(){
  <img class="bird" src="pipa.svg" alt="">
  <div class="hero-copy"><span class="eyebrow">${icon(j?.fim?'ok':'bolt',17,'#ffcc48')} ${j?.fim?'CONCLUÍDA':n?'EM ANDAMENTO':'DESAFIO DIÁRIO'}</span>
  <h2>${j?.fim?'Você conseguiu!':'Missão do dia'}</h2>
- <p>${j?.fim?j.feitas.filter(x=>x.ok).length+' de 6 acertos':j?n+' de 6 questões':'6 questões · 3 matérias'}</p>
+ <p>${j?.fim?j.feitas.filter(x=>x.ok).length+' de 6 acertos':j?n+' de 6 · Treino misto':'Treino misto · 6 questões'}</p>
  <div class="dots">${Array.from({length:6},(_,i)=>`<i class="${i<n?'done':''}"></i>`).join('')}</div></div>
  ${bt('daily',j?.fim?'Ver resultado':j?'Continuar':'Jogar agora','sun-btn').replace('</button>',icon('right',20)+'</button>')}
  </section>
@@ -94,7 +94,8 @@ function materia(id){
  return topbar(m.nome,mini('buscar','search','Buscar'))+`<main class="${m.id}">
  <div class="intro"><div class="between">${avatar(id)}<div class="grow"><h1>${m.nome}</h1><small>${feitas} de ${m.assuntos.length} metas concluídas</small></div></div>
  ${barra(feitas,m.assuntos.length)}</div>
- ${bt('rapido:'+id,icon('game')+' Treinar 5 questões','primary')}
+ ${bt('rapido:'+id,icon('game')+' Treinar só '+m.nome,'primary')}
+ ${pendentes().some(q=>q.m===id)?bt('revisar:'+id,icon('review',18)+' Revisar '+m.nome,'plain wide revisar-agora'):''}
  ${titulo('Assuntos',bt('filtro',tela().filtro?'Ver todos':'Só pendentes','textbtn'))}
  <div class="list">${m.assuntos.filter(g=>!tela().filtro||!metaFeita(g)).map(linhaGrupo).join('')||'<p>Você concluiu todas as metas!</p>'}</div></main>`;
 }
@@ -107,25 +108,29 @@ function linhaQuestao(q,info=''){
 }
 let indiceBusca;
 function resultados(termo){
+ const materia=tela().materia;
+ const incluir=x=>x&&(!materia||x.m===materia);
  const numero=normalize(termo).match(/^(?:(ficha|atividade|questao)\s*)?#?0*(\d+)$/);
  if(numero){
    const id=numero[2].padStart(3,'0'),tipo=numero[1];
-   const f=(!tipo||tipo==='ficha')&&F[id],q=tipo!=='ficha'&&Q[id];
+   const f=(!tipo||tipo==='ficha')&&incluir(F[id])&&F[id],q=tipo!=='ficha'&&incluir(Q[id])&&Q[id];
    return f||q?'<div class="list">'+(f?linhaFicha(f):'')+(q?linhaQuestao(q):'')+'</div>':'<p role="status">Número não encontrado. Confira a ficha ou atividade.</p>';
  }
- if(!termo.trim())return `<p class="muted">Busque um assunto, uma ficha ou o número de uma atividade.</p><div class="chips">${['Crase','Porcentagem','Excel','Pontuação','Juros','Windows'].map(x=>bt('termo:'+x,x,'chip')).join('')}</div>`;
+ const exemplos={portugues:['Crase','Pontuação'],matematica:['Porcentagem','Juros'],informatica:['Excel','Windows']};
+ if(!termo.trim())return `<p class="muted">Busque um assunto, uma ficha ou o número de uma atividade.</p><div class="chips">${(exemplos[materia]||Object.values(exemplos).flat()).map(x=>bt('termo:'+x,x,'chip')).join('')}</div>`;
  indiceBusca??=[...grupos,...fichas,...todos].map(x=>{
  const g=x.g?G[x.g]:x;
  const nome=x.titulo||x.nome, busca=normalize([x.id,nome,g.nome,g.objetivo,M[x.m].nome,g.id.startsWith('planilhas')?'excel calc':'',x.conceito||x.enunciado||''].join(' '));
  return {x,nome:normalize(nome),busca};
  });
  const t=normalize(termo),words=t.split(/\s+/);
- const matches=indiceBusca.filter(r=>words.every(w=>r.busca.includes(w))).map(r=>({x:r.x,p:r.x.id===t||r.nome===t?0:r.nome.includes(t)?1:!r.x.g?2:r.x.conceito?3:4})).sort((a,b)=>a.p-b.p);
+ const matches=indiceBusca.filter(r=>incluir(r.x)&&words.every(w=>r.busca.includes(w))).map(r=>({x:r.x,p:r.x.id===t||r.nome===t?0:r.nome.includes(t)?1:!r.x.g?2:r.x.conceito?3:4})).sort((a,b)=>a.p-b.p);
  return `<p role="status" class="muted">${matches.length?plural(matches.length,'resultado')+(matches.length>40?' · Refine para ver mais':''):'Nada encontrado. Tente outro termo.'}</p><div class="list">${matches.slice(0,40).map(({x})=>x.conceito?linhaFicha(x):x.enunciado?linhaQuestao(x):linhaGrupo(x)).join('')}</div>`;
 }
 function busca(){
  const t=tela().termo||'';
- return topbar('Buscar nas matérias')+`<main><label class="search">${icon('search')}<input type="search" aria-label="Busca" id="query" enterkeyhint="search" value="${e(t)}" placeholder="Assunto ou número…" autocomplete="off"></label><div id="matches">${resultados(t)}</div></main>`;
+ const m=M[tela().materia];
+ return topbar(m?'Buscar em '+m.nome:'Buscar nas matérias')+`<main><label class="search">${icon('search')}<input type="search" aria-label="Busca" id="query" enterkeyhint="search" value="${e(t)}" placeholder="Assunto ou número…" autocomplete="off"></label>${m?bt('ampliar','Buscar em todas as matérias','plain wide'):''}<div id="matches">${resultados(t)}</div></main>`;
 }
 function aulas(g,f){
  const lista=g.aulas.slice().sort((a,b)=>Number(b.id===f.aula)-Number(a.id===f.aula));
@@ -138,7 +143,7 @@ function ler(f){
  const g=G[f.g],m=M[f.m],ix=g.fichas.indexOf(f),status=S.lidas[f.id],principal=f.id===g.principal;
  const ids=principal?g.treino:f.aplicacao?[f.aplicacao]:[];
  const n=ids.filter(acertou).length,feito=metaFeita(g);
- const proximo=m.assuntos.slice(g.ordem).find(x=>!metaFeita(x))||grupos.find(x=>!metaFeita(x));
+ const proximo=m.assuntos.slice(g.ordem).find(x=>!metaFeita(x))||m.assuntos.find(x=>!metaFeita(x));
  const parte=(k,v)=>`<div class="expl"><b>${e(k)}</b><p>${e(v)}</p></div>`;
  return topbar(m.nome,mini('buscar','search','Buscar'))+`<main class="${m.id} lesson">
  <div class="over">ASSUNTO ${pad(g.ordem)} DE ${m.assuntos.length}</div>
@@ -150,7 +155,7 @@ function ler(f){
  <p class="concept">${e(f.conceito)}</p>
  <div class="example">${parte('Exemplo',f.exemplo)}</div>
  <details><summary>Como resolver</summary>${f.passos.map((x,i)=>parte((i+1)+'. '+x.titulo,x.sub)).join('')}${parte('Na prova',f.comoCai)}${parte('Atenção',f.alerta)}</details>
- <details><summary>Mais exemplos e pegadinhas</summary>${f.cards.map(c=>parte(c.titulo,c.texto)).join('')}${parte('Pegadinha',f.pegadinha)}</details>
+ <details><summary>Mais exemplos e pegadinhas</summary>${f.cards.slice(1).map(c=>parte(c.titulo,c.texto)).join('')}${parte('Pegadinha',f.pegadinha)}</details>
  <details><summary>Para memorizar</summary>${parte(f.lateral.titulo,f.lateral.itens.join(' '))}${parte('Lembre destes pontos',f.lembrar.join(' · '))}</details>
  <div class="pair read">${bt('marcar:lido',icon('review',18)+'<span>Lido<small>Rever depois</small></span>','choice '+(status==='lido'?'active':''))}${bt('marcar:fim',icon('ok',18)+'<span>Finalizado<small>Já entendi</small></span>','choice '+(status==='fim'?'active':''))}</div>
  <div class="between booknav">${bt('trocar:-1',icon('prev',17)+'Anterior','textbtn','Ficha anterior',ix===0)}${bt('lista:'+g.id,'Ver fichas','textbtn')}${bt('trocar:1','Próxima'+seta,'textbtn','Próxima ficha',ix===g.fichas.length-1)}</div>
@@ -266,7 +271,7 @@ function config(){
  <p>Agente Administrativo • Prefeitura de Parnamirim, RN</p>
  <p>Estudo independente baseado na prova de 2015. As questões do app são autorais. Confira o edital da sua seleção para saber o conteúdo exigido.</p>
  <p>As fichas e os treinos funcionam offline. O progresso fica neste app, neste aparelho. Desinstalar apaga os dados locais.</p>
- ${linkProva()}<small>Versão 1.1.0 · Fonte Nunito, SIL OFL 1.1</small></div></main>`;
+ ${linkProva()}<small>Versão 1.2.0 · Fonte Nunito, SIL OFL 1.1</small></div></main>`;
 }
 function pratica(j){
  const q=Q[j.ids[j.i]],m=M[q.m],r=j.feitas[j.i],sim=j.tipo==='sim',ultima=j.i===j.ids.length-1;
@@ -310,8 +315,9 @@ function resultado(j){
  const revisar=dif.filter(x=>!x.r.ok||x.r.duvida),p=revisar[0];
  const reforco=p?bt(p.q.apoio?'ficha:'+p.q.apoio:'lista:'+p.q.g,`<span class="tile small sea">${icon('book')}</span><span class="grow"><small>${p.r.ok?'Acerto com dúvida':'Reforce este ponto'}</small><strong>${e(p.q.apoio?F[p.q.apoio].titulo:G[p.q.g].nome)}</strong></span>${seta}`,'row'):'';
  const g=G[j.grupo],prox=g&&M[g.m].assuntos.find(x=>!metaFeita(x)&&x!==g);
- const continuar=j.tipo==='revisao'&&pendentes().some(q=>!j.ids.includes(q.id));
- const acao=continuar?bt('iniciar:revisao','Próximo bloco de revisão '+seta,'primary'):g&&metaFeita(g)&&prox?bt('grupo:'+prox.id,'Próxima meta '+seta,'primary'):g&&!metaFeita(g)?bt('ficha:'+g.principal,'Voltar à ficha da meta '+seta,'primary'):bt('tab:inicio','Voltar ao início','primary');
+ const disciplina=j.tipo.startsWith('rev-')?j.tipo.slice(4):null;
+ const continuar=(j.tipo==='revisao'||disciplina)&&pendentes().some(q=>(!disciplina||disciplina===q.m)&&!j.ids.includes(q.id));
+ const acao=continuar?bt(disciplina?'revisar:'+disciplina:'iniciar:revisao','Próximo bloco de revisão '+seta,'primary'):g&&metaFeita(g)&&prox?bt('grupo:'+prox.id,'Próxima meta '+seta,'primary'):g&&!metaFeita(g)?bt('ficha:'+g.principal,'Voltar à ficha da meta '+seta,'primary'):bt('tab:inicio','Voltar ao início','primary');
  return topbar('Resultado',mini('tab:inicio','home','Início'))+`<main class="result">
  <div class="panel score"><img src="pipa.svg" alt=""><div><div class="over">${e(j.nome)}</div><h1>${acertos} de ${j.ids.length} ${acertos===1?'acerto':'acertos'}</h1>${xp?tag('star','+'+xp+' XP','gold'):tag('ok','Treino feito')}</div></div>
  ${g&&metaFeita(g)?'<p class="success">Meta concluída! Você finalizou a ficha e acertou o treino.</p>':g&&g.treino.every(acertou)?'<p>Acertos em dia. Marque a ficha como finalizada quando entender o conteúdo.</p>':''}
@@ -397,7 +403,9 @@ function acionar(acao,el){
  case 'saipares':delete S.memoria.jogo;salvar();return render();
  case 'tab':return aba(val);
  case 'prova':return rodada(S.historico[Number(val)]);
- case 'historico':case 'config':case 'siminfo':case 'buscar':navegar(k);if(k==='buscar')$('#query').focus();return;
+ case 'historico':case 'config':case 'siminfo':return navegar(k);
+ case 'buscar':navegar(k,null,{materia:v.t==='materia'?v.id:F[v.id]?.m});$('#query').focus();return;
+ case 'ampliar':v.materia=null;render();$('#query').focus();return;
  case 'materia':case 'lista':return navegar(k,val);
  case 'filtro':v.filtro=!v.filtro;return render(window.scrollY);
  case 'mais':v.mais=true;return render(window.scrollY);
@@ -434,6 +442,13 @@ function acionar(acao,el){
    if(val==='sim')return novo('sim','Simulado',simulado());
    if(val==='revisao'){const ids=pendentes().slice(0,6).map(q=>q.id);if(ids.length)return novo('revisao','Revisão',ids);return aba('revisao')}
    return;
+ case 'revisar':{
+   const tipo='rev-'+val,pausa=S.jogos[tipo];
+   if(pausa&&!pausa.fim)return rodada(pausa);
+   const ids=pendentes().filter(q=>q.m===val).slice(0,6).map(q=>q.id);
+   if(ids.length)return novo(tipo,'Revisão · '+M[val].nome,ids);
+   return aviso('Revisão em dia em '+M[val].nome);
+ }
  case 'rapido':return novo(val,M[val].nome,selecionar(M[val].assuntos.flatMap(g=>g.questoes),5));
  case 'rodada':return rodada(S.jogos[val]);
  case 'ultimo':return rodada(S.ultimoResultado);

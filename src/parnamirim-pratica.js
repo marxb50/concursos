@@ -50,9 +50,8 @@ const ParnamirimPratica = (() => {
     const banco=new Map();
     for (const [materia,grupos] of Object.entries(catalogo)) {
       for (const grupo of grupos.values()) {
-        const {ficha,treino}=grupo.meta;
         for (const item of grupo.questoes) {
-          const apoio=treino.includes(item)?ficha:grupo.teoria.find(f=>f.aplicacao===item);
+        const apoio=item.apoio;
           banco.set(item.id,{item,materia,grupo,apoio});
         }
       }

@@ -1,4 +1,17 @@
-# Auditoria do Rota Parnamirim 1.1.0
+# Auditoria do Rota Parnamirim
+
+## Versão 1.2.0 · 16 de dezembro de 2026
+
+Consulte os [três gabaritos comentados e a revisão do banco](../auditoria-parnamirim/README.md) ou o [guia de instalação](LEIA-ME.md).
+
+- O [teste de conteúdo](teste-conteudo.js) em perfil descartável conferiu 1.500 questões. Das quatro opções em cada item, uma marca acerto. A tela de correção mostrou a resposta e a explicação correspondentes tanto ao acertar quanto ao errar.
+- O teste de busca e revisão por matéria usou erros nas três disciplinas ao mesmo tempo. Cada revisão recuperou apenas os itens da matéria escolhida. Os testes de navegação, metas, pausa, histórico, simulado, migração e revisão também passaram.
+- No emulador Android 16, a instalação sobre a versão 1.1.0 preservou os 18 XP do perfil de teste e a missão iniciada. A busca dentro de Informática encontrou a atividade 1997. O teste não usou aparelho físico.
+- O APK tem código 3, assinatura verificada nos esquemas v2 e v3 e o mesmo certificado da versão 1.1.0. O pacote não declara permissões. Confira o arquivo SHA-256 na [publicação 1.2.0](https://github.com/marxb50/concursos/releases/tag/android-v1.2.0).
+
+Para repetir o teste de conteúdo, inclua `playwright-cli -s=rota run-code --filename=android/teste-conteudo.js` antes de fechar a sessão descrita abaixo.
+
+## Histórico da versão 1.1.0
 
 Verificação de 16 de dezembro de 2026 para a versão Android de Agente Administrativo da Prefeitura de Parnamirim. [Instalação e guia de uso](LEIA-ME.md).
 

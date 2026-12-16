@@ -1,16 +1,16 @@
 # Rota Parnamirim para Android
 
-**[Baixar o APK 1.1.0 para Android](https://github.com/marxb50/concursos/releases/download/android-v1.1.0/Rota-Parnamirim.apk)** · [Ver versão e SHA-256](https://github.com/marxb50/concursos/releases/tag/android-v1.1.0) · [Auditoria](AUDITORIA.md)
+**[Baixar o APK 1.2.0 para Android](https://github.com/marxb50/concursos/releases/download/android-v1.2.0/Rota-Parnamirim.apk)** · [Ver versão e SHA-256](https://github.com/marxb50/concursos/releases/tag/android-v1.2.0) · [Auditoria](AUDITORIA.md)
 
-Se já usa a versão 1.0, instale a atualização por cima. Desinstalar ou limpar os dados pode apagar seu progresso. O histórico do site fica separado.
+Se já usa uma versão anterior, instale a atualização por cima. Desinstalar ou limpar os dados pode apagar seu progresso. O histórico do site fica separado.
 
-<img src="previa/instalar.png" alt="QR Code para baixar o APK 1.1.0 no GitHub" width="196">
+<img src="previa/instalar.png" alt="QR Code para baixar o APK 1.2.0 no GitHub" width="196">
 
 Veja as telas no emulador Android 16 em [Início](previa/inicio.png), [Revisar agora](previa/revisar.png), [Jogo de pares](previa/pares.png), [Resultado](previa/resultado.png) e [Modo noturno](previa/noturno.png).
 
 ## Instalar no Galaxy S22
 
-1. No telefone, abra o link acima ou leia o QR Code na tela do computador. Confira se o download é da versão `android-v1.1.0` do repositório `marxb50/concursos` no GitHub.
+1. No telefone, abra o link acima ou leia o QR Code na tela do computador. Confira se o download é da versão `android-v1.2.0` do repositório `marxb50/concursos` no GitHub.
 2. No Galaxy, abra **Meus Arquivos → Downloads**, toque em **Rota-Parnamirim.apk** e escolha **Instalar** ou **Atualizar**.
 3. Se o Android solicitar autorização para instalar a partir de Meus Arquivos, confira o nome do arquivo e a origem antes de autorizar. Depois da instalação, você pode retirar essa autorização.
 4. Abra **Rota Parnamirim**. O aplicativo dispensa login. A primeira sessão já funciona offline.
@@ -18,6 +18,8 @@ Veja as telas no emulador Android 16 em [Início](previa/inicio.png), [Revisar a
 [Ajuda da Samsung sobre arquivos no Galaxy](https://www.samsung.com/br/support/mobile-devices/how-to-find-and-manage-files-on-your-samsung-galaxy-device/)
 
 ## Começar a estudar
+
+Para estudar uma matéria, toque nela em **Sua trilha** e escolha **Treinar só Português**, **Treinar só Matemática** ou **Treinar só Informática**. A lupa pesquisa nessa disciplina. Para ver as três, toque em **Buscar em todas as matérias**. A revisão dentro da disciplina também respeita a escolha. Consulte os [gabaritos comentados](../auditoria-parnamirim/README.md).
 
 - **Início → Jogar agora** inicia seis questões. Dois exercícios de cada matéria dão preferência aos erros e às revisões do dia.
 - **Início → Sua trilha** abre Português, Matemática ou Informática. Toque no assunto. Abaixo da ficha ficam a prática e as videoaulas. Em **Buscar**, experimente `ficha 10`, `atividade 301` ou `juros compostos`.

@@ -70,7 +70,7 @@
     ],
     "faixa_destaque": "ANÁFORA",
     "como_cai": "Substitua para testar.",
-    "exemplo_rapido": "“A pasta que encontrei estava vazia.”",
+    "exemplo_rapido": "“Lia trouxe o livro. Ela o entregou ao atendente.”",
     "pegadinha": "O antecedente mais próximo pode ter sentido incompatível.",
     "passo_mental": [
       "Localize o termo destacado",
@@ -160,7 +160,7 @@
     ],
     "faixa_destaque": "CATÁFORA",
     "como_cai": "Substitua para testar.",
-    "exemplo_rapido": "“Rui revisou o texto e Ø corrigiu as datas.”",
+    "exemplo_rapido": "“Só desejo isto: silêncio.”",
     "pegadinha": "O antecedente mais próximo pode ter sentido incompatível.",
     "passo_mental": [
       "Localize o termo destacado",
@@ -250,7 +250,7 @@
     ],
     "faixa_destaque": "RETOMADA POR EXPRESSÃO EQUIVALENTE",
     "como_cai": "Substitua para testar.",
-    "exemplo_rapido": "“O ônibus chegou. O veículo trouxe vinte passageiros.”",
+    "exemplo_rapido": "“A bibliotecária recebeu a caixa. A responsável pelo acervo conferiu os volumes.”",
     "pegadinha": "O antecedente mais próximo pode ter sentido incompatível.",
     "passo_mental": [
       "Localize o termo destacado",
@@ -340,7 +340,7 @@
     ],
     "faixa_destaque": "PRONOME RELATIVO COMO ELO",
     "como_cai": "Substitua para testar.",
-    "exemplo_rapido": "“A leitura estimula o repertório. A leitura também melhora a escrita.”",
+    "exemplo_rapido": "“A pasta que encontrei estava vazia.”",
     "pegadinha": "O antecedente mais próximo pode ter sentido incompatível.",
     "passo_mental": [
       "Localize o termo destacado",
@@ -430,7 +430,7 @@
     ],
     "faixa_destaque": "ELIPSE E CONTINUIDADE",
     "como_cai": "Substitua para testar.",
-    "exemplo_rapido": "“Rui falou com Caio quando ele voltou.”",
+    "exemplo_rapido": "“Rui revisou o texto e Ø corrigiu as datas.”",
     "pegadinha": "O antecedente mais próximo pode ter sentido incompatível.",
     "passo_mental": [
       "Localize o termo destacado",
@@ -520,7 +520,7 @@
     ],
     "faixa_destaque": "SUBSTITUIÇÃO LEXICAL",
     "como_cai": "Substitua para testar.",
-    "exemplo_rapido": "“O prazo foi ampliado. Isso facilitou a inscrição.”",
+    "exemplo_rapido": "“O ônibus chegou. O veículo trouxe vinte passageiros.”",
     "pegadinha": "O antecedente mais próximo pode ter sentido incompatível.",
     "passo_mental": [
       "Localize o termo destacado",
@@ -610,7 +610,7 @@
     ],
     "faixa_destaque": "ENCADEAMENTO POR REPETIÇÃO",
     "como_cai": "Substitua para testar.",
-    "exemplo_rapido": "“O setor precisa receber, conferir e arquivar os formulários.”",
+    "exemplo_rapido": "“A leitura estimula o repertório. A leitura também melhora a escrita.”",
     "pegadinha": "O antecedente mais próximo pode ter sentido incompatível.",
     "passo_mental": [
       "Localize o termo destacado",
@@ -700,7 +700,7 @@
     ],
     "faixa_destaque": "AMBIGUIDADE DE REFERENTE",
     "como_cai": "Substitua para testar.",
-    "exemplo_rapido": "“Lia trouxe o livro. Ela o entregou ao atendente.”",
+    "exemplo_rapido": "“Rui falou com Caio quando ele voltou.”",
     "pegadinha": "O antecedente mais próximo pode ter sentido incompatível.",
     "passo_mental": [
       "Localize o termo destacado",
@@ -790,7 +790,7 @@
     ],
     "faixa_destaque": "RETOMADA DE UM FATO INTEIRO",
     "como_cai": "Substitua para testar.",
-    "exemplo_rapido": "“Só desejo isto: silêncio.”",
+    "exemplo_rapido": "“O prazo foi ampliado. Isso facilitou a inscrição.”",
     "pegadinha": "O antecedente mais próximo pode ter sentido incompatível.",
     "passo_mental": [
       "Localize o termo destacado",
@@ -880,7 +880,7 @@
     ],
     "faixa_destaque": "PARALELISMO SINTÁTICO",
     "como_cai": "Substitua para testar.",
-    "exemplo_rapido": "“A bibliotecária recebeu a caixa. A responsável pelo acervo conferiu os volumes.”",
+    "exemplo_rapido": "“O setor precisa receber, conferir e arquivar os formulários.”",
     "pegadinha": "O antecedente mais próximo pode ter sentido incompatível.",
     "passo_mental": [
       "Localize o termo destacado",
@@ -970,7 +970,7 @@
     ],
     "faixa_destaque": "CONECTOR DE ADIÇÃO",
     "como_cai": "Teste uma troca equivalente.",
-    "exemplo_rapido": "“O atendimento parou porque faltou energia.”",
+    "exemplo_rapido": "“A sala recebe turmas e empresta livros.”",
     "pegadinha": "Um mesmo conector pode assumir valores diferentes em outros usos.",
     "passo_mental": [
       "Separe as duas ideias",
@@ -1060,7 +1060,7 @@
     ],
     "faixa_destaque": "CONECTOR DE CONTRASTE",
     "como_cai": "Teste uma troca equivalente.",
-    "exemplo_rapido": "“Houve tanta procura que as senhas acabaram.”",
+    "exemplo_rapido": "“O pedido era simples, mas exigia revisão.”",
     "pegadinha": "Um mesmo conector pode assumir valores diferentes em outros usos.",
     "passo_mental": [
       "Separe as duas ideias",
@@ -1150,7 +1150,7 @@
     ],
     "faixa_destaque": "CONECTOR DE CONCESSÃO",
     "como_cai": "Teste uma troca equivalente.",
-    "exemplo_rapido": "“Todas as vagas estão ocupadas. Portanto, a turma está completa.”",
+    "exemplo_rapido": "“Embora estivesse frio, fomos à feira.”",
     "pegadinha": "Um mesmo conector pode assumir valores diferentes em outros usos.",
     "passo_mental": [
       "Separe as duas ideias",
@@ -1240,7 +1240,7 @@
     ],
     "faixa_destaque": "CONECTOR DE CAUSA",
     "como_cai": "Teste uma troca equivalente.",
-    "exemplo_rapido": "“Se a ficha estiver assinada, o pedido será aceito.”",
+    "exemplo_rapido": "“O atendimento parou porque faltou energia.”",
     "pegadinha": "Um mesmo conector pode assumir valores diferentes em outros usos.",
     "passo_mental": [
       "Separe as duas ideias",
@@ -1330,7 +1330,7 @@
     ],
     "faixa_destaque": "CONECTOR DE CONSEQUÊNCIA",
     "como_cai": "Teste uma troca equivalente.",
-    "exemplo_rapido": "“Anotei a data para que ninguém a esquecesse.”",
+    "exemplo_rapido": "“Houve tanta procura que as senhas acabaram.”",
     "pegadinha": "Um mesmo conector pode assumir valores diferentes em outros usos.",
     "passo_mental": [
       "Separe as duas ideias",
@@ -1420,7 +1420,7 @@
     ],
     "faixa_destaque": "CONECTOR DE CONCLUSÃO",
     "como_cai": "Teste uma troca equivalente.",
-    "exemplo_rapido": "“Alguns materiais podem ser reutilizados, por exemplo, as caixas de papelão.”",
+    "exemplo_rapido": "“Todas as vagas estão ocupadas. Portanto, a turma está completa.”",
     "pegadinha": "Um mesmo conector pode assumir valores diferentes em outros usos.",
     "passo_mental": [
       "Separe as duas ideias",
@@ -1510,7 +1510,7 @@
     ],
     "faixa_destaque": "CONECTOR DE CONDIÇÃO",
     "como_cai": "Teste uma troca equivalente.",
-    "exemplo_rapido": "“Quando a chuva parou, retomamos o trabalho.”",
+    "exemplo_rapido": "“Se a ficha estiver assinada, o pedido será aceito.”",
     "pegadinha": "Um mesmo conector pode assumir valores diferentes em outros usos.",
     "passo_mental": [
       "Separe as duas ideias",
@@ -1600,7 +1600,7 @@
     ],
     "faixa_destaque": "CONECTOR DE FINALIDADE",
     "como_cai": "Teste uma troca equivalente.",
-    "exemplo_rapido": "“A sala recebe turmas e empresta livros.”",
+    "exemplo_rapido": "“Anotei a data para que ninguém a esquecesse.”",
     "pegadinha": "Um mesmo conector pode assumir valores diferentes em outros usos.",
     "passo_mental": [
       "Separe as duas ideias",
@@ -1690,7 +1690,7 @@
     ],
     "faixa_destaque": "CONECTOR DE EXEMPLIFICAÇÃO",
     "como_cai": "Teste uma troca equivalente.",
-    "exemplo_rapido": "“O pedido era simples, mas exigia revisão.”",
+    "exemplo_rapido": "“Alguns materiais podem ser reutilizados, por exemplo, as caixas de papelão.”",
     "pegadinha": "Um mesmo conector pode assumir valores diferentes em outros usos.",
     "passo_mental": [
       "Separe as duas ideias",
@@ -1780,7 +1780,7 @@
     ],
     "faixa_destaque": "CONECTOR DE TEMPO",
     "como_cai": "Teste uma troca equivalente.",
-    "exemplo_rapido": "“Embora estivesse frio, fomos à feira.”",
+    "exemplo_rapido": "“Quando a chuva parou, retomamos o trabalho.”",
     "pegadinha": "Um mesmo conector pode assumir valores diferentes em outros usos.",
     "passo_mental": [
       "Separe as duas ideias",
@@ -1870,7 +1870,7 @@
     ],
     "faixa_destaque": "COERÊNCIA GLOBAL",
     "como_cai": "Verifique se a inferência é compatível.",
-    "exemplo_rapido": "“Primeiro chegaram os livros. Em seguida, foram catalogados.”",
+    "exemplo_rapido": "Um aviso sobre matrícula mantém o foco em prazos e documentos.",
     "pegadinha": "A presença de um conector por si só não garante coerência.",
     "passo_mental": [
       "Identifique o assunto",
@@ -1960,7 +1960,7 @@
     ],
     "faixa_destaque": "COESÃO E COERÊNCIA",
     "como_cai": "Verifique se a inferência é compatível.",
-    "exemplo_rapido": "“A oficina foi adiada porque a instrutora adoeceu.”",
+    "exemplo_rapido": "“A loja fechou. Portanto, o céu é azul” tem conector e conclusão sem apoio.",
     "pegadinha": "A presença de um conector por si só não garante coerência.",
     "passo_mental": [
       "Identifique o assunto",
@@ -2050,7 +2050,7 @@
     ],
     "faixa_destaque": "CONTRADIÇÃO INTERNA",
     "como_cai": "Verifique se a inferência é compatível.",
-    "exemplo_rapido": "“A garrafa congelou e rachou.” A expansão da água ajuda a explicar o fato.",
+    "exemplo_rapido": "“O balcão ficará aberto toda a manhã” e “O balcão ficará fechado toda a manhã.”",
     "pegadinha": "A presença de um conector por si só não garante coerência.",
     "passo_mental": [
       "Identifique o assunto",
@@ -2140,7 +2140,7 @@
     ],
     "faixa_destaque": "COERÊNCIA DE TEMPO",
     "como_cai": "Verifique se a inferência é compatível.",
-    "exemplo_rapido": "Em uma fábula, animais conversam e mantêm esse comportamento na narrativa.",
+    "exemplo_rapido": "“Primeiro chegaram os livros. Em seguida, foram catalogados.”",
     "pegadinha": "A presença de um conector por si só não garante coerência.",
     "passo_mental": [
       "Identifique o assunto",
@@ -2230,7 +2230,7 @@
     ],
     "faixa_destaque": "COERÊNCIA DE CAUSA",
     "como_cai": "Verifique se a inferência é compatível.",
-    "exemplo_rapido": "Um relatório distingue “nossa conclusão” de “segundo a entrevistada”.",
+    "exemplo_rapido": "“A oficina foi adiada porque a instrutora adoeceu.”",
     "pegadinha": "A presença de um conector por si só não garante coerência.",
     "passo_mental": [
       "Identifique o assunto",
@@ -2320,7 +2320,7 @@
     ],
     "faixa_destaque": "CONHECIMENTO DE MUNDO",
     "como_cai": "Verifique se a inferência é compatível.",
-    "exemplo_rapido": "“Dois alunos faltaram. Logo, ninguém gosta da oficina.”",
+    "exemplo_rapido": "“A garrafa congelou e rachou.” A expansão da água ajuda a explicar o fato.",
     "pegadinha": "A presença de um conector por si só não garante coerência.",
     "passo_mental": [
       "Identifique o assunto",
@@ -2410,7 +2410,7 @@
     ],
     "faixa_destaque": "COERÊNCIA NO MUNDO FICCIONAL",
     "como_cai": "Verifique se a inferência é compatível.",
-    "exemplo_rapido": "“Apresente o documento na etapa 1. Recolha-o na etapa 2.”",
+    "exemplo_rapido": "Em uma fábula, animais conversam e mantêm esse comportamento na narrativa.",
     "pegadinha": "A presença de um conector por si só não garante coerência.",
     "passo_mental": [
       "Identifique o assunto",
@@ -2500,7 +2500,7 @@
     ],
     "faixa_destaque": "COERÊNCIA DO PONTO DE VISTA",
     "como_cai": "Verifique se a inferência é compatível.",
-    "exemplo_rapido": "Um aviso sobre matrícula mantém o foco em prazos e documentos.",
+    "exemplo_rapido": "Um relatório distingue “nossa conclusão” de “segundo a entrevistada”.",
     "pegadinha": "A presença de um conector por si só não garante coerência.",
     "passo_mental": [
       "Identifique o assunto",
@@ -2590,7 +2590,7 @@
     ],
     "faixa_destaque": "GENERALIZAÇÃO SEM APOIO",
     "como_cai": "Verifique se a inferência é compatível.",
-    "exemplo_rapido": "“A loja fechou. Portanto, o céu é azul” tem conector e conclusão sem apoio.",
+    "exemplo_rapido": "“Dois alunos faltaram. Logo, ninguém gosta da oficina.”",
     "pegadinha": "A presença de um conector por si só não garante coerência.",
     "passo_mental": [
       "Identifique o assunto",
@@ -2680,7 +2680,7 @@
     ],
     "faixa_destaque": "COMPATIBILIDADE ENTRE INSTRUÇÕES",
     "como_cai": "Verifique se a inferência é compatível.",
-    "exemplo_rapido": "“O balcão ficará aberto toda a manhã” e “O balcão ficará fechado toda a manhã.”",
+    "exemplo_rapido": "“Apresente o documento na etapa 1. Recolha-o na etapa 2.”",
     "pegadinha": "A presença de um conector por si só não garante coerência.",
     "passo_mental": [
       "Identifique o assunto",
@@ -2770,7 +2770,7 @@
     ],
     "faixa_destaque": "INFORMAÇÃO CONHECIDA E NOVA",
     "como_cai": "Siga a continuidade.",
-    "exemplo_rapido": "“O prédio será reformado. A entrada terá rampas. O salão receberá iluminação.”",
+    "exemplo_rapido": "“O acervo recebeu livros. Esses livros serão expostos amanhã.”",
     "pegadinha": "Repetição sem acréscimo pode travar a progressão.",
     "passo_mental": [
       "Anote o assunto inicial",
@@ -2860,7 +2860,7 @@
     ],
     "faixa_destaque": "PROGRESSÃO COM TEMA CONSTANTE",
     "como_cai": "Siga a continuidade.",
-    "exemplo_rapido": "“O acervo cresceu. Foram incorporados 350 exemplares.”",
+    "exemplo_rapido": "“A biblioteca abre cedo. Ela recebe escolas. Também oferece oficinas.”",
     "pegadinha": "Repetição sem acréscimo pode travar a progressão.",
     "passo_mental": [
       "Anote o assunto inicial",
@@ -2950,7 +2950,7 @@
     ],
     "faixa_destaque": "PROGRESSÃO LINEAR",
     "como_cai": "Siga a continuidade.",
-    "exemplo_rapido": "“A presença caiu. A nova turma passou a coincidir com o horário de trabalho.”",
+    "exemplo_rapido": "“A sala ganhou estantes. As estantes guardam arquivos. Esses arquivos serão digitalizados.”",
     "pegadinha": "Repetição sem acréscimo pode travar a progressão.",
     "passo_mental": [
       "Anote o assunto inicial",
@@ -3040,7 +3040,7 @@
     ],
     "faixa_destaque": "PROGRESSÃO POR TEMAS DERIVADOS",
     "como_cai": "Siga a continuidade.",
-    "exemplo_rapido": "“A unidade central abre às oito. Já a unidade do bairro abre às nove.”",
+    "exemplo_rapido": "“O prédio será reformado. A entrada terá rampas. O salão receberá iluminação.”",
     "pegadinha": "Repetição sem acréscimo pode travar a progressão.",
     "passo_mental": [
       "Anote o assunto inicial",
@@ -3130,7 +3130,7 @@
     ],
     "faixa_destaque": "AMPLIAÇÃO POR DADO NOVO",
     "como_cai": "Siga a continuidade.",
-    "exemplo_rapido": "Um aviso de matrícula passa subitamente a descrever a cor da rua.",
+    "exemplo_rapido": "“O acervo cresceu. Foram incorporados 350 exemplares.”",
     "pegadinha": "Repetição sem acréscimo pode travar a progressão.",
     "passo_mental": [
       "Anote o assunto inicial",
@@ -3220,7 +3220,7 @@
     ],
     "faixa_destaque": "DESENVOLVIMENTO POR CAUSA",
     "como_cai": "Siga a continuidade.",
-    "exemplo_rapido": "“Depois dos horários, veja quais documentos serão aceitos.”",
+    "exemplo_rapido": "“A presença caiu. A nova turma passou a coincidir com o horário de trabalho.”",
     "pegadinha": "Repetição sem acréscimo pode travar a progressão.",
     "passo_mental": [
       "Anote o assunto inicial",
@@ -3310,7 +3310,7 @@
     ],
     "faixa_destaque": "DESENVOLVIMENTO POR CONTRASTE",
     "como_cai": "Siga a continuidade.",
-    "exemplo_rapido": "Após apresentar duas medidas de acesso, o texto resume seus efeitos.",
+    "exemplo_rapido": "“A unidade central abre às oito. Já a unidade do bairro abre às nove.”",
     "pegadinha": "Repetição sem acréscimo pode travar a progressão.",
     "passo_mental": [
       "Anote o assunto inicial",
@@ -3400,7 +3400,7 @@
     ],
     "faixa_destaque": "QUEBRA DE PROGRESSÃO",
     "como_cai": "Siga a continuidade.",
-    "exemplo_rapido": "“O acervo recebeu livros. Esses livros serão expostos amanhã.”",
+    "exemplo_rapido": "Um aviso de matrícula passa subitamente a descrever a cor da rua.",
     "pegadinha": "Repetição sem acréscimo pode travar a progressão.",
     "passo_mental": [
       "Anote o assunto inicial",
@@ -3490,7 +3490,7 @@
     ],
     "faixa_destaque": "TRANSIÇÃO ENTRE ASSUNTOS",
     "como_cai": "Siga a continuidade.",
-    "exemplo_rapido": "“A biblioteca abre cedo. Ela recebe escolas. Também oferece oficinas.”",
+    "exemplo_rapido": "“Depois dos horários, veja quais documentos serão aceitos.”",
     "pegadinha": "Repetição sem acréscimo pode travar a progressão.",
     "passo_mental": [
       "Anote o assunto inicial",
@@ -3580,7 +3580,7 @@
     ],
     "faixa_destaque": "FECHAMENTO TEMÁTICO",
     "como_cai": "Siga a continuidade.",
-    "exemplo_rapido": "“A sala ganhou estantes. As estantes guardam arquivos. Esses arquivos serão digitalizados.”",
+    "exemplo_rapido": "Após apresentar duas medidas de acesso, o texto resume seus efeitos.",
     "pegadinha": "Repetição sem acréscimo pode travar a progressão.",
     "passo_mental": [
       "Anote o assunto inicial",
@@ -3670,7 +3670,7 @@
     ],
     "faixa_destaque": "TÓPICO FRASAL",
     "como_cai": "Localize a síntese.",
-    "exemplo_rapido": "Após citar rampas e placas táteis, o texto conclui que a circulação ficou mais acessível.",
+    "exemplo_rapido": "“O agendamento agilizou o serviço.” As frases seguintes apresentam resultados.",
     "pegadinha": "O tópico frasal pode aparecer no fim ou ficar distribuído.",
     "passo_mental": [
       "Leia o parágrafo inteiro",
@@ -3760,7 +3760,7 @@
     ],
     "faixa_destaque": "FRASE DE DESENVOLVIMENTO",
     "como_cai": "Localize a síntese.",
-    "exemplo_rapido": "“Na central, o atendimento é presencial. Na unidade do bairro, é misto.”",
+    "exemplo_rapido": "“Com a senha digital, a espera média caiu de 20 para 8 minutos.”",
     "pegadinha": "O tópico frasal pode aparecer no fim ou ficar distribuído.",
     "passo_mental": [
       "Leia o parágrafo inteiro",
@@ -3850,7 +3850,7 @@
     ],
     "faixa_destaque": "PARÁGRAFO DO GERAL AO PARTICULAR",
     "como_cai": "Localize a síntese.",
-    "exemplo_rapido": "“O pedido exige três dados: nome, telefone e e-mail.”",
+    "exemplo_rapido": "“O prédio recebeu melhorias. A entrada ganhou corrimão e o salão, iluminação.”",
     "pegadinha": "O tópico frasal pode aparecer no fim ou ficar distribuído.",
     "passo_mental": [
       "Leia o parágrafo inteiro",
@@ -3940,7 +3940,7 @@
     ],
     "faixa_destaque": "PARÁGRAFO DO PARTICULAR AO GERAL",
     "como_cai": "Localize a síntese.",
-    "exemplo_rapido": "“A sala recebeu novas estantes. Com isso, liberou espaço para mesas.”",
+    "exemplo_rapido": "Após citar rampas e placas táteis, o texto conclui que a circulação ficou mais acessível.",
     "pegadinha": "O tópico frasal pode aparecer no fim ou ficar distribuído.",
     "passo_mental": [
       "Leia o parágrafo inteiro",
@@ -4030,7 +4030,7 @@
     ],
     "faixa_destaque": "PARÁGRAFO COMPARATIVO",
     "como_cai": "Localize a síntese.",
-    "exemplo_rapido": "Um parágrafo explica prazos. O seguinte trata dos documentos.",
+    "exemplo_rapido": "“Na central, o atendimento é presencial. Na unidade do bairro, é misto.”",
     "pegadinha": "O tópico frasal pode aparecer no fim ou ficar distribuído.",
     "passo_mental": [
       "Leia o parágrafo inteiro",
@@ -4120,7 +4120,7 @@
     ],
     "faixa_destaque": "PARÁGRAFO DE ENUMERAÇÃO",
     "como_cai": "Localize a síntese.",
-    "exemplo_rapido": "“Por outro lado” introduz uma segunda perspectiva sobre o mesmo tema.",
+    "exemplo_rapido": "“O pedido exige três dados: nome, telefone e e-mail.”",
     "pegadinha": "O tópico frasal pode aparecer no fim ou ficar distribuído.",
     "passo_mental": [
       "Leia o parágrafo inteiro",
@@ -4210,7 +4210,7 @@
     ],
     "faixa_destaque": "PARÁGRAFO DE CAUSA E EFEITO",
     "como_cai": "Localize a síntese.",
-    "exemplo_rapido": "Em um parágrafo sobre renovação de empréstimo, aparece uma previsão do tempo.",
+    "exemplo_rapido": "“A sala recebeu novas estantes. Com isso, liberou espaço para mesas.”",
     "pegadinha": "O tópico frasal pode aparecer no fim ou ficar distribuído.",
     "passo_mental": [
       "Leia o parágrafo inteiro",
@@ -4300,7 +4300,7 @@
     ],
     "faixa_destaque": "MUDANÇA DE PARÁGRAFO",
     "como_cai": "Localize a síntese.",
-    "exemplo_rapido": "“O agendamento agilizou o serviço.” As frases seguintes apresentam resultados.",
+    "exemplo_rapido": "Um parágrafo explica prazos. O seguinte trata dos documentos.",
     "pegadinha": "O tópico frasal pode aparecer no fim ou ficar distribuído.",
     "passo_mental": [
       "Leia o parágrafo inteiro",
@@ -4390,7 +4390,7 @@
     ],
     "faixa_destaque": "ARTICULAÇÃO ENTRE PARÁGRAFOS",
     "como_cai": "Localize a síntese.",
-    "exemplo_rapido": "“Com a senha digital, a espera média caiu de 20 para 8 minutos.”",
+    "exemplo_rapido": "“Por outro lado” introduz uma segunda perspectiva sobre o mesmo tema.",
     "pegadinha": "O tópico frasal pode aparecer no fim ou ficar distribuído.",
     "passo_mental": [
       "Leia o parágrafo inteiro",
@@ -4480,7 +4480,7 @@
     ],
     "faixa_destaque": "PARÁGRAFO COM FRASE INTRUSA",
     "como_cai": "Localize a síntese.",
-    "exemplo_rapido": "“O prédio recebeu melhorias. A entrada ganhou corrimão e o salão, iluminação.”",
+    "exemplo_rapido": "Em um parágrafo sobre renovação de empréstimo, aparece uma previsão do tempo.",
     "pegadinha": "O tópico frasal pode aparecer no fim ou ficar distribuído.",
     "passo_mental": [
       "Leia o parágrafo inteiro",
@@ -4570,7 +4570,7 @@
     ],
     "faixa_destaque": "DISCURSO DIRETO",
     "como_cai": "Verifique as marcas de distância.",
-    "exemplo_rapido": "Lia disse: “Eu entreguei o livro.” → Lia disse que ela entregara o livro.",
+    "exemplo_rapido": "A atendente disse: “A inscrição termina amanhã.”",
     "pegadinha": "Aspas também podem indicar ironia ou uso especial.",
     "passo_mental": [
       "Identifique quem fala",
@@ -4660,7 +4660,7 @@
     ],
     "faixa_destaque": "DISCURSO INDIRETO",
     "como_cai": "Verifique as marcas de distância.",
-    "exemplo_rapido": "“Deixe aqui”, disse Lia. Depois, narraram que Lia pediu que o deixassem ali.",
+    "exemplo_rapido": "A atendente disse que a inscrição terminaria no dia seguinte.",
     "pegadinha": "Aspas também podem indicar ironia ou uso especial.",
     "passo_mental": [
       "Identifique quem fala",
@@ -4750,7 +4750,7 @@
     ],
     "faixa_destaque": "DISCURSO INDIRETO LIVRE",
     "como_cai": "Verifique as marcas de distância.",
-    "exemplo_rapido": "“Volto amanhã” → disse que voltaria no dia seguinte.",
+    "exemplo_rapido": "Rui encarou a porta fechada. Sempre chegava tarde demais!",
     "pegadinha": "Aspas também podem indicar ironia ou uso especial.",
     "passo_mental": [
       "Identifique quem fala",
@@ -4840,7 +4840,7 @@
     ],
     "faixa_destaque": "ADAPTAÇÃO DE PESSOA",
     "como_cai": "Verifique as marcas de distância.",
-    "exemplo_rapido": "“Lia admitiu que perdera o prazo.”",
+    "exemplo_rapido": "Lia disse: “Eu entreguei o livro.” → Lia disse que ela entregara o livro.",
     "pegadinha": "Aspas também podem indicar ironia ou uso especial.",
     "passo_mental": [
       "Identifique quem fala",
@@ -4930,7 +4930,7 @@
     ],
     "faixa_destaque": "ADAPTAÇÃO DE REFERÊNCIA ESPACIAL",
     "como_cai": "Verifique as marcas de distância.",
-    "exemplo_rapido": "“Segundo a bibliotecária, o acervo foi reorganizado.”",
+    "exemplo_rapido": "“Deixe aqui”, disse Lia. Depois, narraram que Lia pediu que o deixassem ali.",
     "pegadinha": "Aspas também podem indicar ironia ou uso especial.",
     "passo_mental": [
       "Identifique quem fala",
@@ -5020,7 +5020,7 @@
     ],
     "faixa_destaque": "ADAPTAÇÃO DE REFERÊNCIA TEMPORAL",
     "como_cai": "Verifique as marcas de distância.",
-    "exemplo_rapido": "“O balcão abriu?” → Perguntei se o balcão abriu.",
+    "exemplo_rapido": "“Volto amanhã” → disse que voltaria no dia seguinte.",
     "pegadinha": "Aspas também podem indicar ironia ou uso especial.",
     "passo_mental": [
       "Identifique quem fala",
@@ -5110,7 +5110,7 @@
     ],
     "faixa_destaque": "VERBO DE ELOCUÇÃO",
     "como_cai": "Verifique as marcas de distância.",
-    "exemplo_rapido": "A “gentileza” dele foi deixar toda a fila esperando.",
+    "exemplo_rapido": "“Lia admitiu que perdera o prazo.”",
     "pegadinha": "Aspas também podem indicar ironia ou uso especial.",
     "passo_mental": [
       "Identifique quem fala",
@@ -5200,7 +5200,7 @@
     ],
     "faixa_destaque": "CITAÇÃO COM ATRIBUIÇÃO",
     "como_cai": "Verifique as marcas de distância.",
-    "exemplo_rapido": "A atendente disse: “A inscrição termina amanhã.”",
+    "exemplo_rapido": "“Segundo a bibliotecária, o acervo foi reorganizado.”",
     "pegadinha": "Aspas também podem indicar ironia ou uso especial.",
     "passo_mental": [
       "Identifique quem fala",
@@ -5290,7 +5290,7 @@
     ],
     "faixa_destaque": "PERGUNTA NO DISCURSO INDIRETO",
     "como_cai": "Verifique as marcas de distância.",
-    "exemplo_rapido": "A atendente disse que a inscrição terminaria no dia seguinte.",
+    "exemplo_rapido": "“O balcão abriu?” → Perguntei se o balcão abriu.",
     "pegadinha": "Aspas também podem indicar ironia ou uso especial.",
     "passo_mental": [
       "Identifique quem fala",
@@ -5380,7 +5380,7 @@
     ],
     "faixa_destaque": "ASPAS E EFEITO DE SENTIDO",
     "como_cai": "Verifique as marcas de distância.",
-    "exemplo_rapido": "Rui encarou a porta fechada. Sempre chegava tarde demais!",
+    "exemplo_rapido": "A “gentileza” dele foi deixar toda a fila esperando.",
     "pegadinha": "Aspas também podem indicar ironia ou uso especial.",
     "passo_mental": [
       "Identifique quem fala",
@@ -5470,7 +5470,7 @@
     ],
     "faixa_destaque": "SUBSTANTIVO",
     "como_cai": "Nomeie a classe pela função.",
-    "exemplo_rapido": "“Alegria”, “espera” e “beleza”.",
+    "exemplo_rapido": "“A leitura começou cedo.” Leitura nomeia uma atividade.",
     "pegadinha": "A mesma forma pode pertencer a classes diferentes em outros contextos.",
     "passo_mental": [
       "Localize a palavra no contexto",
@@ -5560,7 +5560,7 @@
     ],
     "faixa_destaque": "SUBSTANTIVO PRÓPRIO E COMUM",
     "como_cai": "Nomeie a classe pela função.",
-    "exemplo_rapido": "“Documento oficial.” Oficial caracteriza documento.",
+    "exemplo_rapido": "“Parnamirim” é próprio. “Município” é comum.",
     "pegadinha": "A mesma forma pode pertencer a classes diferentes em outros contextos.",
     "passo_mental": [
       "Localize a palavra no contexto",
@@ -5650,7 +5650,7 @@
     ],
     "faixa_destaque": "SUBSTANTIVO CONCRETO",
     "como_cai": "Nomeie a classe pela função.",
-    "exemplo_rapido": "“Atendimento da manhã” tem valor próximo de “atendimento matutino”.",
+    "exemplo_rapido": "“Mesa” e “fada” são exemplos de substantivos concretos.",
     "pegadinha": "A mesma forma pode pertencer a classes diferentes em outros contextos.",
     "passo_mental": [
       "Localize a palavra no contexto",
@@ -5740,7 +5740,7 @@
     ],
     "faixa_destaque": "SUBSTANTIVO ABSTRATO",
     "como_cai": "Nomeie a classe pela função.",
-    "exemplo_rapido": "“Entregue o formulário.” O leitor deve reconhecer qual formulário.",
+    "exemplo_rapido": "“Alegria”, “espera” e “beleza”.",
     "pegadinha": "A mesma forma pode pertencer a classes diferentes em outros contextos.",
     "passo_mental": [
       "Localize a palavra no contexto",
@@ -5830,7 +5830,7 @@
     ],
     "faixa_destaque": "ADJETIVO",
     "como_cai": "Nomeie a classe pela função.",
-    "exemplo_rapido": "“Uma leitora pediu informações.”",
+    "exemplo_rapido": "“Documento oficial.” Oficial caracteriza documento.",
     "pegadinha": "A mesma forma pode pertencer a classes diferentes em outros contextos.",
     "passo_mental": [
       "Localize a palavra no contexto",
@@ -5920,7 +5920,7 @@
     ],
     "faixa_destaque": "LOCUÇÃO ADJETIVA",
     "como_cai": "Nomeie a classe pela função.",
-    "exemplo_rapido": "“Três salas” e “terceira sala”.",
+    "exemplo_rapido": "“Atendimento da manhã” tem valor próximo de “atendimento matutino”.",
     "pegadinha": "A mesma forma pode pertencer a classes diferentes em outros contextos.",
     "passo_mental": [
       "Localize a palavra no contexto",
@@ -6010,7 +6010,7 @@
     ],
     "faixa_destaque": "ARTIGO DEFINIDO",
     "como_cai": "Nomeie a classe pela função.",
-    "exemplo_rapido": "“O essencial foi dito.” O artigo substantiva “essencial”.",
+    "exemplo_rapido": "“Entregue o formulário.” O leitor deve reconhecer qual formulário.",
     "pegadinha": "A mesma forma pode pertencer a classes diferentes em outros contextos.",
     "passo_mental": [
       "Localize a palavra no contexto",
@@ -6100,7 +6100,7 @@
     ],
     "faixa_destaque": "ARTIGO INDEFINIDO",
     "como_cai": "Nomeie a classe pela função.",
-    "exemplo_rapido": "“A leitura começou cedo.” Leitura nomeia uma atividade.",
+    "exemplo_rapido": "“Uma leitora pediu informações.”",
     "pegadinha": "A mesma forma pode pertencer a classes diferentes em outros contextos.",
     "passo_mental": [
       "Localize a palavra no contexto",
@@ -6190,7 +6190,7 @@
     ],
     "faixa_destaque": "NUMERAL CARDINAL E ORDINAL",
     "como_cai": "Nomeie a classe pela função.",
-    "exemplo_rapido": "“Parnamirim” é próprio. “Município” é comum.",
+    "exemplo_rapido": "“Três salas” e “terceira sala”.",
     "pegadinha": "A mesma forma pode pertencer a classes diferentes em outros contextos.",
     "passo_mental": [
       "Localize a palavra no contexto",
@@ -6280,7 +6280,7 @@
     ],
     "faixa_destaque": "SUBSTANTIVAÇÃO",
     "como_cai": "Nomeie a classe pela função.",
-    "exemplo_rapido": "“Mesa” e “fada” são exemplos de substantivos concretos.",
+    "exemplo_rapido": "“O essencial foi dito.” O artigo substantiva “essencial”.",
     "pegadinha": "A mesma forma pode pertencer a classes diferentes em outros contextos.",
     "passo_mental": [
       "Localize a palavra no contexto",
@@ -6370,7 +6370,7 @@
     ],
     "faixa_destaque": "PRONOME PESSOAL RETO",
     "como_cai": "Confira referência, tempo ou modo.",
-    "exemplo_rapido": "“Lia entregou a Ana seu formulário.”",
+    "exemplo_rapido": "“Ela conferiu as fichas.”",
     "pegadinha": "Uma locução verbal pode equivaler a um só núcleo verbal.",
     "passo_mental": [
       "Encontre o verbo ou o pronome",
@@ -6460,7 +6460,7 @@
     ],
     "faixa_destaque": "PRONOME OBLÍQUO ÁTONO",
     "como_cai": "Confira referência, tempo ou modo.",
-    "exemplo_rapido": "“Isto é importante: mantenha a ficha assinada.”",
+    "exemplo_rapido": "“Rui leu o aviso e o arquivou.”",
     "pegadinha": "Uma locução verbal pode equivaler a um só núcleo verbal.",
     "passo_mental": [
       "Encontre o verbo ou o pronome",
@@ -6550,7 +6550,7 @@
     ],
     "faixa_destaque": "PRONOME DE TRATAMENTO",
     "como_cai": "Confira referência, tempo ou modo.",
-    "exemplo_rapido": "“Alguns visitantes voltaram.”",
+    "exemplo_rapido": "“Vossa Senhoria receberá a resposta.”",
     "pegadinha": "Uma locução verbal pode equivaler a um só núcleo verbal.",
     "passo_mental": [
       "Encontre o verbo ou o pronome",
@@ -6640,7 +6640,7 @@
     ],
     "faixa_destaque": "PRONOME POSSESSIVO",
     "como_cai": "Confira referência, tempo ou modo.",
-    "exemplo_rapido": "“A equipe vai revisar o cadastro.”",
+    "exemplo_rapido": "“Lia entregou a Ana seu formulário.”",
     "pegadinha": "Uma locução verbal pode equivaler a um só núcleo verbal.",
     "passo_mental": [
       "Encontre o verbo ou o pronome",
@@ -6730,7 +6730,7 @@
     ],
     "faixa_destaque": "PRONOME DEMONSTRATIVO",
     "como_cai": "Confira referência, tempo ou modo.",
-    "exemplo_rapido": "“A sala abrirá amanhã.”",
+    "exemplo_rapido": "“Isto é importante: mantenha a ficha assinada.”",
     "pegadinha": "Uma locução verbal pode equivaler a um só núcleo verbal.",
     "passo_mental": [
       "Encontre o verbo ou o pronome",
@@ -6820,7 +6820,7 @@
     ],
     "faixa_destaque": "PRONOME INDEFINIDO",
     "como_cai": "Confira referência, tempo ou modo.",
-    "exemplo_rapido": "“Talvez a sala abra amanhã.”",
+    "exemplo_rapido": "“Alguns visitantes voltaram.”",
     "pegadinha": "Uma locução verbal pode equivaler a um só núcleo verbal.",
     "passo_mental": [
       "Encontre o verbo ou o pronome",
@@ -6910,7 +6910,7 @@
     ],
     "faixa_destaque": "LOCUÇÃO VERBAL",
     "como_cai": "Confira referência, tempo ou modo.",
-    "exemplo_rapido": "“Confira seu nome na lista.”",
+    "exemplo_rapido": "“A equipe vai revisar o cadastro.”",
     "pegadinha": "Uma locução verbal pode equivaler a um só núcleo verbal.",
     "passo_mental": [
       "Encontre o verbo ou o pronome",
@@ -7000,7 +7000,7 @@
     ],
     "faixa_destaque": "MODO INDICATIVO",
     "como_cai": "Confira referência, tempo ou modo.",
-    "exemplo_rapido": "“Ela conferiu as fichas.”",
+    "exemplo_rapido": "“A sala abrirá amanhã.”",
     "pegadinha": "Uma locução verbal pode equivaler a um só núcleo verbal.",
     "passo_mental": [
       "Encontre o verbo ou o pronome",
@@ -7090,7 +7090,7 @@
     ],
     "faixa_destaque": "MODO SUBJUNTIVO",
     "como_cai": "Confira referência, tempo ou modo.",
-    "exemplo_rapido": "“Rui leu o aviso e o arquivou.”",
+    "exemplo_rapido": "“Talvez a sala abra amanhã.”",
     "pegadinha": "Uma locução verbal pode equivaler a um só núcleo verbal.",
     "passo_mental": [
       "Encontre o verbo ou o pronome",
@@ -7180,7 +7180,7 @@
     ],
     "faixa_destaque": "MODO IMPERATIVO",
     "como_cai": "Confira referência, tempo ou modo.",
-    "exemplo_rapido": "“Vossa Senhoria receberá a resposta.”",
+    "exemplo_rapido": "“Confira seu nome na lista.”",
     "pegadinha": "Uma locução verbal pode equivaler a um só núcleo verbal.",
     "passo_mental": [
       "Encontre o verbo ou o pronome",
@@ -7270,7 +7270,7 @@
     ],
     "faixa_destaque": "ADVÉRBIO DE TEMPO",
     "como_cai": "Explique o efeito de sentido.",
-    "exemplo_rapido": "“O atendente voltou à tarde.”",
+    "exemplo_rapido": "“O grupo chegou cedo.”",
     "pegadinha": "Uma lista de palavras isoladas não resolve função contextual.",
     "passo_mental": [
       "Localize a palavra funcional",
@@ -7360,7 +7360,7 @@
     ],
     "faixa_destaque": "ADVÉRBIO DE MODO",
     "como_cai": "Explique o efeito de sentido.",
-    "exemplo_rapido": "“Saiu para Natal.” A preposição indica destino.",
+    "exemplo_rapido": "“A equipe respondeu calmamente.”",
     "pegadinha": "Uma lista de palavras isoladas não resolve função contextual.",
     "passo_mental": [
       "Localize a palavra funcional",
@@ -7450,7 +7450,7 @@
     ],
     "faixa_destaque": "ADVÉRBIO DE INTENSIDADE",
     "como_cai": "Explique o efeito de sentido.",
-    "exemplo_rapido": "“Chegou do trabalho.” Do = de + o.",
+    "exemplo_rapido": "“A sala ficou muito clara.”",
     "pegadinha": "Uma lista de palavras isoladas não resolve função contextual.",
     "passo_mental": [
       "Localize a palavra funcional",
@@ -7540,7 +7540,7 @@
     ],
     "faixa_destaque": "LOCUÇÃO ADVERBIAL",
     "como_cai": "Explique o efeito de sentido.",
-    "exemplo_rapido": "“Leu e escreveu” e “Espero que escreva”.",
+    "exemplo_rapido": "“O atendente voltou à tarde.”",
     "pegadinha": "Uma lista de palavras isoladas não resolve função contextual.",
     "passo_mental": [
       "Localize a palavra funcional",
@@ -7630,7 +7630,7 @@
     ],
     "faixa_destaque": "PREPOSIÇÃO E RELAÇÃO DE SENTIDO",
     "como_cai": "Explique o efeito de sentido.",
-    "exemplo_rapido": "“Ufa! Encontramos o documento.”",
+    "exemplo_rapido": "“Saiu para Natal.” A preposição indica destino.",
     "pegadinha": "Uma lista de palavras isoladas não resolve função contextual.",
     "passo_mental": [
       "Localize a palavra funcional",
@@ -7720,7 +7720,7 @@
     ],
     "faixa_destaque": "CONTRAÇÃO DE PREPOSIÇÃO E ARTIGO",
     "como_cai": "Explique o efeito de sentido.",
-    "exemplo_rapido": "“Ficará até amanhã” indica limite. “Até Rui veio” inclui Rui com destaque.",
+    "exemplo_rapido": "“Chegou do trabalho.” Do = de + o.",
     "pegadinha": "Uma lista de palavras isoladas não resolve função contextual.",
     "passo_mental": [
       "Localize a palavra funcional",
@@ -7810,7 +7810,7 @@
     ],
     "faixa_destaque": "CONJUNÇÃO COORDENATIVA E SUBORDINATIVA",
     "como_cai": "Explique o efeito de sentido.",
-    "exemplo_rapido": "“O livro que li” e “Acho que li o livro”.",
+    "exemplo_rapido": "“Leu e escreveu” e “Espero que escreva”.",
     "pegadinha": "Uma lista de palavras isoladas não resolve função contextual.",
     "passo_mental": [
       "Localize a palavra funcional",
@@ -7900,7 +7900,7 @@
     ],
     "faixa_destaque": "INTERJEIÇÃO",
     "como_cai": "Explique o efeito de sentido.",
-    "exemplo_rapido": "“O grupo chegou cedo.”",
+    "exemplo_rapido": "“Ufa! Encontramos o documento.”",
     "pegadinha": "Uma lista de palavras isoladas não resolve função contextual.",
     "passo_mental": [
       "Localize a palavra funcional",
@@ -7990,7 +7990,7 @@
     ],
     "faixa_destaque": "“ATÉ” COM VALORES DIFERENTES",
     "como_cai": "Explique o efeito de sentido.",
-    "exemplo_rapido": "“A equipe respondeu calmamente.”",
+    "exemplo_rapido": "“Ficará até amanhã” indica limite. “Até Rui veio” inclui Rui com destaque.",
     "pegadinha": "Uma lista de palavras isoladas não resolve função contextual.",
     "passo_mental": [
       "Localize a palavra funcional",
@@ -8080,7 +8080,7 @@
     ],
     "faixa_destaque": "“QUE” RELATIVO E INTEGRANTE",
     "como_cai": "Explique o efeito de sentido.",
-    "exemplo_rapido": "“A sala ficou muito clara.”",
+    "exemplo_rapido": "“O livro que li” e “Acho que li o livro”.",
     "pegadinha": "Uma lista de palavras isoladas não resolve função contextual.",
     "passo_mental": [
       "Localize a palavra funcional",
@@ -8170,7 +8170,7 @@
     ],
     "faixa_destaque": "SINONÍMIA NO CONTEXTO",
     "como_cai": "Teste a substituição no contexto.",
-    "exemplo_rapido": "Entre “quente” e “frio”, pode haver “morno”.",
+    "exemplo_rapido": "“O prazo se encerrou” e “O prazo terminou”.",
     "pegadinha": "Palavras próximas podem produzir efeitos diferentes em outra frase.",
     "passo_mental": [
       "Leia o vocabulário no trecho",
@@ -8260,7 +8260,7 @@
     ],
     "faixa_destaque": "LIMITES DA TROCA POR SINÔNIMO",
     "como_cai": "Teste a substituição no contexto.",
-    "exemplo_rapido": "Quem vende um livro tem como contraparte quem o compra.",
+    "exemplo_rapido": "“Vaga livre” e “vaga disponível” têm proximidade. “Homem livre” tem outra leitura.",
     "pegadinha": "Palavras próximas podem produzir efeitos diferentes em outra frase.",
     "passo_mental": [
       "Leia o vocabulário no trecho",
@@ -8350,7 +8350,7 @@
     ],
     "faixa_destaque": "ANTONÍMIA",
     "como_cai": "Teste a substituição no contexto.",
-    "exemplo_rapido": "“Móvel” é hiperônimo de “cadeira”.",
+    "exemplo_rapido": "“Aberto” e “fechado” para o estado de uma porta.",
     "pegadinha": "Palavras próximas podem produzir efeitos diferentes em outra frase.",
     "passo_mental": [
       "Leia o vocabulário no trecho",
@@ -8440,7 +8440,7 @@
     ],
     "faixa_destaque": "ANTONÍMIA GRADUÁVEL",
     "como_cai": "Teste a substituição no contexto.",
-    "exemplo_rapido": "“Cadeira” é hipônimo de “móvel”.",
+    "exemplo_rapido": "Entre “quente” e “frio”, pode haver “morno”.",
     "pegadinha": "Palavras próximas podem produzir efeitos diferentes em outra frase.",
     "passo_mental": [
       "Leia o vocabulário no trecho",
@@ -8530,7 +8530,7 @@
     ],
     "faixa_destaque": "OPOSIÇÃO DE PERSPECTIVA",
     "como_cai": "Teste a substituição no contexto.",
-    "exemplo_rapido": "“Pera” e “maçã” pertencem à categoria “fruta”.",
+    "exemplo_rapido": "Quem vende um livro tem como contraparte quem o compra.",
     "pegadinha": "Palavras próximas podem produzir efeitos diferentes em outra frase.",
     "passo_mental": [
       "Leia o vocabulário no trecho",
@@ -8620,7 +8620,7 @@
     ],
     "faixa_destaque": "HIPERONÍMIA",
     "como_cai": "Teste a substituição no contexto.",
-    "exemplo_rapido": "“Catálogo”, “empréstimo” e “acervo” remetem a biblioteca.",
+    "exemplo_rapido": "“Móvel” é hiperônimo de “cadeira”.",
     "pegadinha": "Palavras próximas podem produzir efeitos diferentes em outra frase.",
     "passo_mental": [
       "Leia o vocabulário no trecho",
@@ -8710,7 +8710,7 @@
     ],
     "faixa_destaque": "HIPONÍMIA",
     "como_cai": "Teste a substituição no contexto.",
-    "exemplo_rapido": "“Cabeça” pode designar parte do corpo ou liderança de uma equipe.",
+    "exemplo_rapido": "“Cadeira” é hipônimo de “móvel”.",
     "pegadinha": "Palavras próximas podem produzir efeitos diferentes em outra frase.",
     "passo_mental": [
       "Leia o vocabulário no trecho",
@@ -8800,7 +8800,7 @@
     ],
     "faixa_destaque": "CO-HIPÔNIMOS",
     "como_cai": "Teste a substituição no contexto.",
-    "exemplo_rapido": "“O prazo se encerrou” e “O prazo terminou”.",
+    "exemplo_rapido": "“Pera” e “maçã” pertencem à categoria “fruta”.",
     "pegadinha": "Palavras próximas podem produzir efeitos diferentes em outra frase.",
     "passo_mental": [
       "Leia o vocabulário no trecho",
@@ -8890,7 +8890,7 @@
     ],
     "faixa_destaque": "CAMPO SEMÂNTICO",
     "como_cai": "Teste a substituição no contexto.",
-    "exemplo_rapido": "“Vaga livre” e “vaga disponível” têm proximidade. “Homem livre” tem outra leitura.",
+    "exemplo_rapido": "“Catálogo”, “empréstimo” e “acervo” remetem a biblioteca.",
     "pegadinha": "Palavras próximas podem produzir efeitos diferentes em outra frase.",
     "passo_mental": [
       "Leia o vocabulário no trecho",
@@ -8980,7 +8980,7 @@
     ],
     "faixa_destaque": "POLISSEMIA",
     "como_cai": "Teste a substituição no contexto.",
-    "exemplo_rapido": "“Aberto” e “fechado” para o estado de uma porta.",
+    "exemplo_rapido": "“Cabeça” pode designar parte do corpo ou liderança de uma equipe.",
     "pegadinha": "Palavras próximas podem produzir efeitos diferentes em outra frase.",
     "passo_mental": [
       "Leia o vocabulário no trecho",

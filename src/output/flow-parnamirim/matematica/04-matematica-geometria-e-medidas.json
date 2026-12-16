@@ -160,7 +160,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Verifique a relação espacial.",
-    "exemplo_rapido": "Triângulos de lados 3, 4, 5 e 6, 8, 10 têm fator linear 2.",
+    "exemplo_rapido": "Topo e base de um cubo são paralelos. Uma parede lateral e a base são perpendiculares.",
     "pegadinha": "No espaço, retas que não se cruzam podem ser reversas.",
     "passo_mental": [
       "Identifique figura e elementos",
@@ -185,7 +185,7 @@
     "titulo": "Arestas reversas",
     "subtitulo": "Geometria plana e espacial",
     "icone_principal": "scale",
-    "conceito_chave": "Uma aresta vertical e uma horizontal do cubo não se encontram e não pertencem a um plano comum. Como se classificam?",
+    "conceito_chave": "As retas que contêm duas arestas de um cubo não se cruzam e não pertencem a um mesmo plano. Como se classificam essas retas?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -250,7 +250,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Verifique a relação espacial.",
-    "exemplo_rapido": "Ao duplicar as arestas de um cubo, sua área quadruplica e o volume fica oito vezes maior.",
+    "exemplo_rapido": "Em um cubo, uma aresta vertical e uma aresta horizontal sem plano comum são reversas.",
     "pegadinha": "No espaço, retas que não se cruzam podem ser reversas.",
     "passo_mental": [
       "Identifique figura e elementos",
@@ -340,7 +340,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Verifique a relação espacial.",
-    "exemplo_rapido": "Em um cubo, uma aresta vertical e uma aresta horizontal sem plano comum são reversas.",
+    "exemplo_rapido": "Topo e base de um cubo são paralelos. Uma parede lateral e a base são perpendiculares.",
     "pegadinha": "No espaço, retas que não se cruzam podem ser reversas.",
     "passo_mental": [
       "Identifique figura e elementos",
@@ -430,7 +430,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Verifique a relação espacial.",
-    "exemplo_rapido": "Duas arestas de um cubo que saem do mesmo vértice e formam 90° são perpendiculares.",
+    "exemplo_rapido": "Triângulos de lados 3, 4, 5 e 6, 8, 10 têm fator linear 2.",
     "pegadinha": "No espaço, retas que não se cruzam podem ser reversas.",
     "passo_mental": [
       "Identifique figura e elementos",
@@ -520,7 +520,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Verifique a relação espacial.",
-    "exemplo_rapido": "Uma aresta vertical do cubo é perpendicular ao plano de sua face inferior.",
+    "exemplo_rapido": "Topo e base de um cubo são paralelos. Uma parede lateral e a base são perpendiculares.",
     "pegadinha": "No espaço, retas que não se cruzam podem ser reversas.",
     "passo_mental": [
       "Identifique figura e elementos",
@@ -610,7 +610,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Verifique a relação espacial.",
-    "exemplo_rapido": "Topo e base de um cubo são paralelos. Uma parede lateral e a base são perpendiculares.",
+    "exemplo_rapido": "Cubo e prisma triangular são poliedros. A esfera tem superfície curva.",
     "pegadinha": "No espaço, retas que não se cruzam podem ser reversas.",
     "passo_mental": [
       "Identifique figura e elementos",
@@ -700,7 +700,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Verifique a relação espacial.",
-    "exemplo_rapido": "O pentágono tem (5 − 2) × 180° = 540°.",
+    "exemplo_rapido": "A condição define paralelogramo. Os lados podem ter comprimentos diferentes.",
     "pegadinha": "No espaço, retas que não se cruzam podem ser reversas.",
     "passo_mental": [
       "Identifique figura e elementos",
@@ -790,7 +790,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Verifique a relação espacial.",
-    "exemplo_rapido": "Cubo e prisma triangular são poliedros. A esfera tem superfície curva.",
+    "exemplo_rapido": "Uma aresta vertical do cubo é perpendicular ao plano de sua face inferior.",
     "pegadinha": "No espaço, retas que não se cruzam podem ser reversas.",
     "passo_mental": [
       "Identifique figura e elementos",
@@ -815,7 +815,7 @@
     "titulo": "Mudança de escala",
     "subtitulo": "Geometria plana e espacial",
     "icone_principal": "scale",
-    "conceito_chave": "Os lados de um polígono são multiplicados por 3. Por quanto a área é multiplicada?",
+    "conceito_chave": "Em uma ampliação que preserva a semelhança de dois polígonos, cada lado passa a medir 3 vezes o original. Por qual fator a área é multiplicada?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -875,12 +875,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "O fator de área é o quadrado do fator linear: 3² = 9."
+        "texto": "As duas medidas lineares da ampliação recebem o fator 3. Em polígonos semelhantes, a razão entre as áreas vale 3² = 9."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Verifique a relação espacial.",
-    "exemplo_rapido": "Cubo: 8 − 12 + 6 = 2.",
+    "exemplo_rapido": "Ao duplicar as arestas de um cubo, sua área quadruplica e o volume fica oito vezes maior.",
     "pegadinha": "No espaço, retas que não se cruzam podem ser reversas.",
     "passo_mental": [
       "Identifique figura e elementos",
@@ -905,7 +905,7 @@
     "titulo": "Maquete em escala 01",
     "subtitulo": "Geometria plana e espacial",
     "icone_principal": "scale",
-    "conceito_chave": "Um lado da figura modelo mede 2 cm. Uma figura semelhante é 3 vezes maior em comprimento. Quanto mede o lado correspondente?",
+    "conceito_chave": "Um lado da figura modelo mede 2 cm. A razão entre os comprimentos da cópia e do modelo é 3. Quanto mede o lado correspondente?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -970,7 +970,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Verifique a relação espacial.",
-    "exemplo_rapido": "Dois triângulos com lados 3 cm, 4 cm e 5 cm são congruentes.",
+    "exemplo_rapido": "Triângulos de lados 3, 4, 5 e 6, 8, 10 têm fator linear 2.",
     "pegadinha": "No espaço, retas que não se cruzam podem ser reversas.",
     "passo_mental": [
       "Identifique figura e elementos",
@@ -1060,7 +1060,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "Com catetos 6 e 8 cm, a hipotenusa mede √(36 + 64) = 10 cm.",
+    "exemplo_rapido": "Se 3/6 = x/10, então 6x = 30 e x = 5.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -1085,7 +1085,7 @@
     "titulo": "Maquete em escala 03",
     "subtitulo": "Geometria plana e espacial",
     "icone_principal": "scale",
-    "conceito_chave": "Um lado da figura modelo mede 4 cm. Uma figura semelhante é 5 vezes maior em comprimento. Quanto mede o lado correspondente?",
+    "conceito_chave": "Um lado da figura modelo mede 4 cm. A razão entre os comprimentos da cópia e do modelo é 5. Quanto mede o lado correspondente?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -1150,7 +1150,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Verifique a relação espacial.",
-    "exemplo_rapido": "Ao duplicar as arestas de um cubo, sua área quadruplica e o volume fica oito vezes maior.",
+    "exemplo_rapido": "Triângulos de lados 3, 4, 5 e 6, 8, 10 têm fator linear 2.",
     "pegadinha": "No espaço, retas que não se cruzam podem ser reversas.",
     "passo_mental": [
       "Identifique figura e elementos",
@@ -1240,7 +1240,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "Se 2 × 6 = 3 × x, então x = 4.",
+    "exemplo_rapido": "Se 3/6 = x/10, então 6x = 30 e x = 5.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -1265,7 +1265,7 @@
     "titulo": "Maquete em escala 05",
     "subtitulo": "Geometria plana e espacial",
     "icone_principal": "scale",
-    "conceito_chave": "Um lado da figura modelo mede 6 cm. Uma figura semelhante é 7 vezes maior em comprimento. Quanto mede o lado correspondente?",
+    "conceito_chave": "Um lado da figura modelo mede 6 cm. A razão entre os comprimentos da cópia e do modelo é 7. Quanto mede o lado correspondente?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -1330,7 +1330,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Verifique a relação espacial.",
-    "exemplo_rapido": "Duas arestas de um cubo que saem do mesmo vértice e formam 90° são perpendiculares.",
+    "exemplo_rapido": "Triângulos de lados 3, 4, 5 e 6, 8, 10 têm fator linear 2.",
     "pegadinha": "No espaço, retas que não se cruzam podem ser reversas.",
     "passo_mental": [
       "Identifique figura e elementos",
@@ -1420,7 +1420,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "Com hipotenusa 10 cm e ângulo de 30°, o cateto oposto mede 5 cm.",
+    "exemplo_rapido": "Se 3/6 = x/10, então 6x = 30 e x = 5.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -1445,7 +1445,7 @@
     "titulo": "Maquete em escala 07",
     "subtitulo": "Geometria plana e espacial",
     "icone_principal": "scale",
-    "conceito_chave": "Um lado da figura modelo mede 8 cm. Uma figura semelhante é 9 vezes maior em comprimento. Quanto mede o lado correspondente?",
+    "conceito_chave": "Um lado da figura modelo mede 8 cm. A razão entre os comprimentos da cópia e do modelo é 9. Quanto mede o lado correspondente?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -1510,7 +1510,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Verifique a relação espacial.",
-    "exemplo_rapido": "Topo e base de um cubo são paralelos. Uma parede lateral e a base são perpendiculares.",
+    "exemplo_rapido": "Triângulos de lados 3, 4, 5 e 6, 8, 10 têm fator linear 2.",
     "pegadinha": "No espaço, retas que não se cruzam podem ser reversas.",
     "passo_mental": [
       "Identifique figura e elementos",
@@ -1600,7 +1600,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "Por (0, 1) e (2, 5), m = (5 − 1)/(2 − 0) = 2. Logo, y = 2x + 1.",
+    "exemplo_rapido": "Se 3/6 = x/10, então 6x = 30 e x = 5.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -1625,7 +1625,7 @@
     "titulo": "Maquete em escala 09",
     "subtitulo": "Geometria plana e espacial",
     "icone_principal": "scale",
-    "conceito_chave": "Um lado da figura modelo mede 10 cm. Uma figura semelhante é 11 vezes maior em comprimento. Quanto mede o lado correspondente?",
+    "conceito_chave": "Um lado da figura modelo mede 10 cm. A razão entre os comprimentos da cópia e do modelo é 11. Quanto mede o lado correspondente?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -1690,7 +1690,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Verifique a relação espacial.",
-    "exemplo_rapido": "Cubo e prisma triangular são poliedros. A esfera tem superfície curva.",
+    "exemplo_rapido": "Triângulos de lados 3, 4, 5 e 6, 8, 10 têm fator linear 2.",
     "pegadinha": "No espaço, retas que não se cruzam podem ser reversas.",
     "passo_mental": [
       "Identifique figura e elementos",
@@ -1780,7 +1780,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "(x − 2)² + (y + 1)² = 9. Centro (2, −1), raio 3.",
+    "exemplo_rapido": "Se 3/6 = x/10, então 6x = 30 e x = 5.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -1960,7 +1960,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Retângulo 6 × 4 cm: 24 cm². Trapézio com bases 8 e 4 cm e altura 3 cm: 18 cm².",
+    "exemplo_rapido": "Triângulo retângulo de lados 3, 4 e 5 cm: A = 6 cm² e P = 12 cm.",
     "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
     "passo_mental": [
       "Identifique base, altura e raio",
@@ -2045,12 +2045,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Área retangular = 6 × 8."
+        "texto": "Área retangular = 6 × 8. Resultado final — 48 m²."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Para r = 3 cm, C = 6π cm e A = 9π cm².",
+    "exemplo_rapido": "Retângulo 6 × 4 cm: 24 cm². Trapézio com bases 8 e 4 cm e altura 3 cm: 18 cm².",
     "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
     "passo_mental": [
       "Identifique base, altura e raio",
@@ -2135,12 +2135,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Área = (10 + 16) × 6 ÷ 2."
+        "texto": "Área = (10 + 16) × 6 ÷ 2. Resultado final — 78 m²."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Hexágono regular de lado 4 cm: P = 24 cm e apótema = 2√3 cm. A = 24√3 cm².",
+    "exemplo_rapido": "Retângulo 6 × 4 cm: 24 cm². Trapézio com bases 8 e 4 cm e altura 3 cm: 18 cm².",
     "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
     "passo_mental": [
       "Identifique base, altura e raio",
@@ -2225,12 +2225,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Área = produto das diagonais dividido por 2."
+        "texto": "Área = produto das diagonais dividido por 2. Resultado final — 40 cm²."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Prisma reto de base 3 × 4 cm e altura 5 cm: V = 60 cm³ e A_total = 94 cm².",
+    "exemplo_rapido": "Quadrado de lado 5 cm: A = 25 cm². Losango de diagonais 6 e 8 cm: A = 24 cm².",
     "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
     "passo_mental": [
       "Identifique base, altura e raio",
@@ -2315,12 +2315,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Área = base × altura. Use a altura perpendicular."
+        "texto": "Área = base × altura. Use a altura perpendicular. Resultado final — 36 cm²."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Com r = 2 cm e h = 5 cm, V = 20π cm³ e A_total = 28π cm².",
+    "exemplo_rapido": "Quadrado de lado 5 cm: A = 25 cm². Losango de diagonais 6 e 8 cm: A = 24 cm².",
     "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
     "passo_mental": [
       "Identifique base, altura e raio",
@@ -2410,7 +2410,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Base quadrada de lado 6 cm e altura 4 cm: V = 48 cm³. Em pirâmide reta, A_total = 96 cm².",
+    "exemplo_rapido": "Para r = 3 cm, C = 6π cm e A = 9π cm².",
     "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
     "passo_mental": [
       "Identifique base, altura e raio",
@@ -2500,7 +2500,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Com r = 3 cm, h = 4 cm e g = 5 cm: V = 12π cm³ e A_total = 24π cm².",
+    "exemplo_rapido": "Para r = 3 cm, C = 6π cm e A = 9π cm².",
     "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
     "passo_mental": [
       "Identifique base, altura e raio",
@@ -2590,7 +2590,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Se r = 3 cm, A = 36π cm² e V = 36π cm³.",
+    "exemplo_rapido": "Hexágono regular de lado 4 cm: P = 24 cm e apótema = 2√3 cm. A = 24√3 cm².",
     "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
     "passo_mental": [
       "Identifique base, altura e raio",
@@ -2675,12 +2675,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "O retângulo mede 6 m por 2 m. Perímetro = 2 × (6 + 2)."
+        "texto": "O retângulo mede 6 m por 2 m. Perímetro = 2 × (6 + 2). Resultado final — 16 m."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Quadrado de lado 5 cm: A = 25 cm². Losango de diagonais 6 e 8 cm: A = 24 cm².",
+    "exemplo_rapido": "Retângulo 6 × 4 cm: 24 cm². Trapézio com bases 8 e 4 cm e altura 3 cm: 18 cm².",
     "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
     "passo_mental": [
       "Identifique base, altura e raio",
@@ -2770,7 +2770,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Verifique a relação espacial.",
-    "exemplo_rapido": "Dois triângulos com lados 3 cm, 4 cm e 5 cm são congruentes.",
+    "exemplo_rapido": "Cubo: 8 − 12 + 6 = 2.",
     "pegadinha": "No espaço, retas que não se cruzam podem ser reversas.",
     "passo_mental": [
       "Identifique figura e elementos",
@@ -2860,7 +2860,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Verifique a relação espacial.",
-    "exemplo_rapido": "Triângulos de lados 3, 4, 5 e 6, 8, 10 têm fator linear 2.",
+    "exemplo_rapido": "Cubo: 8 − 12 + 6 = 2.",
     "pegadinha": "No espaço, retas que não se cruzam podem ser reversas.",
     "passo_mental": [
       "Identifique figura e elementos",
@@ -2950,7 +2950,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Verifique a relação espacial.",
-    "exemplo_rapido": "Ao duplicar as arestas de um cubo, sua área quadruplica e o volume fica oito vezes maior.",
+    "exemplo_rapido": "Cubo: 8 − 12 + 6 = 2.",
     "pegadinha": "No espaço, retas que não se cruzam podem ser reversas.",
     "passo_mental": [
       "Identifique figura e elementos",
@@ -3040,7 +3040,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Verifique a relação espacial.",
-    "exemplo_rapido": "Em um cubo, uma aresta vertical e uma aresta horizontal sem plano comum são reversas.",
+    "exemplo_rapido": "Cubo: 8 − 12 + 6 = 2.",
     "pegadinha": "No espaço, retas que não se cruzam podem ser reversas.",
     "passo_mental": [
       "Identifique figura e elementos",
@@ -3130,7 +3130,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Verifique a relação espacial.",
-    "exemplo_rapido": "Duas arestas de um cubo que saem do mesmo vértice e formam 90° são perpendiculares.",
+    "exemplo_rapido": "Cubo: 8 − 12 + 6 = 2.",
     "pegadinha": "No espaço, retas que não se cruzam podem ser reversas.",
     "passo_mental": [
       "Identifique figura e elementos",
@@ -3215,12 +3215,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Divida em 7 triângulos. A soma é (9 − 2) × 180°."
+        "texto": "Divida em 7 triângulos. A soma é (9 − 2) × 180°. Resultado final — 1.260°."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Verifique a relação espacial.",
-    "exemplo_rapido": "Uma aresta vertical do cubo é perpendicular ao plano de sua face inferior.",
+    "exemplo_rapido": "O pentágono tem (5 − 2) × 180° = 540°.",
     "pegadinha": "No espaço, retas que não se cruzam podem ser reversas.",
     "passo_mental": [
       "Identifique figura e elementos",
@@ -3305,12 +3305,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Divida em 8 triângulos. A soma é (10 − 2) × 180°."
+        "texto": "Divida em 8 triângulos. A soma é (10 − 2) × 180°. Resultado final — 1.440°."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Verifique a relação espacial.",
-    "exemplo_rapido": "Topo e base de um cubo são paralelos. Uma parede lateral e a base são perpendiculares.",
+    "exemplo_rapido": "O pentágono tem (5 − 2) × 180° = 540°.",
     "pegadinha": "No espaço, retas que não se cruzam podem ser reversas.",
     "passo_mental": [
       "Identifique figura e elementos",
@@ -3395,7 +3395,7 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Divida em 9 triângulos. A soma é (11 − 2) × 180°."
+        "texto": "Divida em 9 triângulos. A soma é (11 − 2) × 180°. Resultado final — 1.620°."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
@@ -3485,12 +3485,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Divida em 10 triângulos. A soma é (12 − 2) × 180°."
+        "texto": "Divida em 10 triângulos. A soma é (12 − 2) × 180°. Resultado final — 1.800°."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Verifique a relação espacial.",
-    "exemplo_rapido": "Cubo e prisma triangular são poliedros. A esfera tem superfície curva.",
+    "exemplo_rapido": "O pentágono tem (5 − 2) × 180° = 540°.",
     "pegadinha": "No espaço, retas que não se cruzam podem ser reversas.",
     "passo_mental": [
       "Identifique figura e elementos",
@@ -3575,12 +3575,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Divida em 11 triângulos. A soma é (13 − 2) × 180°."
+        "texto": "Divida em 11 triângulos. A soma é (13 − 2) × 180°. Resultado final — 1.980°."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Verifique a relação espacial.",
-    "exemplo_rapido": "Cubo: 8 − 12 + 6 = 2.",
+    "exemplo_rapido": "O pentágono tem (5 − 2) × 180° = 540°.",
     "pegadinha": "No espaço, retas que não se cruzam podem ser reversas.",
     "passo_mental": [
       "Identifique figura e elementos",
@@ -3605,7 +3605,7 @@
     "titulo": "Volume do sólido 01",
     "subtitulo": "Perímetros, áreas e volumes",
     "icone_principal": "scale",
-    "conceito_chave": "Um prisma reto tem base de 4 cm por 2 cm e altura 6 cm. Qual é o volume?",
+    "conceito_chave": "Um prisma reto tem base retangular de 4 cm por 2 cm e altura 6 cm. Qual é o volume?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -3665,12 +3665,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "A base mede 8 cm². Multiplique pela altura 6."
+        "texto": "A base mede 8 cm². Multiplique pela altura 6. Resultado final — 48 cm³."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Triângulo retângulo de lados 3, 4 e 5 cm: A = 6 cm² e P = 12 cm.",
+    "exemplo_rapido": "Prisma reto de base 3 × 4 cm e altura 5 cm: V = 60 cm³ e A_total = 94 cm².",
     "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
     "passo_mental": [
       "Identifique base, altura e raio",
@@ -3760,7 +3760,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Retângulo 6 × 4 cm: 24 cm². Trapézio com bases 8 e 4 cm e altura 3 cm: 18 cm².",
+    "exemplo_rapido": "Com r = 2 cm e h = 5 cm, V = 20π cm³ e A_total = 28π cm².",
     "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
     "passo_mental": [
       "Identifique base, altura e raio",
@@ -3850,7 +3850,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Para r = 3 cm, C = 6π cm e A = 9π cm².",
+    "exemplo_rapido": "Base quadrada de lado 6 cm e altura 4 cm: V = 48 cm³. Em pirâmide reta, A_total = 96 cm².",
     "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
     "passo_mental": [
       "Identifique base, altura e raio",
@@ -3935,12 +3935,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "V = π × 3² × 9 ÷ 3."
+        "texto": "V = π × 3² × 9 ÷ 3. Resultado final — 27π cm³."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Hexágono regular de lado 4 cm: P = 24 cm e apótema = 2√3 cm. A = 24√3 cm².",
+    "exemplo_rapido": "Com r = 3 cm, h = 4 cm e g = 5 cm: V = 12π cm³ e A_total = 24π cm².",
     "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
     "passo_mental": [
       "Identifique base, altura e raio",
@@ -4025,12 +4025,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "V = 4πr³/3 = 4π × 4³ ÷ 3."
+        "texto": "V = 4πr³/3 = 4π × 4³ ÷ 3. Resultado final — 256π/3 cm³."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Prisma reto de base 3 × 4 cm e altura 5 cm: V = 60 cm³ e A_total = 94 cm².",
+    "exemplo_rapido": "Se r = 3 cm, A = 36π cm² e V = 36π cm³.",
     "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
     "passo_mental": [
       "Identifique base, altura e raio",
@@ -4055,7 +4055,7 @@
     "titulo": "Volume do sólido 06",
     "subtitulo": "Perímetros, áreas e volumes",
     "icone_principal": "scale",
-    "conceito_chave": "Um prisma reto tem base de 9 cm por 4 cm e altura 11 cm. Qual é o volume?",
+    "conceito_chave": "Um prisma reto tem base retangular de 9 cm por 4 cm e altura 11 cm. Qual é o volume?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -4115,12 +4115,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "A base mede 36 cm². Multiplique pela altura 11."
+        "texto": "A base mede 36 cm². Multiplique pela altura 11. Resultado final — 396 cm³."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Com r = 2 cm e h = 5 cm, V = 20π cm³ e A_total = 28π cm².",
+    "exemplo_rapido": "Prisma reto de base 3 × 4 cm e altura 5 cm: V = 60 cm³ e A_total = 94 cm².",
     "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
     "passo_mental": [
       "Identifique base, altura e raio",
@@ -4210,7 +4210,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Base quadrada de lado 6 cm e altura 4 cm: V = 48 cm³. Em pirâmide reta, A_total = 96 cm².",
+    "exemplo_rapido": "Com r = 2 cm e h = 5 cm, V = 20π cm³ e A_total = 28π cm².",
     "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
     "passo_mental": [
       "Identifique base, altura e raio",
@@ -4300,7 +4300,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Com r = 3 cm, h = 4 cm e g = 5 cm: V = 12π cm³ e A_total = 24π cm².",
+    "exemplo_rapido": "Base quadrada de lado 6 cm e altura 4 cm: V = 48 cm³. Em pirâmide reta, A_total = 96 cm².",
     "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
     "passo_mental": [
       "Identifique base, altura e raio",
@@ -4385,12 +4385,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "V = π × 6² × 14 ÷ 3."
+        "texto": "V = π × 6² × 14 ÷ 3. Resultado final — 168π cm³."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Se r = 3 cm, A = 36π cm² e V = 36π cm³.",
+    "exemplo_rapido": "Com r = 3 cm, h = 4 cm e g = 5 cm: V = 12π cm³ e A_total = 24π cm².",
     "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
     "passo_mental": [
       "Identifique base, altura e raio",
@@ -4475,12 +4475,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "V = 4πr³/3 = 4π × 6³ ÷ 3."
+        "texto": "V = 4πr³/3 = 4π × 6³ ÷ 3. Resultado final — 288π cm³."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Quadrado de lado 5 cm: A = 25 cm². Losango de diagonais 6 e 8 cm: A = 24 cm².",
+    "exemplo_rapido": "Se r = 3 cm, A = 36π cm² e V = 36π cm³.",
     "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
     "passo_mental": [
       "Identifique base, altura e raio",
@@ -4570,7 +4570,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Triângulo retângulo de lados 3, 4 e 5 cm: A = 6 cm² e P = 12 cm.",
+    "exemplo_rapido": "Prisma reto de base 3 × 4 cm e altura 5 cm: V = 60 cm³ e A_total = 94 cm².",
     "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
     "passo_mental": [
       "Identifique base, altura e raio",
@@ -4655,12 +4655,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Some duas bases circulares e a área lateral: 2πr² + 2πrh."
+        "texto": "Some duas bases circulares e a área lateral: 2πr² + 2πrh. Resultado final — 48π cm²."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Retângulo 6 × 4 cm: 24 cm². Trapézio com bases 8 e 4 cm e altura 3 cm: 18 cm².",
+    "exemplo_rapido": "Com r = 2 cm e h = 5 cm, V = 20π cm³ e A_total = 28π cm².",
     "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
     "passo_mental": [
       "Identifique base, altura e raio",
@@ -4745,12 +4745,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "A base vale 36 cm². As 4 faces triangulares somam 60 cm²."
+        "texto": "A base vale 36 cm². As 4 faces triangulares somam 60 cm². Resultado final — 96 cm²."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Para r = 3 cm, C = 6π cm e A = 9π cm².",
+    "exemplo_rapido": "Base quadrada de lado 6 cm e altura 4 cm: V = 48 cm³. Em pirâmide reta, A_total = 96 cm².",
     "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
     "passo_mental": [
       "Identifique base, altura e raio",
@@ -4835,12 +4835,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "A área total soma a base πr² e a área lateral πrg."
+        "texto": "A área total soma a base πr² e a área lateral πrg. Resultado final — 24π cm²."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Hexágono regular de lado 4 cm: P = 24 cm e apótema = 2√3 cm. A = 24√3 cm².",
+    "exemplo_rapido": "Com r = 3 cm, h = 4 cm e g = 5 cm: V = 12π cm³ e A_total = 24π cm².",
     "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
     "passo_mental": [
       "Identifique base, altura e raio",
@@ -4925,12 +4925,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "A superfície da esfera tem área 4πr²."
+        "texto": "A superfície da esfera tem área 4πr². Resultado final — 64π cm²."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Prisma reto de base 3 × 4 cm e altura 5 cm: V = 60 cm³ e A_total = 94 cm².",
+    "exemplo_rapido": "Se r = 3 cm, A = 36π cm² e V = 36π cm³.",
     "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
     "passo_mental": [
       "Identifique base, altura e raio",
@@ -5020,7 +5020,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Com r = 2 cm e h = 5 cm, V = 20π cm³ e A_total = 28π cm².",
+    "exemplo_rapido": "Prisma reto de base 3 × 4 cm e altura 5 cm: V = 60 cm³ e A_total = 94 cm².",
     "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
     "passo_mental": [
       "Identifique base, altura e raio",
@@ -5105,12 +5105,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Some duas bases circulares e a área lateral: 2πr² + 2πrh."
+        "texto": "Some duas bases circulares e a área lateral: 2πr² + 2πrh. Resultado final — 192π cm²."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Base quadrada de lado 6 cm e altura 4 cm: V = 48 cm³. Em pirâmide reta, A_total = 96 cm².",
+    "exemplo_rapido": "Com r = 2 cm e h = 5 cm, V = 20π cm³ e A_total = 28π cm².",
     "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
     "passo_mental": [
       "Identifique base, altura e raio",
@@ -5195,12 +5195,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "A base vale 144 cm². As 4 faces triangulares somam 240 cm²."
+        "texto": "A base vale 144 cm². As 4 faces triangulares somam 240 cm². Resultado final — 384 cm²."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Com r = 3 cm, h = 4 cm e g = 5 cm: V = 12π cm³ e A_total = 24π cm².",
+    "exemplo_rapido": "Base quadrada de lado 6 cm e altura 4 cm: V = 48 cm³. Em pirâmide reta, A_total = 96 cm².",
     "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
     "passo_mental": [
       "Identifique base, altura e raio",
@@ -5285,12 +5285,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "A área total soma a base πr² e a área lateral πrg."
+        "texto": "A área total soma a base πr² e a área lateral πrg. Resultado final — 96π cm²."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Se r = 3 cm, A = 36π cm² e V = 36π cm³.",
+    "exemplo_rapido": "Com r = 3 cm, h = 4 cm e g = 5 cm: V = 12π cm³ e A_total = 24π cm².",
     "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
     "passo_mental": [
       "Identifique base, altura e raio",
@@ -5375,12 +5375,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "A superfície da esfera tem área 4πr²."
+        "texto": "A superfície da esfera tem área 4πr². Resultado final — 196π cm²."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Quadrado de lado 5 cm: A = 25 cm². Losango de diagonais 6 e 8 cm: A = 24 cm².",
+    "exemplo_rapido": "Se r = 3 cm, A = 36π cm² e V = 36π cm³.",
     "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
     "passo_mental": [
       "Identifique base, altura e raio",
@@ -5470,7 +5470,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "Se 3/6 = x/10, então 6x = 30 e x = 5.",
+    "exemplo_rapido": "Com catetos 6 e 8 cm, a hipotenusa mede √(36 + 64) = 10 cm.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -5560,7 +5560,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "Com catetos 6 e 8 cm, a hipotenusa mede √(36 + 64) = 10 cm.",
+    "exemplo_rapido": "Se m = 9 e n = 16, c = 25 e h = 12. Os catetos valem 15 e 20.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -5650,7 +5650,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "Se m = 9 e n = 16, c = 25 e h = 12. Os catetos valem 15 e 20.",
+    "exemplo_rapido": "Com catetos 6 e 8 cm, a hipotenusa mede √(36 + 64) = 10 cm.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -5740,7 +5740,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "Se 2 × 6 = 3 × x, então x = 4.",
+    "exemplo_rapido": "Se m = 9 e n = 16, c = 25 e h = 12. Os catetos valem 15 e 20.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -5830,7 +5830,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "Para catetos oposto 3 e adjacente 4, sen = 3/5, cos = 4/5 e tg = 3/4.",
+    "exemplo_rapido": "Com catetos 6 e 8 cm, a hipotenusa mede √(36 + 64) = 10 cm.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -5920,7 +5920,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "Com hipotenusa 10 cm e ângulo de 30°, o cateto oposto mede 5 cm.",
+    "exemplo_rapido": "Se m = 9 e n = 16, c = 25 e h = 12. Os catetos valem 15 e 20.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -6010,7 +6010,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "A = (0, 0) e B = (6, 8). O ponto médio é (3, 4) e a distância é 10.",
+    "exemplo_rapido": "Com catetos 6 e 8 cm, a hipotenusa mede √(36 + 64) = 10 cm.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -6100,7 +6100,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "Por (0, 1) e (2, 5), m = (5 − 1)/(2 − 0) = 2. Logo, y = 2x + 1.",
+    "exemplo_rapido": "Se m = 9 e n = 16, c = 25 e h = 12. Os catetos valem 15 e 20.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -6190,7 +6190,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "y = 2x + 3 e y = −x/2 + 1 são perpendiculares.",
+    "exemplo_rapido": "Com catetos 6 e 8 cm, a hipotenusa mede √(36 + 64) = 10 cm.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -6280,7 +6280,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "(x − 2)² + (y + 1)² = 9. Centro (2, −1), raio 3.",
+    "exemplo_rapido": "Se m = 9 e n = 16, c = 25 e h = 12. Os catetos valem 15 e 20.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -6305,7 +6305,7 @@
     "titulo": "Cordas que se cruzam",
     "subtitulo": "Tales, trigonometria e geometria analítica",
     "icone_principal": "scale",
-    "conceito_chave": "Duas cordas se cruzam. Uma tem segmentos 3 e 8 cm. A outra tem 4 cm e x. Quanto vale x?",
+    "conceito_chave": "Duas cordas de uma mesma circunferência se cruzam no interior do círculo. Uma fica dividida em segmentos de 3 e 8 cm. A outra, em segmentos de 4 cm e x cm. Quanto vale x?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -6365,12 +6365,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Produtos de cada corda são iguais: 3 × 8 = 4x."
+        "texto": "Produtos de cada corda são iguais: 3 × 8 = 4x. Resultado final — 6 cm."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "Se 3/6 = x/10, então 6x = 30 e x = 5.",
+    "exemplo_rapido": "Se 2 × 6 = 3 × x, então x = 4.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -6460,7 +6460,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "Com catetos 6 e 8 cm, a hipotenusa mede √(36 + 64) = 10 cm.",
+    "exemplo_rapido": "Se 2 × 6 = 3 × x, então x = 4.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -6550,7 +6550,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "Se m = 9 e n = 16, c = 25 e h = 12. Os catetos valem 15 e 20.",
+    "exemplo_rapido": "Se 2 × 6 = 3 × x, então x = 4.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -6575,7 +6575,7 @@
     "titulo": "Seno do ângulo",
     "subtitulo": "Tales, trigonometria e geometria analítica",
     "icone_principal": "scale",
-    "conceito_chave": "Num triângulo reto, o cateto oposto mede 5 cm e a hipotenusa 13 cm. Qual é sen θ?",
+    "conceito_chave": "Em um triângulo retângulo, o cateto oposto ao ângulo θ mede 5 cm e a hipotenusa mede 13 cm. Qual é o seno de θ?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -6640,7 +6640,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "Se 2 × 6 = 3 × x, então x = 4.",
+    "exemplo_rapido": "Para catetos oposto 3 e adjacente 4, sen = 3/5, cos = 4/5 e tg = 3/4.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -6665,7 +6665,7 @@
     "titulo": "Cosseno do ângulo",
     "subtitulo": "Tales, trigonometria e geometria analítica",
     "icone_principal": "scale",
-    "conceito_chave": "A hipotenusa mede 10 cm e o cateto adjacente ao ângulo mede 8 cm. Quanto vale cos θ em fração irredutível?",
+    "conceito_chave": "Em um triângulo retângulo, a hipotenusa mede 10 cm e o cateto adjacente a θ mede 8 cm. Qual é o cosseno de θ em fração irredutível?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -6820,7 +6820,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "Com hipotenusa 10 cm e ângulo de 30°, o cateto oposto mede 5 cm.",
+    "exemplo_rapido": "Para catetos oposto 3 e adjacente 4, sen = 3/5, cos = 4/5 e tg = 3/4.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -6905,12 +6905,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Multiplique a hipotenusa pelo sen 30°, que é 1/2."
+        "texto": "Multiplique a hipotenusa pelo sen 30°, que é 1/2. Resultado final — 6 m."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "A = (0, 0) e B = (6, 8). O ponto médio é (3, 4) e a distância é 10.",
+    "exemplo_rapido": "Com hipotenusa 10 cm e ângulo de 30°, o cateto oposto mede 5 cm.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -6935,7 +6935,7 @@
     "titulo": "Ângulo e sombra",
     "subtitulo": "Tales, trigonometria e geometria analítica",
     "icone_principal": "scale",
-    "conceito_chave": "Uma torre vertical tem sombra no chão de 8 m. A direção da luz faz 45° com o chão. Qual é a altura?",
+    "conceito_chave": "Uma torre vertical projeta uma sombra de 8 m em terreno horizontal. Os raios solares formam 45° com o solo. Qual é a altura da torre?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -6995,12 +6995,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Ou seja, altura ÷ sombra = tg 45° = 1."
+        "texto": "A tangente de 45° é 1. Como altura ÷ 8 = 1, a altura é 8 m."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "Por (0, 1) e (2, 5), m = (5 − 1)/(2 − 0) = 2. Logo, y = 2x + 1.",
+    "exemplo_rapido": "Com hipotenusa 10 cm e ângulo de 30°, o cateto oposto mede 5 cm.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -7090,7 +7090,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "y = 2x + 3 e y = −x/2 + 1 são perpendiculares.",
+    "exemplo_rapido": "Com catetos 6 e 8 cm, a hipotenusa mede √(36 + 64) = 10 cm.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -7180,7 +7180,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "(x − 2)² + (y + 1)² = 9. Centro (2, −1), raio 3.",
+    "exemplo_rapido": "Se m = 9 e n = 16, c = 25 e h = 12. Os catetos valem 15 e 20.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -7265,12 +7265,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Faça a média das abscissas e a média das ordenadas."
+        "texto": "Faça a média das abscissas e a média das ordenadas. Resultado final — (2; 3)."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "Se 3/6 = x/10, então 6x = 30 e x = 5.",
+    "exemplo_rapido": "A = (0, 0) e B = (6, 8). O ponto médio é (3, 4) e a distância é 10.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -7355,12 +7355,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Faça a média das abscissas e a média das ordenadas."
+        "texto": "Faça a média das abscissas e a média das ordenadas. Resultado final — (3; 5)."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "Com catetos 6 e 8 cm, a hipotenusa mede √(36 + 64) = 10 cm.",
+    "exemplo_rapido": "A = (0, 0) e B = (6, 8). O ponto médio é (3, 4) e a distância é 10.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -7445,12 +7445,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Faça a média das abscissas e a média das ordenadas."
+        "texto": "Faça a média das abscissas e a média das ordenadas. Resultado final — (4; 7)."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "Se m = 9 e n = 16, c = 25 e h = 12. Os catetos valem 15 e 20.",
+    "exemplo_rapido": "A = (0, 0) e B = (6, 8). O ponto médio é (3, 4) e a distância é 10.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -7535,12 +7535,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Faça a média das abscissas e a média das ordenadas."
+        "texto": "Faça a média das abscissas e a média das ordenadas. Resultado final — (5; 9)."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "Se 2 × 6 = 3 × x, então x = 4.",
+    "exemplo_rapido": "A = (0, 0) e B = (6, 8). O ponto médio é (3, 4) e a distância é 10.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -7625,12 +7625,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Δx = 6 e Δy = 8. Aplique a raiz da soma dos quadrados."
+        "texto": "Δx = 6 e Δy = 8. Aplique a raiz da soma dos quadrados. Resultado final — 10."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "Para catetos oposto 3 e adjacente 4, sen = 3/5, cos = 4/5 e tg = 3/4.",
+    "exemplo_rapido": "A = (0, 0) e B = (6, 8). O ponto médio é (3, 4) e a distância é 10.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -7715,12 +7715,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Δx = 9 e Δy = 12. Aplique a raiz da soma dos quadrados."
+        "texto": "Δx = 9 e Δy = 12. Aplique a raiz da soma dos quadrados. Resultado final — 15."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "Com hipotenusa 10 cm e ângulo de 30°, o cateto oposto mede 5 cm.",
+    "exemplo_rapido": "A = (0, 0) e B = (6, 8). O ponto médio é (3, 4) e a distância é 10.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -7805,7 +7805,7 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Δx = 12 e Δy = 16. Aplique a raiz da soma dos quadrados."
+        "texto": "Δx = 12 e Δy = 16. Aplique a raiz da soma dos quadrados. Resultado final — 20."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
@@ -7990,7 +7990,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "y = 2x + 3 e y = −x/2 + 1 são perpendiculares.",
+    "exemplo_rapido": "Por (0, 1) e (2, 5), m = (5 − 1)/(2 − 0) = 2. Logo, y = 2x + 1.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -8080,7 +8080,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "(x − 2)² + (y + 1)² = 9. Centro (2, −1), raio 3.",
+    "exemplo_rapido": "Por (0, 1) e (2, 5), m = (5 − 1)/(2 − 0) = 2. Logo, y = 2x + 1.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -8170,7 +8170,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "Se 3/6 = x/10, então 6x = 30 e x = 5.",
+    "exemplo_rapido": "(x − 2)² + (y + 1)² = 9. Centro (2, −1), raio 3.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -8260,7 +8260,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "Com catetos 6 e 8 cm, a hipotenusa mede √(36 + 64) = 10 cm.",
+    "exemplo_rapido": "(x − 2)² + (y + 1)² = 9. Centro (2, −1), raio 3.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -8350,7 +8350,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "Se m = 9 e n = 16, c = 25 e h = 12. Os catetos valem 15 e 20.",
+    "exemplo_rapido": "(x − 2)² + (y + 1)² = 9. Centro (2, −1), raio 3.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -8440,7 +8440,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "Se 2 × 6 = 3 × x, então x = 4.",
+    "exemplo_rapido": "(x − 2)² + (y + 1)² = 9. Centro (2, −1), raio 3.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -8530,7 +8530,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "Para catetos oposto 3 e adjacente 4, sen = 3/5, cos = 4/5 e tg = 3/4.",
+    "exemplo_rapido": "(x − 2)² + (y + 1)² = 9. Centro (2, −1), raio 3.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -8620,7 +8620,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "Com hipotenusa 10 cm e ângulo de 30°, o cateto oposto mede 5 cm.",
+    "exemplo_rapido": "(x − 2)² + (y + 1)² = 9. Centro (2, −1), raio 3.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -8710,7 +8710,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "A = (0, 0) e B = (6, 8). O ponto médio é (3, 4) e a distância é 10.",
+    "exemplo_rapido": "(x − 2)² + (y + 1)² = 9. Centro (2, −1), raio 3.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -8800,7 +8800,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "Por (0, 1) e (2, 5), m = (5 − 1)/(2 − 0) = 2. Logo, y = 2x + 1.",
+    "exemplo_rapido": "(x − 2)² + (y + 1)² = 9. Centro (2, −1), raio 3.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -8890,7 +8890,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "y = 2x + 3 e y = −x/2 + 1 são perpendiculares.",
+    "exemplo_rapido": "(x − 2)² + (y + 1)² = 9. Centro (2, −1), raio 3.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",

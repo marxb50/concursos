@@ -65,12 +65,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "25 + 19 − 6 = 38."
+        "texto": "A soma de A e B conta duas vezes a interseção. Desconte-a uma vez. 25 + 19 − 6 = 38."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o resultado na representação.",
-    "exemplo_rapido": "Se A = {2, 4}, então 2 ∈ A e {2} ⊆ A.",
+    "exemplo_rapido": "16 estudam Português, 12 Matemática e 5 ambos. Pelo menos uma matéria: 16 + 12 − 5 = 23.",
     "pegadinha": "Pertinência e inclusão relacionam objetos diferentes.",
     "passo_mental": [
       "Identifique o conjunto ou a base",
@@ -155,12 +155,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "52 − (27 + 22 − 7) = 10."
+        "texto": "Subtraia do total o número de pessoas que escolheram A ou B. 52 − (27 + 22 − 7) = 10."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o resultado na representação.",
-    "exemplo_rapido": "Para {a, b}, há 4 subconjuntos: ∅, {a}, {b} e {a, b}.",
+    "exemplo_rapido": "16 estudam Português, 12 Matemática e 5 ambos. Pelo menos uma matéria: 16 + 12 − 5 = 23.",
     "pegadinha": "Pertinência e inclusão relacionam objetos diferentes.",
     "passo_mental": [
       "Identifique o conjunto ou a base",
@@ -245,12 +245,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "29 − 8 = 21."
+        "texto": "Retire de A quem também marcou B. 29 − 8 = 21."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o resultado na representação.",
-    "exemplo_rapido": "A = {1, 2} e B = {2, 3}. Então A ∪ B = {1, 2, 3} e A ∩ B = {2}.",
+    "exemplo_rapido": "U = {1, 2, 3, 4}, A = {1, 2}, B = {2, 3}. A ∖ B = {1}. O complemento de A é {3, 4}.",
     "pegadinha": "Pertinência e inclusão relacionam objetos diferentes.",
     "passo_mental": [
       "Identifique o conjunto ou a base",
@@ -335,12 +335,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "31 + 28 − 2 × 9 = 41."
+        "texto": "Para contar somente quem marcou uma opção, exclua a interseção dos dois grupos. 31 + 28 − 2 × 9 = 41."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o resultado na representação.",
-    "exemplo_rapido": "U = {1, 2, 3, 4}, A = {1, 2}, B = {2, 3}. A ∖ B = {1}. O complemento de A é {3, 4}.",
+    "exemplo_rapido": "16 estudam Português, 12 Matemática e 5 ambos. Pelo menos uma matéria: 16 + 12 − 5 = 23.",
     "pegadinha": "Pertinência e inclusão relacionam objetos diferentes.",
     "passo_mental": [
       "Identifique o conjunto ou a base",
@@ -425,12 +425,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "31 − 10 = 21."
+        "texto": "Retire de B quem também marcou A. 31 − 10 = 21."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o resultado na representação.",
-    "exemplo_rapido": "16 estudam Português, 12 Matemática e 5 ambos. Pelo menos uma matéria: 16 + 12 − 5 = 23.",
+    "exemplo_rapido": "U = {1, 2, 3, 4}, A = {1, 2}, B = {2, 3}. A ∖ B = {1}. O complemento de A é {3, 4}.",
     "pegadinha": "Pertinência e inclusão relacionam objetos diferentes.",
     "passo_mental": [
       "Identifique o conjunto ou a base",
@@ -515,12 +515,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "35 + 34 − 11 = 58."
+        "texto": "A soma de A e B conta duas vezes a interseção. Desconte-a uma vez. 35 + 34 − 11 = 58."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o resultado na representação.",
-    "exemplo_rapido": "−3 é inteiro e racional. 1/4 é racional. √2 é irracional. Todos são reais.",
+    "exemplo_rapido": "16 estudam Português, 12 Matemática e 5 ambos. Pelo menos uma matéria: 16 + 12 − 5 = 23.",
     "pegadinha": "Pertinência e inclusão relacionam objetos diferentes.",
     "passo_mental": [
       "Identifique o conjunto ou a base",
@@ -605,12 +605,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "77 − (37 + 37 − 12) = 15."
+        "texto": "Subtraia do total o número de pessoas que escolheram A ou B. 77 − (37 + 37 − 12) = 15."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o resultado na representação.",
-    "exemplo_rapido": "Se x = 0,333…, então 10x − x = 3. Logo, x = 1/3.",
+    "exemplo_rapido": "16 estudam Português, 12 Matemática e 5 ambos. Pelo menos uma matéria: 16 + 12 − 5 = 23.",
     "pegadinha": "Pertinência e inclusão relacionam objetos diferentes.",
     "passo_mental": [
       "Identifique o conjunto ou a base",
@@ -695,12 +695,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "39 − 13 = 26."
+        "texto": "Retire de A quem também marcou B. 39 − 13 = 26."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o resultado na representação.",
-    "exemplo_rapido": "√49 = 7. Como 2 não é quadrado perfeito, √2 é irracional.",
+    "exemplo_rapido": "U = {1, 2, 3, 4}, A = {1, 2}, B = {2, 3}. A ∖ B = {1}. O complemento de A é {3, 4}.",
     "pegadinha": "Pertinência e inclusão relacionam objetos diferentes.",
     "passo_mental": [
       "Identifique o conjunto ou a base",
@@ -785,12 +785,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "41 + 43 − 2 × 14 = 56."
+        "texto": "Para contar somente quem marcou uma opção, exclua a interseção dos dois grupos. 41 + 43 − 2 × 14 = 56."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o resultado na representação.",
-    "exemplo_rapido": "1011₂ = 1 × 8 + 0 × 4 + 1 × 2 + 1 × 1 = 11₁₀.",
+    "exemplo_rapido": "16 estudam Português, 12 Matemática e 5 ambos. Pelo menos uma matéria: 16 + 12 − 5 = 23.",
     "pegadinha": "Pertinência e inclusão relacionam objetos diferentes.",
     "passo_mental": [
       "Identifique o conjunto ou a base",
@@ -875,12 +875,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "46 − 15 = 31."
+        "texto": "Retire de B quem também marcou A. 46 − 15 = 31."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o resultado na representação.",
-    "exemplo_rapido": "13 ÷ 2 dá resto 1. 6 dá 0, 3 dá 1, 1 dá 1. Lendo ao contrário: 1101₂.",
+    "exemplo_rapido": "U = {1, 2, 3, 4}, A = {1, 2}, B = {2, 3}. A ∖ B = {1}. O complemento de A é {3, 4}.",
     "pegadinha": "Pertinência e inclusão relacionam objetos diferentes.",
     "passo_mental": [
       "Identifique o conjunto ou a base",
@@ -965,12 +965,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Os dígitos têm pesos que são potências de 2. As parcelas valem 1 + 16 = 17."
+        "texto": "Da direita para a esquerda, os pesos começam em 2⁰ = 1. 1 × 2^4 + 1 × 2^0 = 17."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o resultado na representação.",
-    "exemplo_rapido": "Se A = {2, 4}, então 2 ∈ A e {2} ⊆ A.",
+    "exemplo_rapido": "1011₂ = 1 × 8 + 0 × 4 + 1 × 2 + 1 × 1 = 11₁₀.",
     "pegadinha": "Pertinência e inclusão relacionam objetos diferentes.",
     "passo_mental": [
       "Identifique o conjunto ou a base",
@@ -1055,12 +1055,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Divida por 2 sucessivamente e leia os restos do último ao primeiro: 11001."
+        "texto": "Nas divisões sucessivas por 2, os restos são 1, 0, 0, 1, 1. Lidos do último para o primeiro, formam 11001."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o resultado na representação.",
-    "exemplo_rapido": "Para {a, b}, há 4 subconjuntos: ∅, {a}, {b} e {a, b}.",
+    "exemplo_rapido": "13 ÷ 2 dá resto 1. 6 dá 0, 3 dá 1, 1 dá 1. Lendo ao contrário: 1101₂.",
     "pegadinha": "Pertinência e inclusão relacionam objetos diferentes.",
     "passo_mental": [
       "Identifique o conjunto ou a base",
@@ -1145,12 +1145,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Os dígitos têm pesos que são potências de 8. As parcelas valem 2 + 40 = 42."
+        "texto": "Da direita para a esquerda, os pesos começam em 8⁰ = 1. 5 × 8^1 + 2 × 8^0 = 42."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o resultado na representação.",
-    "exemplo_rapido": "A = {1, 2} e B = {2, 3}. Então A ∪ B = {1, 2, 3} e A ∩ B = {2}.",
+    "exemplo_rapido": "Da direita para a esquerda, os pesos começam em 8⁰ = 1. 5 × 8^1 + 2 × 8^0 = 42.",
     "pegadinha": "Pertinência e inclusão relacionam objetos diferentes.",
     "passo_mental": [
       "Identifique o conjunto ou a base",
@@ -1235,12 +1235,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Divida por 2 sucessivamente e leia os restos do último ao primeiro: 100110."
+        "texto": "Nas divisões sucessivas por 2, os restos são 0, 1, 1, 0, 0, 1. Lidos do último para o primeiro, formam 100110."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o resultado na representação.",
-    "exemplo_rapido": "U = {1, 2, 3, 4}, A = {1, 2}, B = {2, 3}. A ∖ B = {1}. O complemento de A é {3, 4}.",
+    "exemplo_rapido": "13 ÷ 2 dá resto 1. 6 dá 0, 3 dá 1, 1 dá 1. Lendo ao contrário: 1101₂.",
     "pegadinha": "Pertinência e inclusão relacionam objetos diferentes.",
     "passo_mental": [
       "Identifique o conjunto ou a base",
@@ -1325,12 +1325,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Os dígitos têm pesos que são potências de 16. As parcelas valem 11 + 48 = 59."
+        "texto": "Da direita para a esquerda, os pesos começam em 16⁰ = 1. 3 × 16^1 + 11 × 16^0 = 59."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o resultado na representação.",
-    "exemplo_rapido": "16 estudam Português, 12 Matemática e 5 ambos. Pelo menos uma matéria: 16 + 12 − 5 = 23.",
+    "exemplo_rapido": "Da direita para a esquerda, os pesos começam em 16⁰ = 1. 3 × 16^1 + 11 × 16^0 = 59.",
     "pegadinha": "Pertinência e inclusão relacionam objetos diferentes.",
     "passo_mental": [
       "Identifique o conjunto ou a base",
@@ -1415,12 +1415,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Divida por 8 sucessivamente e leia os restos do último ao primeiro: 107."
+        "texto": "Nas divisões sucessivas por 8, os restos são 7, 0, 1. Lidos do último para o primeiro, formam 107."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o resultado na representação.",
-    "exemplo_rapido": "−3 é inteiro e racional. 1/4 é racional. √2 é irracional. Todos são reais.",
+    "exemplo_rapido": "Nas divisões sucessivas por 8, os restos são 7, 0, 1. Lidos do último para o primeiro, formam 107.",
     "pegadinha": "Pertinência e inclusão relacionam objetos diferentes.",
     "passo_mental": [
       "Identifique o conjunto ou a base",
@@ -1505,12 +1505,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Os dígitos têm pesos que são potências de 2. As parcelas valem 4 + 8 + 32 = 44."
+        "texto": "Da direita para a esquerda, os pesos começam em 2⁰ = 1. 1 × 2^5 + 1 × 2^3 + 1 × 2^2 = 44."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o resultado na representação.",
-    "exemplo_rapido": "Se x = 0,333…, então 10x − x = 3. Logo, x = 1/3.",
+    "exemplo_rapido": "1011₂ = 1 × 8 + 0 × 4 + 1 × 2 + 1 × 1 = 11₁₀.",
     "pegadinha": "Pertinência e inclusão relacionam objetos diferentes.",
     "passo_mental": [
       "Identifique o conjunto ou a base",
@@ -1595,12 +1595,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Divida por 16 sucessivamente e leia os restos do último ao primeiro: 4E."
+        "texto": "Nas divisões sucessivas por 16, os restos são E, 4. Lidos do último para o primeiro, formam 4E."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o resultado na representação.",
-    "exemplo_rapido": "√49 = 7. Como 2 não é quadrado perfeito, √2 é irracional.",
+    "exemplo_rapido": "Nas divisões sucessivas por 16, os restos são E, 4. Lidos do último para o primeiro, formam 4E.",
     "pegadinha": "Pertinência e inclusão relacionam objetos diferentes.",
     "passo_mental": [
       "Identifique o conjunto ou a base",
@@ -1685,7 +1685,7 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Os dígitos têm pesos que são potências de 2. As parcelas valem 1 + 8 + 16 + 32 = 57."
+        "texto": "Da direita para a esquerda, os pesos começam em 2⁰ = 1. 1 × 2^5 + 1 × 2^4 + 1 × 2^3 + 1 × 2^0 = 57."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
@@ -1775,12 +1775,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Divida por 8 sucessivamente e leia os restos do último ao primeiro: 125."
+        "texto": "Nas divisões sucessivas por 8, os restos são 5, 2, 1. Lidos do último para o primeiro, formam 125."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o resultado na representação.",
-    "exemplo_rapido": "13 ÷ 2 dá resto 1. 6 dá 0, 3 dá 1, 1 dá 1. Lendo ao contrário: 1101₂.",
+    "exemplo_rapido": "Nas divisões sucessivas por 8, os restos são 5, 2, 1. Lidos do último para o primeiro, formam 125.",
     "pegadinha": "Pertinência e inclusão relacionam objetos diferentes.",
     "passo_mental": [
       "Identifique o conjunto ou a base",
@@ -1803,7 +1803,7 @@
     "numero": "1121",
     "categoria": "MATEMÁTICA · NÚMEROS",
     "titulo": "Saldo devedor",
-    "subtitulo": "Conjuntos e sistemas de numeração",
+    "subtitulo": "Operações, divisibilidade e proporção",
     "icone_principal": "scale",
     "conceito_chave": "Qual é o resultado de −12 − (−7) + 4?",
     "fluxo_central": {
@@ -1812,17 +1812,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Identifique o conjunto ou a base"
+          "sub": "Anote o total e as partes"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Represente a relação entre os dados"
+          "sub": "Escolha a operação ou a razão"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Confira o resultado na representação"
+          "sub": "Teste o resultado no enunciado"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -1830,10 +1830,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "União reúne os elementos.",
-        "Interseção identifica o que é comum.",
-        "A base determina os pesos das posições.",
-        "O complemento depende do universo."
+        "Agrupamento máximo: compare divisores.",
+        "Ciclos simultâneos: compare múltiplos.",
+        "Proporção direta mantém a razão.",
+        "Proporção inversa mantém o produto no modelo."
       ]
     },
     "cards": [
@@ -1869,18 +1869,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Confira o resultado na representação.",
-    "exemplo_rapido": "Se A = {2, 4}, então 2 ∈ A e {2} ⊆ A.",
-    "pegadinha": "Pertinência e inclusão relacionam objetos diferentes.",
+    "como_cai": "Teste o resultado no enunciado.",
+    "exemplo_rapido": "−8 − (−3) = −8 + 3 = −5.",
+    "pegadinha": "MDC, MMC e proporcionalidade atendem a pedidos diferentes.",
     "passo_mental": [
-      "Identifique o conjunto ou a base",
-      "Represente a relação entre os dados",
-      "Confira o resultado na representação"
+      "Anote o total e as partes",
+      "Escolha a operação ou a razão",
+      "Teste o resultado no enunciado"
     ],
     "lembre_rapido": [
-      "Interseção identifica o que é comum.",
-      "A base determina os pesos das posições.",
-      "O complemento depende do universo."
+      "Ciclos simultâneos: compare múltiplos.",
+      "Proporção direta mantém a razão.",
+      "Proporção inversa mantém o produto no modelo."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -1893,7 +1893,7 @@
     "numero": "1122",
     "categoria": "MATEMÁTICA · NÚMEROS",
     "titulo": "Frações em série",
-    "subtitulo": "Conjuntos e sistemas de numeração",
+    "subtitulo": "Operações, divisibilidade e proporção",
     "icone_principal": "scale",
     "conceito_chave": "Qual é o valor de 3/4 − 1/6?",
     "fluxo_central": {
@@ -1902,17 +1902,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Identifique o conjunto ou a base"
+          "sub": "Anote o total e as partes"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Represente a relação entre os dados"
+          "sub": "Escolha a operação ou a razão"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Confira o resultado na representação"
+          "sub": "Teste o resultado no enunciado"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -1920,10 +1920,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "União reúne os elementos.",
-        "Interseção identifica o que é comum.",
-        "A base determina os pesos das posições.",
-        "O complemento depende do universo."
+        "Agrupamento máximo: compare divisores.",
+        "Ciclos simultâneos: compare múltiplos.",
+        "Proporção direta mantém a razão.",
+        "Proporção inversa mantém o produto no modelo."
       ]
     },
     "cards": [
@@ -1959,18 +1959,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Confira o resultado na representação.",
-    "exemplo_rapido": "Para {a, b}, há 4 subconjuntos: ∅, {a}, {b} e {a, b}.",
-    "pegadinha": "Pertinência e inclusão relacionam objetos diferentes.",
+    "como_cai": "Teste o resultado no enunciado.",
+    "exemplo_rapido": "1/4 + 2/3 = 3/12 + 8/12 = 11/12.",
+    "pegadinha": "MDC, MMC e proporcionalidade atendem a pedidos diferentes.",
     "passo_mental": [
-      "Identifique o conjunto ou a base",
-      "Represente a relação entre os dados",
-      "Confira o resultado na representação"
+      "Anote o total e as partes",
+      "Escolha a operação ou a razão",
+      "Teste o resultado no enunciado"
     ],
     "lembre_rapido": [
-      "Interseção identifica o que é comum.",
-      "A base determina os pesos das posições.",
-      "O complemento depende do universo."
+      "Ciclos simultâneos: compare múltiplos.",
+      "Proporção direta mantém a razão.",
+      "Proporção inversa mantém o produto no modelo."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -1983,7 +1983,7 @@
     "numero": "1123",
     "categoria": "MATEMÁTICA · NÚMEROS",
     "titulo": "Produto de sinais",
-    "subtitulo": "Conjuntos e sistemas de numeração",
+    "subtitulo": "Operações, divisibilidade e proporção",
     "icone_principal": "scale",
     "conceito_chave": "Quanto vale (−4) × (−6) ÷ (−3)?",
     "fluxo_central": {
@@ -1992,17 +1992,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Identifique o conjunto ou a base"
+          "sub": "Anote o total e as partes"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Represente a relação entre os dados"
+          "sub": "Escolha a operação ou a razão"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Confira o resultado na representação"
+          "sub": "Teste o resultado no enunciado"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -2010,10 +2010,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "União reúne os elementos.",
-        "Interseção identifica o que é comum.",
-        "A base determina os pesos das posições.",
-        "O complemento depende do universo."
+        "Agrupamento máximo: compare divisores.",
+        "Ciclos simultâneos: compare múltiplos.",
+        "Proporção direta mantém a razão.",
+        "Proporção inversa mantém o produto no modelo."
       ]
     },
     "cards": [
@@ -2049,18 +2049,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Confira o resultado na representação.",
-    "exemplo_rapido": "A = {1, 2} e B = {2, 3}. Então A ∪ B = {1, 2, 3} e A ∩ B = {2}.",
-    "pegadinha": "Pertinência e inclusão relacionam objetos diferentes.",
+    "como_cai": "Teste o resultado no enunciado.",
+    "exemplo_rapido": "−8 − (−3) = −8 + 3 = −5.",
+    "pegadinha": "MDC, MMC e proporcionalidade atendem a pedidos diferentes.",
     "passo_mental": [
-      "Identifique o conjunto ou a base",
-      "Represente a relação entre os dados",
-      "Confira o resultado na representação"
+      "Anote o total e as partes",
+      "Escolha a operação ou a razão",
+      "Teste o resultado no enunciado"
     ],
     "lembre_rapido": [
-      "Interseção identifica o que é comum.",
-      "A base determina os pesos das posições.",
-      "O complemento depende do universo."
+      "Ciclos simultâneos: compare múltiplos.",
+      "Proporção direta mantém a razão.",
+      "Proporção inversa mantém o produto no modelo."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -2073,7 +2073,7 @@
     "numero": "1124",
     "categoria": "MATEMÁTICA · NÚMEROS",
     "titulo": "Ordem do cálculo",
-    "subtitulo": "Conjuntos e sistemas de numeração",
+    "subtitulo": "Operações, divisibilidade e proporção",
     "icone_principal": "scale",
     "conceito_chave": "Quanto vale 18 ÷ 3 × 2 + 5?",
     "fluxo_central": {
@@ -2082,17 +2082,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Identifique o conjunto ou a base"
+          "sub": "Anote o total e as partes"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Represente a relação entre os dados"
+          "sub": "Escolha a operação ou a razão"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Confira o resultado na representação"
+          "sub": "Teste o resultado no enunciado"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -2100,10 +2100,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "União reúne os elementos.",
-        "Interseção identifica o que é comum.",
-        "A base determina os pesos das posições.",
-        "O complemento depende do universo."
+        "Agrupamento máximo: compare divisores.",
+        "Ciclos simultâneos: compare múltiplos.",
+        "Proporção direta mantém a razão.",
+        "Proporção inversa mantém o produto no modelo."
       ]
     },
     "cards": [
@@ -2139,18 +2139,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Confira o resultado na representação.",
-    "exemplo_rapido": "U = {1, 2, 3, 4}, A = {1, 2}, B = {2, 3}. A ∖ B = {1}. O complemento de A é {3, 4}.",
-    "pegadinha": "Pertinência e inclusão relacionam objetos diferentes.",
+    "como_cai": "Teste o resultado no enunciado.",
+    "exemplo_rapido": "2 + 3 × (5 − 1) = 2 + 3 × 4 = 14.",
+    "pegadinha": "MDC, MMC e proporcionalidade atendem a pedidos diferentes.",
     "passo_mental": [
-      "Identifique o conjunto ou a base",
-      "Represente a relação entre os dados",
-      "Confira o resultado na representação"
+      "Anote o total e as partes",
+      "Escolha a operação ou a razão",
+      "Teste o resultado no enunciado"
     ],
     "lembre_rapido": [
-      "Interseção identifica o que é comum.",
-      "A base determina os pesos das posições.",
-      "O complemento depende do universo."
+      "Ciclos simultâneos: compare múltiplos.",
+      "Proporção direta mantém a razão.",
+      "Proporção inversa mantém o produto no modelo."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -2230,7 +2230,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o resultado na representação.",
-    "exemplo_rapido": "16 estudam Português, 12 Matemática e 5 ambos. Pelo menos uma matéria: 16 + 12 − 5 = 23.",
+    "exemplo_rapido": "√49 = 7. Como 2 não é quadrado perfeito, √2 é irracional.",
     "pegadinha": "Pertinência e inclusão relacionam objetos diferentes.",
     "passo_mental": [
       "Identifique o conjunto ou a base",
@@ -2320,7 +2320,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o resultado na representação.",
-    "exemplo_rapido": "−3 é inteiro e racional. 1/4 é racional. √2 é irracional. Todos são reais.",
+    "exemplo_rapido": "Se x = 0,333…, então 10x − x = 3. Logo, x = 1/3.",
     "pegadinha": "Pertinência e inclusão relacionam objetos diferentes.",
     "passo_mental": [
       "Identifique o conjunto ou a base",
@@ -2410,7 +2410,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o resultado na representação.",
-    "exemplo_rapido": "Se x = 0,333…, então 10x − x = 3. Logo, x = 1/3.",
+    "exemplo_rapido": "−3 é inteiro e racional. 1/4 é racional. √2 é irracional. Todos são reais.",
     "pegadinha": "Pertinência e inclusão relacionam objetos diferentes.",
     "passo_mental": [
       "Identifique o conjunto ou a base",
@@ -2433,7 +2433,7 @@
     "numero": "1128",
     "categoria": "MATEMÁTICA · NÚMEROS",
     "titulo": "Parte do total",
-    "subtitulo": "Conjuntos e sistemas de numeração",
+    "subtitulo": "Operações, divisibilidade e proporção",
     "icone_principal": "scale",
     "conceito_chave": "Uma caixa contém 2/3 da capacidade. Consome-se 1/4 do conteúdo. Que fração da capacidade sobrou?",
     "fluxo_central": {
@@ -2442,17 +2442,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Identifique o conjunto ou a base"
+          "sub": "Anote o total e as partes"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Represente a relação entre os dados"
+          "sub": "Escolha a operação ou a razão"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Confira o resultado na representação"
+          "sub": "Teste o resultado no enunciado"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -2460,10 +2460,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "União reúne os elementos.",
-        "Interseção identifica o que é comum.",
-        "A base determina os pesos das posições.",
-        "O complemento depende do universo."
+        "Agrupamento máximo: compare divisores.",
+        "Ciclos simultâneos: compare múltiplos.",
+        "Proporção direta mantém a razão.",
+        "Proporção inversa mantém o produto no modelo."
       ]
     },
     "cards": [
@@ -2499,18 +2499,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Confira o resultado na representação.",
-    "exemplo_rapido": "√49 = 7. Como 2 não é quadrado perfeito, √2 é irracional.",
-    "pegadinha": "Pertinência e inclusão relacionam objetos diferentes.",
+    "como_cai": "Teste o resultado no enunciado.",
+    "exemplo_rapido": "1/4 + 2/3 = 3/12 + 8/12 = 11/12.",
+    "pegadinha": "MDC, MMC e proporcionalidade atendem a pedidos diferentes.",
     "passo_mental": [
-      "Identifique o conjunto ou a base",
-      "Represente a relação entre os dados",
-      "Confira o resultado na representação"
+      "Anote o total e as partes",
+      "Escolha a operação ou a razão",
+      "Teste o resultado no enunciado"
     ],
     "lembre_rapido": [
-      "Interseção identifica o que é comum.",
-      "A base determina os pesos das posições.",
-      "O complemento depende do universo."
+      "Ciclos simultâneos: compare múltiplos.",
+      "Proporção direta mantém a razão.",
+      "Proporção inversa mantém o produto no modelo."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -2523,7 +2523,7 @@
     "numero": "1129",
     "categoria": "MATEMÁTICA · NÚMEROS",
     "titulo": "Soma de diferentes denominadores",
-    "subtitulo": "Conjuntos e sistemas de numeração",
+    "subtitulo": "Operações, divisibilidade e proporção",
     "icone_principal": "scale",
     "conceito_chave": "Qual é a soma de 1/2, 1/3 e 1/6?",
     "fluxo_central": {
@@ -2532,17 +2532,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Identifique o conjunto ou a base"
+          "sub": "Anote o total e as partes"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Represente a relação entre os dados"
+          "sub": "Escolha a operação ou a razão"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Confira o resultado na representação"
+          "sub": "Teste o resultado no enunciado"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -2550,10 +2550,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "União reúne os elementos.",
-        "Interseção identifica o que é comum.",
-        "A base determina os pesos das posições.",
-        "O complemento depende do universo."
+        "Agrupamento máximo: compare divisores.",
+        "Ciclos simultâneos: compare múltiplos.",
+        "Proporção direta mantém a razão.",
+        "Proporção inversa mantém o produto no modelo."
       ]
     },
     "cards": [
@@ -2589,18 +2589,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Confira o resultado na representação.",
-    "exemplo_rapido": "1011₂ = 1 × 8 + 0 × 4 + 1 × 2 + 1 × 1 = 11₁₀.",
-    "pegadinha": "Pertinência e inclusão relacionam objetos diferentes.",
+    "como_cai": "Teste o resultado no enunciado.",
+    "exemplo_rapido": "1/4 + 2/3 = 3/12 + 8/12 = 11/12.",
+    "pegadinha": "MDC, MMC e proporcionalidade atendem a pedidos diferentes.",
     "passo_mental": [
-      "Identifique o conjunto ou a base",
-      "Represente a relação entre os dados",
-      "Confira o resultado na representação"
+      "Anote o total e as partes",
+      "Escolha a operação ou a razão",
+      "Teste o resultado no enunciado"
     ],
     "lembre_rapido": [
-      "Interseção identifica o que é comum.",
-      "A base determina os pesos das posições.",
-      "O complemento depende do universo."
+      "Ciclos simultâneos: compare múltiplos.",
+      "Proporção direta mantém a razão.",
+      "Proporção inversa mantém o produto no modelo."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -2613,7 +2613,7 @@
     "numero": "1130",
     "categoria": "MATEMÁTICA · NÚMEROS",
     "titulo": "Resto de uma divisão",
-    "subtitulo": "Conjuntos e sistemas de numeração",
+    "subtitulo": "Operações, divisibilidade e proporção",
     "icone_principal": "scale",
     "conceito_chave": "Na igualdade 95 = 12 × 7 + 11, qual é o resto da divisão de 95 por 12?",
     "fluxo_central": {
@@ -2622,17 +2622,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Identifique o conjunto ou a base"
+          "sub": "Anote o total e as partes"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Represente a relação entre os dados"
+          "sub": "Escolha a operação ou a razão"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Confira o resultado na representação"
+          "sub": "Teste o resultado no enunciado"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -2640,10 +2640,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "União reúne os elementos.",
-        "Interseção identifica o que é comum.",
-        "A base determina os pesos das posições.",
-        "O complemento depende do universo."
+        "Agrupamento máximo: compare divisores.",
+        "Ciclos simultâneos: compare múltiplos.",
+        "Proporção direta mantém a razão.",
+        "Proporção inversa mantém o produto no modelo."
       ]
     },
     "cards": [
@@ -2679,18 +2679,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Confira o resultado na representação.",
-    "exemplo_rapido": "13 ÷ 2 dá resto 1. 6 dá 0, 3 dá 1, 1 dá 1. Lendo ao contrário: 1101₂.",
-    "pegadinha": "Pertinência e inclusão relacionam objetos diferentes.",
+    "como_cai": "Teste o resultado no enunciado.",
+    "exemplo_rapido": "53 = 7 × 7 + 4. Quociente 7, resto 4.",
+    "pegadinha": "MDC, MMC e proporcionalidade atendem a pedidos diferentes.",
     "passo_mental": [
-      "Identifique o conjunto ou a base",
-      "Represente a relação entre os dados",
-      "Confira o resultado na representação"
+      "Anote o total e as partes",
+      "Escolha a operação ou a razão",
+      "Teste o resultado no enunciado"
     ],
     "lembre_rapido": [
-      "Interseção identifica o que é comum.",
-      "A base determina os pesos das posições.",
-      "O complemento depende do universo."
+      "Ciclos simultâneos: compare múltiplos.",
+      "Proporção direta mantém a razão.",
+      "Proporção inversa mantém o produto no modelo."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -2770,7 +2770,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste o resultado no enunciado.",
-    "exemplo_rapido": "−8 − (−3) = −8 + 3 = −5.",
+    "exemplo_rapido": "24 = 2³ × 3 e 36 = 2² × 3². MDC = 2² × 3 = 12.",
     "pegadinha": "MDC, MMC e proporcionalidade atendem a pedidos diferentes.",
     "passo_mental": [
       "Anote o total e as partes",
@@ -2860,7 +2860,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste o resultado no enunciado.",
-    "exemplo_rapido": "1/4 + 2/3 = 3/12 + 8/12 = 11/12.",
+    "exemplo_rapido": "Para 12 e 18, MMC = 2² × 3² = 36.",
     "pegadinha": "MDC, MMC e proporcionalidade atendem a pedidos diferentes.",
     "passo_mental": [
       "Anote o total e as partes",
@@ -2950,7 +2950,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste o resultado no enunciado.",
-    "exemplo_rapido": "2 + 3 × (5 − 1) = 2 + 3 × 4 = 14.",
+    "exemplo_rapido": "24 = 2³ × 3 e 36 = 2² × 3². MDC = 2² × 3 = 12.",
     "pegadinha": "MDC, MMC e proporcionalidade atendem a pedidos diferentes.",
     "passo_mental": [
       "Anote o total e as partes",
@@ -3035,12 +3035,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "O total menos 5 é múltiplo comum positivo. MMC(6, 14) = 42. Some 5."
+        "texto": "O total menos 5 é múltiplo comum positivo. MMC(6, 14) = 42. Some 5. O menor total é 47."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste o resultado no enunciado.",
-    "exemplo_rapido": "53 = 7 × 7 + 4. Quociente 7, resto 4.",
+    "exemplo_rapido": "Para 12 e 18, MMC = 2² × 3² = 36.",
     "pegadinha": "MDC, MMC e proporcionalidade atendem a pedidos diferentes.",
     "passo_mental": [
       "Anote o total e as partes",
@@ -3130,7 +3130,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste o resultado no enunciado.",
-    "exemplo_rapido": "135 é divisível por 3, 5 e 9. A soma é 9 e o final é 5.",
+    "exemplo_rapido": "24 = 2³ × 3 e 36 = 2² × 3². MDC = 2² × 3 = 12.",
     "pegadinha": "MDC, MMC e proporcionalidade atendem a pedidos diferentes.",
     "passo_mental": [
       "Anote o total e as partes",
@@ -3220,7 +3220,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste o resultado no enunciado.",
-    "exemplo_rapido": "84 = 2 × 2 × 3 × 7 = 2² × 3 × 7.",
+    "exemplo_rapido": "Para 12 e 18, MMC = 2² × 3² = 36.",
     "pegadinha": "MDC, MMC e proporcionalidade atendem a pedidos diferentes.",
     "passo_mental": [
       "Anote o total e as partes",
@@ -3395,7 +3395,7 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "O total menos 9 é múltiplo comum positivo. MMC(15, 20) = 60. Some 9."
+        "texto": "O total menos 9 é múltiplo comum positivo. MMC(15, 20) = 60. Some 9. O menor total é 69."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
@@ -3490,7 +3490,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste o resultado no enunciado.",
-    "exemplo_rapido": "Se 3 cadernos custam R$ 24, 5 custam R$ 40 com o mesmo preço unitário.",
+    "exemplo_rapido": "24 = 2³ × 3 e 36 = 2² × 3². MDC = 2² × 3 = 12.",
     "pegadinha": "MDC, MMC e proporcionalidade atendem a pedidos diferentes.",
     "passo_mental": [
       "Anote o total e as partes",
@@ -3580,7 +3580,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste o resultado no enunciado.",
-    "exemplo_rapido": "4 pessoas levam 12 h. Com 6 pessoas no mesmo ritmo, o trabalho leva 4 × 12 ÷ 6 = 8 h.",
+    "exemplo_rapido": "Para 12 e 18, MMC = 2² × 3² = 36.",
     "pegadinha": "MDC, MMC e proporcionalidade atendem a pedidos diferentes.",
     "passo_mental": [
       "Anote o total e as partes",
@@ -3605,7 +3605,7 @@
     "titulo": "Ritmo de organização 01",
     "subtitulo": "Operações, divisibilidade e proporção",
     "icone_principal": "scale",
-    "conceito_chave": "4 pessoas fazem a mesma conferência em 7 h. A 6 pessoas, no mesmo ritmo por pessoa, quanto dura a tarefa?",
+    "conceito_chave": "4 pessoas fazem a mesma conferência em 7 h. Com 6 pessoas, no mesmo ritmo por pessoa, quanto dura a tarefa?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -3670,7 +3670,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste o resultado no enunciado.",
-    "exemplo_rapido": "−8 − (−3) = −8 + 3 = −5.",
+    "exemplo_rapido": "4 pessoas levam 12 h. Com 6 pessoas no mesmo ritmo, o trabalho leva 4 × 12 ÷ 6 = 8 h.",
     "pegadinha": "MDC, MMC e proporcionalidade atendem a pedidos diferentes.",
     "passo_mental": [
       "Anote o total e as partes",
@@ -3760,7 +3760,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste o resultado no enunciado.",
-    "exemplo_rapido": "1/4 + 2/3 = 3/12 + 8/12 = 11/12.",
+    "exemplo_rapido": "Se 3 cadernos custam R$ 24, 5 custam R$ 40 com o mesmo preço unitário.",
     "pegadinha": "MDC, MMC e proporcionalidade atendem a pedidos diferentes.",
     "passo_mental": [
       "Anote o total e as partes",
@@ -3785,7 +3785,7 @@
     "titulo": "Ritmo de organização 03",
     "subtitulo": "Operações, divisibilidade e proporção",
     "icone_principal": "scale",
-    "conceito_chave": "3 pessoas fazem a mesma conferência em 8 h. A 9 pessoas, no mesmo ritmo por pessoa, quanto dura a tarefa?",
+    "conceito_chave": "3 pessoas fazem a mesma conferência em 8 h. Com 9 pessoas, no mesmo ritmo por pessoa, quanto dura a tarefa?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -3850,7 +3850,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste o resultado no enunciado.",
-    "exemplo_rapido": "2 + 3 × (5 − 1) = 2 + 3 × 4 = 14.",
+    "exemplo_rapido": "4 pessoas levam 12 h. Com 6 pessoas no mesmo ritmo, o trabalho leva 4 × 12 ÷ 6 = 8 h.",
     "pegadinha": "MDC, MMC e proporcionalidade atendem a pedidos diferentes.",
     "passo_mental": [
       "Anote o total e as partes",
@@ -3940,7 +3940,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste o resultado no enunciado.",
-    "exemplo_rapido": "53 = 7 × 7 + 4. Quociente 7, resto 4.",
+    "exemplo_rapido": "Se 3 cadernos custam R$ 24, 5 custam R$ 40 com o mesmo preço unitário.",
     "pegadinha": "MDC, MMC e proporcionalidade atendem a pedidos diferentes.",
     "passo_mental": [
       "Anote o total e as partes",
@@ -3965,7 +3965,7 @@
     "titulo": "Ritmo de organização 05",
     "subtitulo": "Operações, divisibilidade e proporção",
     "icone_principal": "scale",
-    "conceito_chave": "5 pessoas fazem a mesma conferência em 12 h. A 10 pessoas, no mesmo ritmo por pessoa, quanto dura a tarefa?",
+    "conceito_chave": "5 pessoas fazem a mesma conferência em 12 h. Com 10 pessoas, no mesmo ritmo por pessoa, quanto dura a tarefa?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -4030,7 +4030,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste o resultado no enunciado.",
-    "exemplo_rapido": "135 é divisível por 3, 5 e 9. A soma é 9 e o final é 5.",
+    "exemplo_rapido": "4 pessoas levam 12 h. Com 6 pessoas no mesmo ritmo, o trabalho leva 4 × 12 ÷ 6 = 8 h.",
     "pegadinha": "MDC, MMC e proporcionalidade atendem a pedidos diferentes.",
     "passo_mental": [
       "Anote o total e as partes",
@@ -4120,7 +4120,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste o resultado no enunciado.",
-    "exemplo_rapido": "84 = 2 × 2 × 3 × 7 = 2² × 3 × 7.",
+    "exemplo_rapido": "Se 3 cadernos custam R$ 24, 5 custam R$ 40 com o mesmo preço unitário.",
     "pegadinha": "MDC, MMC e proporcionalidade atendem a pedidos diferentes.",
     "passo_mental": [
       "Anote o total e as partes",
@@ -4145,7 +4145,7 @@
     "titulo": "Ritmo de organização 07",
     "subtitulo": "Operações, divisibilidade e proporção",
     "icone_principal": "scale",
-    "conceito_chave": "6 pessoas fazem a mesma conferência em 11 h. A 9 pessoas, no mesmo ritmo por pessoa, quanto dura a tarefa?",
+    "conceito_chave": "6 pessoas fazem a mesma conferência em 11 h. Com 9 pessoas, no mesmo ritmo por pessoa, quanto dura a tarefa?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -4210,7 +4210,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste o resultado no enunciado.",
-    "exemplo_rapido": "24 = 2³ × 3 e 36 = 2² × 3². MDC = 2² × 3 = 12.",
+    "exemplo_rapido": "4 pessoas levam 12 h. Com 6 pessoas no mesmo ritmo, o trabalho leva 4 × 12 ÷ 6 = 8 h.",
     "pegadinha": "MDC, MMC e proporcionalidade atendem a pedidos diferentes.",
     "passo_mental": [
       "Anote o total e as partes",
@@ -4300,7 +4300,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste o resultado no enunciado.",
-    "exemplo_rapido": "Para 12 e 18, MMC = 2² × 3² = 36.",
+    "exemplo_rapido": "Se 3 cadernos custam R$ 24, 5 custam R$ 40 com o mesmo preço unitário.",
     "pegadinha": "MDC, MMC e proporcionalidade atendem a pedidos diferentes.",
     "passo_mental": [
       "Anote o total e as partes",
@@ -4390,7 +4390,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste o resultado no enunciado.",
-    "exemplo_rapido": "Se 3 cadernos custam R$ 24, 5 custam R$ 40 com o mesmo preço unitário.",
+    "exemplo_rapido": "4 pessoas levam 12 h. Com 6 pessoas no mesmo ritmo, o trabalho leva 4 × 12 ÷ 6 = 8 h.",
     "pegadinha": "MDC, MMC e proporcionalidade atendem a pedidos diferentes.",
     "passo_mental": [
       "Anote o total e as partes",
@@ -4415,7 +4415,7 @@
     "titulo": "Produção com duas grandezas",
     "subtitulo": "Operações, divisibilidade e proporção",
     "icone_principal": "scale",
-    "conceito_chave": "Quatro impressoras produzem 240 folhas em 3 horas. Quantas produzem seis impressoras em 5 horas, no mesmo ritmo?",
+    "conceito_chave": "Quatro impressoras produzem 240 folhas em 3 horas. Quantas folhas seis impressoras produzem em 5 horas, no mesmo ritmo por máquina?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -4480,7 +4480,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste o resultado no enunciado.",
-    "exemplo_rapido": "4 pessoas levam 12 h. Com 6 pessoas no mesmo ritmo, o trabalho leva 4 × 12 ÷ 6 = 8 h.",
+    "exemplo_rapido": "Se 3 cadernos custam R$ 24, 5 custam R$ 40 com o mesmo preço unitário.",
     "pegadinha": "MDC, MMC e proporcionalidade atendem a pedidos diferentes.",
     "passo_mental": [
       "Anote o total e as partes",
@@ -4750,7 +4750,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a ordem de grandeza.",
-    "exemplo_rapido": "R$ 500 a 2% ao mês por 3 meses: J = R$ 30 e M = R$ 530.",
+    "exemplo_rapido": "15% de 240 = 0,15 × 240 = 36.",
     "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
       "Identifique a base e a unidade",
@@ -4840,7 +4840,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a ordem de grandeza.",
-    "exemplo_rapido": "R$ 1.000 a 10% por mês, por 2 meses: M = R$ 1.210.",
+    "exemplo_rapido": "R$ 100 × 1,20 × 0,80 = R$ 96. Variação total: queda de 4%.",
     "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
       "Identifique a base e a unidade",
@@ -4930,7 +4930,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a ordem de grandeza.",
-    "exemplo_rapido": "2,5 km = 2.500 m. 1,2 kg = 1.200 g.",
+    "exemplo_rapido": "15% de 240 = 0,15 × 240 = 36.",
     "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
       "Identifique a base e a unidade",
@@ -5020,7 +5020,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a ordem de grandeza.",
-    "exemplo_rapido": "1 m² = 10.000 cm². Logo, 0,5 m² = 5.000 cm².",
+    "exemplo_rapido": "R$ 100 × 1,20 × 0,80 = R$ 96. Variação total: queda de 4%.",
     "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
       "Identifique a base e a unidade",
@@ -5110,7 +5110,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a ordem de grandeza.",
-    "exemplo_rapido": "1 m³ = 1.000 dm³. Logo, 0,75 m³ = 750 dm³.",
+    "exemplo_rapido": "15% de 240 = 0,15 × 240 = 36.",
     "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
       "Identifique a base e a unidade",
@@ -5200,7 +5200,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a ordem de grandeza.",
-    "exemplo_rapido": "Uma caixa de 2,5 m³ tem capacidade de 2.500 L.",
+    "exemplo_rapido": "R$ 100 × 1,20 × 0,80 = R$ 96. Variação total: queda de 4%.",
     "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
       "Identifique a base e a unidade",
@@ -5290,7 +5290,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a ordem de grandeza.",
-    "exemplo_rapido": "Das 8h45 às 10h10 passam 85 minutos.",
+    "exemplo_rapido": "15% de 240 = 0,15 × 240 = 36.",
     "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
       "Identifique a base e a unidade",
@@ -5380,7 +5380,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a ordem de grandeza.",
-    "exemplo_rapido": "3 itens de R$ 7,80 custam R$ 23,40. De R$ 30,00, sobram R$ 6,60.",
+    "exemplo_rapido": "R$ 100 × 1,20 × 0,80 = R$ 96. Variação total: queda de 4%.",
     "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
       "Identifique a base e a unidade",
@@ -5470,7 +5470,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a ordem de grandeza.",
-    "exemplo_rapido": "15% de 240 = 0,15 × 240 = 36.",
+    "exemplo_rapido": "R$ 500 a 2% ao mês por 3 meses: J = R$ 30 e M = R$ 530.",
     "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
       "Identifique a base e a unidade",
@@ -5495,7 +5495,7 @@
     "titulo": "Aplicação capitalizada 02",
     "subtitulo": "Porcentagem, juros e medidas",
     "icone_principal": "scale",
-    "conceito_chave": "R$ 600,00 são aplicados a 5% ao mês, com capitalização mensal por 2 meses. Qual é o montante?",
+    "conceito_chave": "R$ 600,00 são aplicados a 5% ao mês, com capitalização mensal por 2 meses. Qual é o montante? Apresente a resposta em reais, com duas casas decimais.",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -5560,7 +5560,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a ordem de grandeza.",
-    "exemplo_rapido": "R$ 100 × 1,20 × 0,80 = R$ 96. Variação total: queda de 4%.",
+    "exemplo_rapido": "R$ 1.000 a 10% por mês, por 2 meses: M = R$ 1.210.",
     "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
       "Identifique a base e a unidade",
@@ -5675,7 +5675,7 @@
     "titulo": "Aplicação capitalizada 04",
     "subtitulo": "Porcentagem, juros e medidas",
     "icone_principal": "scale",
-    "conceito_chave": "R$ 1.200,00 são aplicados a 2% ao mês, com capitalização mensal por 3 meses. Qual é o montante?",
+    "conceito_chave": "R$ 1.200,00 são aplicados a 2% ao mês, com capitalização mensal por 3 meses. Qual é o montante? Apresente a resposta em reais, com duas casas decimais.",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -5735,7 +5735,7 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "M = C × (1 + i)ᵗ. 1200 × (1,02)^3 = R$ 1.273,45."
+        "texto": "Na capitalização composta, o saldo de cada mês é a base do seguinte. Use M = C × (1 + i)ᵗ. 1200 × (1,02)^3 ≈ R$ 1.273,45."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
@@ -5830,7 +5830,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a ordem de grandeza.",
-    "exemplo_rapido": "2,5 km = 2.500 m. 1,2 kg = 1.200 g.",
+    "exemplo_rapido": "R$ 500 a 2% ao mês por 3 meses: J = R$ 30 e M = R$ 530.",
     "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
       "Identifique a base e a unidade",
@@ -5855,7 +5855,7 @@
     "titulo": "Aplicação capitalizada 06",
     "subtitulo": "Porcentagem, juros e medidas",
     "icone_principal": "scale",
-    "conceito_chave": "R$ 1.500,00 são aplicados a 3% ao mês, com capitalização mensal por 2 meses. Qual é o montante?",
+    "conceito_chave": "R$ 1.500,00 são aplicados a 3% ao mês, com capitalização mensal por 2 meses. Qual é o montante? Apresente a resposta em reais, com duas casas decimais.",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -5920,7 +5920,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a ordem de grandeza.",
-    "exemplo_rapido": "1 m² = 10.000 cm². Logo, 0,5 m² = 5.000 cm².",
+    "exemplo_rapido": "R$ 1.000 a 10% por mês, por 2 meses: M = R$ 1.210.",
     "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
       "Identifique a base e a unidade",
@@ -6010,7 +6010,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a ordem de grandeza.",
-    "exemplo_rapido": "1 m³ = 1.000 dm³. Logo, 0,75 m³ = 750 dm³.",
+    "exemplo_rapido": "R$ 500 a 2% ao mês por 3 meses: J = R$ 30 e M = R$ 530.",
     "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
       "Identifique a base e a unidade",
@@ -6035,7 +6035,7 @@
     "titulo": "Aplicação capitalizada 08",
     "subtitulo": "Porcentagem, juros e medidas",
     "icone_principal": "scale",
-    "conceito_chave": "R$ 640,00 são aplicados a 10% ao mês, com capitalização mensal por 3 meses. Qual é o montante?",
+    "conceito_chave": "R$ 640,00 são aplicados a 10% ao mês, com capitalização mensal por 3 meses. Qual é o montante? Apresente a resposta em reais, com duas casas decimais.",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -6100,7 +6100,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a ordem de grandeza.",
-    "exemplo_rapido": "Uma caixa de 2,5 m³ tem capacidade de 2.500 L.",
+    "exemplo_rapido": "R$ 1.000 a 10% por mês, por 2 meses: M = R$ 1.210.",
     "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
       "Identifique a base e a unidade",
@@ -6190,7 +6190,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a ordem de grandeza.",
-    "exemplo_rapido": "Das 8h45 às 10h10 passam 85 minutos.",
+    "exemplo_rapido": "R$ 500 a 2% ao mês por 3 meses: J = R$ 30 e M = R$ 530.",
     "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
       "Identifique a base e a unidade",
@@ -6215,7 +6215,7 @@
     "titulo": "Aplicação capitalizada 10",
     "subtitulo": "Porcentagem, juros e medidas",
     "icone_principal": "scale",
-    "conceito_chave": "R$ 2.000,00 são aplicados a 5% ao mês, com capitalização mensal por 3 meses. Qual é o montante?",
+    "conceito_chave": "R$ 2.000,00 são aplicados a 5% ao mês, com capitalização mensal por 3 meses. Qual é o montante? Apresente a resposta em reais, com duas casas decimais.",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -6280,7 +6280,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a ordem de grandeza.",
-    "exemplo_rapido": "3 itens de R$ 7,80 custam R$ 23,40. De R$ 30,00, sobram R$ 6,60.",
+    "exemplo_rapido": "R$ 1.000 a 10% por mês, por 2 meses: M = R$ 1.210.",
     "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
       "Identifique a base e a unidade",
@@ -6365,12 +6365,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Multiplique km por 1.000."
+        "texto": "Multiplique km por 1.000. Resultado final — 2.450 m."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a ordem de grandeza.",
-    "exemplo_rapido": "15% de 240 = 0,15 × 240 = 36.",
+    "exemplo_rapido": "2,5 km = 2.500 m. 1,2 kg = 1.200 g.",
     "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
       "Identifique a base e a unidade",
@@ -6455,12 +6455,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Cada metro equivale a 100 cm."
+        "texto": "Cada metro equivale a 100 cm. Resultado final — 182 cm."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a ordem de grandeza.",
-    "exemplo_rapido": "R$ 100 × 1,20 × 0,80 = R$ 96. Variação total: queda de 4%.",
+    "exemplo_rapido": "2,5 km = 2.500 m. 1,2 kg = 1.200 g.",
     "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
       "Identifique a base e a unidade",
@@ -6545,12 +6545,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Cada quilograma equivale a mil gramas."
+        "texto": "Cada quilograma equivale a mil gramas. Resultado final — 3.600 g."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a ordem de grandeza.",
-    "exemplo_rapido": "R$ 500 a 2% ao mês por 3 meses: J = R$ 30 e M = R$ 530.",
+    "exemplo_rapido": "2,5 km = 2.500 m. 1,2 kg = 1.200 g.",
     "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
       "Identifique a base e a unidade",
@@ -6635,12 +6635,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "1,2 kg = 1.200 g. Depois, some 350 g."
+        "texto": "1,2 kg = 1.200 g. Depois, some 350 g. Resultado final — 1.550 g."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a ordem de grandeza.",
-    "exemplo_rapido": "R$ 1.000 a 10% por mês, por 2 meses: M = R$ 1.210.",
+    "exemplo_rapido": "2,5 km = 2.500 m. 1,2 kg = 1.200 g.",
     "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
       "Identifique a base e a unidade",
@@ -6725,12 +6725,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "1 L = 1.000 mL."
+        "texto": "1 L = 1.000 mL. Resultado final — 2.750 mL."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a ordem de grandeza.",
-    "exemplo_rapido": "2,5 km = 2.500 m. 1,2 kg = 1.200 g.",
+    "exemplo_rapido": "Uma caixa de 2,5 m³ tem capacidade de 2.500 L.",
     "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
       "Identifique a base e a unidade",
@@ -6820,7 +6820,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a ordem de grandeza.",
-    "exemplo_rapido": "1 m² = 10.000 cm². Logo, 0,5 m² = 5.000 cm².",
+    "exemplo_rapido": "Das 8h45 às 10h10 passam 85 minutos.",
     "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
       "Identifique a base e a unidade",
@@ -6910,7 +6910,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a ordem de grandeza.",
-    "exemplo_rapido": "1 m³ = 1.000 dm³. Logo, 0,75 m³ = 750 dm³.",
+    "exemplo_rapido": "Das 8h45 às 10h10 passam 85 minutos.",
     "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
       "Identifique a base e a unidade",
@@ -7000,7 +7000,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a ordem de grandeza.",
-    "exemplo_rapido": "Uma caixa de 2,5 m³ tem capacidade de 2.500 L.",
+    "exemplo_rapido": "Das 8h45 às 10h10 passam 85 minutos.",
     "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
       "Identifique a base e a unidade",
@@ -7090,7 +7090,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a ordem de grandeza.",
-    "exemplo_rapido": "Das 8h45 às 10h10 passam 85 minutos.",
+    "exemplo_rapido": "2,5 km = 2.500 m. 1,2 kg = 1.200 g.",
     "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
       "Identifique a base e a unidade",
@@ -7180,7 +7180,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a ordem de grandeza.",
-    "exemplo_rapido": "3 itens de R$ 7,80 custam R$ 23,40. De R$ 30,00, sobram R$ 6,60.",
+    "exemplo_rapido": "A diferença na reta é 4 − (−5) = 9.",
     "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
       "Identifique a base e a unidade",
@@ -7203,7 +7203,7 @@
     "numero": "1181",
     "categoria": "MATEMÁTICA · NÚMEROS",
     "titulo": "Conversão de superfície ou capacidade 01",
-    "subtitulo": "Perímetros, áreas e volumes",
+    "subtitulo": "Porcentagem, juros e medidas",
     "icone_principal": "scale",
     "conceito_chave": "Converta 0,2 m² para cm².",
     "fluxo_central": {
@@ -7212,17 +7212,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Identifique base, altura e raio"
+          "sub": "Identifique a base e a unidade"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Escolha a fórmula para a grandeza pedida"
+          "sub": "Converta taxa, tempo ou medida"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Confira a unidade do resultado"
+          "sub": "Confira a ordem de grandeza"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -7230,10 +7230,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Perímetro mede contorno.",
-        "Área de sólido soma superfícies.",
-        "Volume mede espaço ocupado.",
-        "Altura inclinada e altura vertical têm usos distintos."
+        "p% = p ÷ 100.",
+        "Fatores sucessivos são multiplicados.",
+        "Juros simples crescem sobre o capital inicial.",
+        "Juros compostos incidem sobre o saldo."
       ]
     },
     "cards": [
@@ -7269,18 +7269,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Triângulo retângulo de lados 3, 4 e 5 cm: A = 6 cm² e P = 12 cm.",
-    "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
+    "como_cai": "Confira a ordem de grandeza.",
+    "exemplo_rapido": "1 m² = 10.000 cm². Logo, 0,5 m² = 5.000 cm².",
+    "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
-      "Identifique base, altura e raio",
-      "Escolha a fórmula para a grandeza pedida",
-      "Confira a unidade do resultado"
+      "Identifique a base e a unidade",
+      "Converta taxa, tempo ou medida",
+      "Confira a ordem de grandeza"
     ],
     "lembre_rapido": [
-      "Área de sólido soma superfícies.",
-      "Volume mede espaço ocupado.",
-      "Altura inclinada e altura vertical têm usos distintos."
+      "Fatores sucessivos são multiplicados.",
+      "Juros simples crescem sobre o capital inicial.",
+      "Juros compostos incidem sobre o saldo."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -7293,7 +7293,7 @@
     "numero": "1182",
     "categoria": "MATEMÁTICA · NÚMEROS",
     "titulo": "Conversão de superfície ou capacidade 02",
-    "subtitulo": "Perímetros, áreas e volumes",
+    "subtitulo": "Porcentagem, juros e medidas",
     "icone_principal": "scale",
     "conceito_chave": "Converta 0,3 m² para cm².",
     "fluxo_central": {
@@ -7302,17 +7302,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Identifique base, altura e raio"
+          "sub": "Identifique a base e a unidade"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Escolha a fórmula para a grandeza pedida"
+          "sub": "Converta taxa, tempo ou medida"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Confira a unidade do resultado"
+          "sub": "Confira a ordem de grandeza"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -7320,10 +7320,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Perímetro mede contorno.",
-        "Área de sólido soma superfícies.",
-        "Volume mede espaço ocupado.",
-        "Altura inclinada e altura vertical têm usos distintos."
+        "p% = p ÷ 100.",
+        "Fatores sucessivos são multiplicados.",
+        "Juros simples crescem sobre o capital inicial.",
+        "Juros compostos incidem sobre o saldo."
       ]
     },
     "cards": [
@@ -7359,18 +7359,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Retângulo 6 × 4 cm: 24 cm². Trapézio com bases 8 e 4 cm e altura 3 cm: 18 cm².",
-    "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
+    "como_cai": "Confira a ordem de grandeza.",
+    "exemplo_rapido": "1 m² = 10.000 cm². Logo, 0,5 m² = 5.000 cm².",
+    "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
-      "Identifique base, altura e raio",
-      "Escolha a fórmula para a grandeza pedida",
-      "Confira a unidade do resultado"
+      "Identifique a base e a unidade",
+      "Converta taxa, tempo ou medida",
+      "Confira a ordem de grandeza"
     ],
     "lembre_rapido": [
-      "Área de sólido soma superfícies.",
-      "Volume mede espaço ocupado.",
-      "Altura inclinada e altura vertical têm usos distintos."
+      "Fatores sucessivos são multiplicados.",
+      "Juros simples crescem sobre o capital inicial.",
+      "Juros compostos incidem sobre o saldo."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -7383,7 +7383,7 @@
     "numero": "1183",
     "categoria": "MATEMÁTICA · NÚMEROS",
     "titulo": "Conversão de superfície ou capacidade 03",
-    "subtitulo": "Perímetros, áreas e volumes",
+    "subtitulo": "Porcentagem, juros e medidas",
     "icone_principal": "scale",
     "conceito_chave": "Converta 0,4 m² para cm².",
     "fluxo_central": {
@@ -7392,17 +7392,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Identifique base, altura e raio"
+          "sub": "Identifique a base e a unidade"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Escolha a fórmula para a grandeza pedida"
+          "sub": "Converta taxa, tempo ou medida"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Confira a unidade do resultado"
+          "sub": "Confira a ordem de grandeza"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -7410,10 +7410,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Perímetro mede contorno.",
-        "Área de sólido soma superfícies.",
-        "Volume mede espaço ocupado.",
-        "Altura inclinada e altura vertical têm usos distintos."
+        "p% = p ÷ 100.",
+        "Fatores sucessivos são multiplicados.",
+        "Juros simples crescem sobre o capital inicial.",
+        "Juros compostos incidem sobre o saldo."
       ]
     },
     "cards": [
@@ -7449,18 +7449,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Para r = 3 cm, C = 6π cm e A = 9π cm².",
-    "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
+    "como_cai": "Confira a ordem de grandeza.",
+    "exemplo_rapido": "1 m² = 10.000 cm². Logo, 0,5 m² = 5.000 cm².",
+    "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
-      "Identifique base, altura e raio",
-      "Escolha a fórmula para a grandeza pedida",
-      "Confira a unidade do resultado"
+      "Identifique a base e a unidade",
+      "Converta taxa, tempo ou medida",
+      "Confira a ordem de grandeza"
     ],
     "lembre_rapido": [
-      "Área de sólido soma superfícies.",
-      "Volume mede espaço ocupado.",
-      "Altura inclinada e altura vertical têm usos distintos."
+      "Fatores sucessivos são multiplicados.",
+      "Juros simples crescem sobre o capital inicial.",
+      "Juros compostos incidem sobre o saldo."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -7473,7 +7473,7 @@
     "numero": "1184",
     "categoria": "MATEMÁTICA · NÚMEROS",
     "titulo": "Conversão de superfície ou capacidade 04",
-    "subtitulo": "Perímetros, áreas e volumes",
+    "subtitulo": "Porcentagem, juros e medidas",
     "icone_principal": "scale",
     "conceito_chave": "Converta 0,5 m² para cm².",
     "fluxo_central": {
@@ -7482,17 +7482,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Identifique base, altura e raio"
+          "sub": "Identifique a base e a unidade"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Escolha a fórmula para a grandeza pedida"
+          "sub": "Converta taxa, tempo ou medida"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Confira a unidade do resultado"
+          "sub": "Confira a ordem de grandeza"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -7500,10 +7500,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Perímetro mede contorno.",
-        "Área de sólido soma superfícies.",
-        "Volume mede espaço ocupado.",
-        "Altura inclinada e altura vertical têm usos distintos."
+        "p% = p ÷ 100.",
+        "Fatores sucessivos são multiplicados.",
+        "Juros simples crescem sobre o capital inicial.",
+        "Juros compostos incidem sobre o saldo."
       ]
     },
     "cards": [
@@ -7539,18 +7539,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Hexágono regular de lado 4 cm: P = 24 cm e apótema = 2√3 cm. A = 24√3 cm².",
-    "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
+    "como_cai": "Confira a ordem de grandeza.",
+    "exemplo_rapido": "1 m² = 10.000 cm². Logo, 0,5 m² = 5.000 cm².",
+    "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
-      "Identifique base, altura e raio",
-      "Escolha a fórmula para a grandeza pedida",
-      "Confira a unidade do resultado"
+      "Identifique a base e a unidade",
+      "Converta taxa, tempo ou medida",
+      "Confira a ordem de grandeza"
     ],
     "lembre_rapido": [
-      "Área de sólido soma superfícies.",
-      "Volume mede espaço ocupado.",
-      "Altura inclinada e altura vertical têm usos distintos."
+      "Fatores sucessivos são multiplicados.",
+      "Juros simples crescem sobre o capital inicial.",
+      "Juros compostos incidem sobre o saldo."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -7563,7 +7563,7 @@
     "numero": "1185",
     "categoria": "MATEMÁTICA · NÚMEROS",
     "titulo": "Conversão de superfície ou capacidade 05",
-    "subtitulo": "Perímetros, áreas e volumes",
+    "subtitulo": "Porcentagem, juros e medidas",
     "icone_principal": "scale",
     "conceito_chave": "Converta 0,6 m³ para dm³.",
     "fluxo_central": {
@@ -7572,17 +7572,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Identifique base, altura e raio"
+          "sub": "Identifique a base e a unidade"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Escolha a fórmula para a grandeza pedida"
+          "sub": "Converta taxa, tempo ou medida"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Confira a unidade do resultado"
+          "sub": "Confira a ordem de grandeza"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -7590,10 +7590,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Perímetro mede contorno.",
-        "Área de sólido soma superfícies.",
-        "Volume mede espaço ocupado.",
-        "Altura inclinada e altura vertical têm usos distintos."
+        "p% = p ÷ 100.",
+        "Fatores sucessivos são multiplicados.",
+        "Juros simples crescem sobre o capital inicial.",
+        "Juros compostos incidem sobre o saldo."
       ]
     },
     "cards": [
@@ -7629,18 +7629,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Prisma reto de base 3 × 4 cm e altura 5 cm: V = 60 cm³ e A_total = 94 cm².",
-    "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
+    "como_cai": "Confira a ordem de grandeza.",
+    "exemplo_rapido": "1 m³ = 1.000 dm³. Logo, 0,75 m³ = 750 dm³.",
+    "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
-      "Identifique base, altura e raio",
-      "Escolha a fórmula para a grandeza pedida",
-      "Confira a unidade do resultado"
+      "Identifique a base e a unidade",
+      "Converta taxa, tempo ou medida",
+      "Confira a ordem de grandeza"
     ],
     "lembre_rapido": [
-      "Área de sólido soma superfícies.",
-      "Volume mede espaço ocupado.",
-      "Altura inclinada e altura vertical têm usos distintos."
+      "Fatores sucessivos são multiplicados.",
+      "Juros simples crescem sobre o capital inicial.",
+      "Juros compostos incidem sobre o saldo."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -7653,7 +7653,7 @@
     "numero": "1186",
     "categoria": "MATEMÁTICA · NÚMEROS",
     "titulo": "Conversão de superfície ou capacidade 06",
-    "subtitulo": "Perímetros, áreas e volumes",
+    "subtitulo": "Porcentagem, juros e medidas",
     "icone_principal": "scale",
     "conceito_chave": "Converta 0,7 m³ para dm³.",
     "fluxo_central": {
@@ -7662,17 +7662,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Identifique base, altura e raio"
+          "sub": "Identifique a base e a unidade"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Escolha a fórmula para a grandeza pedida"
+          "sub": "Converta taxa, tempo ou medida"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Confira a unidade do resultado"
+          "sub": "Confira a ordem de grandeza"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -7680,10 +7680,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Perímetro mede contorno.",
-        "Área de sólido soma superfícies.",
-        "Volume mede espaço ocupado.",
-        "Altura inclinada e altura vertical têm usos distintos."
+        "p% = p ÷ 100.",
+        "Fatores sucessivos são multiplicados.",
+        "Juros simples crescem sobre o capital inicial.",
+        "Juros compostos incidem sobre o saldo."
       ]
     },
     "cards": [
@@ -7719,18 +7719,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Com r = 2 cm e h = 5 cm, V = 20π cm³ e A_total = 28π cm².",
-    "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
+    "como_cai": "Confira a ordem de grandeza.",
+    "exemplo_rapido": "1 m³ = 1.000 dm³. Logo, 0,75 m³ = 750 dm³.",
+    "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
-      "Identifique base, altura e raio",
-      "Escolha a fórmula para a grandeza pedida",
-      "Confira a unidade do resultado"
+      "Identifique a base e a unidade",
+      "Converta taxa, tempo ou medida",
+      "Confira a ordem de grandeza"
     ],
     "lembre_rapido": [
-      "Área de sólido soma superfícies.",
-      "Volume mede espaço ocupado.",
-      "Altura inclinada e altura vertical têm usos distintos."
+      "Fatores sucessivos são multiplicados.",
+      "Juros simples crescem sobre o capital inicial.",
+      "Juros compostos incidem sobre o saldo."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -7743,7 +7743,7 @@
     "numero": "1187",
     "categoria": "MATEMÁTICA · NÚMEROS",
     "titulo": "Conversão de superfície ou capacidade 07",
-    "subtitulo": "Perímetros, áreas e volumes",
+    "subtitulo": "Porcentagem, juros e medidas",
     "icone_principal": "scale",
     "conceito_chave": "Converta 0,8 m³ para dm³.",
     "fluxo_central": {
@@ -7752,17 +7752,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Identifique base, altura e raio"
+          "sub": "Identifique a base e a unidade"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Escolha a fórmula para a grandeza pedida"
+          "sub": "Converta taxa, tempo ou medida"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Confira a unidade do resultado"
+          "sub": "Confira a ordem de grandeza"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -7770,10 +7770,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Perímetro mede contorno.",
-        "Área de sólido soma superfícies.",
-        "Volume mede espaço ocupado.",
-        "Altura inclinada e altura vertical têm usos distintos."
+        "p% = p ÷ 100.",
+        "Fatores sucessivos são multiplicados.",
+        "Juros simples crescem sobre o capital inicial.",
+        "Juros compostos incidem sobre o saldo."
       ]
     },
     "cards": [
@@ -7809,18 +7809,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Base quadrada de lado 6 cm e altura 4 cm: V = 48 cm³. Em pirâmide reta, A_total = 96 cm².",
-    "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
+    "como_cai": "Confira a ordem de grandeza.",
+    "exemplo_rapido": "1 m³ = 1.000 dm³. Logo, 0,75 m³ = 750 dm³.",
+    "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
-      "Identifique base, altura e raio",
-      "Escolha a fórmula para a grandeza pedida",
-      "Confira a unidade do resultado"
+      "Identifique a base e a unidade",
+      "Converta taxa, tempo ou medida",
+      "Confira a ordem de grandeza"
     ],
     "lembre_rapido": [
-      "Área de sólido soma superfícies.",
-      "Volume mede espaço ocupado.",
-      "Altura inclinada e altura vertical têm usos distintos."
+      "Fatores sucessivos são multiplicados.",
+      "Juros simples crescem sobre o capital inicial.",
+      "Juros compostos incidem sobre o saldo."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -7833,7 +7833,7 @@
     "numero": "1188",
     "categoria": "MATEMÁTICA · NÚMEROS",
     "titulo": "Conversão de superfície ou capacidade 08",
-    "subtitulo": "Perímetros, áreas e volumes",
+    "subtitulo": "Porcentagem, juros e medidas",
     "icone_principal": "scale",
     "conceito_chave": "Converta 0,9 m³ para L.",
     "fluxo_central": {
@@ -7842,17 +7842,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Identifique base, altura e raio"
+          "sub": "Identifique a base e a unidade"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Escolha a fórmula para a grandeza pedida"
+          "sub": "Converta taxa, tempo ou medida"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Confira a unidade do resultado"
+          "sub": "Confira a ordem de grandeza"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -7860,10 +7860,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Perímetro mede contorno.",
-        "Área de sólido soma superfícies.",
-        "Volume mede espaço ocupado.",
-        "Altura inclinada e altura vertical têm usos distintos."
+        "p% = p ÷ 100.",
+        "Fatores sucessivos são multiplicados.",
+        "Juros simples crescem sobre o capital inicial.",
+        "Juros compostos incidem sobre o saldo."
       ]
     },
     "cards": [
@@ -7899,18 +7899,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Com r = 3 cm, h = 4 cm e g = 5 cm: V = 12π cm³ e A_total = 24π cm².",
-    "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
+    "como_cai": "Confira a ordem de grandeza.",
+    "exemplo_rapido": "Uma caixa de 2,5 m³ tem capacidade de 2.500 L.",
+    "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
-      "Identifique base, altura e raio",
-      "Escolha a fórmula para a grandeza pedida",
-      "Confira a unidade do resultado"
+      "Identifique a base e a unidade",
+      "Converta taxa, tempo ou medida",
+      "Confira a ordem de grandeza"
     ],
     "lembre_rapido": [
-      "Área de sólido soma superfícies.",
-      "Volume mede espaço ocupado.",
-      "Altura inclinada e altura vertical têm usos distintos."
+      "Fatores sucessivos são multiplicados.",
+      "Juros simples crescem sobre o capital inicial.",
+      "Juros compostos incidem sobre o saldo."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -7923,7 +7923,7 @@
     "numero": "1189",
     "categoria": "MATEMÁTICA · NÚMEROS",
     "titulo": "Conversão de superfície ou capacidade 09",
-    "subtitulo": "Perímetros, áreas e volumes",
+    "subtitulo": "Porcentagem, juros e medidas",
     "icone_principal": "scale",
     "conceito_chave": "Converta 1 m³ para L.",
     "fluxo_central": {
@@ -7932,17 +7932,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Identifique base, altura e raio"
+          "sub": "Identifique a base e a unidade"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Escolha a fórmula para a grandeza pedida"
+          "sub": "Converta taxa, tempo ou medida"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Confira a unidade do resultado"
+          "sub": "Confira a ordem de grandeza"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -7950,10 +7950,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Perímetro mede contorno.",
-        "Área de sólido soma superfícies.",
-        "Volume mede espaço ocupado.",
-        "Altura inclinada e altura vertical têm usos distintos."
+        "p% = p ÷ 100.",
+        "Fatores sucessivos são multiplicados.",
+        "Juros simples crescem sobre o capital inicial.",
+        "Juros compostos incidem sobre o saldo."
       ]
     },
     "cards": [
@@ -7989,18 +7989,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Se r = 3 cm, A = 36π cm² e V = 36π cm³.",
-    "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
+    "como_cai": "Confira a ordem de grandeza.",
+    "exemplo_rapido": "Uma caixa de 2,5 m³ tem capacidade de 2.500 L.",
+    "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
-      "Identifique base, altura e raio",
-      "Escolha a fórmula para a grandeza pedida",
-      "Confira a unidade do resultado"
+      "Identifique a base e a unidade",
+      "Converta taxa, tempo ou medida",
+      "Confira a ordem de grandeza"
     ],
     "lembre_rapido": [
-      "Área de sólido soma superfícies.",
-      "Volume mede espaço ocupado.",
-      "Altura inclinada e altura vertical têm usos distintos."
+      "Fatores sucessivos são multiplicados.",
+      "Juros simples crescem sobre o capital inicial.",
+      "Juros compostos incidem sobre o saldo."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -8013,7 +8013,7 @@
     "numero": "1190",
     "categoria": "MATEMÁTICA · NÚMEROS",
     "titulo": "Conversão de superfície ou capacidade 10",
-    "subtitulo": "Perímetros, áreas e volumes",
+    "subtitulo": "Porcentagem, juros e medidas",
     "icone_principal": "scale",
     "conceito_chave": "Converta 1,1 m³ para L.",
     "fluxo_central": {
@@ -8022,17 +8022,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Identifique base, altura e raio"
+          "sub": "Identifique a base e a unidade"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Escolha a fórmula para a grandeza pedida"
+          "sub": "Converta taxa, tempo ou medida"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Confira a unidade do resultado"
+          "sub": "Confira a ordem de grandeza"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -8040,10 +8040,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Perímetro mede contorno.",
-        "Área de sólido soma superfícies.",
-        "Volume mede espaço ocupado.",
-        "Altura inclinada e altura vertical têm usos distintos."
+        "p% = p ÷ 100.",
+        "Fatores sucessivos são multiplicados.",
+        "Juros simples crescem sobre o capital inicial.",
+        "Juros compostos incidem sobre o saldo."
       ]
     },
     "cards": [
@@ -8079,18 +8079,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Quadrado de lado 5 cm: A = 25 cm². Losango de diagonais 6 e 8 cm: A = 24 cm².",
-    "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
+    "como_cai": "Confira a ordem de grandeza.",
+    "exemplo_rapido": "Uma caixa de 2,5 m³ tem capacidade de 2.500 L.",
+    "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
-      "Identifique base, altura e raio",
-      "Escolha a fórmula para a grandeza pedida",
-      "Confira a unidade do resultado"
+      "Identifique a base e a unidade",
+      "Converta taxa, tempo ou medida",
+      "Confira a ordem de grandeza"
     ],
     "lembre_rapido": [
-      "Área de sólido soma superfícies.",
-      "Volume mede espaço ocupado.",
-      "Altura inclinada e altura vertical têm usos distintos."
+      "Fatores sucessivos são multiplicados.",
+      "Juros simples crescem sobre o capital inicial.",
+      "Juros compostos incidem sobre o saldo."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -8103,7 +8103,7 @@
     "numero": "1191",
     "categoria": "MATEMÁTICA · NÚMEROS",
     "titulo": "Troco de compra 01",
-    "subtitulo": "Operações, divisibilidade e proporção",
+    "subtitulo": "Porcentagem, juros e medidas",
     "icone_principal": "scale",
     "conceito_chave": "Compre 3 itens de R$ 7,25 cada e pague R$ 40,00. Qual é o troco?",
     "fluxo_central": {
@@ -8112,17 +8112,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Anote o total e as partes"
+          "sub": "Identifique a base e a unidade"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Escolha a operação ou a razão"
+          "sub": "Converta taxa, tempo ou medida"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Teste o resultado no enunciado"
+          "sub": "Confira a ordem de grandeza"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -8130,10 +8130,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Agrupamento máximo: compare divisores.",
-        "Ciclos simultâneos: compare múltiplos.",
-        "Proporção direta mantém a razão.",
-        "Proporção inversa mantém o produto no modelo."
+        "p% = p ÷ 100.",
+        "Fatores sucessivos são multiplicados.",
+        "Juros simples crescem sobre o capital inicial.",
+        "Juros compostos incidem sobre o saldo."
       ]
     },
     "cards": [
@@ -8169,18 +8169,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Teste o resultado no enunciado.",
-    "exemplo_rapido": "−8 − (−3) = −8 + 3 = −5.",
-    "pegadinha": "MDC, MMC e proporcionalidade atendem a pedidos diferentes.",
+    "como_cai": "Confira a ordem de grandeza.",
+    "exemplo_rapido": "3 itens de R$ 7,80 custam R$ 23,40. De R$ 30,00, sobram R$ 6,60.",
+    "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
-      "Anote o total e as partes",
-      "Escolha a operação ou a razão",
-      "Teste o resultado no enunciado"
+      "Identifique a base e a unidade",
+      "Converta taxa, tempo ou medida",
+      "Confira a ordem de grandeza"
     ],
     "lembre_rapido": [
-      "Ciclos simultâneos: compare múltiplos.",
-      "Proporção direta mantém a razão.",
-      "Proporção inversa mantém o produto no modelo."
+      "Fatores sucessivos são multiplicados.",
+      "Juros simples crescem sobre o capital inicial.",
+      "Juros compostos incidem sobre o saldo."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -8260,7 +8260,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a ordem de grandeza.",
-    "exemplo_rapido": "R$ 100 × 1,20 × 0,80 = R$ 96. Variação total: queda de 4%.",
+    "exemplo_rapido": "15% de 240 = 0,15 × 240 = 36.",
     "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
       "Identifique a base e a unidade",
@@ -8283,7 +8283,7 @@
     "numero": "1193",
     "categoria": "MATEMÁTICA · NÚMEROS",
     "titulo": "Troco de compra 03",
-    "subtitulo": "Operações, divisibilidade e proporção",
+    "subtitulo": "Porcentagem, juros e medidas",
     "icone_principal": "scale",
     "conceito_chave": "Compre 5 itens de R$ 9,95 cada e pague R$ 60,00. Qual é o troco?",
     "fluxo_central": {
@@ -8292,17 +8292,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Anote o total e as partes"
+          "sub": "Identifique a base e a unidade"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Escolha a operação ou a razão"
+          "sub": "Converta taxa, tempo ou medida"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Teste o resultado no enunciado"
+          "sub": "Confira a ordem de grandeza"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -8310,10 +8310,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Agrupamento máximo: compare divisores.",
-        "Ciclos simultâneos: compare múltiplos.",
-        "Proporção direta mantém a razão.",
-        "Proporção inversa mantém o produto no modelo."
+        "p% = p ÷ 100.",
+        "Fatores sucessivos são multiplicados.",
+        "Juros simples crescem sobre o capital inicial.",
+        "Juros compostos incidem sobre o saldo."
       ]
     },
     "cards": [
@@ -8349,18 +8349,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Teste o resultado no enunciado.",
-    "exemplo_rapido": "2 + 3 × (5 − 1) = 2 + 3 × 4 = 14.",
-    "pegadinha": "MDC, MMC e proporcionalidade atendem a pedidos diferentes.",
+    "como_cai": "Confira a ordem de grandeza.",
+    "exemplo_rapido": "3 itens de R$ 7,80 custam R$ 23,40. De R$ 30,00, sobram R$ 6,60.",
+    "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
-      "Anote o total e as partes",
-      "Escolha a operação ou a razão",
-      "Teste o resultado no enunciado"
+      "Identifique a base e a unidade",
+      "Converta taxa, tempo ou medida",
+      "Confira a ordem de grandeza"
     ],
     "lembre_rapido": [
-      "Ciclos simultâneos: compare múltiplos.",
-      "Proporção direta mantém a razão.",
-      "Proporção inversa mantém o produto no modelo."
+      "Fatores sucessivos são multiplicados.",
+      "Juros simples crescem sobre o capital inicial.",
+      "Juros compostos incidem sobre o saldo."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -8440,7 +8440,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a ordem de grandeza.",
-    "exemplo_rapido": "R$ 1.000 a 10% por mês, por 2 meses: M = R$ 1.210.",
+    "exemplo_rapido": "15% de 240 = 0,15 × 240 = 36.",
     "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
       "Identifique a base e a unidade",
@@ -8463,7 +8463,7 @@
     "numero": "1195",
     "categoria": "MATEMÁTICA · NÚMEROS",
     "titulo": "Troco de compra 05",
-    "subtitulo": "Operações, divisibilidade e proporção",
+    "subtitulo": "Porcentagem, juros e medidas",
     "icone_principal": "scale",
     "conceito_chave": "Compre 3 itens de R$ 12,65 cada e pague R$ 80,00. Qual é o troco?",
     "fluxo_central": {
@@ -8472,17 +8472,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Anote o total e as partes"
+          "sub": "Identifique a base e a unidade"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Escolha a operação ou a razão"
+          "sub": "Converta taxa, tempo ou medida"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Teste o resultado no enunciado"
+          "sub": "Confira a ordem de grandeza"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -8490,10 +8490,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Agrupamento máximo: compare divisores.",
-        "Ciclos simultâneos: compare múltiplos.",
-        "Proporção direta mantém a razão.",
-        "Proporção inversa mantém o produto no modelo."
+        "p% = p ÷ 100.",
+        "Fatores sucessivos são multiplicados.",
+        "Juros simples crescem sobre o capital inicial.",
+        "Juros compostos incidem sobre o saldo."
       ]
     },
     "cards": [
@@ -8529,18 +8529,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Teste o resultado no enunciado.",
-    "exemplo_rapido": "135 é divisível por 3, 5 e 9. A soma é 9 e o final é 5.",
-    "pegadinha": "MDC, MMC e proporcionalidade atendem a pedidos diferentes.",
+    "como_cai": "Confira a ordem de grandeza.",
+    "exemplo_rapido": "3 itens de R$ 7,80 custam R$ 23,40. De R$ 30,00, sobram R$ 6,60.",
+    "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
-      "Anote o total e as partes",
-      "Escolha a operação ou a razão",
-      "Teste o resultado no enunciado"
+      "Identifique a base e a unidade",
+      "Converta taxa, tempo ou medida",
+      "Confira a ordem de grandeza"
     ],
     "lembre_rapido": [
-      "Ciclos simultâneos: compare múltiplos.",
-      "Proporção direta mantém a razão.",
-      "Proporção inversa mantém o produto no modelo."
+      "Fatores sucessivos são multiplicados.",
+      "Juros simples crescem sobre o capital inicial.",
+      "Juros compostos incidem sobre o saldo."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -8620,7 +8620,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a ordem de grandeza.",
-    "exemplo_rapido": "1 m² = 10.000 cm². Logo, 0,5 m² = 5.000 cm².",
+    "exemplo_rapido": "15% de 240 = 0,15 × 240 = 36.",
     "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
       "Identifique a base e a unidade",
@@ -8643,7 +8643,7 @@
     "numero": "1197",
     "categoria": "MATEMÁTICA · NÚMEROS",
     "titulo": "Troco de compra 07",
-    "subtitulo": "Operações, divisibilidade e proporção",
+    "subtitulo": "Porcentagem, juros e medidas",
     "icone_principal": "scale",
     "conceito_chave": "Compre 5 itens de R$ 15,35 cada e pague R$ 100,00. Qual é o troco?",
     "fluxo_central": {
@@ -8652,17 +8652,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Anote o total e as partes"
+          "sub": "Identifique a base e a unidade"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Escolha a operação ou a razão"
+          "sub": "Converta taxa, tempo ou medida"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Teste o resultado no enunciado"
+          "sub": "Confira a ordem de grandeza"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -8670,10 +8670,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Agrupamento máximo: compare divisores.",
-        "Ciclos simultâneos: compare múltiplos.",
-        "Proporção direta mantém a razão.",
-        "Proporção inversa mantém o produto no modelo."
+        "p% = p ÷ 100.",
+        "Fatores sucessivos são multiplicados.",
+        "Juros simples crescem sobre o capital inicial.",
+        "Juros compostos incidem sobre o saldo."
       ]
     },
     "cards": [
@@ -8709,18 +8709,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Teste o resultado no enunciado.",
-    "exemplo_rapido": "24 = 2³ × 3 e 36 = 2² × 3². MDC = 2² × 3 = 12.",
-    "pegadinha": "MDC, MMC e proporcionalidade atendem a pedidos diferentes.",
+    "como_cai": "Confira a ordem de grandeza.",
+    "exemplo_rapido": "3 itens de R$ 7,80 custam R$ 23,40. De R$ 30,00, sobram R$ 6,60.",
+    "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
-      "Anote o total e as partes",
-      "Escolha a operação ou a razão",
-      "Teste o resultado no enunciado"
+      "Identifique a base e a unidade",
+      "Converta taxa, tempo ou medida",
+      "Confira a ordem de grandeza"
     ],
     "lembre_rapido": [
-      "Ciclos simultâneos: compare múltiplos.",
-      "Proporção direta mantém a razão.",
-      "Proporção inversa mantém o produto no modelo."
+      "Fatores sucessivos são multiplicados.",
+      "Juros simples crescem sobre o capital inicial.",
+      "Juros compostos incidem sobre o saldo."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -8800,7 +8800,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a ordem de grandeza.",
-    "exemplo_rapido": "Uma caixa de 2,5 m³ tem capacidade de 2.500 L.",
+    "exemplo_rapido": "15% de 240 = 0,15 × 240 = 36.",
     "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
       "Identifique a base e a unidade",
@@ -8823,7 +8823,7 @@
     "numero": "1199",
     "categoria": "MATEMÁTICA · NÚMEROS",
     "titulo": "Troco de compra 09",
-    "subtitulo": "Operações, divisibilidade e proporção",
+    "subtitulo": "Porcentagem, juros e medidas",
     "icone_principal": "scale",
     "conceito_chave": "Compre 3 itens de R$ 18,05 cada e pague R$ 120,00. Qual é o troco?",
     "fluxo_central": {
@@ -8832,17 +8832,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Anote o total e as partes"
+          "sub": "Identifique a base e a unidade"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Escolha a operação ou a razão"
+          "sub": "Converta taxa, tempo ou medida"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Teste o resultado no enunciado"
+          "sub": "Confira a ordem de grandeza"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -8850,10 +8850,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Agrupamento máximo: compare divisores.",
-        "Ciclos simultâneos: compare múltiplos.",
-        "Proporção direta mantém a razão.",
-        "Proporção inversa mantém o produto no modelo."
+        "p% = p ÷ 100.",
+        "Fatores sucessivos são multiplicados.",
+        "Juros simples crescem sobre o capital inicial.",
+        "Juros compostos incidem sobre o saldo."
       ]
     },
     "cards": [
@@ -8889,18 +8889,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Teste o resultado no enunciado.",
-    "exemplo_rapido": "Se 3 cadernos custam R$ 24, 5 custam R$ 40 com o mesmo preço unitário.",
-    "pegadinha": "MDC, MMC e proporcionalidade atendem a pedidos diferentes.",
+    "como_cai": "Confira a ordem de grandeza.",
+    "exemplo_rapido": "3 itens de R$ 7,80 custam R$ 23,40. De R$ 30,00, sobram R$ 6,60.",
+    "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
-      "Anote o total e as partes",
-      "Escolha a operação ou a razão",
-      "Teste o resultado no enunciado"
+      "Identifique a base e a unidade",
+      "Converta taxa, tempo ou medida",
+      "Confira a ordem de grandeza"
     ],
     "lembre_rapido": [
-      "Ciclos simultâneos: compare múltiplos.",
-      "Proporção direta mantém a razão.",
-      "Proporção inversa mantém o produto no modelo."
+      "Fatores sucessivos são multiplicados.",
+      "Juros simples crescem sobre o capital inicial.",
+      "Juros compostos incidem sobre o saldo."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -8980,7 +8980,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira a ordem de grandeza.",
-    "exemplo_rapido": "3 itens de R$ 7,80 custam R$ 23,40. De R$ 30,00, sobram R$ 6,60.",
+    "exemplo_rapido": "15% de 240 = 0,15 × 240 = 36.",
     "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
       "Identifique a base e a unidade",

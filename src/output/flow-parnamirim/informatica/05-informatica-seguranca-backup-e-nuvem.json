@@ -70,7 +70,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Classifique a ameaça descrita.",
-    "exemplo_rapido": "Vírus, worms e spyware são exemplos de malware.",
+    "exemplo_rapido": "Um arquivo infectado pode inserir código malicioso em outros arquivos ao ser aberto.",
     "pegadinha": "Malware é categoria mais ampla do que vírus.",
     "passo_mental": [
       "Localize a pista do comportamento",
@@ -160,7 +160,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Classifique a ameaça descrita.",
-    "exemplo_rapido": "Um arquivo infectado pode inserir código malicioso em outros arquivos ao ser aberto.",
+    "exemplo_rapido": "Uma máquina infectada pode tentar contaminar outras sem compartilhar um arquivo manualmente.",
     "pegadinha": "Malware é categoria mais ampla do que vírus.",
     "passo_mental": [
       "Localize a pista do comportamento",
@@ -250,7 +250,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Classifique a ameaça descrita.",
-    "exemplo_rapido": "Uma máquina infectada pode tentar contaminar outras sem compartilhar um arquivo manualmente.",
+    "exemplo_rapido": "Um programa pode registrar hábitos de navegação de forma oculta.",
     "pegadinha": "Malware é categoria mais ampla do que vírus.",
     "passo_mental": [
       "Localize a pista do comportamento",
@@ -340,7 +340,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Classifique a ameaça descrita.",
-    "exemplo_rapido": "Um programa pode registrar hábitos de navegação de forma oculta.",
+    "exemplo_rapido": "Um falso utilitário promete um recurso e instala software malicioso.",
     "pegadinha": "Malware é categoria mais ampla do que vírus.",
     "passo_mental": [
       "Localize a pista do comportamento",
@@ -430,7 +430,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Classifique a ameaça descrita.",
-    "exemplo_rapido": "Um falso utilitário promete um recurso e instala software malicioso.",
+    "exemplo_rapido": "Arquivos podem ficar cifrados e indisponíveis após uma infecção.",
     "pegadinha": "Malware é categoria mais ampla do que vírus.",
     "passo_mental": [
       "Localize a pista do comportamento",
@@ -520,7 +520,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Classifique a ameaça descrita.",
-    "exemplo_rapido": "Arquivos podem ficar cifrados e indisponíveis após uma infecção.",
+    "exemplo_rapido": "Uma mensagem imita a central de atendimento para pedir senha por um link.",
     "pegadinha": "Malware é categoria mais ampla do que vírus.",
     "passo_mental": [
       "Localize a pista do comportamento",
@@ -700,7 +700,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Classifique a ameaça descrita.",
-    "exemplo_rapido": "Uma mensagem imita a central de atendimento para pedir senha por um link.",
+    "exemplo_rapido": "Vírus, worms e spyware são exemplos de malware.",
     "pegadinha": "Malware é categoria mais ampla do que vírus.",
     "passo_mental": [
       "Localize a pista do comportamento",
@@ -790,7 +790,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Classifique a ameaça descrita.",
-    "exemplo_rapido": "Vírus, worms e spyware são exemplos de malware.",
+    "exemplo_rapido": "Uma mensagem imita a central de atendimento para pedir senha por um link.",
     "pegadinha": "Malware é categoria mais ampla do que vírus.",
     "passo_mental": [
       "Localize a pista do comportamento",
@@ -880,7 +880,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Classifique a ameaça descrita.",
-    "exemplo_rapido": "Um arquivo infectado pode inserir código malicioso em outros arquivos ao ser aberto.",
+    "exemplo_rapido": "Um programa pode registrar hábitos de navegação de forma oculta.",
     "pegadinha": "Malware é categoria mais ampla do que vírus.",
     "passo_mental": [
       "Localize a pista do comportamento",
@@ -970,7 +970,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Classifique a ameaça descrita.",
-    "exemplo_rapido": "Uma máquina infectada pode tentar contaminar outras sem compartilhar um arquivo manualmente.",
+    "exemplo_rapido": "Uma mensagem imita a central de atendimento para pedir senha por um link.",
     "pegadinha": "Malware é categoria mais ampla do que vírus.",
     "passo_mental": [
       "Localize a pista do comportamento",
@@ -1040,7 +1040,7 @@
       {
         "titulo": "C",
         "icone": "file-text",
-        "texto": "Confirmar o envio com o fornecedor por um canal independente antes de executar."
+        "texto": "Manter o anexo fechado e confirmar o envio por um canal independente."
       },
       {
         "titulo": "D",
@@ -1050,17 +1050,17 @@
       {
         "titulo": "GABARITO",
         "icone": "shield",
-        "texto": "C · Confirmar o envio com o fornecedor por um canal independente antes de executar."
+        "texto": "C · Manter o anexo fechado e confirmar o envio por um canal independente."
       },
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Validar a origem evita que a ação dependa apenas da mensagem recebida."
+        "texto": "A conta de um remetente conhecido pode ter sido comprometida. Confirme o envio por outro canal e siga a política de segurança antes de abrir o anexo."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Classifique a ameaça descrita.",
-    "exemplo_rapido": "Um programa pode registrar hábitos de navegação de forma oculta.",
+    "exemplo_rapido": "Uma mensagem imita a central de atendimento para pedir senha por um link.",
     "pegadinha": "Malware é categoria mais ampla do que vírus.",
     "passo_mental": [
       "Localize a pista do comportamento",
@@ -1150,7 +1150,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Classifique a ameaça descrita.",
-    "exemplo_rapido": "Um falso utilitário promete um recurso e instala software malicioso.",
+    "exemplo_rapido": "Vírus, worms e spyware são exemplos de malware.",
     "pegadinha": "Malware é categoria mais ampla do que vírus.",
     "passo_mental": [
       "Localize a pista do comportamento",
@@ -1173,8 +1173,8 @@
     "numero": "1914",
     "categoria": "INFORMÁTICA · SEGURANÇA E NUVEM",
     "titulo": "Respostas defensivas e boas verificações · Alerta no computador da equipe",
-    "subtitulo": "Vírus, worms, spyware e ameaças",
-    "icone_principal": "alert-triangle",
+    "subtitulo": "Antivírus, quarentena e firewall",
+    "icone_principal": "shield",
     "conceito_chave": "O sistema de proteção encontrou um arquivo suspeito em uma máquina do trabalho. Qual medida segue uma resposta prudente?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
@@ -1182,17 +1182,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Localize a pista do comportamento"
+          "sub": "Identifique se o caso trata de tráfego ou arquivo"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Compare o mecanismo com a finalidade"
+          "sub": "Escolha o controle correspondente"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Classifique a ameaça descrita"
+          "sub": "Confirme o efeito observado"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -1200,10 +1200,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Vírus costuma ter hospedeiro.",
-        "Worm pode se espalhar autonomamente.",
-        "Spyware coleta dados ocultamente.",
-        "Ransomware bloqueia acesso e exige resgate."
+        "Firewall controla tráfego.",
+        "Antivírus procura ameaça em arquivos e atividades.",
+        "Atualização amplia a proteção.",
+        "Quarentena restringe acesso ao item."
       ]
     },
     "cards": [
@@ -1239,18 +1239,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Classifique a ameaça descrita.",
-    "exemplo_rapido": "Arquivos podem ficar cifrados e indisponíveis após uma infecção.",
-    "pegadinha": "Malware é categoria mais ampla do que vírus.",
+    "como_cai": "Confirme o efeito observado.",
+    "exemplo_rapido": "Depois de detectar um arquivo, o antivírus pode restringir seu acesso sem apagá-lo imediatamente.",
+    "pegadinha": "Quarentena isola um arquivo e não equivale a restaurar dados.",
     "passo_mental": [
-      "Localize a pista do comportamento",
-      "Compare o mecanismo com a finalidade",
-      "Classifique a ameaça descrita"
+      "Identifique se o caso trata de tráfego ou arquivo",
+      "Escolha o controle correspondente",
+      "Confirme o efeito observado"
     ],
     "lembre_rapido": [
-      "Worm pode se espalhar autonomamente.",
-      "Spyware coleta dados ocultamente.",
-      "Ransomware bloqueia acesso e exige resgate."
+      "Antivírus procura ameaça em arquivos e atividades.",
+      "Atualização amplia a proteção.",
+      "Quarentena restringe acesso ao item."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -1305,7 +1305,7 @@
       {
         "titulo": "B",
         "icone": "file-text",
-        "texto": "Acionar o suporte e preservar registros, evitando compartilhar arquivos afetados."
+        "texto": "Isolar o equipamento da rede conforme o procedimento do órgão, acionar o suporte e preservar os registros."
       },
       {
         "titulo": "C",
@@ -1320,17 +1320,17 @@
       {
         "titulo": "GABARITO",
         "icone": "shield",
-        "texto": "B · Acionar o suporte e preservar registros, evitando compartilhar arquivos afetados."
+        "texto": "B · Isolar o equipamento da rede conforme o procedimento do órgão, acionar o suporte e preservar os registros."
       },
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "A equipe técnica precisa dos indícios e a contenção reduz a exposição de outras cópias."
+        "texto": "O isolamento da rede ajuda a conter o incidente. O suporte deve orientar o tratamento e a preservação dos registros. Mantenha as cópias de segurança desconectadas."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Classifique a ameaça descrita.",
-    "exemplo_rapido": "Um pacote instalado sem consentimento abre anúncios e muda configurações do navegador.",
+    "exemplo_rapido": "Arquivos podem ficar cifrados e indisponíveis após uma infecção.",
     "pegadinha": "Malware é categoria mais ampla do que vírus.",
     "passo_mental": [
       "Localize a pista do comportamento",
@@ -1443,8 +1443,8 @@
     "numero": "1917",
     "categoria": "INFORMÁTICA · SEGURANÇA E NUVEM",
     "titulo": "Respostas defensivas e boas verificações · Cópia salva antes de incidente",
-    "subtitulo": "Vírus, worms, spyware e ameaças",
-    "icone_principal": "alert-triangle",
+    "subtitulo": "Cópia de segurança e restauração",
+    "icone_principal": "shield",
     "conceito_chave": "Em caso de arquivo cifrado por software nocivo, qual recurso pode recuperar conteúdo de antes do incidente depois da limpeza?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
@@ -1452,17 +1452,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Localize a pista do comportamento"
+          "sub": "Identifique o ponto de recuperação"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Compare o mecanismo com a finalidade"
+          "sub": "Selecione a cópia e o destino"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Classifique a ameaça descrita"
+          "sub": "Teste a restauração em local separado"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -1470,10 +1470,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Vírus costuma ter hospedeiro.",
-        "Worm pode se espalhar autonomamente.",
-        "Spyware coleta dados ocultamente.",
-        "Ransomware bloqueia acesso e exige resgate."
+        "Completo copia a seleção inteira.",
+        "Incremental usa o último backup da cadeia.",
+        "Diferencial usa o último backup completo.",
+        "Teste abertura e data do arquivo recuperado."
       ]
     },
     "cards": [
@@ -1509,18 +1509,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Classifique a ameaça descrita.",
-    "exemplo_rapido": "Vírus, worms e spyware são exemplos de malware.",
-    "pegadinha": "Malware é categoria mais ampla do que vírus.",
+    "como_cai": "Teste a restauração em local separado.",
+    "exemplo_rapido": "Restaure um documento de teste em outra pasta e confira se abre.",
+    "pegadinha": "Sincronizar arquivos e fazer cópia independente cobrem falhas diferentes.",
     "passo_mental": [
-      "Localize a pista do comportamento",
-      "Compare o mecanismo com a finalidade",
-      "Classifique a ameaça descrita"
+      "Identifique o ponto de recuperação",
+      "Selecione a cópia e o destino",
+      "Teste a restauração em local separado"
     ],
     "lembre_rapido": [
-      "Worm pode se espalhar autonomamente.",
-      "Spyware coleta dados ocultamente.",
-      "Ransomware bloqueia acesso e exige resgate."
+      "Incremental usa o último backup da cadeia.",
+      "Diferencial usa o último backup completo.",
+      "Teste abertura e data do arquivo recuperado."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -1533,26 +1533,26 @@
     "numero": "1918",
     "categoria": "INFORMÁTICA · SEGURANÇA E NUVEM",
     "titulo": "Respostas defensivas e boas verificações · Autenticação adicional",
-    "subtitulo": "Vírus, worms, spyware e ameaças",
-    "icone_principal": "alert-triangle",
-    "conceito_chave": "Qual recurso reduz o risco de que a descoberta de uma senha sozinho baste para acessar a conta?",
+    "subtitulo": "Nuvem, versões e permissões",
+    "icone_principal": "globe",
+    "conceito_chave": "No acesso a uma conta de armazenamento em nuvem, qual recurso ajuda a impedir que a senha, por si só, seja suficiente para entrar?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Localize a pista do comportamento"
+          "sub": "Identifique o local e o proprietário"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Compare o mecanismo com a finalidade"
+          "sub": "Confira permissão e sincronização"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Classifique a ameaça descrita"
+          "sub": "Teste quem acessa e o que pode fazer"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -1560,10 +1560,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Vírus costuma ter hospedeiro.",
-        "Worm pode se espalhar autonomamente.",
-        "Spyware coleta dados ocultamente.",
-        "Ransomware bloqueia acesso e exige resgate."
+        "Upload envia dados.",
+        "Download traz dados.",
+        "Permissão controla o acesso.",
+        "Histórico permite recuperar versões enquanto disponíveis."
       ]
     },
     "cards": [
@@ -1595,22 +1595,22 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Uma etapa adicional fornece outra forma de comprovar a identidade."
+        "texto": "A autenticação multifator combina fatores de tipos diferentes, como uma senha e a posse de um dispositivo autorizado."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Classifique a ameaça descrita.",
-    "exemplo_rapido": "Um arquivo infectado pode inserir código malicioso em outros arquivos ao ser aberto.",
-    "pegadinha": "Malware é categoria mais ampla do que vírus.",
+    "como_cai": "Teste quem acessa e o que pode fazer.",
+    "exemplo_rapido": "A autenticação multifator combina fatores de tipos diferentes, como uma senha e a posse de um dispositivo autorizado.",
+    "pegadinha": "Uma exclusão local pode se propagar pela sincronização.",
     "passo_mental": [
-      "Localize a pista do comportamento",
-      "Compare o mecanismo com a finalidade",
-      "Classifique a ameaça descrita"
+      "Identifique o local e o proprietário",
+      "Confira permissão e sincronização",
+      "Teste quem acessa e o que pode fazer"
     ],
     "lembre_rapido": [
-      "Worm pode se espalhar autonomamente.",
-      "Spyware coleta dados ocultamente.",
-      "Ransomware bloqueia acesso e exige resgate."
+      "Download traz dados.",
+      "Permissão controla o acesso.",
+      "Histórico permite recuperar versões enquanto disponíveis."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -1690,7 +1690,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Classifique a ameaça descrita.",
-    "exemplo_rapido": "Uma máquina infectada pode tentar contaminar outras sem compartilhar um arquivo manualmente.",
+    "exemplo_rapido": "Uma mensagem imita a central de atendimento para pedir senha por um link.",
     "pegadinha": "Malware é categoria mais ampla do que vírus.",
     "passo_mental": [
       "Localize a pista do comportamento",
@@ -1780,7 +1780,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Classifique a ameaça descrita.",
-    "exemplo_rapido": "Um programa pode registrar hábitos de navegação de forma oculta.",
+    "exemplo_rapido": "Uma mensagem imita a central de atendimento para pedir senha por um link.",
     "pegadinha": "Malware é categoria mais ampla do que vírus.",
     "passo_mental": [
       "Localize a pista do comportamento",
@@ -1960,7 +1960,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confirme o efeito observado.",
-    "exemplo_rapido": "Uma tarefa típica de antivírus é verificar um arquivo recebido.",
+    "exemplo_rapido": "Uma regra pode impedir conexões de entrada para um programa.",
     "pegadinha": "Quarentena isola um arquivo e não equivale a restaurar dados.",
     "passo_mental": [
       "Identifique se o caso trata de tráfego ou arquivo",
@@ -2050,7 +2050,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confirme o efeito observado.",
-    "exemplo_rapido": "Uma regra pode impedir conexões de entrada para um programa.",
+    "exemplo_rapido": "Depois de detectar um arquivo, o antivírus pode restringir seu acesso sem apagá-lo imediatamente.",
     "pegadinha": "Quarentena isola um arquivo e não equivale a restaurar dados.",
     "passo_mental": [
       "Identifique se o caso trata de tráfego ou arquivo",
@@ -2140,7 +2140,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confirme o efeito observado.",
-    "exemplo_rapido": "O firewall pode bloquear uma conexão. O antivírus pode detectar código malicioso em um arquivo.",
+    "exemplo_rapido": "Depois de detectar um arquivo, o antivírus pode restringir seu acesso sem apagá-lo imediatamente.",
     "pegadinha": "Quarentena isola um arquivo e não equivale a restaurar dados.",
     "passo_mental": [
       "Identifique se o caso trata de tráfego ou arquivo",
@@ -2163,7 +2163,7 @@
     "numero": "1925",
     "categoria": "INFORMÁTICA · SEGURANÇA E NUVEM",
     "titulo": "Controles de segurança · Cópia no destino separado",
-    "subtitulo": "Antivírus, quarentena e firewall",
+    "subtitulo": "Cópia de segurança e restauração",
     "icone_principal": "shield",
     "conceito_chave": "Qual recurso permite refazer um documento caso todas as versões de trabalho falhem?",
     "fluxo_central": {
@@ -2172,17 +2172,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Identifique se o caso trata de tráfego ou arquivo"
+          "sub": "Identifique o ponto de recuperação"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Escolha o controle correspondente"
+          "sub": "Selecione a cópia e o destino"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Confirme o efeito observado"
+          "sub": "Teste a restauração em local separado"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -2190,10 +2190,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Firewall controla tráfego.",
-        "Antivírus procura ameaça em arquivos e atividades.",
-        "Atualização amplia a proteção.",
-        "Quarentena restringe acesso ao item."
+        "Completo copia a seleção inteira.",
+        "Incremental usa o último backup da cadeia.",
+        "Diferencial usa o último backup completo.",
+        "Teste abertura e data do arquivo recuperado."
       ]
     },
     "cards": [
@@ -2229,18 +2229,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Confirme o efeito observado.",
-    "exemplo_rapido": "Depois de detectar um arquivo, o antivírus pode restringir seu acesso sem apagá-lo imediatamente.",
-    "pegadinha": "Quarentena isola um arquivo e não equivale a restaurar dados.",
+    "como_cai": "Teste a restauração em local separado.",
+    "exemplo_rapido": "Depois de perder uma planilha, recupere uma versão salva no backup.",
+    "pegadinha": "Sincronizar arquivos e fazer cópia independente cobrem falhas diferentes.",
     "passo_mental": [
-      "Identifique se o caso trata de tráfego ou arquivo",
-      "Escolha o controle correspondente",
-      "Confirme o efeito observado"
+      "Identifique o ponto de recuperação",
+      "Selecione a cópia e o destino",
+      "Teste a restauração em local separado"
     ],
     "lembre_rapido": [
-      "Antivírus procura ameaça em arquivos e atividades.",
-      "Atualização amplia a proteção.",
-      "Quarentena restringe acesso ao item."
+      "Incremental usa o último backup da cadeia.",
+      "Diferencial usa o último backup completo.",
+      "Teste abertura e data do arquivo recuperado."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -2253,8 +2253,8 @@
     "numero": "1926",
     "categoria": "INFORMÁTICA · SEGURANÇA E NUVEM",
     "titulo": "Controles de segurança · Grupo de leitura",
-    "subtitulo": "Antivírus, quarentena e firewall",
-    "icone_principal": "shield",
+    "subtitulo": "Windows, Ubuntu, arquivos e pastas",
+    "icone_principal": "file-text",
     "conceito_chave": "Qual controle permite dar acesso somente de leitura para um grupo que não pode editar a pasta?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
@@ -2262,17 +2262,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Identifique se o caso trata de tráfego ou arquivo"
+          "sub": "Identifique o objeto da operação"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Escolha o controle correspondente"
+          "sub": "Veja se é cópia, deslocamento ou acesso"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Confirme o efeito observado"
+          "sub": "Confira o efeito na origem e no destino"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -2280,10 +2280,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Firewall controla tráfego.",
-        "Antivírus procura ameaça em arquivos e atividades.",
-        "Atualização amplia a proteção.",
-        "Quarentena restringe acesso ao item."
+        "Caminho absoluto começa na raiz.",
+        "Atalho referencia outro recurso.",
+        "Arquivo compactado pode reunir vários itens.",
+        "Copiar preserva o original."
       ]
     },
     "cards": [
@@ -2319,18 +2319,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Confirme o efeito observado.",
-    "exemplo_rapido": "Uma verificação pode detectar um arquivo suspeito e enviá-lo para quarentena.",
-    "pegadinha": "Quarentena isola um arquivo e não equivale a restaurar dados.",
+    "como_cai": "Confira o efeito na origem e no destino.",
+    "exemplo_rapido": "Um usuário com leitura e sem escrita consegue consultar o arquivo sem salvar mudanças nele.",
+    "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
-      "Identifique se o caso trata de tráfego ou arquivo",
-      "Escolha o controle correspondente",
-      "Confirme o efeito observado"
+      "Identifique o objeto da operação",
+      "Veja se é cópia, deslocamento ou acesso",
+      "Confira o efeito na origem e no destino"
     ],
     "lembre_rapido": [
-      "Antivírus procura ameaça em arquivos e atividades.",
-      "Atualização amplia a proteção.",
-      "Quarentena restringe acesso ao item."
+      "Atalho referencia outro recurso.",
+      "Arquivo compactado pode reunir vários itens.",
+      "Copiar preserva o original."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -2410,7 +2410,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confirme o efeito observado.",
-    "exemplo_rapido": "Uma tarefa típica de antivírus é verificar um arquivo recebido.",
+    "exemplo_rapido": "Uma regra pode impedir conexões de entrada para um programa.",
     "pegadinha": "Quarentena isola um arquivo e não equivale a restaurar dados.",
     "passo_mental": [
       "Identifique se o caso trata de tráfego ou arquivo",
@@ -2500,7 +2500,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confirme o efeito observado.",
-    "exemplo_rapido": "Uma regra pode impedir conexões de entrada para um programa.",
+    "exemplo_rapido": "Uma verificação pode detectar um arquivo suspeito e enviá-lo para quarentena.",
     "pegadinha": "Quarentena isola um arquivo e não equivale a restaurar dados.",
     "passo_mental": [
       "Identifique se o caso trata de tráfego ou arquivo",
@@ -2590,7 +2590,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confirme o efeito observado.",
-    "exemplo_rapido": "O firewall pode bloquear uma conexão. O antivírus pode detectar código malicioso em um arquivo.",
+    "exemplo_rapido": "Depois de detectar um arquivo, o antivírus pode restringir seu acesso sem apagá-lo imediatamente.",
     "pegadinha": "Quarentena isola um arquivo e não equivale a restaurar dados.",
     "passo_mental": [
       "Identifique se o caso trata de tráfego ou arquivo",
@@ -2770,7 +2770,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confirme o efeito observado.",
-    "exemplo_rapido": "Uma verificação pode detectar um arquivo suspeito e enviá-lo para quarentena.",
+    "exemplo_rapido": "Uma tarefa típica de antivírus é verificar um arquivo recebido.",
     "pegadinha": "Quarentena isola um arquivo e não equivale a restaurar dados.",
     "passo_mental": [
       "Identifique se o caso trata de tráfego ou arquivo",
@@ -3220,7 +3220,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confirme o efeito observado.",
-    "exemplo_rapido": "Uma verificação pode detectar um arquivo suspeito e enviá-lo para quarentena.",
+    "exemplo_rapido": "Uma regra pode impedir conexões de entrada para um programa.",
     "pegadinha": "Quarentena isola um arquivo e não equivale a restaurar dados.",
     "passo_mental": [
       "Identifique se o caso trata de tráfego ou arquivo",
@@ -3310,7 +3310,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confirme o efeito observado.",
-    "exemplo_rapido": "Uma tarefa típica de antivírus é verificar um arquivo recebido.",
+    "exemplo_rapido": "Uma verificação pode detectar um arquivo suspeito e enviá-lo para quarentena.",
     "pegadinha": "Quarentena isola um arquivo e não equivale a restaurar dados.",
     "passo_mental": [
       "Identifique se o caso trata de tráfego ou arquivo",
@@ -3400,7 +3400,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confirme o efeito observado.",
-    "exemplo_rapido": "Uma regra pode impedir conexões de entrada para um programa.",
+    "exemplo_rapido": "Depois de detectar um arquivo, o antivírus pode restringir seu acesso sem apagá-lo imediatamente.",
     "pegadinha": "Quarentena isola um arquivo e não equivale a restaurar dados.",
     "passo_mental": [
       "Identifique se o caso trata de tráfego ou arquivo",
@@ -3490,7 +3490,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confirme o efeito observado.",
-    "exemplo_rapido": "O firewall pode bloquear uma conexão. O antivírus pode detectar código malicioso em um arquivo.",
+    "exemplo_rapido": "Uma regra pode impedir conexões de entrada para um programa.",
     "pegadinha": "Quarentena isola um arquivo e não equivale a restaurar dados.",
     "passo_mental": [
       "Identifique se o caso trata de tráfego ou arquivo",
@@ -3580,7 +3580,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confirme o efeito observado.",
-    "exemplo_rapido": "Depois de detectar um arquivo, o antivírus pode restringir seu acesso sem apagá-lo imediatamente.",
+    "exemplo_rapido": "O firewall pode bloquear uma conexão. O antivírus pode detectar código malicioso em um arquivo.",
     "pegadinha": "Quarentena isola um arquivo e não equivale a restaurar dados.",
     "passo_mental": [
       "Identifique se o caso trata de tráfego ou arquivo",
@@ -3670,7 +3670,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste a restauração em local separado.",
-    "exemplo_rapido": "No cenário do edital, configure uma cópia das pastas de trabalho em destino separado.",
+    "exemplo_rapido": "Uma cópia semanal abrange todas as pastas de trabalho escolhidas.",
     "pegadinha": "Sincronizar arquivos e fazer cópia independente cobrem falhas diferentes.",
     "passo_mental": [
       "Identifique o ponto de recuperação",
@@ -3755,12 +3755,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "O incremental depende da última cópia relevante da cadeia."
+        "texto": "No modelo incremental, cada etapa guarda mudanças desde a última cópia completa ou incremental da cadeia."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste a restauração em local separado.",
-    "exemplo_rapido": "Restaure um documento de teste em outra pasta e confira se abre.",
+    "exemplo_rapido": "Após a cópia completa de domingo, a rotina diária guarda apenas as mudanças desde a última execução.",
     "pegadinha": "Sincronizar arquivos e fazer cópia independente cobrem falhas diferentes.",
     "passo_mental": [
       "Identifique o ponto de recuperação",
@@ -3845,12 +3845,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "O diferencial usa a última cópia completa como referência."
+        "texto": "A cópia diferencial reúne as mudanças acumuladas desde a última completa. Para restaurar, use a completa e a diferencial desejada."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste a restauração em local separado.",
-    "exemplo_rapido": "Depois de perder uma planilha, recupere uma versão salva no backup.",
+    "exemplo_rapido": "Se houve cópia completa domingo, a diferencial de terça inclui as alterações desde domingo.",
     "pegadinha": "Sincronizar arquivos e fazer cópia independente cobrem falhas diferentes.",
     "passo_mental": [
       "Identifique o ponto de recuperação",
@@ -3940,7 +3940,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste a restauração em local separado.",
-    "exemplo_rapido": "Uma cópia semanal abrange todas as pastas de trabalho escolhidas.",
+    "exemplo_rapido": "Depois de perder uma planilha, recupere uma versão salva no backup.",
     "pegadinha": "Sincronizar arquivos e fazer cópia independente cobrem falhas diferentes.",
     "passo_mental": [
       "Identifique o ponto de recuperação",
@@ -3963,8 +3963,8 @@
     "numero": "1945",
     "categoria": "INFORMÁTICA · SEGURANÇA E NUVEM",
     "titulo": "Tipos de cópia de segurança · Mesma versão em duas máquinas",
-    "subtitulo": "Cópia de segurança e restauração",
-    "icone_principal": "shield",
+    "subtitulo": "Nuvem, versões e permissões",
+    "icone_principal": "globe",
     "conceito_chave": "Um arquivo alterado no dispositivo A aparece atualizado no dispositivo B em pasta vinculada ao serviço. Qual conceito?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
@@ -3972,17 +3972,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Identifique o ponto de recuperação"
+          "sub": "Identifique o local e o proprietário"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Selecione a cópia e o destino"
+          "sub": "Confira permissão e sincronização"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Teste a restauração em local separado"
+          "sub": "Teste quem acessa e o que pode fazer"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -3990,10 +3990,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Completo copia a seleção inteira.",
-        "Incremental usa o último backup da cadeia.",
-        "Diferencial usa o último backup completo.",
-        "Teste abertura e data do arquivo recuperado."
+        "Upload envia dados.",
+        "Download traz dados.",
+        "Permissão controla o acesso.",
+        "Histórico permite recuperar versões enquanto disponíveis."
       ]
     },
     "cards": [
@@ -4029,18 +4029,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Teste a restauração em local separado.",
-    "exemplo_rapido": "Após a cópia completa de domingo, a rotina diária guarda apenas as mudanças desde a última execução.",
-    "pegadinha": "Sincronizar arquivos e fazer cópia independente cobrem falhas diferentes.",
+    "como_cai": "Teste quem acessa e o que pode fazer.",
+    "exemplo_rapido": "Um arquivo alterado em um computador pode aparecer atualizado no outro.",
+    "pegadinha": "Uma exclusão local pode se propagar pela sincronização.",
     "passo_mental": [
-      "Identifique o ponto de recuperação",
-      "Selecione a cópia e o destino",
-      "Teste a restauração em local separado"
+      "Identifique o local e o proprietário",
+      "Confira permissão e sincronização",
+      "Teste quem acessa e o que pode fazer"
     ],
     "lembre_rapido": [
-      "Incremental usa o último backup da cadeia.",
-      "Diferencial usa o último backup completo.",
-      "Teste abertura e data do arquivo recuperado."
+      "Download traz dados.",
+      "Permissão controla o acesso.",
+      "Histórico permite recuperar versões enquanto disponíveis."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -4053,8 +4053,8 @@
     "numero": "1946",
     "categoria": "INFORMÁTICA · SEGURANÇA E NUVEM",
     "titulo": "Tipos de cópia de segurança · Versão anterior de terça",
-    "subtitulo": "Cópia de segurança e restauração",
-    "icone_principal": "shield",
+    "subtitulo": "Nuvem, versões e permissões",
+    "icone_principal": "globe",
     "conceito_chave": "Um serviço guarda revisões da planilha e permite voltar ao estado da terça anterior. Qual recurso ajuda?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
@@ -4062,17 +4062,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Identifique o ponto de recuperação"
+          "sub": "Identifique o local e o proprietário"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Selecione a cópia e o destino"
+          "sub": "Confira permissão e sincronização"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Teste a restauração em local separado"
+          "sub": "Teste quem acessa e o que pode fazer"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -4080,10 +4080,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Completo copia a seleção inteira.",
-        "Incremental usa o último backup da cadeia.",
-        "Diferencial usa o último backup completo.",
-        "Teste abertura e data do arquivo recuperado."
+        "Upload envia dados.",
+        "Download traz dados.",
+        "Permissão controla o acesso.",
+        "Histórico permite recuperar versões enquanto disponíveis."
       ]
     },
     "cards": [
@@ -4119,18 +4119,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Teste a restauração em local separado.",
-    "exemplo_rapido": "Se houve cópia completa domingo, a diferencial de terça inclui as alterações desde domingo.",
-    "pegadinha": "Sincronizar arquivos e fazer cópia independente cobrem falhas diferentes.",
+    "como_cai": "Teste quem acessa e o que pode fazer.",
+    "exemplo_rapido": "Após uma edição errada, procure a versão anterior ou uma cópia independente.",
+    "pegadinha": "Uma exclusão local pode se propagar pela sincronização.",
     "passo_mental": [
-      "Identifique o ponto de recuperação",
-      "Selecione a cópia e o destino",
-      "Teste a restauração em local separado"
+      "Identifique o local e o proprietário",
+      "Confira permissão e sincronização",
+      "Teste quem acessa e o que pode fazer"
     ],
     "lembre_rapido": [
-      "Incremental usa o último backup da cadeia.",
-      "Diferencial usa o último backup completo.",
-      "Teste abertura e data do arquivo recuperado."
+      "Download traz dados.",
+      "Permissão controla o acesso.",
+      "Histórico permite recuperar versões enquanto disponíveis."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -4210,7 +4210,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste a restauração em local separado.",
-    "exemplo_rapido": "No cenário do edital, configure uma cópia das pastas de trabalho em destino separado.",
+    "exemplo_rapido": "Uma cópia semanal abrange todas as pastas de trabalho escolhidas.",
     "pegadinha": "Sincronizar arquivos e fazer cópia independente cobrem falhas diferentes.",
     "passo_mental": [
       "Identifique o ponto de recuperação",
@@ -4300,7 +4300,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste a restauração em local separado.",
-    "exemplo_rapido": "Restaure um documento de teste em outra pasta e confira se abre.",
+    "exemplo_rapido": "Se houve cópia completa domingo, a diferencial de terça inclui as alterações desde domingo.",
     "pegadinha": "Sincronizar arquivos e fazer cópia independente cobrem falhas diferentes.",
     "passo_mental": [
       "Identifique o ponto de recuperação",
@@ -4322,7 +4322,7 @@
   {
     "numero": "1949",
     "categoria": "INFORMÁTICA · SEGURANÇA E NUVEM",
-    "titulo": "Tipos de cópia de segurança · Modificação após último job",
+    "titulo": "Tipos de cópia de segurança · Mudanças desde a última cópia",
     "subtitulo": "Cópia de segurança e restauração",
     "icone_principal": "shield",
     "conceito_chave": "A cópia de terça inclui apenas alterações que não entraram na execução de segunda. Qual tipo corresponde a esse cenário?",
@@ -4390,7 +4390,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste a restauração em local separado.",
-    "exemplo_rapido": "Depois de perder uma planilha, recupere uma versão salva no backup.",
+    "exemplo_rapido": "Após a cópia completa de domingo, a rotina diária guarda apenas as mudanças desde a última execução.",
     "pegadinha": "Sincronizar arquivos e fazer cópia independente cobrem falhas diferentes.",
     "passo_mental": [
       "Identifique o ponto de recuperação",
@@ -4480,7 +4480,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste a restauração em local separado.",
-    "exemplo_rapido": "Uma cópia semanal abrange todas as pastas de trabalho escolhidas.",
+    "exemplo_rapido": "Depois de perder uma planilha, recupere uma versão salva no backup.",
     "pegadinha": "Sincronizar arquivos e fazer cópia independente cobrem falhas diferentes.",
     "passo_mental": [
       "Identifique o ponto de recuperação",
@@ -4750,7 +4750,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste a restauração em local separado.",
-    "exemplo_rapido": "No cenário do edital, configure uma cópia das pastas de trabalho em destino separado.",
+    "exemplo_rapido": "Restaure um documento de teste em outra pasta e confira se abre.",
     "pegadinha": "Sincronizar arquivos e fazer cópia independente cobrem falhas diferentes.",
     "passo_mental": [
       "Identifique o ponto de recuperação",
@@ -4930,7 +4930,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste a restauração em local separado.",
-    "exemplo_rapido": "Depois de perder uma planilha, recupere uma versão salva no backup.",
+    "exemplo_rapido": "Uma cópia semanal abrange todas as pastas de trabalho escolhidas.",
     "pegadinha": "Sincronizar arquivos e fazer cópia independente cobrem falhas diferentes.",
     "passo_mental": [
       "Identifique o ponto de recuperação",
@@ -5020,7 +5020,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste a restauração em local separado.",
-    "exemplo_rapido": "Uma cópia semanal abrange todas as pastas de trabalho escolhidas.",
+    "exemplo_rapido": "Depois de perder uma planilha, recupere uma versão salva no backup.",
     "pegadinha": "Sincronizar arquivos e fazer cópia independente cobrem falhas diferentes.",
     "passo_mental": [
       "Identifique o ponto de recuperação",
@@ -5110,7 +5110,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste a restauração em local separado.",
-    "exemplo_rapido": "Após a cópia completa de domingo, a rotina diária guarda apenas as mudanças desde a última execução.",
+    "exemplo_rapido": "Restaure um documento de teste em outra pasta e confira se abre.",
     "pegadinha": "Sincronizar arquivos e fazer cópia independente cobrem falhas diferentes.",
     "passo_mental": [
       "Identifique o ponto de recuperação",
@@ -5195,12 +5195,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Restaurar apenas a unidade afetada reduz efeitos sobre arquivos alheios."
+        "texto": "Restaurar somente o arquivo afetado em outra pasta permite conferir a versão antes de substituir qualquer documento."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste a restauração em local separado.",
-    "exemplo_rapido": "Se houve cópia completa domingo, a diferencial de terça inclui as alterações desde domingo.",
+    "exemplo_rapido": "Depois de perder uma planilha, recupere uma versão salva no backup.",
     "pegadinha": "Sincronizar arquivos e fazer cópia independente cobrem falhas diferentes.",
     "passo_mental": [
       "Identifique o ponto de recuperação",
@@ -5470,7 +5470,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste quem acessa e o que pode fazer.",
-    "exemplo_rapido": "Um documento pode ser enviado ao serviço e acessado por uma conta autorizada.",
+    "exemplo_rapido": "Baixe um PDF antes de ficar sem conexão para lê-lo localmente.",
     "pegadinha": "Uma exclusão local pode se propagar pela sincronização.",
     "passo_mental": [
       "Identifique o local e o proprietário",
@@ -5740,7 +5740,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste quem acessa e o que pode fazer.",
-    "exemplo_rapido": "Envie uma ficha para leitura com permissão de visualização.",
+    "exemplo_rapido": "Após uma edição errada, procure a versão anterior ou uma cópia independente.",
     "pegadinha": "Uma exclusão local pode se propagar pela sincronização.",
     "passo_mental": [
       "Identifique o local e o proprietário",
@@ -5830,7 +5830,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste quem acessa e o que pode fazer.",
-    "exemplo_rapido": "Após uma edição errada, procure a versão anterior ou uma cópia independente.",
+    "exemplo_rapido": "Envie uma ficha para leitura com permissão de visualização.",
     "pegadinha": "Uma exclusão local pode se propagar pela sincronização.",
     "passo_mental": [
       "Identifique o local e o proprietário",
@@ -5920,7 +5920,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste quem acessa e o que pode fazer.",
-    "exemplo_rapido": "Um documento pode ser enviado ao serviço e acessado por uma conta autorizada.",
+    "exemplo_rapido": "Após uma edição errada, procure a versão anterior ou uma cópia independente.",
     "pegadinha": "Uma exclusão local pode se propagar pela sincronização.",
     "passo_mental": [
       "Identifique o local e o proprietário",
@@ -6100,7 +6100,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste quem acessa e o que pode fazer.",
-    "exemplo_rapido": "Um arquivo alterado em um computador pode aparecer atualizado no outro.",
+    "exemplo_rapido": "Baixe um PDF antes de ficar sem conexão para lê-lo localmente.",
     "pegadinha": "Uma exclusão local pode se propagar pela sincronização.",
     "passo_mental": [
       "Identifique o local e o proprietário",
@@ -6190,7 +6190,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste quem acessa e o que pode fazer.",
-    "exemplo_rapido": "Envie uma ficha para leitura com permissão de visualização.",
+    "exemplo_rapido": "Após uma edição errada, procure a versão anterior ou uma cópia independente.",
     "pegadinha": "Uma exclusão local pode se propagar pela sincronização.",
     "passo_mental": [
       "Identifique o local e o proprietário",
@@ -6280,7 +6280,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste quem acessa e o que pode fazer.",
-    "exemplo_rapido": "Após uma edição errada, procure a versão anterior ou uma cópia independente.",
+    "exemplo_rapido": "Envie uma ficha para leitura com permissão de visualização.",
     "pegadinha": "Uma exclusão local pode se propagar pela sincronização.",
     "passo_mental": [
       "Identifique o local e o proprietário",
@@ -6370,7 +6370,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste quem acessa e o que pode fazer.",
-    "exemplo_rapido": "Um documento pode ser enviado ao serviço e acessado por uma conta autorizada.",
+    "exemplo_rapido": "Envie uma ficha para leitura com permissão de visualização.",
     "pegadinha": "Uma exclusão local pode se propagar pela sincronização.",
     "passo_mental": [
       "Identifique o local e o proprietário",
@@ -6460,7 +6460,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste quem acessa e o que pode fazer.",
-    "exemplo_rapido": "Baixe um PDF antes de ficar sem conexão para lê-lo localmente.",
+    "exemplo_rapido": "Envie uma ficha para leitura com permissão de visualização.",
     "pegadinha": "Uma exclusão local pode se propagar pela sincronização.",
     "passo_mental": [
       "Identifique o local e o proprietário",
@@ -6550,7 +6550,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste quem acessa e o que pode fazer.",
-    "exemplo_rapido": "Um arquivo alterado em um computador pode aparecer atualizado no outro.",
+    "exemplo_rapido": "Envie uma ficha para leitura com permissão de visualização.",
     "pegadinha": "Uma exclusão local pode se propagar pela sincronização.",
     "passo_mental": [
       "Identifique o local e o proprietário",
@@ -6640,7 +6640,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste quem acessa e o que pode fazer.",
-    "exemplo_rapido": "Envie uma ficha para leitura com permissão de visualização.",
+    "exemplo_rapido": "Um arquivo alterado em um computador pode aparecer atualizado no outro.",
     "pegadinha": "Uma exclusão local pode se propagar pela sincronização.",
     "passo_mental": [
       "Identifique o local e o proprietário",
@@ -6730,7 +6730,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste quem acessa e o que pode fazer.",
-    "exemplo_rapido": "Após uma edição errada, procure a versão anterior ou uma cópia independente.",
+    "exemplo_rapido": "Baixe um PDF antes de ficar sem conexão para lê-lo localmente.",
     "pegadinha": "Uma exclusão local pode se propagar pela sincronização.",
     "passo_mental": [
       "Identifique o local e o proprietário",
@@ -6820,7 +6820,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste quem acessa e o que pode fazer.",
-    "exemplo_rapido": "Um documento pode ser enviado ao serviço e acessado por uma conta autorizada.",
+    "exemplo_rapido": "Após uma edição errada, procure a versão anterior ou uma cópia independente.",
     "pegadinha": "Uma exclusão local pode se propagar pela sincronização.",
     "passo_mental": [
       "Identifique o local e o proprietário",
@@ -6905,12 +6905,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "A permissão deve ser ajustada no serviço. Cópias já baixadas têm outra situação."
+        "texto": "Revogue a permissão no serviço e confira o acesso concedido por grupos ou links. Cópias já baixadas podem continuar com a pessoa."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste quem acessa e o que pode fazer.",
-    "exemplo_rapido": "Baixe um PDF antes de ficar sem conexão para lê-lo localmente.",
+    "exemplo_rapido": "Envie uma ficha para leitura com permissão de visualização.",
     "pegadinha": "Uma exclusão local pode se propagar pela sincronização.",
     "passo_mental": [
       "Identifique o local e o proprietário",
@@ -7000,7 +7000,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste quem acessa e o que pode fazer.",
-    "exemplo_rapido": "Um arquivo alterado em um computador pode aparecer atualizado no outro.",
+    "exemplo_rapido": "Um documento pode ser enviado ao serviço e acessado por uma conta autorizada.",
     "pegadinha": "Uma exclusão local pode se propagar pela sincronização.",
     "passo_mental": [
       "Identifique o local e o proprietário",
@@ -7180,7 +7180,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Teste quem acessa e o que pode fazer.",
-    "exemplo_rapido": "Após uma edição errada, procure a versão anterior ou uma cópia independente.",
+    "exemplo_rapido": "Envie uma ficha para leitura com permissão de visualização.",
     "pegadinha": "Uma exclusão local pode se propagar pela sincronização.",
     "passo_mental": [
       "Identifique o local e o proprietário",
@@ -7360,7 +7360,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Classifique a ameaça descrita.",
-    "exemplo_rapido": "Um arquivo infectado pode inserir código malicioso em outros arquivos ao ser aberto.",
+    "exemplo_rapido": "Uma mensagem imita a central de atendimento para pedir senha por um link.",
     "pegadinha": "Malware é categoria mais ampla do que vírus.",
     "passo_mental": [
       "Localize a pista do comportamento",
@@ -7383,8 +7383,8 @@
     "numero": "1983",
     "categoria": "INFORMÁTICA · SEGURANÇA E NUVEM",
     "titulo": "Segurança e continuidade em assertivas · Rede e arquivo",
-    "subtitulo": "Vírus, worms, spyware e ameaças",
-    "icone_principal": "alert-triangle",
+    "subtitulo": "Antivírus, quarentena e firewall",
+    "icone_principal": "shield",
     "conceito_chave": "I. Firewall atua no tráfego. II. Antivírus pode examinar arquivos. III. Backup é sinônimo desses dois controles. Quais estão corretas?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
@@ -7392,17 +7392,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Localize a pista do comportamento"
+          "sub": "Identifique se o caso trata de tráfego ou arquivo"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Compare o mecanismo com a finalidade"
+          "sub": "Escolha o controle correspondente"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Classifique a ameaça descrita"
+          "sub": "Confirme o efeito observado"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -7410,10 +7410,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Vírus costuma ter hospedeiro.",
-        "Worm pode se espalhar autonomamente.",
-        "Spyware coleta dados ocultamente.",
-        "Ransomware bloqueia acesso e exige resgate."
+        "Firewall controla tráfego.",
+        "Antivírus procura ameaça em arquivos e atividades.",
+        "Atualização amplia a proteção.",
+        "Quarentena restringe acesso ao item."
       ]
     },
     "cards": [
@@ -7449,18 +7449,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Classifique a ameaça descrita.",
-    "exemplo_rapido": "Uma máquina infectada pode tentar contaminar outras sem compartilhar um arquivo manualmente.",
-    "pegadinha": "Malware é categoria mais ampla do que vírus.",
+    "como_cai": "Confirme o efeito observado.",
+    "exemplo_rapido": "O firewall pode bloquear uma conexão. O antivírus pode detectar código malicioso em um arquivo.",
+    "pegadinha": "Quarentena isola um arquivo e não equivale a restaurar dados.",
     "passo_mental": [
-      "Localize a pista do comportamento",
-      "Compare o mecanismo com a finalidade",
-      "Classifique a ameaça descrita"
+      "Identifique se o caso trata de tráfego ou arquivo",
+      "Escolha o controle correspondente",
+      "Confirme o efeito observado"
     ],
     "lembre_rapido": [
-      "Worm pode se espalhar autonomamente.",
-      "Spyware coleta dados ocultamente.",
-      "Ransomware bloqueia acesso e exige resgate."
+      "Antivírus procura ameaça em arquivos e atividades.",
+      "Atualização amplia a proteção.",
+      "Quarentena restringe acesso ao item."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -7473,8 +7473,8 @@
     "numero": "1984",
     "categoria": "INFORMÁTICA · SEGURANÇA E NUVEM",
     "titulo": "Segurança e continuidade em assertivas · Quarentena e exclusão",
-    "subtitulo": "Vírus, worms, spyware e ameaças",
-    "icone_principal": "alert-triangle",
+    "subtitulo": "Antivírus, quarentena e firewall",
+    "icone_principal": "shield",
     "conceito_chave": "I. Isolamento pode restringir o acesso a um arquivo suspeito. II. Quarentena garante recuperação de toda falha do sistema. III. Verificação pode precisar de análise adicional. Quais estão corretas?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
@@ -7482,17 +7482,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Localize a pista do comportamento"
+          "sub": "Identifique se o caso trata de tráfego ou arquivo"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Compare o mecanismo com a finalidade"
+          "sub": "Escolha o controle correspondente"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Classifique a ameaça descrita"
+          "sub": "Confirme o efeito observado"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -7500,10 +7500,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Vírus costuma ter hospedeiro.",
-        "Worm pode se espalhar autonomamente.",
-        "Spyware coleta dados ocultamente.",
-        "Ransomware bloqueia acesso e exige resgate."
+        "Firewall controla tráfego.",
+        "Antivírus procura ameaça em arquivos e atividades.",
+        "Atualização amplia a proteção.",
+        "Quarentena restringe acesso ao item."
       ]
     },
     "cards": [
@@ -7539,18 +7539,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Classifique a ameaça descrita.",
-    "exemplo_rapido": "Um programa pode registrar hábitos de navegação de forma oculta.",
-    "pegadinha": "Malware é categoria mais ampla do que vírus.",
+    "como_cai": "Confirme o efeito observado.",
+    "exemplo_rapido": "Depois de detectar um arquivo, o antivírus pode restringir seu acesso sem apagá-lo imediatamente.",
+    "pegadinha": "Quarentena isola um arquivo e não equivale a restaurar dados.",
     "passo_mental": [
-      "Localize a pista do comportamento",
-      "Compare o mecanismo com a finalidade",
-      "Classifique a ameaça descrita"
+      "Identifique se o caso trata de tráfego ou arquivo",
+      "Escolha o controle correspondente",
+      "Confirme o efeito observado"
     ],
     "lembre_rapido": [
-      "Worm pode se espalhar autonomamente.",
-      "Spyware coleta dados ocultamente.",
-      "Ransomware bloqueia acesso e exige resgate."
+      "Antivírus procura ameaça em arquivos e atividades.",
+      "Atualização amplia a proteção.",
+      "Quarentena restringe acesso ao item."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -7563,8 +7563,8 @@
     "numero": "1985",
     "categoria": "INFORMÁTICA · SEGURANÇA E NUVEM",
     "titulo": "Segurança e continuidade em assertivas · Completo e diferencial",
-    "subtitulo": "Vírus, worms, spyware e ameaças",
-    "icone_principal": "alert-triangle",
+    "subtitulo": "Cópia de segurança e restauração",
+    "icone_principal": "shield",
     "conceito_chave": "I. Backup completo copia o conjunto selecionado. II. Diferencial considera alterações desde a última completa. III. Incremental sempre copia todos os discos. Quais estão corretas?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
@@ -7572,17 +7572,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Localize a pista do comportamento"
+          "sub": "Identifique o ponto de recuperação"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Compare o mecanismo com a finalidade"
+          "sub": "Selecione a cópia e o destino"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Classifique a ameaça descrita"
+          "sub": "Teste a restauração em local separado"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -7590,10 +7590,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Vírus costuma ter hospedeiro.",
-        "Worm pode se espalhar autonomamente.",
-        "Spyware coleta dados ocultamente.",
-        "Ransomware bloqueia acesso e exige resgate."
+        "Completo copia a seleção inteira.",
+        "Incremental usa o último backup da cadeia.",
+        "Diferencial usa o último backup completo.",
+        "Teste abertura e data do arquivo recuperado."
       ]
     },
     "cards": [
@@ -7629,18 +7629,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Classifique a ameaça descrita.",
-    "exemplo_rapido": "Um falso utilitário promete um recurso e instala software malicioso.",
-    "pegadinha": "Malware é categoria mais ampla do que vírus.",
+    "como_cai": "Teste a restauração em local separado.",
+    "exemplo_rapido": "Se houve cópia completa domingo, a diferencial de terça inclui as alterações desde domingo.",
+    "pegadinha": "Sincronizar arquivos e fazer cópia independente cobrem falhas diferentes.",
     "passo_mental": [
-      "Localize a pista do comportamento",
-      "Compare o mecanismo com a finalidade",
-      "Classifique a ameaça descrita"
+      "Identifique o ponto de recuperação",
+      "Selecione a cópia e o destino",
+      "Teste a restauração em local separado"
     ],
     "lembre_rapido": [
-      "Worm pode se espalhar autonomamente.",
-      "Spyware coleta dados ocultamente.",
-      "Ransomware bloqueia acesso e exige resgate."
+      "Incremental usa o último backup da cadeia.",
+      "Diferencial usa o último backup completo.",
+      "Teste abertura e data do arquivo recuperado."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -7653,8 +7653,8 @@
     "numero": "1986",
     "categoria": "INFORMÁTICA · SEGURANÇA E NUVEM",
     "titulo": "Segurança e continuidade em assertivas · Tipos e destino",
-    "subtitulo": "Vírus, worms, spyware e ameaças",
-    "icone_principal": "alert-triangle",
+    "subtitulo": "Cópia de segurança e restauração",
+    "icone_principal": "shield",
     "conceito_chave": "I. Backup em disco do próprio computador é imune à falha desse disco. II. Restaurar em separado ajuda a conferir o conteúdo. III. Incremental pode exigir mais de um conjunto para recuperação. Quais estão corretas?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
@@ -7662,17 +7662,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Localize a pista do comportamento"
+          "sub": "Identifique o ponto de recuperação"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Compare o mecanismo com a finalidade"
+          "sub": "Selecione a cópia e o destino"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Classifique a ameaça descrita"
+          "sub": "Teste a restauração em local separado"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -7680,10 +7680,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Vírus costuma ter hospedeiro.",
-        "Worm pode se espalhar autonomamente.",
-        "Spyware coleta dados ocultamente.",
-        "Ransomware bloqueia acesso e exige resgate."
+        "Completo copia a seleção inteira.",
+        "Incremental usa o último backup da cadeia.",
+        "Diferencial usa o último backup completo.",
+        "Teste abertura e data do arquivo recuperado."
       ]
     },
     "cards": [
@@ -7719,18 +7719,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Classifique a ameaça descrita.",
-    "exemplo_rapido": "Arquivos podem ficar cifrados e indisponíveis após uma infecção.",
-    "pegadinha": "Malware é categoria mais ampla do que vírus.",
+    "como_cai": "Teste a restauração em local separado.",
+    "exemplo_rapido": "Restaure um documento de teste em outra pasta e confira se abre.",
+    "pegadinha": "Sincronizar arquivos e fazer cópia independente cobrem falhas diferentes.",
     "passo_mental": [
-      "Localize a pista do comportamento",
-      "Compare o mecanismo com a finalidade",
-      "Classifique a ameaça descrita"
+      "Identifique o ponto de recuperação",
+      "Selecione a cópia e o destino",
+      "Teste a restauração em local separado"
     ],
     "lembre_rapido": [
-      "Worm pode se espalhar autonomamente.",
-      "Spyware coleta dados ocultamente.",
-      "Ransomware bloqueia acesso e exige resgate."
+      "Incremental usa o último backup da cadeia.",
+      "Diferencial usa o último backup completo.",
+      "Teste abertura e data do arquivo recuperado."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -7743,8 +7743,8 @@
     "numero": "1987",
     "categoria": "INFORMÁTICA · SEGURANÇA E NUVEM",
     "titulo": "Segurança e continuidade em assertivas · Permissões no estilo de questão",
-    "subtitulo": "Vírus, worms, spyware e ameaças",
-    "icone_principal": "alert-triangle",
+    "subtitulo": "Nuvem, versões e permissões",
+    "icone_principal": "globe",
     "conceito_chave": "I. Visualização é idêntica a edição. II. Um link pode exigir a conta autorizada. III. Sincronização pode replicar exclusões. Quais estão corretas?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
@@ -7752,17 +7752,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Localize a pista do comportamento"
+          "sub": "Identifique o local e o proprietário"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Compare o mecanismo com a finalidade"
+          "sub": "Confira permissão e sincronização"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Classifique a ameaça descrita"
+          "sub": "Teste quem acessa e o que pode fazer"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -7770,10 +7770,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Vírus costuma ter hospedeiro.",
-        "Worm pode se espalhar autonomamente.",
-        "Spyware coleta dados ocultamente.",
-        "Ransomware bloqueia acesso e exige resgate."
+        "Upload envia dados.",
+        "Download traz dados.",
+        "Permissão controla o acesso.",
+        "Histórico permite recuperar versões enquanto disponíveis."
       ]
     },
     "cards": [
@@ -7809,18 +7809,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Classifique a ameaça descrita.",
-    "exemplo_rapido": "Um pacote instalado sem consentimento abre anúncios e muda configurações do navegador.",
-    "pegadinha": "Malware é categoria mais ampla do que vírus.",
+    "como_cai": "Teste quem acessa e o que pode fazer.",
+    "exemplo_rapido": "Envie uma ficha para leitura com permissão de visualização.",
+    "pegadinha": "Uma exclusão local pode se propagar pela sincronização.",
     "passo_mental": [
-      "Localize a pista do comportamento",
-      "Compare o mecanismo com a finalidade",
-      "Classifique a ameaça descrita"
+      "Identifique o local e o proprietário",
+      "Confira permissão e sincronização",
+      "Teste quem acessa e o que pode fazer"
     ],
     "lembre_rapido": [
-      "Worm pode se espalhar autonomamente.",
-      "Spyware coleta dados ocultamente.",
-      "Ransomware bloqueia acesso e exige resgate."
+      "Download traz dados.",
+      "Permissão controla o acesso.",
+      "Histórico permite recuperar versões enquanto disponíveis."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -7833,8 +7833,8 @@
     "numero": "1988",
     "categoria": "INFORMÁTICA · SEGURANÇA E NUVEM",
     "titulo": "Segurança e continuidade em assertivas · Teste da cadeia",
-    "subtitulo": "Vírus, worms, spyware e ameaças",
-    "icone_principal": "alert-triangle",
+    "subtitulo": "Cópia de segurança e restauração",
+    "icone_principal": "shield",
     "conceito_chave": "I. Um teste de restauração pode indicar arquivo inválido. II. A existência do nome do backup prova integridade total. III. Conferir a data ajuda a escolher a versão. Quais estão corretas?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
@@ -7842,17 +7842,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Localize a pista do comportamento"
+          "sub": "Identifique o ponto de recuperação"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Compare o mecanismo com a finalidade"
+          "sub": "Selecione a cópia e o destino"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Classifique a ameaça descrita"
+          "sub": "Teste a restauração em local separado"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -7860,10 +7860,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Vírus costuma ter hospedeiro.",
-        "Worm pode se espalhar autonomamente.",
-        "Spyware coleta dados ocultamente.",
-        "Ransomware bloqueia acesso e exige resgate."
+        "Completo copia a seleção inteira.",
+        "Incremental usa o último backup da cadeia.",
+        "Diferencial usa o último backup completo.",
+        "Teste abertura e data do arquivo recuperado."
       ]
     },
     "cards": [
@@ -7899,18 +7899,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Classifique a ameaça descrita.",
-    "exemplo_rapido": "Uma mensagem imita a central de atendimento para pedir senha por um link.",
-    "pegadinha": "Malware é categoria mais ampla do que vírus.",
+    "como_cai": "Teste a restauração em local separado.",
+    "exemplo_rapido": "Restaure um documento de teste em outra pasta e confira se abre.",
+    "pegadinha": "Sincronizar arquivos e fazer cópia independente cobrem falhas diferentes.",
     "passo_mental": [
-      "Localize a pista do comportamento",
-      "Compare o mecanismo com a finalidade",
-      "Classifique a ameaça descrita"
+      "Identifique o ponto de recuperação",
+      "Selecione a cópia e o destino",
+      "Teste a restauração em local separado"
     ],
     "lembre_rapido": [
-      "Worm pode se espalhar autonomamente.",
-      "Spyware coleta dados ocultamente.",
-      "Ransomware bloqueia acesso e exige resgate."
+      "Incremental usa o último backup da cadeia.",
+      "Diferencial usa o último backup completo.",
+      "Teste abertura e data do arquivo recuperado."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -7923,8 +7923,8 @@
     "numero": "1989",
     "categoria": "INFORMÁTICA · SEGURANÇA E NUVEM",
     "titulo": "Segurança e continuidade em assertivas · Transferência e proteção",
-    "subtitulo": "Vírus, worms, spyware e ameaças",
-    "icone_principal": "alert-triangle",
+    "subtitulo": "Nuvem, versões e permissões",
+    "icone_principal": "globe",
     "conceito_chave": "I. Upload envia dados. II. Download traz dados. III. Todas as imagens recebidas por e-mail são cópias de segurança independentes. Quais estão corretas?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
@@ -7932,17 +7932,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Localize a pista do comportamento"
+          "sub": "Identifique o local e o proprietário"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Compare o mecanismo com a finalidade"
+          "sub": "Confira permissão e sincronização"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Classifique a ameaça descrita"
+          "sub": "Teste quem acessa e o que pode fazer"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -7950,10 +7950,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Vírus costuma ter hospedeiro.",
-        "Worm pode se espalhar autonomamente.",
-        "Spyware coleta dados ocultamente.",
-        "Ransomware bloqueia acesso e exige resgate."
+        "Upload envia dados.",
+        "Download traz dados.",
+        "Permissão controla o acesso.",
+        "Histórico permite recuperar versões enquanto disponíveis."
       ]
     },
     "cards": [
@@ -7989,18 +7989,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Classifique a ameaça descrita.",
-    "exemplo_rapido": "Vírus, worms e spyware são exemplos de malware.",
-    "pegadinha": "Malware é categoria mais ampla do que vírus.",
+    "como_cai": "Teste quem acessa e o que pode fazer.",
+    "exemplo_rapido": "Baixe um PDF antes de ficar sem conexão para lê-lo localmente.",
+    "pegadinha": "Uma exclusão local pode se propagar pela sincronização.",
     "passo_mental": [
-      "Localize a pista do comportamento",
-      "Compare o mecanismo com a finalidade",
-      "Classifique a ameaça descrita"
+      "Identifique o local e o proprietário",
+      "Confira permissão e sincronização",
+      "Teste quem acessa e o que pode fazer"
     ],
     "lembre_rapido": [
-      "Worm pode se espalhar autonomamente.",
-      "Spyware coleta dados ocultamente.",
-      "Ransomware bloqueia acesso e exige resgate."
+      "Download traz dados.",
+      "Permissão controla o acesso.",
+      "Histórico permite recuperar versões enquanto disponíveis."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -8013,8 +8013,8 @@
     "numero": "1990",
     "categoria": "INFORMÁTICA · SEGURANÇA E NUVEM",
     "titulo": "Segurança e continuidade em assertivas · Cenário combinado",
-    "subtitulo": "Vírus, worms, spyware e ameaças",
-    "icone_principal": "alert-triangle",
+    "subtitulo": "Antivírus, quarentena e firewall",
+    "icone_principal": "shield",
     "conceito_chave": "I. O firewall do Windows é citado no programa. II. AVG é apresentado como editor de texto. III. O programa inclui procedimentos de backup e restore. Quais estão corretas?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
@@ -8022,17 +8022,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Localize a pista do comportamento"
+          "sub": "Identifique se o caso trata de tráfego ou arquivo"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Compare o mecanismo com a finalidade"
+          "sub": "Escolha o controle correspondente"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Classifique a ameaça descrita"
+          "sub": "Confirme o efeito observado"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -8040,10 +8040,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Vírus costuma ter hospedeiro.",
-        "Worm pode se espalhar autonomamente.",
-        "Spyware coleta dados ocultamente.",
-        "Ransomware bloqueia acesso e exige resgate."
+        "Firewall controla tráfego.",
+        "Antivírus procura ameaça em arquivos e atividades.",
+        "Atualização amplia a proteção.",
+        "Quarentena restringe acesso ao item."
       ]
     },
     "cards": [
@@ -8079,18 +8079,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Classifique a ameaça descrita.",
-    "exemplo_rapido": "Um arquivo infectado pode inserir código malicioso em outros arquivos ao ser aberto.",
-    "pegadinha": "Malware é categoria mais ampla do que vírus.",
+    "como_cai": "Confirme o efeito observado.",
+    "exemplo_rapido": "Uma tarefa típica de antivírus é verificar um arquivo recebido.",
+    "pegadinha": "Quarentena isola um arquivo e não equivale a restaurar dados.",
     "passo_mental": [
-      "Localize a pista do comportamento",
-      "Compare o mecanismo com a finalidade",
-      "Classifique a ameaça descrita"
+      "Identifique se o caso trata de tráfego ou arquivo",
+      "Escolha o controle correspondente",
+      "Confirme o efeito observado"
     ],
     "lembre_rapido": [
-      "Worm pode se espalhar autonomamente.",
-      "Spyware coleta dados ocultamente.",
-      "Ransomware bloqueia acesso e exige resgate."
+      "Antivírus procura ameaça em arquivos e atividades.",
+      "Atualização amplia a proteção.",
+      "Quarentena restringe acesso ao item."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -8103,8 +8103,8 @@
     "numero": "1991",
     "categoria": "INFORMÁTICA · SEGURANÇA E NUVEM",
     "titulo": "Revisão aplicada da disciplina · Pasta, arquivo e cópia",
-    "subtitulo": "Antivírus, quarentena e firewall",
-    "icone_principal": "shield",
+    "subtitulo": "Windows, Ubuntu, arquivos e pastas",
+    "icone_principal": "file-text",
     "conceito_chave": "A secretaria quer recuperar uma pasta apagada só da área de trabalho. O gerenciador mostra um atalho na lixeira. Que checagem é adequada?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
@@ -8112,17 +8112,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Identifique se o caso trata de tráfego ou arquivo"
+          "sub": "Identifique o objeto da operação"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Escolha o controle correspondente"
+          "sub": "Veja se é cópia, deslocamento ou acesso"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Confirme o efeito observado"
+          "sub": "Confira o efeito na origem e no destino"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -8130,10 +8130,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Firewall controla tráfego.",
-        "Antivírus procura ameaça em arquivos e atividades.",
-        "Atualização amplia a proteção.",
-        "Quarentena restringe acesso ao item."
+        "Caminho absoluto começa na raiz.",
+        "Atalho referencia outro recurso.",
+        "Arquivo compactado pode reunir vários itens.",
+        "Copiar preserva o original."
       ]
     },
     "cards": [
@@ -8169,18 +8169,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Confirme o efeito observado.",
-    "exemplo_rapido": "Uma verificação pode detectar um arquivo suspeito e enviá-lo para quarentena.",
-    "pegadinha": "Quarentena isola um arquivo e não equivale a restaurar dados.",
+    "como_cai": "Confira o efeito na origem e no destino.",
+    "exemplo_rapido": "Remover um atalho da área de trabalho costuma deixar o arquivo original presente.",
+    "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
-      "Identifique se o caso trata de tráfego ou arquivo",
-      "Escolha o controle correspondente",
-      "Confirme o efeito observado"
+      "Identifique o objeto da operação",
+      "Veja se é cópia, deslocamento ou acesso",
+      "Confira o efeito na origem e no destino"
     ],
     "lembre_rapido": [
-      "Antivírus procura ameaça em arquivos e atividades.",
-      "Atualização amplia a proteção.",
-      "Quarentena restringe acesso ao item."
+      "Atalho referencia outro recurso.",
+      "Arquivo compactado pode reunir vários itens.",
+      "Copiar preserva o original."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -8193,8 +8193,8 @@
     "numero": "1992",
     "categoria": "INFORMÁTICA · SEGURANÇA E NUVEM",
     "titulo": "Revisão aplicada da disciplina · Relatório final na nuvem",
-    "subtitulo": "Antivírus, quarentena e firewall",
-    "icone_principal": "shield",
+    "subtitulo": "Nuvem, versões e permissões",
+    "icone_principal": "globe",
     "conceito_chave": "Um relatório precisa chegar a leitores externos sem que alterem a cópia editável. Qual ação é coerente?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
@@ -8202,17 +8202,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Identifique se o caso trata de tráfego ou arquivo"
+          "sub": "Identifique o local e o proprietário"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Escolha o controle correspondente"
+          "sub": "Confira permissão e sincronização"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Confirme o efeito observado"
+          "sub": "Teste quem acessa e o que pode fazer"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -8220,10 +8220,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Firewall controla tráfego.",
-        "Antivírus procura ameaça em arquivos e atividades.",
-        "Atualização amplia a proteção.",
-        "Quarentena restringe acesso ao item."
+        "Upload envia dados.",
+        "Download traz dados.",
+        "Permissão controla o acesso.",
+        "Histórico permite recuperar versões enquanto disponíveis."
       ]
     },
     "cards": [
@@ -8259,18 +8259,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Confirme o efeito observado.",
-    "exemplo_rapido": "Uma tarefa típica de antivírus é verificar um arquivo recebido.",
-    "pegadinha": "Quarentena isola um arquivo e não equivale a restaurar dados.",
+    "como_cai": "Teste quem acessa e o que pode fazer.",
+    "exemplo_rapido": "Envie uma ficha para leitura com permissão de visualização.",
+    "pegadinha": "Uma exclusão local pode se propagar pela sincronização.",
     "passo_mental": [
-      "Identifique se o caso trata de tráfego ou arquivo",
-      "Escolha o controle correspondente",
-      "Confirme o efeito observado"
+      "Identifique o local e o proprietário",
+      "Confira permissão e sincronização",
+      "Teste quem acessa e o que pode fazer"
     ],
     "lembre_rapido": [
-      "Antivírus procura ameaça em arquivos e atividades.",
-      "Atualização amplia a proteção.",
-      "Quarentena restringe acesso ao item."
+      "Download traz dados.",
+      "Permissão controla o acesso.",
+      "Histórico permite recuperar versões enquanto disponíveis."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -8283,8 +8283,8 @@
     "numero": "1993",
     "categoria": "INFORMÁTICA · SEGURANÇA E NUVEM",
     "titulo": "Revisão aplicada da disciplina · Envio restrito",
-    "subtitulo": "Antivírus, quarentena e firewall",
-    "icone_principal": "shield",
+    "subtitulo": "Nuvem, versões e permissões",
+    "icone_principal": "globe",
     "conceito_chave": "O setor usa um link em e-mail, e a pessoa destinatária abre com uma conta diferente da que recebeu acesso. Qual verificação resolve o diagnóstico?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
@@ -8292,17 +8292,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Identifique se o caso trata de tráfego ou arquivo"
+          "sub": "Identifique o local e o proprietário"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Escolha o controle correspondente"
+          "sub": "Confira permissão e sincronização"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Confirme o efeito observado"
+          "sub": "Teste quem acessa e o que pode fazer"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -8310,10 +8310,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Firewall controla tráfego.",
-        "Antivírus procura ameaça em arquivos e atividades.",
-        "Atualização amplia a proteção.",
-        "Quarentena restringe acesso ao item."
+        "Upload envia dados.",
+        "Download traz dados.",
+        "Permissão controla o acesso.",
+        "Histórico permite recuperar versões enquanto disponíveis."
       ]
     },
     "cards": [
@@ -8349,18 +8349,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Confirme o efeito observado.",
-    "exemplo_rapido": "Uma regra pode impedir conexões de entrada para um programa.",
-    "pegadinha": "Quarentena isola um arquivo e não equivale a restaurar dados.",
+    "como_cai": "Teste quem acessa e o que pode fazer.",
+    "exemplo_rapido": "Envie uma ficha para leitura com permissão de visualização.",
+    "pegadinha": "Uma exclusão local pode se propagar pela sincronização.",
     "passo_mental": [
-      "Identifique se o caso trata de tráfego ou arquivo",
-      "Escolha o controle correspondente",
-      "Confirme o efeito observado"
+      "Identifique o local e o proprietário",
+      "Confira permissão e sincronização",
+      "Teste quem acessa e o que pode fazer"
     ],
     "lembre_rapido": [
-      "Antivírus procura ameaça em arquivos e atividades.",
-      "Atualização amplia a proteção.",
-      "Quarentena restringe acesso ao item."
+      "Download traz dados.",
+      "Permissão controla o acesso.",
+      "Histórico permite recuperar versões enquanto disponíveis."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -8372,9 +8372,9 @@
   {
     "numero": "1994",
     "categoria": "INFORMÁTICA · SEGURANÇA E NUVEM",
-    "titulo": "Revisão aplicada da disciplina · Planilha de senhas de atendimento",
-    "subtitulo": "Antivírus, quarentena e firewall",
-    "icone_principal": "shield",
+    "titulo": "Revisão aplicada da disciplina · Soma dos valores em uma planilha",
+    "subtitulo": "Planilhas, funções e gráficos",
+    "icone_principal": "database",
     "conceito_chave": "Em A1:A3 há 6, 11 e 13. Qual o total obtido ao aplicar SOMA ao intervalo?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
@@ -8382,17 +8382,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Identifique se o caso trata de tráfego ou arquivo"
+          "sub": "Identifique intervalo e objetivo"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Escolha o controle correspondente"
+          "sub": "Leia funções, operadores e referências"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Confirme o efeito observado"
+          "sub": "Faça a conta ou teste a cópia"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -8400,10 +8400,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Firewall controla tráfego.",
-        "Antivírus procura ameaça em arquivos e atividades.",
-        "Atualização amplia a proteção.",
-        "Quarentena restringe acesso ao item."
+        "Relativa muda com a cópia.",
+        "Absoluta fixa linha e coluna.",
+        "Filtro restringe a visualização.",
+        "CSV tem separadores e limitações de formato."
       ]
     },
     "cards": [
@@ -8439,18 +8439,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Confirme o efeito observado.",
-    "exemplo_rapido": "O firewall pode bloquear uma conexão. O antivírus pode detectar código malicioso em um arquivo.",
-    "pegadinha": "Quarentena isola um arquivo e não equivale a restaurar dados.",
+    "como_cai": "Faça a conta ou teste a cópia.",
+    "exemplo_rapido": "A1:A3 contém 2, 4 e 6. =SOMA(A1:A3) dá 12 e =MÉDIA(A1:A3) dá 4.",
+    "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
-      "Identifique se o caso trata de tráfego ou arquivo",
-      "Escolha o controle correspondente",
-      "Confirme o efeito observado"
+      "Identifique intervalo e objetivo",
+      "Leia funções, operadores e referências",
+      "Faça a conta ou teste a cópia"
     ],
     "lembre_rapido": [
-      "Antivírus procura ameaça em arquivos e atividades.",
-      "Atualização amplia a proteção.",
-      "Quarentena restringe acesso ao item."
+      "Absoluta fixa linha e coluna.",
+      "Filtro restringe a visualização.",
+      "CSV tem separadores e limitações de formato."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -8463,8 +8463,8 @@
     "numero": "1995",
     "categoria": "INFORMÁTICA · SEGURANÇA E NUVEM",
     "titulo": "Revisão aplicada da disciplina · Material fora do sistema",
-    "subtitulo": "Antivírus, quarentena e firewall",
-    "icone_principal": "shield",
+    "subtitulo": "Nuvem, versões e permissões",
+    "icone_principal": "globe",
     "conceito_chave": "Um PDF foi gravado numa pasta com conteúdo offline. A Internet cai. Que afirmação faz sentido?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
@@ -8472,17 +8472,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Identifique se o caso trata de tráfego ou arquivo"
+          "sub": "Identifique o local e o proprietário"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Escolha o controle correspondente"
+          "sub": "Confira permissão e sincronização"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Confirme o efeito observado"
+          "sub": "Teste quem acessa e o que pode fazer"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -8490,10 +8490,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Firewall controla tráfego.",
-        "Antivírus procura ameaça em arquivos e atividades.",
-        "Atualização amplia a proteção.",
-        "Quarentena restringe acesso ao item."
+        "Upload envia dados.",
+        "Download traz dados.",
+        "Permissão controla o acesso.",
+        "Histórico permite recuperar versões enquanto disponíveis."
       ]
     },
     "cards": [
@@ -8529,18 +8529,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Confirme o efeito observado.",
-    "exemplo_rapido": "Depois de detectar um arquivo, o antivírus pode restringir seu acesso sem apagá-lo imediatamente.",
-    "pegadinha": "Quarentena isola um arquivo e não equivale a restaurar dados.",
+    "como_cai": "Teste quem acessa e o que pode fazer.",
+    "exemplo_rapido": "Baixe um PDF antes de ficar sem conexão para lê-lo localmente.",
+    "pegadinha": "Uma exclusão local pode se propagar pela sincronização.",
     "passo_mental": [
-      "Identifique se o caso trata de tráfego ou arquivo",
-      "Escolha o controle correspondente",
-      "Confirme o efeito observado"
+      "Identifique o local e o proprietário",
+      "Confira permissão e sincronização",
+      "Teste quem acessa e o que pode fazer"
     ],
     "lembre_rapido": [
-      "Antivírus procura ameaça em arquivos e atividades.",
-      "Atualização amplia a proteção.",
-      "Quarentena restringe acesso ao item."
+      "Download traz dados.",
+      "Permissão controla o acesso.",
+      "Histórico permite recuperar versões enquanto disponíveis."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -8553,8 +8553,8 @@
     "numero": "1996",
     "categoria": "INFORMÁTICA · SEGURANÇA E NUVEM",
     "titulo": "Revisão aplicada da disciplina · Resposta à lista errada",
-    "subtitulo": "Antivírus, quarentena e firewall",
-    "icone_principal": "shield",
+    "subtitulo": "Correio eletrônico",
+    "icone_principal": "file-text",
     "conceito_chave": "Uma pessoa respondeu a todos por engano ao tentar responder só a um remetente. Que distinção deve rever?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
@@ -8562,17 +8562,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Identifique se o caso trata de tráfego ou arquivo"
+          "sub": "Identifique remetente e destinatários"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Escolha o controle correspondente"
+          "sub": "Confira o campo ou recurso de envio"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Confirme o efeito observado"
+          "sub": "Diferencie entrega e leitura"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -8580,10 +8580,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Firewall controla tráfego.",
-        "Antivírus procura ameaça em arquivos e atividades.",
-        "Atualização amplia a proteção.",
-        "Quarentena restringe acesso ao item."
+        "CC é cópia visível.",
+        "CCO oculta o endereço dos demais destinatários.",
+        "SMTP participa do envio.",
+        "IMAP sincroniza a caixa com o servidor."
       ]
     },
     "cards": [
@@ -8619,18 +8619,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Confirme o efeito observado.",
-    "exemplo_rapido": "Uma verificação pode detectar um arquivo suspeito e enviá-lo para quarentena.",
-    "pegadinha": "Quarentena isola um arquivo e não equivale a restaurar dados.",
+    "como_cai": "Diferencie entrega e leitura.",
+    "exemplo_rapido": "Para enviar a mensagem original a outra equipe, use encaminhar.",
+    "pegadinha": "Responder a todos pode incluir pessoas que não precisam da resposta.",
     "passo_mental": [
-      "Identifique se o caso trata de tráfego ou arquivo",
-      "Escolha o controle correspondente",
-      "Confirme o efeito observado"
+      "Identifique remetente e destinatários",
+      "Confira o campo ou recurso de envio",
+      "Diferencie entrega e leitura"
     ],
     "lembre_rapido": [
-      "Antivírus procura ameaça em arquivos e atividades.",
-      "Atualização amplia a proteção.",
-      "Quarentena restringe acesso ao item."
+      "CCO oculta o endereço dos demais destinatários.",
+      "SMTP participa do envio.",
+      "IMAP sincroniza a caixa com o servidor."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -8643,8 +8643,8 @@
     "numero": "1997",
     "categoria": "INFORMÁTICA · SEGURANÇA E NUVEM",
     "titulo": "Revisão aplicada da disciplina · Pesquisa no domínio certo",
-    "subtitulo": "Antivírus, quarentena e firewall",
-    "icone_principal": "shield",
+    "subtitulo": "Pesquisa e sintaxe de termos",
+    "icone_principal": "globe",
     "conceito_chave": "Para procurar páginas apenas do domínio da banca em um mecanismo compatível, qual operador usar?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
@@ -8652,17 +8652,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Identifique se o caso trata de tráfego ou arquivo"
+          "sub": "Escolha palavras centrais"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Escolha o controle correspondente"
+          "sub": "Aplique o operador adequado"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Confirme o efeito observado"
+          "sub": "Compare origem e recorte dos resultados"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -8670,10 +8670,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Firewall controla tráfego.",
-        "Antivírus procura ameaça em arquivos e atividades.",
-        "Atualização amplia a proteção.",
-        "Quarentena restringe acesso ao item."
+        "Aspas delimitam frase em buscadores compatíveis.",
+        "site: restringe domínio.",
+        "filetype: filtra formato.",
+        "O sinal de menos pode excluir um termo."
       ]
     },
     "cards": [
@@ -8709,18 +8709,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Confirme o efeito observado.",
-    "exemplo_rapido": "Uma tarefa típica de antivírus é verificar um arquivo recebido.",
-    "pegadinha": "Quarentena isola um arquivo e não equivale a restaurar dados.",
+    "como_cai": "Compare origem e recorte dos resultados.",
+    "exemplo_rapido": "site:ufrn.br Parnamirim restringe a pesquisa ao domínio informado.",
+    "pegadinha": "A sintaxe pode variar entre mecanismos de busca.",
     "passo_mental": [
-      "Identifique se o caso trata de tráfego ou arquivo",
-      "Escolha o controle correspondente",
-      "Confirme o efeito observado"
+      "Escolha palavras centrais",
+      "Aplique o operador adequado",
+      "Compare origem e recorte dos resultados"
     ],
     "lembre_rapido": [
-      "Antivírus procura ameaça em arquivos e atividades.",
-      "Atualização amplia a proteção.",
-      "Quarentena restringe acesso ao item."
+      "site: restringe domínio.",
+      "filetype: filtra formato.",
+      "O sinal de menos pode excluir um termo."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -8823,26 +8823,26 @@
     "numero": "1999",
     "categoria": "INFORMÁTICA · SEGURANÇA E NUVEM",
     "titulo": "Revisão aplicada da disciplina · Verificar arquivo na nuvem",
-    "subtitulo": "Antivírus, quarentena e firewall",
+    "subtitulo": "Cópia de segurança e restauração",
     "icone_principal": "shield",
-    "conceito_chave": "Ao enviar uma cópia de segurança para o serviço, qual leitura melhor comprova que pode ser usada depois?",
+    "conceito_chave": "Depois de enviar uma cópia de segurança para a nuvem, que teste permite verificar se um arquivo dela pode ser recuperado?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Identifique se o caso trata de tráfego ou arquivo"
+          "sub": "Identifique o ponto de recuperação"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Escolha o controle correspondente"
+          "sub": "Selecione a cópia e o destino"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Confirme o efeito observado"
+          "sub": "Teste a restauração em local separado"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -8850,10 +8850,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Firewall controla tráfego.",
-        "Antivírus procura ameaça em arquivos e atividades.",
-        "Atualização amplia a proteção.",
-        "Quarentena restringe acesso ao item."
+        "Completo copia a seleção inteira.",
+        "Incremental usa o último backup da cadeia.",
+        "Diferencial usa o último backup completo.",
+        "Teste abertura e data do arquivo recuperado."
       ]
     },
     "cards": [
@@ -8885,22 +8885,22 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "O teste cobre o caminho completo, da cópia à recuperação."
+        "texto": "Restaurar e abrir uma amostra confirma que ela pode ser lida. Para validar toda a cópia, é preciso testar a recuperação do conjunto."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Confirme o efeito observado.",
-    "exemplo_rapido": "O firewall pode bloquear uma conexão. O antivírus pode detectar código malicioso em um arquivo.",
-    "pegadinha": "Quarentena isola um arquivo e não equivale a restaurar dados.",
+    "como_cai": "Teste a restauração em local separado.",
+    "exemplo_rapido": "Restaure um documento de teste em outra pasta e confira se abre.",
+    "pegadinha": "Sincronizar arquivos e fazer cópia independente cobrem falhas diferentes.",
     "passo_mental": [
-      "Identifique se o caso trata de tráfego ou arquivo",
-      "Escolha o controle correspondente",
-      "Confirme o efeito observado"
+      "Identifique o ponto de recuperação",
+      "Selecione a cópia e o destino",
+      "Teste a restauração em local separado"
     ],
     "lembre_rapido": [
-      "Antivírus procura ameaça em arquivos e atividades.",
-      "Atualização amplia a proteção.",
-      "Quarentena restringe acesso ao item."
+      "Incremental usa o último backup da cadeia.",
+      "Diferencial usa o último backup completo.",
+      "Teste abertura e data do arquivo recuperado."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -8912,27 +8912,27 @@
   {
     "numero": "2000",
     "categoria": "INFORMÁTICA · SEGURANÇA E NUVEM",
-    "titulo": "Revisão aplicada da disciplina · Ameaça e controle multimídia",
-    "subtitulo": "Antivírus, quarentena e firewall",
-    "icone_principal": "shield",
-    "conceito_chave": "Qual decisão distingue um anexo suspeito de uma chamada normal do setor?",
+    "titulo": "Revisão aplicada da disciplina · Verificação de anexo inesperado",
+    "subtitulo": "Vírus, worms, spyware e ameaças",
+    "icone_principal": "alert-triangle",
+    "conceito_chave": "Um e-mail em nome de um setor conhecido contém um anexo inesperado. Qual atitude é adequada antes de abrir o arquivo?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Identifique se o caso trata de tráfego ou arquivo"
+          "sub": "Localize a pista do comportamento"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Escolha o controle correspondente"
+          "sub": "Compare o mecanismo com a finalidade"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Confirme o efeito observado"
+          "sub": "Classifique a ameaça descrita"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -8940,10 +8940,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Firewall controla tráfego.",
-        "Antivírus procura ameaça em arquivos e atividades.",
-        "Atualização amplia a proteção.",
-        "Quarentena restringe acesso ao item."
+        "Vírus costuma ter hospedeiro.",
+        "Worm pode se espalhar autonomamente.",
+        "Spyware coleta dados ocultamente.",
+        "Ransomware bloqueia acesso e exige resgate."
       ]
     },
     "cards": [
@@ -8979,18 +8979,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Confirme o efeito observado.",
-    "exemplo_rapido": "Depois de detectar um arquivo, o antivírus pode restringir seu acesso sem apagá-lo imediatamente.",
-    "pegadinha": "Quarentena isola um arquivo e não equivale a restaurar dados.",
+    "como_cai": "Classifique a ameaça descrita.",
+    "exemplo_rapido": "Uma mensagem imita a central de atendimento para pedir senha por um link.",
+    "pegadinha": "Malware é categoria mais ampla do que vírus.",
     "passo_mental": [
-      "Identifique se o caso trata de tráfego ou arquivo",
-      "Escolha o controle correspondente",
-      "Confirme o efeito observado"
+      "Localize a pista do comportamento",
+      "Compare o mecanismo com a finalidade",
+      "Classifique a ameaça descrita"
     ],
     "lembre_rapido": [
-      "Antivírus procura ameaça em arquivos e atividades.",
-      "Atualização amplia a proteção.",
-      "Quarentena restringe acesso ao item."
+      "Worm pode se espalhar autonomamente.",
+      "Spyware coleta dados ocultamente.",
+      "Ransomware bloqueia acesso e exige resgate."
     ],
     "para_fixar": [
       "Qual dado decide?",

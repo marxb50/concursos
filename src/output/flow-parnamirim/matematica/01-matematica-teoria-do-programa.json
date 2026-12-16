@@ -70,7 +70,7 @@
     ],
     "faixa_destaque": "PERTINÊNCIA E INCLUSÃO",
     "como_cai": "Confira o resultado na representação.",
-    "exemplo_rapido": "A = {1, 2} e B = {2, 3}. Então A ∪ B = {1, 2, 3} e A ∩ B = {2}.",
+    "exemplo_rapido": "Se A = {2, 4}, então 2 ∈ A e {2} ⊆ A.",
     "pegadinha": "Pertinência e inclusão relacionam objetos diferentes.",
     "passo_mental": [
       "Identifique o conjunto ou a base",
@@ -160,7 +160,7 @@
     ],
     "faixa_destaque": "SUBCONJUNTOS",
     "como_cai": "Confira o resultado na representação.",
-    "exemplo_rapido": "U = {1, 2, 3, 4}, A = {1, 2}, B = {2, 3}. A ∖ B = {1}. O complemento de A é {3, 4}.",
+    "exemplo_rapido": "Para {a, b}, há 4 subconjuntos: ∅, {a}, {b} e {a, b}.",
     "pegadinha": "Pertinência e inclusão relacionam objetos diferentes.",
     "passo_mental": [
       "Identifique o conjunto ou a base",
@@ -250,7 +250,7 @@
     ],
     "faixa_destaque": "UNIÃO E INTERSEÇÃO",
     "como_cai": "Confira o resultado na representação.",
-    "exemplo_rapido": "16 estudam Português, 12 Matemática e 5 ambos. Pelo menos uma matéria: 16 + 12 − 5 = 23.",
+    "exemplo_rapido": "A = {1, 2} e B = {2, 3}. Então A ∪ B = {1, 2, 3} e A ∩ B = {2}.",
     "pegadinha": "Pertinência e inclusão relacionam objetos diferentes.",
     "passo_mental": [
       "Identifique o conjunto ou a base",
@@ -340,7 +340,7 @@
     ],
     "faixa_destaque": "DIFERENÇA E COMPLEMENTO",
     "como_cai": "Confira o resultado na representação.",
-    "exemplo_rapido": "−3 é inteiro e racional. 1/4 é racional. √2 é irracional. Todos são reais.",
+    "exemplo_rapido": "U = {1, 2, 3, 4}, A = {1, 2}, B = {2, 3}. A ∖ B = {1}. O complemento de A é {3, 4}.",
     "pegadinha": "Pertinência e inclusão relacionam objetos diferentes.",
     "passo_mental": [
       "Identifique o conjunto ou a base",
@@ -430,7 +430,7 @@
     ],
     "faixa_destaque": "CONTAGEM PELA UNIÃO",
     "como_cai": "Confira o resultado na representação.",
-    "exemplo_rapido": "Se x = 0,333…, então 10x − x = 3. Logo, x = 1/3.",
+    "exemplo_rapido": "16 estudam Português, 12 Matemática e 5 ambos. Pelo menos uma matéria: 16 + 12 − 5 = 23.",
     "pegadinha": "Pertinência e inclusão relacionam objetos diferentes.",
     "passo_mental": [
       "Identifique o conjunto ou a base",
@@ -520,7 +520,7 @@
     ],
     "faixa_destaque": "INTEIROS, RACIONAIS E REAIS",
     "como_cai": "Confira o resultado na representação.",
-    "exemplo_rapido": "√49 = 7. Como 2 não é quadrado perfeito, √2 é irracional.",
+    "exemplo_rapido": "−3 é inteiro e racional. 1/4 é racional. √2 é irracional. Todos são reais.",
     "pegadinha": "Pertinência e inclusão relacionam objetos diferentes.",
     "passo_mental": [
       "Identifique o conjunto ou a base",
@@ -610,7 +610,7 @@
     ],
     "faixa_destaque": "DÍZIMA PERIÓDICA E RACIONALIDADE",
     "como_cai": "Confira o resultado na representação.",
-    "exemplo_rapido": "1011₂ = 1 × 8 + 0 × 4 + 1 × 2 + 1 × 1 = 11₁₀.",
+    "exemplo_rapido": "Se x = 0,333…, então 10x − x = 3. Logo, x = 1/3.",
     "pegadinha": "Pertinência e inclusão relacionam objetos diferentes.",
     "passo_mental": [
       "Identifique o conjunto ou a base",
@@ -700,7 +700,7 @@
     ],
     "faixa_destaque": "RAIZ E IRRACIONALIDADE",
     "como_cai": "Confira o resultado na representação.",
-    "exemplo_rapido": "13 ÷ 2 dá resto 1. 6 dá 0, 3 dá 1, 1 dá 1. Lendo ao contrário: 1101₂.",
+    "exemplo_rapido": "√49 = 7. Como 2 não é quadrado perfeito, √2 é irracional.",
     "pegadinha": "Pertinência e inclusão relacionam objetos diferentes.",
     "passo_mental": [
       "Identifique o conjunto ou a base",
@@ -790,7 +790,7 @@
     ],
     "faixa_destaque": "BINÁRIO PARA DECIMAL",
     "como_cai": "Confira o resultado na representação.",
-    "exemplo_rapido": "Se A = {2, 4}, então 2 ∈ A e {2} ⊆ A.",
+    "exemplo_rapido": "1011₂ = 1 × 8 + 0 × 4 + 1 × 2 + 1 × 1 = 11₁₀.",
     "pegadinha": "Pertinência e inclusão relacionam objetos diferentes.",
     "passo_mental": [
       "Identifique o conjunto ou a base",
@@ -880,7 +880,7 @@
     ],
     "faixa_destaque": "DECIMAL PARA BINÁRIO",
     "como_cai": "Confira o resultado na representação.",
-    "exemplo_rapido": "Para {a, b}, há 4 subconjuntos: ∅, {a}, {b} e {a, b}.",
+    "exemplo_rapido": "13 ÷ 2 dá resto 1. 6 dá 0, 3 dá 1, 1 dá 1. Lendo ao contrário: 1101₂.",
     "pegadinha": "Pertinência e inclusão relacionam objetos diferentes.",
     "passo_mental": [
       "Identifique o conjunto ou a base",
@@ -970,7 +970,7 @@
     ],
     "faixa_destaque": "OPERAÇÕES COM NÚMEROS INTEIROS",
     "como_cai": "Teste o resultado no enunciado.",
-    "exemplo_rapido": "2 + 3 × (5 − 1) = 2 + 3 × 4 = 14.",
+    "exemplo_rapido": "−8 − (−3) = −8 + 3 = −5.",
     "pegadinha": "MDC, MMC e proporcionalidade atendem a pedidos diferentes.",
     "passo_mental": [
       "Anote o total e as partes",
@@ -1060,7 +1060,7 @@
     ],
     "faixa_destaque": "OPERAÇÕES COM FRAÇÕES",
     "como_cai": "Teste o resultado no enunciado.",
-    "exemplo_rapido": "53 = 7 × 7 + 4. Quociente 7, resto 4.",
+    "exemplo_rapido": "1/4 + 2/3 = 3/12 + 8/12 = 11/12.",
     "pegadinha": "MDC, MMC e proporcionalidade atendem a pedidos diferentes.",
     "passo_mental": [
       "Anote o total e as partes",
@@ -1150,7 +1150,7 @@
     ],
     "faixa_destaque": "PRIORIDADE DAS OPERAÇÕES",
     "como_cai": "Teste o resultado no enunciado.",
-    "exemplo_rapido": "135 é divisível por 3, 5 e 9. A soma é 9 e o final é 5.",
+    "exemplo_rapido": "2 + 3 × (5 − 1) = 2 + 3 × 4 = 14.",
     "pegadinha": "MDC, MMC e proporcionalidade atendem a pedidos diferentes.",
     "passo_mental": [
       "Anote o total e as partes",
@@ -1240,7 +1240,7 @@
     ],
     "faixa_destaque": "DIVISÃO COM RESTO",
     "como_cai": "Teste o resultado no enunciado.",
-    "exemplo_rapido": "84 = 2 × 2 × 3 × 7 = 2² × 3 × 7.",
+    "exemplo_rapido": "53 = 7 × 7 + 4. Quociente 7, resto 4.",
     "pegadinha": "MDC, MMC e proporcionalidade atendem a pedidos diferentes.",
     "passo_mental": [
       "Anote o total e as partes",
@@ -1330,7 +1330,7 @@
     ],
     "faixa_destaque": "CRITÉRIOS DE DIVISIBILIDADE",
     "como_cai": "Teste o resultado no enunciado.",
-    "exemplo_rapido": "24 = 2³ × 3 e 36 = 2² × 3². MDC = 2² × 3 = 12.",
+    "exemplo_rapido": "135 é divisível por 3, 5 e 9. A soma é 9 e o final é 5.",
     "pegadinha": "MDC, MMC e proporcionalidade atendem a pedidos diferentes.",
     "passo_mental": [
       "Anote o total e as partes",
@@ -1420,7 +1420,7 @@
     ],
     "faixa_destaque": "FATORAÇÃO EM PRIMOS",
     "como_cai": "Teste o resultado no enunciado.",
-    "exemplo_rapido": "Para 12 e 18, MMC = 2² × 3² = 36.",
+    "exemplo_rapido": "84 = 2 × 2 × 3 × 7 = 2² × 3 × 7.",
     "pegadinha": "MDC, MMC e proporcionalidade atendem a pedidos diferentes.",
     "passo_mental": [
       "Anote o total e as partes",
@@ -1510,7 +1510,7 @@
     ],
     "faixa_destaque": "MÁXIMO DIVISOR COMUM",
     "como_cai": "Teste o resultado no enunciado.",
-    "exemplo_rapido": "Se 3 cadernos custam R$ 24, 5 custam R$ 40 com o mesmo preço unitário.",
+    "exemplo_rapido": "24 = 2³ × 3 e 36 = 2² × 3². MDC = 2² × 3 = 12.",
     "pegadinha": "MDC, MMC e proporcionalidade atendem a pedidos diferentes.",
     "passo_mental": [
       "Anote o total e as partes",
@@ -1600,7 +1600,7 @@
     ],
     "faixa_destaque": "MÍNIMO MÚLTIPLO COMUM",
     "como_cai": "Teste o resultado no enunciado.",
-    "exemplo_rapido": "4 pessoas levam 12 h. Com 6 pessoas no mesmo ritmo, o trabalho leva 4 × 12 ÷ 6 = 8 h.",
+    "exemplo_rapido": "Para 12 e 18, MMC = 2² × 3² = 36.",
     "pegadinha": "MDC, MMC e proporcionalidade atendem a pedidos diferentes.",
     "passo_mental": [
       "Anote o total e as partes",
@@ -1690,7 +1690,7 @@
     ],
     "faixa_destaque": "GRANDEZAS DIRETAMENTE PROPORCIONAIS",
     "como_cai": "Teste o resultado no enunciado.",
-    "exemplo_rapido": "−8 − (−3) = −8 + 3 = −5.",
+    "exemplo_rapido": "Se 3 cadernos custam R$ 24, 5 custam R$ 40 com o mesmo preço unitário.",
     "pegadinha": "MDC, MMC e proporcionalidade atendem a pedidos diferentes.",
     "passo_mental": [
       "Anote o total e as partes",
@@ -1780,7 +1780,7 @@
     ],
     "faixa_destaque": "GRANDEZAS INVERSAMENTE PROPORCIONAIS",
     "como_cai": "Teste o resultado no enunciado.",
-    "exemplo_rapido": "1/4 + 2/3 = 3/12 + 8/12 = 11/12.",
+    "exemplo_rapido": "4 pessoas levam 12 h. Com 6 pessoas no mesmo ritmo, o trabalho leva 4 × 12 ÷ 6 = 8 h.",
     "pegadinha": "MDC, MMC e proporcionalidade atendem a pedidos diferentes.",
     "passo_mental": [
       "Anote o total e as partes",
@@ -1870,7 +1870,7 @@
     ],
     "faixa_destaque": "PERCENTUAL SOBRE UM TOTAL",
     "como_cai": "Confira a ordem de grandeza.",
-    "exemplo_rapido": "R$ 500 a 2% ao mês por 3 meses: J = R$ 30 e M = R$ 530.",
+    "exemplo_rapido": "15% de 240 = 0,15 × 240 = 36.",
     "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
       "Identifique a base e a unidade",
@@ -1960,7 +1960,7 @@
     ],
     "faixa_destaque": "VARIAÇÕES PERCENTUAIS SUCESSIVAS",
     "como_cai": "Confira a ordem de grandeza.",
-    "exemplo_rapido": "R$ 1.000 a 10% por mês, por 2 meses: M = R$ 1.210.",
+    "exemplo_rapido": "R$ 100 × 1,20 × 0,80 = R$ 96. Variação total: queda de 4%.",
     "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
       "Identifique a base e a unidade",
@@ -2050,7 +2050,7 @@
     ],
     "faixa_destaque": "JUROS SIMPLES",
     "como_cai": "Confira a ordem de grandeza.",
-    "exemplo_rapido": "2,5 km = 2.500 m. 1,2 kg = 1.200 g.",
+    "exemplo_rapido": "R$ 500 a 2% ao mês por 3 meses: J = R$ 30 e M = R$ 530.",
     "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
       "Identifique a base e a unidade",
@@ -2140,7 +2140,7 @@
     ],
     "faixa_destaque": "JUROS COMPOSTOS",
     "como_cai": "Confira a ordem de grandeza.",
-    "exemplo_rapido": "1 m² = 10.000 cm². Logo, 0,5 m² = 5.000 cm².",
+    "exemplo_rapido": "R$ 1.000 a 10% por mês, por 2 meses: M = R$ 1.210.",
     "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
       "Identifique a base e a unidade",
@@ -2230,7 +2230,7 @@
     ],
     "faixa_destaque": "COMPRIMENTO E MASSA NO SISTEMA MÉTRICO",
     "como_cai": "Confira a ordem de grandeza.",
-    "exemplo_rapido": "1 m³ = 1.000 dm³. Logo, 0,75 m³ = 750 dm³.",
+    "exemplo_rapido": "2,5 km = 2.500 m. 1,2 kg = 1.200 g.",
     "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
       "Identifique a base e a unidade",
@@ -2320,7 +2320,7 @@
     ],
     "faixa_destaque": "CONVERSÃO DE SUPERFÍCIE",
     "como_cai": "Confira a ordem de grandeza.",
-    "exemplo_rapido": "Uma caixa de 2,5 m³ tem capacidade de 2.500 L.",
+    "exemplo_rapido": "1 m² = 10.000 cm². Logo, 0,5 m² = 5.000 cm².",
     "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
       "Identifique a base e a unidade",
@@ -2410,7 +2410,7 @@
     ],
     "faixa_destaque": "CONVERSÃO DE VOLUME",
     "como_cai": "Confira a ordem de grandeza.",
-    "exemplo_rapido": "Das 8h45 às 10h10 passam 85 minutos.",
+    "exemplo_rapido": "1 m³ = 1.000 dm³. Logo, 0,75 m³ = 750 dm³.",
     "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
       "Identifique a base e a unidade",
@@ -2500,7 +2500,7 @@
     ],
     "faixa_destaque": "CAPACIDADE EM LITROS",
     "como_cai": "Confira a ordem de grandeza.",
-    "exemplo_rapido": "3 itens de R$ 7,80 custam R$ 23,40. De R$ 30,00, sobram R$ 6,60.",
+    "exemplo_rapido": "Uma caixa de 2,5 m³ tem capacidade de 2.500 L.",
     "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
       "Identifique a base e a unidade",
@@ -2590,7 +2590,7 @@
     ],
     "faixa_destaque": "MEDIDAS DE TEMPO",
     "como_cai": "Confira a ordem de grandeza.",
-    "exemplo_rapido": "15% de 240 = 0,15 × 240 = 36.",
+    "exemplo_rapido": "Das 8h45 às 10h10 passam 85 minutos.",
     "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
       "Identifique a base e a unidade",
@@ -2680,7 +2680,7 @@
     ],
     "faixa_destaque": "UNIDADES MONETÁRIAS E TROCO",
     "como_cai": "Confira a ordem de grandeza.",
-    "exemplo_rapido": "R$ 100 × 1,20 × 0,80 = R$ 96. Variação total: queda de 4%.",
+    "exemplo_rapido": "3 itens de R$ 7,80 custam R$ 23,40. De R$ 30,00, sobram R$ 6,60.",
     "pegadinha": "Taxa e tempo precisam estar na mesma unidade.",
     "passo_mental": [
       "Identifique a base e a unidade",
@@ -2770,7 +2770,7 @@
     ],
     "faixa_destaque": "MONÔMIOS SEMELHANTES",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "(x + 3)² = x² + 6x + 9. (x − 3)² = x² − 6x + 9.",
+    "exemplo_rapido": "2x² + 3x² = 5x².",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -2860,7 +2860,7 @@
     ],
     "faixa_destaque": "POLINÔMIO: GRAU E VALOR NUMÉRICO",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "2x + 8 = 2(x + 4). x² − 9 = (x − 3)(x + 3).",
+    "exemplo_rapido": "P(x) = x² − 3x + 2 tem grau 2. P(4) = 16 − 12 + 2 = 6.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -2950,7 +2950,7 @@
     ],
     "faixa_destaque": "QUADRADO DA SOMA E DA DIFERENÇA",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "3x − 5 = 10 → 3x = 15 → x = 5.",
+    "exemplo_rapido": "(x + 3)² = x² + 6x + 9. (x − 3)² = x² − 6x + 9.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -3040,7 +3040,7 @@
     ],
     "faixa_destaque": "FATOR COMUM E DIFERENÇA DE QUADRADOS",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "x² − 5x + 6 = (x − 2)(x − 3) = 0. Soluções: 2 e 3.",
+    "exemplo_rapido": "2x + 8 = 2(x + 4). x² − 9 = (x − 3)(x + 3).",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -3130,7 +3130,7 @@
     ],
     "faixa_destaque": "EQUAÇÃO POLINOMIAL DO PRIMEIRO GRAU",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "x² − 4x + 3 = 0: Δ = 4. Então x = (4 ± 2)/2, ou seja, 1 ou 3.",
+    "exemplo_rapido": "3x − 5 = 10 → 3x = 15 → x = 5.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -3220,7 +3220,7 @@
     ],
     "faixa_destaque": "EQUAÇÃO QUADRÁTICA POR FATORAÇÃO",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "x + y = 7 e x − y = 1. Somando, 2x = 8. Logo, x = 4 e y = 3.",
+    "exemplo_rapido": "x² − 5x + 6 = (x − 2)(x − 3) = 0. Soluções: 2 e 3.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -3310,7 +3310,7 @@
     ],
     "faixa_destaque": "EQUAÇÃO QUADRÁTICA PELO DISCRIMINANTE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "Uma linha (2, 3) vezes a coluna (4, 5)ᵀ dá 2 × 4 + 3 × 5 = 23.",
+    "exemplo_rapido": "x² − 4x + 3 = 0: Δ = 4. Então x = (4 ± 2)/2, ou seja, 1 ou 3.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -3400,7 +3400,7 @@
     ],
     "faixa_destaque": "SISTEMA LINEAR DE DUAS INCÓGNITAS",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "Para linhas (4, 1) e (2, 3), det = 4 × 3 − 1 × 2 = 10.",
+    "exemplo_rapido": "x + y = 7 e x − y = 1. Somando, 2x = 8. Logo, x = 4 e y = 3.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -3490,7 +3490,7 @@
     ],
     "faixa_destaque": "MATRIZES E MULTIPLICAÇÃO",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "2x² + 3x² = 5x².",
+    "exemplo_rapido": "Uma linha (2, 3) vezes a coluna (4, 5)ᵀ dá 2 × 4 + 3 × 5 = 23.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -3580,7 +3580,7 @@
     ],
     "faixa_destaque": "DETERMINANTE 2 × 2",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "P(x) = x² − 3x + 2 tem grau 2. P(4) = 16 − 12 + 2 = 6.",
+    "exemplo_rapido": "Para linhas (4, 1) e (2, 3), det = 4 × 3 − 1 × 2 = 10.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -3670,7 +3670,7 @@
     ],
     "faixa_destaque": "FUNÇÃO AFIM",
     "como_cai": "Confira sinal, domínio ou índice.",
-    "exemplo_rapido": "Em f(x) = x² − 6x + 8, o vértice é (3, −1).",
+    "exemplo_rapido": "f(x) = 2x + 3. f(4) = 11. O intercepto vertical é 3.",
     "pegadinha": "O n-ésimo termo está a n − 1 passos do primeiro.",
     "passo_mental": [
       "Identifique a variável ou posição",
@@ -3760,7 +3760,7 @@
     ],
     "faixa_destaque": "ZERO DE UMA FUNÇÃO AFIM",
     "como_cai": "Confira sinal, domínio ou índice.",
-    "exemplo_rapido": "Se f(x) = 2ˣ, então f(0) = 1 e f(3) = 8.",
+    "exemplo_rapido": "Para f(x) = 3x − 12, temos 3x − 12 = 0 e x = 4.",
     "pegadinha": "O n-ésimo termo está a n − 1 passos do primeiro.",
     "passo_mental": [
       "Identifique a variável ou posição",
@@ -3850,7 +3850,7 @@
     ],
     "faixa_destaque": "FUNÇÃO QUADRÁTICA E VÉRTICE",
     "como_cai": "Confira sinal, domínio ou índice.",
-    "exemplo_rapido": "log₂ 8 = 3 porque 2³ = 8.",
+    "exemplo_rapido": "Em f(x) = x² − 6x + 8, o vértice é (3, −1).",
     "pegadinha": "O n-ésimo termo está a n − 1 passos do primeiro.",
     "passo_mental": [
       "Identifique a variável ou posição",
@@ -3940,7 +3940,7 @@
     ],
     "faixa_destaque": "FUNÇÃO EXPONENCIAL",
     "como_cai": "Confira sinal, domínio ou índice.",
-    "exemplo_rapido": "sen(0) = 0 e sen(2π) = 0. cos(0) = 1 e cos(2π) = 1.",
+    "exemplo_rapido": "Se f(x) = 2ˣ, então f(0) = 1 e f(3) = 8.",
     "pegadinha": "O n-ésimo termo está a n − 1 passos do primeiro.",
     "passo_mental": [
       "Identifique a variável ou posição",
@@ -4030,7 +4030,7 @@
     ],
     "faixa_destaque": "FUNÇÃO LOGARÍTMICA",
     "como_cai": "Confira sinal, domínio ou índice.",
-    "exemplo_rapido": "aₙ = n² dá 1, 4, 9, 16, 25 para n = 1, 2, 3, 4, 5.",
+    "exemplo_rapido": "log₂ 8 = 3 porque 2³ = 8.",
     "pegadinha": "O n-ésimo termo está a n − 1 passos do primeiro.",
     "passo_mental": [
       "Identifique a variável ou posição",
@@ -4120,7 +4120,7 @@
     ],
     "faixa_destaque": "FUNÇÕES TRIGONOMÉTRICAS E PERÍODO",
     "como_cai": "Confira sinal, domínio ou índice.",
-    "exemplo_rapido": "PA 3, 7, 11, ...: a₆ = 3 + 5 × 4 = 23.",
+    "exemplo_rapido": "sen(0) = 0 e sen(2π) = 0. cos(0) = 1 e cos(2π) = 1.",
     "pegadinha": "O n-ésimo termo está a n − 1 passos do primeiro.",
     "passo_mental": [
       "Identifique a variável ou posição",
@@ -4210,7 +4210,7 @@
     ],
     "faixa_destaque": "SEQUÊNCIAS E REGRA DE FORMAÇÃO",
     "como_cai": "Confira sinal, domínio ou índice.",
-    "exemplo_rapido": "PG 2, 6, 18, ...: a₅ = 2 × 3⁴ = 162.",
+    "exemplo_rapido": "aₙ = n² dá 1, 4, 9, 16, 25 para n = 1, 2, 3, 4, 5.",
     "pegadinha": "O n-ésimo termo está a n − 1 passos do primeiro.",
     "passo_mental": [
       "Identifique a variável ou posição",
@@ -4300,7 +4300,7 @@
     ],
     "faixa_destaque": "PROGRESSÃO ARITMÉTICA",
     "como_cai": "Confira sinal, domínio ou índice.",
-    "exemplo_rapido": "PA 2, 4, 6, 8: soma 20. PG 2, 4, 8, 16: soma 30.",
+    "exemplo_rapido": "PA 3, 7, 11, ...: a₆ = 3 + 5 × 4 = 23.",
     "pegadinha": "O n-ésimo termo está a n − 1 passos do primeiro.",
     "passo_mental": [
       "Identifique a variável ou posição",
@@ -4390,7 +4390,7 @@
     ],
     "faixa_destaque": "PROGRESSÃO GEOMÉTRICA",
     "como_cai": "Confira sinal, domínio ou índice.",
-    "exemplo_rapido": "f(x) = 2x + 3. f(4) = 11. O intercepto vertical é 3.",
+    "exemplo_rapido": "PG 2, 6, 18, ...: a₅ = 2 × 3⁴ = 162.",
     "pegadinha": "O n-ésimo termo está a n − 1 passos do primeiro.",
     "passo_mental": [
       "Identifique a variável ou posição",
@@ -4480,7 +4480,7 @@
     ],
     "faixa_destaque": "SOMA DOS TERMOS DE PA E PG",
     "como_cai": "Confira sinal, domínio ou índice.",
-    "exemplo_rapido": "Para f(x) = 3x − 12, temos 3x − 12 = 0 e x = 4.",
+    "exemplo_rapido": "PA 2, 4, 6, 8: soma 20. PG 2, 4, 8, 16: soma 30.",
     "pegadinha": "O n-ésimo termo está a n − 1 passos do primeiro.",
     "passo_mental": [
       "Identifique a variável ou posição",
@@ -4570,7 +4570,7 @@
     ],
     "faixa_destaque": "CONGRUÊNCIA NO PLANO",
     "como_cai": "Verifique a relação espacial.",
-    "exemplo_rapido": "Ao duplicar as arestas de um cubo, sua área quadruplica e o volume fica oito vezes maior.",
+    "exemplo_rapido": "Dois triângulos com lados 3 cm, 4 cm e 5 cm são congruentes.",
     "pegadinha": "No espaço, retas que não se cruzam podem ser reversas.",
     "passo_mental": [
       "Identifique figura e elementos",
@@ -4660,7 +4660,7 @@
     ],
     "faixa_destaque": "SEMELHANÇA NO PLANO",
     "como_cai": "Verifique a relação espacial.",
-    "exemplo_rapido": "Em um cubo, uma aresta vertical e uma aresta horizontal sem plano comum são reversas.",
+    "exemplo_rapido": "Triângulos de lados 3, 4, 5 e 6, 8, 10 têm fator linear 2.",
     "pegadinha": "No espaço, retas que não se cruzam podem ser reversas.",
     "passo_mental": [
       "Identifique figura e elementos",
@@ -4750,7 +4750,7 @@
     ],
     "faixa_destaque": "FATORES DE ESCALA",
     "como_cai": "Verifique a relação espacial.",
-    "exemplo_rapido": "Duas arestas de um cubo que saem do mesmo vértice e formam 90° são perpendiculares.",
+    "exemplo_rapido": "Ao duplicar as arestas de um cubo, sua área quadruplica e o volume fica oito vezes maior.",
     "pegadinha": "No espaço, retas que não se cruzam podem ser reversas.",
     "passo_mental": [
       "Identifique figura e elementos",
@@ -4840,7 +4840,7 @@
     ],
     "faixa_destaque": "RETAS PARALELAS E REVERSAS",
     "como_cai": "Verifique a relação espacial.",
-    "exemplo_rapido": "Uma aresta vertical do cubo é perpendicular ao plano de sua face inferior.",
+    "exemplo_rapido": "Em um cubo, uma aresta vertical e uma aresta horizontal sem plano comum são reversas.",
     "pegadinha": "No espaço, retas que não se cruzam podem ser reversas.",
     "passo_mental": [
       "Identifique figura e elementos",
@@ -4930,7 +4930,7 @@
     ],
     "faixa_destaque": "RETAS PERPENDICULARES NO ESPAÇO",
     "como_cai": "Verifique a relação espacial.",
-    "exemplo_rapido": "Topo e base de um cubo são paralelos. Uma parede lateral e a base são perpendiculares.",
+    "exemplo_rapido": "Duas arestas de um cubo que saem do mesmo vértice e formam 90° são perpendiculares.",
     "pegadinha": "No espaço, retas que não se cruzam podem ser reversas.",
     "passo_mental": [
       "Identifique figura e elementos",
@@ -5020,7 +5020,7 @@
     ],
     "faixa_destaque": "RETA PERPENDICULAR A UM PLANO",
     "como_cai": "Verifique a relação espacial.",
-    "exemplo_rapido": "O pentágono tem (5 − 2) × 180° = 540°.",
+    "exemplo_rapido": "Uma aresta vertical do cubo é perpendicular ao plano de sua face inferior.",
     "pegadinha": "No espaço, retas que não se cruzam podem ser reversas.",
     "passo_mental": [
       "Identifique figura e elementos",
@@ -5110,7 +5110,7 @@
     ],
     "faixa_destaque": "PLANOS PARALELOS E PERPENDICULARES",
     "como_cai": "Verifique a relação espacial.",
-    "exemplo_rapido": "Cubo e prisma triangular são poliedros. A esfera tem superfície curva.",
+    "exemplo_rapido": "Topo e base de um cubo são paralelos. Uma parede lateral e a base são perpendiculares.",
     "pegadinha": "No espaço, retas que não se cruzam podem ser reversas.",
     "passo_mental": [
       "Identifique figura e elementos",
@@ -5200,7 +5200,7 @@
     ],
     "faixa_destaque": "POLÍGONOS CONVEXOS E ÂNGULOS",
     "como_cai": "Verifique a relação espacial.",
-    "exemplo_rapido": "Cubo: 8 − 12 + 6 = 2.",
+    "exemplo_rapido": "O pentágono tem (5 − 2) × 180° = 540°.",
     "pegadinha": "No espaço, retas que não se cruzam podem ser reversas.",
     "passo_mental": [
       "Identifique figura e elementos",
@@ -5290,7 +5290,7 @@
     ],
     "faixa_destaque": "POLIEDROS E CORPOS REDONDOS",
     "como_cai": "Verifique a relação espacial.",
-    "exemplo_rapido": "Dois triângulos com lados 3 cm, 4 cm e 5 cm são congruentes.",
+    "exemplo_rapido": "Cubo e prisma triangular são poliedros. A esfera tem superfície curva.",
     "pegadinha": "No espaço, retas que não se cruzam podem ser reversas.",
     "passo_mental": [
       "Identifique figura e elementos",
@@ -5380,7 +5380,7 @@
     ],
     "faixa_destaque": "RELAÇÃO DE EULER",
     "como_cai": "Verifique a relação espacial.",
-    "exemplo_rapido": "Triângulos de lados 3, 4, 5 e 6, 8, 10 têm fator linear 2.",
+    "exemplo_rapido": "Cubo: 8 − 12 + 6 = 2.",
     "pegadinha": "No espaço, retas que não se cruzam podem ser reversas.",
     "passo_mental": [
       "Identifique figura e elementos",
@@ -5470,7 +5470,7 @@
     ],
     "faixa_destaque": "ÁREA E PERÍMETRO DO TRIÂNGULO",
     "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Para r = 3 cm, C = 6π cm e A = 9π cm².",
+    "exemplo_rapido": "Triângulo retângulo de lados 3, 4 e 5 cm: A = 6 cm² e P = 12 cm.",
     "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
     "passo_mental": [
       "Identifique base, altura e raio",
@@ -5560,7 +5560,7 @@
     ],
     "faixa_destaque": "ÁREAS DE QUADRILÁTEROS",
     "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Hexágono regular de lado 4 cm: P = 24 cm e apótema = 2√3 cm. A = 24√3 cm².",
+    "exemplo_rapido": "Retângulo 6 × 4 cm: 24 cm². Trapézio com bases 8 e 4 cm e altura 3 cm: 18 cm².",
     "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
     "passo_mental": [
       "Identifique base, altura e raio",
@@ -5650,7 +5650,7 @@
     ],
     "faixa_destaque": "PERÍMETRO E ÁREA DO CÍRCULO",
     "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Prisma reto de base 3 × 4 cm e altura 5 cm: V = 60 cm³ e A_total = 94 cm².",
+    "exemplo_rapido": "Para r = 3 cm, C = 6π cm e A = 9π cm².",
     "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
     "passo_mental": [
       "Identifique base, altura e raio",
@@ -5740,7 +5740,7 @@
     ],
     "faixa_destaque": "ÁREA DE POLÍGONO REGULAR",
     "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Com r = 2 cm e h = 5 cm, V = 20π cm³ e A_total = 28π cm².",
+    "exemplo_rapido": "Hexágono regular de lado 4 cm: P = 24 cm e apótema = 2√3 cm. A = 24√3 cm².",
     "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
     "passo_mental": [
       "Identifique base, altura e raio",
@@ -5830,7 +5830,7 @@
     ],
     "faixa_destaque": "PRISMA RETO: ÁREA E VOLUME",
     "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Base quadrada de lado 6 cm e altura 4 cm: V = 48 cm³. Em pirâmide reta, A_total = 96 cm².",
+    "exemplo_rapido": "Prisma reto de base 3 × 4 cm e altura 5 cm: V = 60 cm³ e A_total = 94 cm².",
     "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
     "passo_mental": [
       "Identifique base, altura e raio",
@@ -5920,7 +5920,7 @@
     ],
     "faixa_destaque": "CILINDRO RETO: ÁREA E VOLUME",
     "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Com r = 3 cm, h = 4 cm e g = 5 cm: V = 12π cm³ e A_total = 24π cm².",
+    "exemplo_rapido": "Com r = 2 cm e h = 5 cm, V = 20π cm³ e A_total = 28π cm².",
     "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
     "passo_mental": [
       "Identifique base, altura e raio",
@@ -6010,7 +6010,7 @@
     ],
     "faixa_destaque": "PIRÂMIDE: ÁREA E VOLUME",
     "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Se r = 3 cm, A = 36π cm² e V = 36π cm³.",
+    "exemplo_rapido": "Base quadrada de lado 6 cm e altura 4 cm: V = 48 cm³. Em pirâmide reta, A_total = 96 cm².",
     "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
     "passo_mental": [
       "Identifique base, altura e raio",
@@ -6100,7 +6100,7 @@
     ],
     "faixa_destaque": "CONE RETO: ÁREA E VOLUME",
     "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Quadrado de lado 5 cm: A = 25 cm². Losango de diagonais 6 e 8 cm: A = 24 cm².",
+    "exemplo_rapido": "Com r = 3 cm, h = 4 cm e g = 5 cm: V = 12π cm³ e A_total = 24π cm².",
     "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
     "passo_mental": [
       "Identifique base, altura e raio",
@@ -6190,7 +6190,7 @@
     ],
     "faixa_destaque": "ESFERA: ÁREA E VOLUME",
     "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Triângulo retângulo de lados 3, 4 e 5 cm: A = 6 cm² e P = 12 cm.",
+    "exemplo_rapido": "Se r = 3 cm, A = 36π cm² e V = 36π cm³.",
     "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
     "passo_mental": [
       "Identifique base, altura e raio",
@@ -6280,7 +6280,7 @@
     ],
     "faixa_destaque": "QUADRADO, LOSANGO E PARALELOGRAMO",
     "como_cai": "Confira a unidade do resultado.",
-    "exemplo_rapido": "Retângulo 6 × 4 cm: 24 cm². Trapézio com bases 8 e 4 cm e altura 3 cm: 18 cm².",
+    "exemplo_rapido": "Quadrado de lado 5 cm: A = 25 cm². Losango de diagonais 6 e 8 cm: A = 24 cm².",
     "pegadinha": "Área, perímetro e volume pedem unidades diferentes.",
     "passo_mental": [
       "Identifique base, altura e raio",
@@ -6370,7 +6370,7 @@
     ],
     "faixa_destaque": "TEOREMA DE TALES",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "Se m = 9 e n = 16, c = 25 e h = 12. Os catetos valem 15 e 20.",
+    "exemplo_rapido": "Se 3/6 = x/10, então 6x = 30 e x = 5.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -6460,7 +6460,7 @@
     ],
     "faixa_destaque": "TEOREMA DE PITÁGORAS",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "Se 2 × 6 = 3 × x, então x = 4.",
+    "exemplo_rapido": "Com catetos 6 e 8 cm, a hipotenusa mede √(36 + 64) = 10 cm.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -6550,7 +6550,7 @@
     ],
     "faixa_destaque": "PROJEÇÕES NA HIPOTENUSA",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "Para catetos oposto 3 e adjacente 4, sen = 3/5, cos = 4/5 e tg = 3/4.",
+    "exemplo_rapido": "Se m = 9 e n = 16, c = 25 e h = 12. Os catetos valem 15 e 20.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -6640,7 +6640,7 @@
     ],
     "faixa_destaque": "RELAÇÕES MÉTRICAS NO CÍRCULO",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "Com hipotenusa 10 cm e ângulo de 30°, o cateto oposto mede 5 cm.",
+    "exemplo_rapido": "Se 2 × 6 = 3 × x, então x = 4.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -6730,7 +6730,7 @@
     ],
     "faixa_destaque": "SENO, COSSENO E TANGENTE",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "A = (0, 0) e B = (6, 8). O ponto médio é (3, 4) e a distância é 10.",
+    "exemplo_rapido": "Para catetos oposto 3 e adjacente 4, sen = 3/5, cos = 4/5 e tg = 3/4.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -6820,7 +6820,7 @@
     ],
     "faixa_destaque": "ÂNGULOS NOTÁVEIS",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "Por (0, 1) e (2, 5), m = (5 − 1)/(2 − 0) = 2. Logo, y = 2x + 1.",
+    "exemplo_rapido": "Com hipotenusa 10 cm e ângulo de 30°, o cateto oposto mede 5 cm.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -6910,7 +6910,7 @@
     ],
     "faixa_destaque": "PONTO MÉDIO E DISTÂNCIA ENTRE PONTOS",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "y = 2x + 3 e y = −x/2 + 1 são perpendiculares.",
+    "exemplo_rapido": "A = (0, 0) e B = (6, 8). O ponto médio é (3, 4) e a distância é 10.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -7000,7 +7000,7 @@
     ],
     "faixa_destaque": "EQUAÇÃO REDUZIDA DA RETA",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "(x − 2)² + (y + 1)² = 9. Centro (2, −1), raio 3.",
+    "exemplo_rapido": "Por (0, 1) e (2, 5), m = (5 − 1)/(2 − 0) = 2. Logo, y = 2x + 1.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -7090,7 +7090,7 @@
     ],
     "faixa_destaque": "PARALELISMO E PERPENDICULARIDADE NO PLANO",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "Se 3/6 = x/10, então 6x = 30 e x = 5.",
+    "exemplo_rapido": "y = 2x + 3 e y = −x/2 + 1 são perpendiculares.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -7180,7 +7180,7 @@
     ],
     "faixa_destaque": "EQUAÇÃO DA CIRCUNFERÊNCIA",
     "como_cai": "Confira ângulo, escala e sinais.",
-    "exemplo_rapido": "Com catetos 6 e 8 cm, a hipotenusa mede √(36 + 64) = 10 cm.",
+    "exemplo_rapido": "(x − 2)² + (y + 1)² = 9. Centro (2, −1), raio 3.",
     "pegadinha": "O cateto oposto muda quando muda o ângulo de referência.",
     "passo_mental": [
       "Marque os segmentos ou pontos",
@@ -7270,7 +7270,7 @@
     ],
     "faixa_destaque": "LEITURA DE TABELA",
     "como_cai": "Interprete a unidade do resultado.",
-    "exemplo_rapido": "Segunda tem 10 e terça tem 15. Terça tem 5 a mais, um aumento de 50% sobre segunda.",
+    "exemplo_rapido": "Segunda: 14 atendimentos. Terça: 21. Diferença: 7.",
     "pegadinha": "Gráficos com escala alterada podem mudar a impressão visual.",
     "passo_mental": [
       "Leia títulos, dados e eixos",
@@ -7360,7 +7360,7 @@
     ],
     "faixa_destaque": "FREQUÊNCIA RELATIVA",
     "como_cai": "Interprete a unidade do resultado.",
-    "exemplo_rapido": "De 18 para 24 atendimentos, a variação foi +6.",
+    "exemplo_rapido": "12 de 40 formulários chegaram por e-mail. Frequência: 12/40 = 30%.",
     "pegadinha": "Gráficos com escala alterada podem mudar a impressão visual.",
     "passo_mental": [
       "Leia títulos, dados e eixos",
@@ -7450,7 +7450,7 @@
     ],
     "faixa_destaque": "GRÁFICO DE COLUNAS",
     "como_cai": "Interprete a unidade do resultado.",
-    "exemplo_rapido": "Uma categoria com 25% dos casos ocupa 90°.",
+    "exemplo_rapido": "Segunda tem 10 e terça tem 15. Terça tem 5 a mais, um aumento de 50% sobre segunda.",
     "pegadinha": "Gráficos com escala alterada podem mudar a impressão visual.",
     "passo_mental": [
       "Leia títulos, dados e eixos",
@@ -7540,7 +7540,7 @@
     ],
     "faixa_destaque": "GRÁFICO DE LINHAS",
     "como_cai": "Interprete a unidade do resultado.",
-    "exemplo_rapido": "Para 6, 7 e 11, a média é 24/3 = 8.",
+    "exemplo_rapido": "De 18 para 24 atendimentos, a variação foi +6.",
     "pegadinha": "Gráficos com escala alterada podem mudar a impressão visual.",
     "passo_mental": [
       "Leia títulos, dados e eixos",
@@ -7630,7 +7630,7 @@
     ],
     "faixa_destaque": "GRÁFICO DE SETORES",
     "como_cai": "Interprete a unidade do resultado.",
-    "exemplo_rapido": "Notas 6 e 8 com pesos 1 e 3: média = (6 + 24)/4 = 7,5.",
+    "exemplo_rapido": "Uma categoria com 25% dos casos ocupa 90°.",
     "pegadinha": "Gráficos com escala alterada podem mudar a impressão visual.",
     "passo_mental": [
       "Leia títulos, dados e eixos",
@@ -7720,7 +7720,7 @@
     ],
     "faixa_destaque": "MÉDIA ARITMÉTICA",
     "como_cai": "Interprete a unidade do resultado.",
-    "exemplo_rapido": "Em 2, 4, 9, 10, a mediana é (4 + 9)/2 = 6,5.",
+    "exemplo_rapido": "Para 6, 7 e 11, a média é 24/3 = 8.",
     "pegadinha": "Gráficos com escala alterada podem mudar a impressão visual.",
     "passo_mental": [
       "Leia títulos, dados e eixos",
@@ -7810,7 +7810,7 @@
     ],
     "faixa_destaque": "MÉDIA PONDERADA",
     "como_cai": "Interprete a unidade do resultado.",
-    "exemplo_rapido": "Em 2, 3, 3, 7, 8, a moda é 3.",
+    "exemplo_rapido": "Notas 6 e 8 com pesos 1 e 3: média = (6 + 24)/4 = 7,5.",
     "pegadinha": "Gráficos com escala alterada podem mudar a impressão visual.",
     "passo_mental": [
       "Leia títulos, dados e eixos",
@@ -7900,7 +7900,7 @@
     ],
     "faixa_destaque": "MEDIANA",
     "como_cai": "Interprete a unidade do resultado.",
-    "exemplo_rapido": "Barras para 90 e 100 parecem muito diferentes se o eixo começa em 89.",
+    "exemplo_rapido": "Em 2, 4, 9, 10, a mediana é (4 + 9)/2 = 6,5.",
     "pegadinha": "Gráficos com escala alterada podem mudar a impressão visual.",
     "passo_mental": [
       "Leia títulos, dados e eixos",
@@ -7990,7 +7990,7 @@
     ],
     "faixa_destaque": "MODA",
     "como_cai": "Interprete a unidade do resultado.",
-    "exemplo_rapido": "Segunda: 14 atendimentos. Terça: 21. Diferença: 7.",
+    "exemplo_rapido": "Em 2, 3, 3, 7, 8, a moda é 3.",
     "pegadinha": "Gráficos com escala alterada podem mudar a impressão visual.",
     "passo_mental": [
       "Leia títulos, dados e eixos",
@@ -8080,7 +8080,7 @@
     ],
     "faixa_destaque": "EIXO TRUNCADO EM GRÁFICO",
     "como_cai": "Interprete a unidade do resultado.",
-    "exemplo_rapido": "12 de 40 formulários chegaram por e-mail. Frequência: 12/40 = 30%.",
+    "exemplo_rapido": "Barras para 90 e 100 parecem muito diferentes se o eixo começa em 89.",
     "pegadinha": "Gráficos com escala alterada podem mudar a impressão visual.",
     "passo_mental": [
       "Leia títulos, dados e eixos",
@@ -8170,7 +8170,7 @@
     ],
     "faixa_destaque": "PRINCÍPIO MULTIPLICATIVO",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Com 4 símbolos e 3 posições, há 4³ = 64 códigos.",
+    "exemplo_rapido": "3 camisas e 2 calças formam 3 × 2 = 6 combinações de peças.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -8260,7 +8260,7 @@
     ],
     "faixa_destaque": "ARRANJO SIMPLES",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "4 livros diferentes podem ser ordenados de 4! = 24 modos.",
+    "exemplo_rapido": "Para presidente e vice entre 5 pessoas, há 5 × 4 = 20 escolhas.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -8350,7 +8350,7 @@
     ],
     "faixa_destaque": "ARRANJO COM REPETIÇÃO",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "A palavra ANA tem 3!/2! = 3 anagramas distintos.",
+    "exemplo_rapido": "Com 4 símbolos e 3 posições, há 4³ = 64 códigos.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -8440,7 +8440,7 @@
     ],
     "faixa_destaque": "PERMUTAÇÃO SIMPLES",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Escolher 2 de 5 pessoas dá 5 × 4/2! = 10 duplas.",
+    "exemplo_rapido": "4 livros diferentes podem ser ordenados de 4! = 24 modos.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -8530,7 +8530,7 @@
     ],
     "faixa_destaque": "PERMUTAÇÃO COM REPETIÇÃO",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Escolher 2 bolas entre 3 sabores, permitindo repetição: C(4, 2) = 6.",
+    "exemplo_rapido": "A palavra ANA tem 3!/2! = 3 anagramas distintos.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -8620,7 +8620,7 @@
     ],
     "faixa_destaque": "COMBINAÇÃO SIMPLES",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Em um dado honesto, P(número par) = 3/6 = 1/2.",
+    "exemplo_rapido": "Escolher 2 de 5 pessoas dá 5 × 4/2! = 10 duplas.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -8710,7 +8710,7 @@
     ],
     "faixa_destaque": "COMBINAÇÃO COM REPETIÇÃO",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Em dois lançamentos de moeda honesta, P(pelo menos uma cara) = 1 − 1/4 = 3/4.",
+    "exemplo_rapido": "Escolher 2 bolas entre 3 sabores, permitindo repetição: C(4, 2) = 6.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -8800,7 +8800,7 @@
     ],
     "faixa_destaque": "PROBABILIDADE EM ESPAÇO EQUIPROVÁVEL",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "De 12 fichas digitais, 3 estão atrasadas. P(atraso dado que é digital) = 3/12 = 25%.",
+    "exemplo_rapido": "Em um dado honesto, P(número par) = 3/6 = 1/2.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -8890,7 +8890,7 @@
     ],
     "faixa_destaque": "EVENTO COMPLEMENTAR",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "3 camisas e 2 calças formam 3 × 2 = 6 combinações de peças.",
+    "exemplo_rapido": "Em dois lançamentos de moeda honesta, P(pelo menos uma cara) = 1 − 1/4 = 3/4.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -8980,7 +8980,7 @@
     ],
     "faixa_destaque": "PROBABILIDADE CONDICIONAL",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Para presidente e vice entre 5 pessoas, há 5 × 4 = 20 escolhas.",
+    "exemplo_rapido": "De 12 fichas digitais, 3 estão atrasadas. P(atraso dado que é digital) = 3/12 = 25%.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",

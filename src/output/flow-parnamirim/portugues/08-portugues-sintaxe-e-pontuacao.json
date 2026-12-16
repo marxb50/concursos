@@ -70,7 +70,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Classifique o predicado.",
-    "exemplo_rapido": "“Atenção!” é frase sem verbo. “A equipe chegou.” é período simples.",
+    "exemplo_rapido": "“Os livros novos chegaram.” Núcleo: livros.",
     "pegadinha": "A expressão plural próxima do verbo pode ser um complemento.",
     "passo_mental": [
       "Localize o núcleo verbal",
@@ -160,7 +160,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Classifique o predicado.",
-    "exemplo_rapido": "“A equipe vai entregar as fichas.” Há uma oração.",
+    "exemplo_rapido": "“Rui e Lia chegaram.” Núcleos: Rui e Lia.",
     "pegadinha": "A expressão plural próxima do verbo pode ser um complemento.",
     "passo_mental": [
       "Localize o núcleo verbal",
@@ -182,10 +182,10 @@
   {
     "numero": "703",
     "categoria": "PORTUGUÊS · SINTAXE",
-    "titulo": "Identificação do sujeito · Visita sem nome",
+    "titulo": "Identificação do sujeito · Sujeito do primeiro verbo",
     "subtitulo": "Sujeito, predicado e período simples",
     "icone_principal": "file-text",
-    "conceito_chave": "Qual classificação se aplica ao sujeito em “Telefonaram ontem à tarde, mas ninguém sabe quem ligou.”?",
+    "conceito_chave": "Em “Telefonaram ontem à tarde, mas ninguém sabe quem ligou”, como se classifica o sujeito de “telefonaram”, sem contexto anterior?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -245,12 +245,12 @@
       {
         "titulo": "COMENTÁRIO",
         "icone": "scale",
-        "texto": "O verbo na terceira pessoa do plural não tem agente identificável."
+        "texto": "Sem antecedente para o plural, “telefonaram” tem sujeito indeterminado. Já “ninguém” é o sujeito expresso de “sabe”."
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Classifique o predicado.",
-    "exemplo_rapido": "“Os livros novos chegaram.” Núcleo: livros.",
+    "exemplo_rapido": "“Bateram à porta.” A frase isolada deixa o agente indefinido.",
     "pegadinha": "A expressão plural próxima do verbo pode ser um complemento.",
     "passo_mental": [
       "Localize o núcleo verbal",
@@ -340,7 +340,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Classifique o predicado.",
-    "exemplo_rapido": "“Rui e Lia chegaram.” Núcleos: Rui e Lia.",
+    "exemplo_rapido": "“Chegamos cedo.” Sujeito recuperado: nós.",
     "pegadinha": "A expressão plural próxima do verbo pode ser um complemento.",
     "passo_mental": [
       "Localize o núcleo verbal",
@@ -430,7 +430,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Classifique o predicado.",
-    "exemplo_rapido": "“Chegamos cedo.” Sujeito recuperado: nós.",
+    "exemplo_rapido": "“Havia vinte livros na caixa.”",
     "pegadinha": "A expressão plural próxima do verbo pode ser um complemento.",
     "passo_mental": [
       "Localize o núcleo verbal",
@@ -520,7 +520,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Classifique o predicado.",
-    "exemplo_rapido": "“Bateram à porta.” A frase isolada deixa o agente indefinido.",
+    "exemplo_rapido": "“Havia vinte livros na caixa.”",
     "pegadinha": "A expressão plural próxima do verbo pode ser um complemento.",
     "passo_mental": [
       "Localize o núcleo verbal",
@@ -610,7 +610,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Classifique o predicado.",
-    "exemplo_rapido": "“Havia vinte livros na caixa.”",
+    "exemplo_rapido": "“Bateram à porta.” A frase isolada deixa o agente indefinido.",
     "pegadinha": "A expressão plural próxima do verbo pode ser um complemento.",
     "passo_mental": [
       "Localize o núcleo verbal",
@@ -700,7 +700,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Classifique o predicado.",
-    "exemplo_rapido": "“A equipe concluiu a tarefa.”",
+    "exemplo_rapido": "“Os livros novos chegaram.” Núcleo: livros.",
     "pegadinha": "A expressão plural próxima do verbo pode ser um complemento.",
     "passo_mental": [
       "Localize o núcleo verbal",
@@ -790,7 +790,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Classifique o predicado.",
-    "exemplo_rapido": "“O relatório está pronto.”",
+    "exemplo_rapido": "“Rui e Lia chegaram.” Núcleos: Rui e Lia.",
     "pegadinha": "A expressão plural próxima do verbo pode ser um complemento.",
     "passo_mental": [
       "Localize o núcleo verbal",
@@ -880,7 +880,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Classifique o predicado.",
-    "exemplo_rapido": "“Os visitantes saíram satisfeitos.”",
+    "exemplo_rapido": "“Chegamos cedo.” Sujeito recuperado: nós.",
     "pegadinha": "A expressão plural próxima do verbo pode ser um complemento.",
     "passo_mental": [
       "Localize o núcleo verbal",
@@ -970,7 +970,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Classifique o predicado.",
-    "exemplo_rapido": "“Atenção!” é frase sem verbo. “A equipe chegou.” é período simples.",
+    "exemplo_rapido": "“A equipe concluiu a tarefa.”",
     "pegadinha": "A expressão plural próxima do verbo pode ser um complemento.",
     "passo_mental": [
       "Localize o núcleo verbal",
@@ -1060,7 +1060,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Classifique o predicado.",
-    "exemplo_rapido": "“A equipe vai entregar as fichas.” Há uma oração.",
+    "exemplo_rapido": "“O relatório está pronto.”",
     "pegadinha": "A expressão plural próxima do verbo pode ser um complemento.",
     "passo_mental": [
       "Localize o núcleo verbal",
@@ -1150,7 +1150,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Classifique o predicado.",
-    "exemplo_rapido": "“Os livros novos chegaram.” Núcleo: livros.",
+    "exemplo_rapido": "“Os visitantes saíram satisfeitos.”",
     "pegadinha": "A expressão plural próxima do verbo pode ser um complemento.",
     "passo_mental": [
       "Localize o núcleo verbal",
@@ -1240,7 +1240,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Classifique o predicado.",
-    "exemplo_rapido": "“Rui e Lia chegaram.” Núcleos: Rui e Lia.",
+    "exemplo_rapido": "“A equipe concluiu a tarefa.”",
     "pegadinha": "A expressão plural próxima do verbo pode ser um complemento.",
     "passo_mental": [
       "Localize o núcleo verbal",
@@ -1330,7 +1330,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Classifique o predicado.",
-    "exemplo_rapido": "“Chegamos cedo.” Sujeito recuperado: nós.",
+    "exemplo_rapido": "“O relatório está pronto.”",
     "pegadinha": "A expressão plural próxima do verbo pode ser um complemento.",
     "passo_mental": [
       "Localize o núcleo verbal",
@@ -1420,7 +1420,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Classifique o predicado.",
-    "exemplo_rapido": "“Bateram à porta.” A frase isolada deixa o agente indefinido.",
+    "exemplo_rapido": "“Os visitantes saíram satisfeitos.”",
     "pegadinha": "A expressão plural próxima do verbo pode ser um complemento.",
     "passo_mental": [
       "Localize o núcleo verbal",
@@ -1510,7 +1510,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Classifique o predicado.",
-    "exemplo_rapido": "“Havia vinte livros na caixa.”",
+    "exemplo_rapido": "“A equipe concluiu a tarefa.”",
     "pegadinha": "A expressão plural próxima do verbo pode ser um complemento.",
     "passo_mental": [
       "Localize o núcleo verbal",
@@ -1600,7 +1600,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Classifique o predicado.",
-    "exemplo_rapido": "“A equipe concluiu a tarefa.”",
+    "exemplo_rapido": "“O relatório está pronto.”",
     "pegadinha": "A expressão plural próxima do verbo pode ser um complemento.",
     "passo_mental": [
       "Localize o núcleo verbal",
@@ -1690,7 +1690,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Classifique o predicado.",
-    "exemplo_rapido": "“O relatório está pronto.”",
+    "exemplo_rapido": "“Os visitantes saíram satisfeitos.”",
     "pegadinha": "A expressão plural próxima do verbo pode ser um complemento.",
     "passo_mental": [
       "Localize o núcleo verbal",
@@ -1780,7 +1780,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Classifique o predicado.",
-    "exemplo_rapido": "“Os visitantes saíram satisfeitos.”",
+    "exemplo_rapido": "“O relatório está pronto.”",
     "pegadinha": "A expressão plural próxima do verbo pode ser um complemento.",
     "passo_mental": [
       "Localize o núcleo verbal",
@@ -2770,7 +2770,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Determine relação e função.",
-    "exemplo_rapido": "“Abriu o arquivo, leu o texto, salvou a cópia.”",
+    "exemplo_rapido": "“É necessário que todos assinem.”",
     "pegadinha": "“Que” pode introduzir uma subordinada sem retomar um antecedente.",
     "passo_mental": [
       "Marque as formas verbais",
@@ -2860,7 +2860,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Determine relação e função.",
-    "exemplo_rapido": "“Leu o aviso e confirmou a data.”",
+    "exemplo_rapido": "“Espero que a equipe confirme o prazo.”",
     "pegadinha": "“Que” pode introduzir uma subordinada sem retomar um antecedente.",
     "passo_mental": [
       "Marque as formas verbais",
@@ -2950,7 +2950,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Determine relação e função.",
-    "exemplo_rapido": "“O sistema abriu, mas a tela ficou vazia.”",
+    "exemplo_rapido": "“Insisto em que a ficha seja enviada hoje.”",
     "pegadinha": "“Que” pode introduzir uma subordinada sem retomar um antecedente.",
     "passo_mental": [
       "Marque as formas verbais",
@@ -3040,7 +3040,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Determine relação e função.",
-    "exemplo_rapido": "“Ou você envia hoje, ou entrega pessoalmente amanhã.”",
+    "exemplo_rapido": "“Tenho certeza de que vem.” “Meu desejo é que venha.” “Só peço isto: que venha.”",
     "pegadinha": "“Que” pode introduzir uma subordinada sem retomar um antecedente.",
     "passo_mental": [
       "Marque as formas verbais",
@@ -3130,7 +3130,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Determine relação e função.",
-    "exemplo_rapido": "“As senhas terminaram, logo a turma está cheia.”",
+    "exemplo_rapido": "“Tenho certeza de que vem.” “Meu desejo é que venha.” “Só peço isto: que venha.”",
     "pegadinha": "“Que” pode introduzir uma subordinada sem retomar um antecedente.",
     "passo_mental": [
       "Marque as formas verbais",
@@ -3220,7 +3220,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Determine relação e função.",
-    "exemplo_rapido": "“Feche a janela, pois está chovendo.”",
+    "exemplo_rapido": "“Tenho certeza de que vem.” “Meu desejo é que venha.” “Só peço isto: que venha.”",
     "pegadinha": "“Que” pode introduzir uma subordinada sem retomar um antecedente.",
     "passo_mental": [
       "Marque as formas verbais",
@@ -3400,7 +3400,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Determine relação e função.",
-    "exemplo_rapido": "“Espero que a equipe confirme o prazo.”",
+    "exemplo_rapido": "“Insisto em que a ficha seja enviada hoje.”",
     "pegadinha": "“Que” pode introduzir uma subordinada sem retomar um antecedente.",
     "passo_mental": [
       "Marque as formas verbais",
@@ -3490,7 +3490,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Determine relação e função.",
-    "exemplo_rapido": "“Insisto em que a ficha seja enviada hoje.”",
+    "exemplo_rapido": "“Tenho certeza de que vem.” “Meu desejo é que venha.” “Só peço isto: que venha.”",
     "pegadinha": "“Que” pode introduzir uma subordinada sem retomar um antecedente.",
     "passo_mental": [
       "Marque as formas verbais",
@@ -3670,7 +3670,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare o efeito da pontuação.",
-    "exemplo_rapido": "“Os candidatos que estudaram passaram.”",
+    "exemplo_rapido": "“Ele falou baixo para que a turma pudesse ler.”",
     "pegadinha": "A vírgula pode mudar a leitura restritiva para explicativa.",
     "passo_mental": [
       "Separe oração principal e dependente",
@@ -3760,7 +3760,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare o efeito da pontuação.",
-    "exemplo_rapido": "“Os candidatos, que estudaram, passaram.”",
+    "exemplo_rapido": "“Quando o ônibus chegou, a turma embarcou.”",
     "pegadinha": "A vírgula pode mudar a leitura restritiva para explicativa.",
     "passo_mental": [
       "Separe oração principal e dependente",
@@ -3850,7 +3850,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare o efeito da pontuação.",
-    "exemplo_rapido": "“A sala fechou porque faltou energia.”",
+    "exemplo_rapido": "“Ainda que chova, o curso será mantido.”",
     "pegadinha": "A vírgula pode mudar a leitura restritiva para explicativa.",
     "passo_mental": [
       "Separe oração principal e dependente",
@@ -3940,7 +3940,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare o efeito da pontuação.",
-    "exemplo_rapido": "“Ainda que chova, o curso será mantido.”",
+    "exemplo_rapido": "“Caso sobre tempo, revisaremos a ata.”",
     "pegadinha": "A vírgula pode mudar a leitura restritiva para explicativa.",
     "passo_mental": [
       "Separe oração principal e dependente",
@@ -4030,7 +4030,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare o efeito da pontuação.",
-    "exemplo_rapido": "“Caso sobre tempo, revisaremos a ata.”",
+    "exemplo_rapido": "“A sala estava tão cheia que faltaram cadeiras.”",
     "pegadinha": "A vírgula pode mudar a leitura restritiva para explicativa.",
     "passo_mental": [
       "Separe oração principal e dependente",
@@ -4120,7 +4120,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare o efeito da pontuação.",
-    "exemplo_rapido": "“A sala estava tão cheia que faltaram cadeiras.”",
+    "exemplo_rapido": "“À medida que treinava, ganhava confiança.”",
     "pegadinha": "A vírgula pode mudar a leitura restritiva para explicativa.",
     "passo_mental": [
       "Separe oração principal e dependente",
@@ -4210,7 +4210,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare o efeito da pontuação.",
-    "exemplo_rapido": "“Quando o ônibus chegou, a turma embarcou.”",
+    "exemplo_rapido": "“Lê mais do que eu leio.” “Revisou o texto conforme combinamos.”",
     "pegadinha": "A vírgula pode mudar a leitura restritiva para explicativa.",
     "passo_mental": [
       "Separe oração principal e dependente",
@@ -4300,7 +4300,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare o efeito da pontuação.",
-    "exemplo_rapido": "“Ele falou baixo para que a turma pudesse ler.”",
+    "exemplo_rapido": "“Lê mais do que eu leio.” “Revisou o texto conforme combinamos.”",
     "pegadinha": "A vírgula pode mudar a leitura restritiva para explicativa.",
     "passo_mental": [
       "Separe oração principal e dependente",
@@ -4390,7 +4390,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare o efeito da pontuação.",
-    "exemplo_rapido": "“À medida que treinava, ganhava confiança.”",
+    "exemplo_rapido": "“A sala fechou porque faltou energia.”",
     "pegadinha": "A vírgula pode mudar a leitura restritiva para explicativa.",
     "passo_mental": [
       "Separe oração principal e dependente",
@@ -4480,7 +4480,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare o efeito da pontuação.",
-    "exemplo_rapido": "“Lê mais do que eu leio.” “Revisou o texto conforme combinamos.”",
+    "exemplo_rapido": "“Caso sobre tempo, revisaremos a ata.”",
     "pegadinha": "A vírgula pode mudar a leitura restritiva para explicativa.",
     "passo_mental": [
       "Separe oração principal e dependente",
@@ -4503,8 +4503,8 @@
     "numero": "751",
     "categoria": "PORTUGUÊS · SINTAXE",
     "titulo": "Contagem de orações · Lista no fim da tarde",
-    "subtitulo": "Coordenação e orações substantivas",
-    "icone_principal": "scale",
+    "subtitulo": "Sujeito, predicado e período simples",
+    "icone_principal": "file-text",
     "conceito_chave": "Quantas orações há em “A equipe vai conferir a lista.”, contando cada locução verbal como um núcleo?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
@@ -4512,17 +4512,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Marque as formas verbais"
+          "sub": "Localize o núcleo verbal"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Separe as orações"
+          "sub": "Procure o sujeito quando houver"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Determine relação e função"
+          "sub": "Classifique o predicado"
         }
       ],
       "alerta_rodape": "Responda antes de conferir o gabarito."
@@ -4530,10 +4530,10 @@
     "bloco_lateral": {
       "titulo": "PISTAS DE ANÁLISE",
       "itens": [
-        "Coordenação com ou sem conectivo.",
-        "Relação de sentido da coordenada.",
-        "Substantiva pode ser substituída por “isso”.",
-        "Identifique a função sintática."
+        "Verbo ou locução verbal.",
+        "Núcleo do sujeito.",
+        "Verbo significativo ou de ligação.",
+        "Predicativo e complemento."
       ]
     },
     "cards": [
@@ -4569,18 +4569,18 @@
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
-    "como_cai": "Determine relação e função.",
-    "exemplo_rapido": "“Abriu o arquivo, leu o texto, salvou a cópia.”",
-    "pegadinha": "“Que” pode introduzir uma subordinada sem retomar um antecedente.",
+    "como_cai": "Classifique o predicado.",
+    "exemplo_rapido": "“A equipe vai entregar as fichas.” Há uma oração.",
+    "pegadinha": "A expressão plural próxima do verbo pode ser um complemento.",
     "passo_mental": [
-      "Marque as formas verbais",
-      "Separe as orações",
-      "Determine relação e função"
+      "Localize o núcleo verbal",
+      "Procure o sujeito quando houver",
+      "Classifique o predicado"
     ],
     "lembre_rapido": [
-      "Relação de sentido da coordenada.",
-      "Substantiva pode ser substituída por “isso”.",
-      "Identifique a função sintática."
+      "Núcleo do sujeito.",
+      "Verbo significativo ou de ligação.",
+      "Predicativo e complemento."
     ],
     "para_fixar": [
       "Qual é a pista?",
@@ -4593,8 +4593,8 @@
     "numero": "752",
     "categoria": "PORTUGUÊS · SINTAXE",
     "titulo": "Contagem de orações · Formulário composto",
-    "subtitulo": "Coordenação e orações substantivas",
-    "icone_principal": "scale",
+    "subtitulo": "Sujeito, predicado e período simples",
+    "icone_principal": "file-text",
     "conceito_chave": "Quantas orações há em “Lia leu e Rui corrigiu o formulário.”, contando cada locução verbal como um núcleo?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
@@ -4602,17 +4602,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Marque as formas verbais"
+          "sub": "Localize o núcleo verbal"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Separe as orações"
+          "sub": "Procure o sujeito quando houver"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Determine relação e função"
+          "sub": "Classifique o predicado"
         }
       ],
       "alerta_rodape": "Responda antes de conferir o gabarito."
@@ -4620,10 +4620,10 @@
     "bloco_lateral": {
       "titulo": "PISTAS DE ANÁLISE",
       "itens": [
-        "Coordenação com ou sem conectivo.",
-        "Relação de sentido da coordenada.",
-        "Substantiva pode ser substituída por “isso”.",
-        "Identifique a função sintática."
+        "Verbo ou locução verbal.",
+        "Núcleo do sujeito.",
+        "Verbo significativo ou de ligação.",
+        "Predicativo e complemento."
       ]
     },
     "cards": [
@@ -4659,18 +4659,18 @@
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
-    "como_cai": "Determine relação e função.",
-    "exemplo_rapido": "“Leu o aviso e confirmou a data.”",
-    "pegadinha": "“Que” pode introduzir uma subordinada sem retomar um antecedente.",
+    "como_cai": "Classifique o predicado.",
+    "exemplo_rapido": "“Atenção!” é frase sem verbo. “A equipe chegou.” é período simples.",
+    "pegadinha": "A expressão plural próxima do verbo pode ser um complemento.",
     "passo_mental": [
-      "Marque as formas verbais",
-      "Separe as orações",
-      "Determine relação e função"
+      "Localize o núcleo verbal",
+      "Procure o sujeito quando houver",
+      "Classifique o predicado"
     ],
     "lembre_rapido": [
-      "Relação de sentido da coordenada.",
-      "Substantiva pode ser substituída por “isso”.",
-      "Identifique a função sintática."
+      "Núcleo do sujeito.",
+      "Verbo significativo ou de ligação.",
+      "Predicativo e complemento."
     ],
     "para_fixar": [
       "Qual é a pista?",
@@ -4683,8 +4683,8 @@
     "numero": "753",
     "categoria": "PORTUGUÊS · SINTAXE",
     "titulo": "Contagem de orações · Descrição da entrada",
-    "subtitulo": "Coordenação e orações substantivas",
-    "icone_principal": "scale",
+    "subtitulo": "Sujeito, predicado e período simples",
+    "icone_principal": "file-text",
     "conceito_chave": "Quantas orações há em “O visitante entrou, viu o cartaz e esperou.”, contando cada locução verbal como um núcleo?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
@@ -4692,17 +4692,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Marque as formas verbais"
+          "sub": "Localize o núcleo verbal"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Separe as orações"
+          "sub": "Procure o sujeito quando houver"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Determine relação e função"
+          "sub": "Classifique o predicado"
         }
       ],
       "alerta_rodape": "Responda antes de conferir o gabarito."
@@ -4710,10 +4710,10 @@
     "bloco_lateral": {
       "titulo": "PISTAS DE ANÁLISE",
       "itens": [
-        "Coordenação com ou sem conectivo.",
-        "Relação de sentido da coordenada.",
-        "Substantiva pode ser substituída por “isso”.",
-        "Identifique a função sintática."
+        "Verbo ou locução verbal.",
+        "Núcleo do sujeito.",
+        "Verbo significativo ou de ligação.",
+        "Predicativo e complemento."
       ]
     },
     "cards": [
@@ -4749,18 +4749,18 @@
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
-    "como_cai": "Determine relação e função.",
-    "exemplo_rapido": "“O sistema abriu, mas a tela ficou vazia.”",
-    "pegadinha": "“Que” pode introduzir uma subordinada sem retomar um antecedente.",
+    "como_cai": "Classifique o predicado.",
+    "exemplo_rapido": "“Atenção!” é frase sem verbo. “A equipe chegou.” é período simples.",
+    "pegadinha": "A expressão plural próxima do verbo pode ser um complemento.",
     "passo_mental": [
-      "Marque as formas verbais",
-      "Separe as orações",
-      "Determine relação e função"
+      "Localize o núcleo verbal",
+      "Procure o sujeito quando houver",
+      "Classifique o predicado"
     ],
     "lembre_rapido": [
-      "Relação de sentido da coordenada.",
-      "Substantiva pode ser substituída por “isso”.",
-      "Identifique a função sintática."
+      "Núcleo do sujeito.",
+      "Verbo significativo ou de ligação.",
+      "Predicativo e complemento."
     ],
     "para_fixar": [
       "Qual é a pista?",
@@ -4773,8 +4773,8 @@
     "numero": "754",
     "categoria": "PORTUGUÊS · SINTAXE",
     "titulo": "Contagem de orações · Vaga estimada",
-    "subtitulo": "Coordenação e orações substantivas",
-    "icone_principal": "scale",
+    "subtitulo": "Sujeito, predicado e período simples",
+    "icone_principal": "file-text",
     "conceito_chave": "Quantas orações há em “Se a vaga abrir, Lia liga para Rui e ele confirma que irá.”, contando cada locução verbal como um núcleo?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
@@ -4782,17 +4782,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Marque as formas verbais"
+          "sub": "Localize o núcleo verbal"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Separe as orações"
+          "sub": "Procure o sujeito quando houver"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Determine relação e função"
+          "sub": "Classifique o predicado"
         }
       ],
       "alerta_rodape": "Responda antes de conferir o gabarito."
@@ -4800,10 +4800,10 @@
     "bloco_lateral": {
       "titulo": "PISTAS DE ANÁLISE",
       "itens": [
-        "Coordenação com ou sem conectivo.",
-        "Relação de sentido da coordenada.",
-        "Substantiva pode ser substituída por “isso”.",
-        "Identifique a função sintática."
+        "Verbo ou locução verbal.",
+        "Núcleo do sujeito.",
+        "Verbo significativo ou de ligação.",
+        "Predicativo e complemento."
       ]
     },
     "cards": [
@@ -4839,18 +4839,18 @@
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
-    "como_cai": "Determine relação e função.",
-    "exemplo_rapido": "“Ou você envia hoje, ou entrega pessoalmente amanhã.”",
-    "pegadinha": "“Que” pode introduzir uma subordinada sem retomar um antecedente.",
+    "como_cai": "Classifique o predicado.",
+    "exemplo_rapido": "“Atenção!” é frase sem verbo. “A equipe chegou.” é período simples.",
+    "pegadinha": "A expressão plural próxima do verbo pode ser um complemento.",
     "passo_mental": [
-      "Marque as formas verbais",
-      "Separe as orações",
-      "Determine relação e função"
+      "Localize o núcleo verbal",
+      "Procure o sujeito quando houver",
+      "Classifique o predicado"
     ],
     "lembre_rapido": [
-      "Relação de sentido da coordenada.",
-      "Substantiva pode ser substituída por “isso”.",
-      "Identifique a função sintática."
+      "Núcleo do sujeito.",
+      "Verbo significativo ou de ligação.",
+      "Predicativo e complemento."
     ],
     "para_fixar": [
       "Qual é a pista?",
@@ -4863,8 +4863,8 @@
     "numero": "755",
     "categoria": "PORTUGUÊS · SINTAXE",
     "titulo": "Contagem de orações · Turma organizada",
-    "subtitulo": "Coordenação e orações substantivas",
-    "icone_principal": "scale",
+    "subtitulo": "Sujeito, predicado e período simples",
+    "icone_principal": "file-text",
     "conceito_chave": "Quantas orações há em “A turma está organizando os livros.”, contando cada locução verbal como um núcleo?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
@@ -4872,17 +4872,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Marque as formas verbais"
+          "sub": "Localize o núcleo verbal"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Separe as orações"
+          "sub": "Procure o sujeito quando houver"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Determine relação e função"
+          "sub": "Classifique o predicado"
         }
       ],
       "alerta_rodape": "Responda antes de conferir o gabarito."
@@ -4890,10 +4890,10 @@
     "bloco_lateral": {
       "titulo": "PISTAS DE ANÁLISE",
       "itens": [
-        "Coordenação com ou sem conectivo.",
-        "Relação de sentido da coordenada.",
-        "Substantiva pode ser substituída por “isso”.",
-        "Identifique a função sintática."
+        "Verbo ou locução verbal.",
+        "Núcleo do sujeito.",
+        "Verbo significativo ou de ligação.",
+        "Predicativo e complemento."
       ]
     },
     "cards": [
@@ -4929,18 +4929,18 @@
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
-    "como_cai": "Determine relação e função.",
-    "exemplo_rapido": "“As senhas terminaram, logo a turma está cheia.”",
-    "pegadinha": "“Que” pode introduzir uma subordinada sem retomar um antecedente.",
+    "como_cai": "Classifique o predicado.",
+    "exemplo_rapido": "“A equipe vai entregar as fichas.” Há uma oração.",
+    "pegadinha": "A expressão plural próxima do verbo pode ser um complemento.",
     "passo_mental": [
-      "Marque as formas verbais",
-      "Separe as orações",
-      "Determine relação e função"
+      "Localize o núcleo verbal",
+      "Procure o sujeito quando houver",
+      "Classifique o predicado"
     ],
     "lembre_rapido": [
-      "Relação de sentido da coordenada.",
-      "Substantiva pode ser substituída por “isso”.",
-      "Identifique a função sintática."
+      "Núcleo do sujeito.",
+      "Verbo significativo ou de ligação.",
+      "Predicativo e complemento."
     ],
     "para_fixar": [
       "Qual é a pista?",
@@ -4953,8 +4953,8 @@
     "numero": "756",
     "categoria": "PORTUGUÊS · SINTAXE",
     "titulo": "Contagem de orações · Procura de direção",
-    "subtitulo": "Coordenação e orações substantivas",
-    "icone_principal": "scale",
+    "subtitulo": "Sujeito, predicado e período simples",
+    "icone_principal": "file-text",
     "conceito_chave": "Quantas orações há em “Ela perguntou onde ficava a recepção.”, contando cada locução verbal como um núcleo?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
@@ -4962,17 +4962,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Marque as formas verbais"
+          "sub": "Localize o núcleo verbal"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Separe as orações"
+          "sub": "Procure o sujeito quando houver"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Determine relação e função"
+          "sub": "Classifique o predicado"
         }
       ],
       "alerta_rodape": "Responda antes de conferir o gabarito."
@@ -4980,10 +4980,10 @@
     "bloco_lateral": {
       "titulo": "PISTAS DE ANÁLISE",
       "itens": [
-        "Coordenação com ou sem conectivo.",
-        "Relação de sentido da coordenada.",
-        "Substantiva pode ser substituída por “isso”.",
-        "Identifique a função sintática."
+        "Verbo ou locução verbal.",
+        "Núcleo do sujeito.",
+        "Verbo significativo ou de ligação.",
+        "Predicativo e complemento."
       ]
     },
     "cards": [
@@ -5019,18 +5019,18 @@
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
-    "como_cai": "Determine relação e função.",
-    "exemplo_rapido": "“Feche a janela, pois está chovendo.”",
-    "pegadinha": "“Que” pode introduzir uma subordinada sem retomar um antecedente.",
+    "como_cai": "Classifique o predicado.",
+    "exemplo_rapido": "“Atenção!” é frase sem verbo. “A equipe chegou.” é período simples.",
+    "pegadinha": "A expressão plural próxima do verbo pode ser um complemento.",
     "passo_mental": [
-      "Marque as formas verbais",
-      "Separe as orações",
-      "Determine relação e função"
+      "Localize o núcleo verbal",
+      "Procure o sujeito quando houver",
+      "Classifique o predicado"
     ],
     "lembre_rapido": [
-      "Relação de sentido da coordenada.",
-      "Substantiva pode ser substituída por “isso”.",
-      "Identifique a função sintática."
+      "Núcleo do sujeito.",
+      "Verbo significativo ou de ligação.",
+      "Predicativo e complemento."
     ],
     "para_fixar": [
       "Qual é a pista?",
@@ -5110,7 +5110,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Determine relação e função.",
-    "exemplo_rapido": "“É necessário que todos assinem.”",
+    "exemplo_rapido": "“Abriu o arquivo, leu o texto, salvou a cópia.”",
     "pegadinha": "“Que” pode introduzir uma subordinada sem retomar um antecedente.",
     "passo_mental": [
       "Marque as formas verbais",
@@ -5133,8 +5133,8 @@
     "numero": "758",
     "categoria": "PORTUGUÊS · SINTAXE",
     "titulo": "Contagem de orações · Ritmo da revisão",
-    "subtitulo": "Coordenação e orações substantivas",
-    "icone_principal": "scale",
+    "subtitulo": "Sujeito, predicado e período simples",
+    "icone_principal": "file-text",
     "conceito_chave": "Quantas orações há em “Depois que a lista chegou, Lia leu, corrigiu e arquivou as fichas.”, contando cada locução verbal como um núcleo?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
@@ -5142,17 +5142,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Marque as formas verbais"
+          "sub": "Localize o núcleo verbal"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Separe as orações"
+          "sub": "Procure o sujeito quando houver"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Determine relação e função"
+          "sub": "Classifique o predicado"
         }
       ],
       "alerta_rodape": "Responda antes de conferir o gabarito."
@@ -5160,10 +5160,10 @@
     "bloco_lateral": {
       "titulo": "PISTAS DE ANÁLISE",
       "itens": [
-        "Coordenação com ou sem conectivo.",
-        "Relação de sentido da coordenada.",
-        "Substantiva pode ser substituída por “isso”.",
-        "Identifique a função sintática."
+        "Verbo ou locução verbal.",
+        "Núcleo do sujeito.",
+        "Verbo significativo ou de ligação.",
+        "Predicativo e complemento."
       ]
     },
     "cards": [
@@ -5199,18 +5199,18 @@
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
-    "como_cai": "Determine relação e função.",
-    "exemplo_rapido": "“Espero que a equipe confirme o prazo.”",
-    "pegadinha": "“Que” pode introduzir uma subordinada sem retomar um antecedente.",
+    "como_cai": "Classifique o predicado.",
+    "exemplo_rapido": "“Atenção!” é frase sem verbo. “A equipe chegou.” é período simples.",
+    "pegadinha": "A expressão plural próxima do verbo pode ser um complemento.",
     "passo_mental": [
-      "Marque as formas verbais",
-      "Separe as orações",
-      "Determine relação e função"
+      "Localize o núcleo verbal",
+      "Procure o sujeito quando houver",
+      "Classifique o predicado"
     ],
     "lembre_rapido": [
-      "Relação de sentido da coordenada.",
-      "Substantiva pode ser substituída por “isso”.",
-      "Identifique a função sintática."
+      "Núcleo do sujeito.",
+      "Verbo significativo ou de ligação.",
+      "Predicativo e complemento."
     ],
     "para_fixar": [
       "Qual é a pista?",
@@ -5223,8 +5223,8 @@
     "numero": "759",
     "categoria": "PORTUGUÊS · SINTAXE",
     "titulo": "Contagem de orações · Luz e entrada",
-    "subtitulo": "Coordenação e orações substantivas",
-    "icone_principal": "scale",
+    "subtitulo": "Sujeito, predicado e período simples",
+    "icone_principal": "file-text",
     "conceito_chave": "Quantas orações há em “Quando a luz voltou, a equipe retomou o trabalho.”, contando cada locução verbal como um núcleo?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
@@ -5232,17 +5232,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Marque as formas verbais"
+          "sub": "Localize o núcleo verbal"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Separe as orações"
+          "sub": "Procure o sujeito quando houver"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Determine relação e função"
+          "sub": "Classifique o predicado"
         }
       ],
       "alerta_rodape": "Responda antes de conferir o gabarito."
@@ -5250,10 +5250,10 @@
     "bloco_lateral": {
       "titulo": "PISTAS DE ANÁLISE",
       "itens": [
-        "Coordenação com ou sem conectivo.",
-        "Relação de sentido da coordenada.",
-        "Substantiva pode ser substituída por “isso”.",
-        "Identifique a função sintática."
+        "Verbo ou locução verbal.",
+        "Núcleo do sujeito.",
+        "Verbo significativo ou de ligação.",
+        "Predicativo e complemento."
       ]
     },
     "cards": [
@@ -5289,18 +5289,18 @@
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
-    "como_cai": "Determine relação e função.",
-    "exemplo_rapido": "“Insisto em que a ficha seja enviada hoje.”",
-    "pegadinha": "“Que” pode introduzir uma subordinada sem retomar um antecedente.",
+    "como_cai": "Classifique o predicado.",
+    "exemplo_rapido": "“Atenção!” é frase sem verbo. “A equipe chegou.” é período simples.",
+    "pegadinha": "A expressão plural próxima do verbo pode ser um complemento.",
     "passo_mental": [
-      "Marque as formas verbais",
-      "Separe as orações",
-      "Determine relação e função"
+      "Localize o núcleo verbal",
+      "Procure o sujeito quando houver",
+      "Classifique o predicado"
     ],
     "lembre_rapido": [
-      "Relação de sentido da coordenada.",
-      "Substantiva pode ser substituída por “isso”.",
-      "Identifique a função sintática."
+      "Núcleo do sujeito.",
+      "Verbo significativo ou de ligação.",
+      "Predicativo e complemento."
     ],
     "para_fixar": [
       "Qual é a pista?",
@@ -5313,8 +5313,8 @@
     "numero": "760",
     "categoria": "PORTUGUÊS · SINTAXE",
     "titulo": "Contagem de orações · Dois tempos no mesmo núcleo",
-    "subtitulo": "Coordenação e orações substantivas",
-    "icone_principal": "scale",
+    "subtitulo": "Sujeito, predicado e período simples",
+    "icone_principal": "file-text",
     "conceito_chave": "Quantas orações há em “Os documentos tinham sido enviados pela equipe.”, contando cada locução verbal como um núcleo?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
@@ -5322,17 +5322,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Marque as formas verbais"
+          "sub": "Localize o núcleo verbal"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Separe as orações"
+          "sub": "Procure o sujeito quando houver"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Determine relação e função"
+          "sub": "Classifique o predicado"
         }
       ],
       "alerta_rodape": "Responda antes de conferir o gabarito."
@@ -5340,10 +5340,10 @@
     "bloco_lateral": {
       "titulo": "PISTAS DE ANÁLISE",
       "itens": [
-        "Coordenação com ou sem conectivo.",
-        "Relação de sentido da coordenada.",
-        "Substantiva pode ser substituída por “isso”.",
-        "Identifique a função sintática."
+        "Verbo ou locução verbal.",
+        "Núcleo do sujeito.",
+        "Verbo significativo ou de ligação.",
+        "Predicativo e complemento."
       ]
     },
     "cards": [
@@ -5379,18 +5379,18 @@
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
-    "como_cai": "Determine relação e função.",
-    "exemplo_rapido": "“Tenho certeza de que vem.” “Meu desejo é que venha.” “Só peço isto: que venha.”",
-    "pegadinha": "“Que” pode introduzir uma subordinada sem retomar um antecedente.",
+    "como_cai": "Classifique o predicado.",
+    "exemplo_rapido": "“A equipe vai entregar as fichas.” Há uma oração.",
+    "pegadinha": "A expressão plural próxima do verbo pode ser um complemento.",
     "passo_mental": [
-      "Marque as formas verbais",
-      "Separe as orações",
-      "Determine relação e função"
+      "Localize o núcleo verbal",
+      "Procure o sujeito quando houver",
+      "Classifique o predicado"
     ],
     "lembre_rapido": [
-      "Relação de sentido da coordenada.",
-      "Substantiva pode ser substituída por “isso”.",
-      "Identifique a função sintática."
+      "Núcleo do sujeito.",
+      "Verbo significativo ou de ligação.",
+      "Predicativo e complemento."
     ],
     "para_fixar": [
       "Qual é a pista?",
@@ -5470,7 +5470,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a mudança de sentido.",
-    "exemplo_rapido": "“A equipe concluiu o relatório.”",
+    "exemplo_rapido": "“Envie a ficha, Lia.”",
     "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
     "passo_mental": [
       "Reconheça a função do segmento",
@@ -5560,7 +5560,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a mudança de sentido.",
-    "exemplo_rapido": "“O setor conferiu os formulários.”",
+    "exemplo_rapido": "“A sala 2, a maior do prédio, receberá a turma.”",
     "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
     "passo_mental": [
       "Reconheça a função do segmento",
@@ -5740,7 +5740,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a mudança de sentido.",
-    "exemplo_rapido": "“Envie a ficha, Lia.”",
+    "exemplo_rapido": "“Durante toda a manhã de segunda-feira, a equipe revisou os cadastros.”",
     "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
     "passo_mental": [
       "Reconheça a função do segmento",
@@ -5830,7 +5830,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a mudança de sentido.",
-    "exemplo_rapido": "“A sala 2, a maior do prédio, receberá a turma.”",
+    "exemplo_rapido": "“Durante toda a manhã de segunda-feira, a equipe revisou os cadastros.”",
     "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
     "passo_mental": [
       "Reconheça a função do segmento",
@@ -5920,7 +5920,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a mudança de sentido.",
-    "exemplo_rapido": "“Durante toda a manhã de segunda-feira, a equipe revisou os cadastros.”",
+    "exemplo_rapido": "A oração acrescenta uma informação a todo o grupo referido.",
     "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
     "passo_mental": [
       "Reconheça a função do segmento",
@@ -6010,7 +6010,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a mudança de sentido.",
-    "exemplo_rapido": "“Li a ficha, mas esqueci a data.”",
+    "exemplo_rapido": "O conector adversativo aparece inserido no período.",
     "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
     "passo_mental": [
       "Reconheça a função do segmento",
@@ -6100,7 +6100,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a mudança de sentido.",
-    "exemplo_rapido": "“Lia, da manhã, leu os nomes; Rui, da tarde, conferiu as datas.”",
+    "exemplo_rapido": "“Li a ficha, mas esqueci a data.”",
     "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
     "passo_mental": [
       "Reconheça a função do segmento",
@@ -6190,7 +6190,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a mudança de sentido.",
-    "exemplo_rapido": "“Traga dois itens: lápis e papel.”",
+    "exemplo_rapido": "“Durante toda a manhã de segunda-feira, a equipe revisou os cadastros.”",
     "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
     "passo_mental": [
       "Reconheça a função do segmento",
@@ -6280,7 +6280,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a mudança de sentido.",
-    "exemplo_rapido": "“A equipe — ainda sem internet — concluiu o cadastro.”",
+    "exemplo_rapido": "“Durante toda a manhã de segunda-feira, a equipe revisou os cadastros.”",
     "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
     "passo_mental": [
       "Reconheça a função do segmento",
@@ -6460,7 +6460,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a mudança de sentido.",
-    "exemplo_rapido": "“O setor conferiu os formulários.”",
+    "exemplo_rapido": "“Envie a ficha, Lia.”",
     "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
     "passo_mental": [
       "Reconheça a função do segmento",
@@ -6550,7 +6550,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a mudança de sentido.",
-    "exemplo_rapido": "“Traga lápis, borracha e papel.”",
+    "exemplo_rapido": "“A sala 2, a maior do prédio, receberá a turma.”",
     "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
     "passo_mental": [
       "Reconheça a função do segmento",
@@ -6640,7 +6640,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a mudança de sentido.",
-    "exemplo_rapido": "“Envie a ficha, Lia.”",
+    "exemplo_rapido": "A explicativa entre vírgulas abrange todo o grupo citado.",
     "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
     "passo_mental": [
       "Reconheça a função do segmento",
@@ -6730,7 +6730,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a mudança de sentido.",
-    "exemplo_rapido": "“A sala 2, a maior do prédio, receberá a turma.”",
+    "exemplo_rapido": "O conector intercalado fica entre duas vírgulas.",
     "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
     "passo_mental": [
       "Reconheça a função do segmento",
@@ -6820,7 +6820,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a mudança de sentido.",
-    "exemplo_rapido": "“Durante toda a manhã de segunda-feira, a equipe revisou os cadastros.”",
+    "exemplo_rapido": "“Li a ficha, mas esqueci a data.”",
     "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
     "passo_mental": [
       "Reconheça a função do segmento",
@@ -6910,7 +6910,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a mudança de sentido.",
-    "exemplo_rapido": "“Li a ficha, mas esqueci a data.”",
+    "exemplo_rapido": "“Traga lápis, borracha e papel.”",
     "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
     "passo_mental": [
       "Reconheça a função do segmento",
@@ -7000,7 +7000,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a mudança de sentido.",
-    "exemplo_rapido": "“Lia, da manhã, leu os nomes; Rui, da tarde, conferiu as datas.”",
+    "exemplo_rapido": "“Durante toda a manhã de segunda-feira, a equipe revisou os cadastros.”",
     "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
     "passo_mental": [
       "Reconheça a função do segmento",
@@ -7090,7 +7090,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a mudança de sentido.",
-    "exemplo_rapido": "“Traga dois itens: lápis e papel.”",
+    "exemplo_rapido": "“Durante toda a manhã de segunda-feira, a equipe revisou os cadastros.”",
     "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
     "passo_mental": [
       "Reconheça a função do segmento",
@@ -7180,7 +7180,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a mudança de sentido.",
-    "exemplo_rapido": "“A equipe — ainda sem internet — concluiu o cadastro.”",
+    "exemplo_rapido": "“O setor conferiu os formulários.”",
     "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
     "passo_mental": [
       "Reconheça a função do segmento",
@@ -7205,7 +7205,7 @@
     "titulo": "Sinais e efeitos · Dois documentos",
     "subtitulo": "Pontuação e efeitos de sentido",
     "icone_principal": "file-text",
-    "conceito_chave": "Qual função cumpre o sinal apontado em ““Traga dois documentos: identidade e comprovante.” Analise os dois-pontos.”?",
+    "conceito_chave": "“Traga dois documentos: identidade e comprovante.” Analise os dois-pontos. Qual é a função desse sinal no trecho?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -7270,7 +7270,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a mudança de sentido.",
-    "exemplo_rapido": "“A equipe concluiu o relatório.”",
+    "exemplo_rapido": "“Traga dois itens: lápis e papel.”",
     "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
     "passo_mental": [
       "Reconheça a função do segmento",
@@ -7295,7 +7295,7 @@
     "titulo": "Sinais e efeitos · Posição explicada",
     "subtitulo": "Pontuação e efeitos de sentido",
     "icone_principal": "file-text",
-    "conceito_chave": "Qual função cumpre o sinal apontado em ““A sala foi fechada: a limpeza vai começar.” Analise os dois-pontos.”?",
+    "conceito_chave": "“A sala foi fechada: a limpeza vai começar.” Analise os dois-pontos. Qual é a função desse sinal no trecho?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -7360,7 +7360,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a mudança de sentido.",
-    "exemplo_rapido": "“O setor conferiu os formulários.”",
+    "exemplo_rapido": "“Traga dois itens: lápis e papel.”",
     "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
     "passo_mental": [
       "Reconheça a função do segmento",
@@ -7385,7 +7385,7 @@
     "titulo": "Sinais e efeitos · Divisão de grupos",
     "subtitulo": "Pontuação e efeitos de sentido",
     "icone_principal": "file-text",
-    "conceito_chave": "Qual função cumpre o sinal apontado em ““Lia, de manhã, arrumou o salão; Rui, à tarde, revisou a lista.” Analise o ponto e vírgula.”?",
+    "conceito_chave": "“Lia, de manhã, arrumou o salão; Rui, à tarde, revisou a lista.” Analise o ponto e vírgula. Qual é a função desse sinal no trecho?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -7450,7 +7450,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a mudança de sentido.",
-    "exemplo_rapido": "“Traga lápis, borracha e papel.”",
+    "exemplo_rapido": "“Lia, da manhã, leu os nomes; Rui, da tarde, conferiu as datas.”",
     "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
     "passo_mental": [
       "Reconheça a função do segmento",
@@ -7475,7 +7475,7 @@
     "titulo": "Sinais e efeitos · Pausa com observação",
     "subtitulo": "Pontuação e efeitos de sentido",
     "icone_principal": "file-text",
-    "conceito_chave": "Qual função cumpre o sinal apontado em ““O prazo — antes de apenas dois dias — foi ampliado.” Analise os travessões.”?",
+    "conceito_chave": "“O prazo — antes de apenas dois dias — foi ampliado.” Analise os travessões. Qual é a função desse sinal no trecho?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -7540,7 +7540,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a mudança de sentido.",
-    "exemplo_rapido": "“Envie a ficha, Lia.”",
+    "exemplo_rapido": "“A equipe — ainda sem internet — concluiu o cadastro.”",
     "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
     "passo_mental": [
       "Reconheça a função do segmento",
@@ -7565,7 +7565,7 @@
     "titulo": "Sinais e efeitos · Informação suplementar",
     "subtitulo": "Pontuação e efeitos de sentido",
     "icone_principal": "file-text",
-    "conceito_chave": "Qual função cumpre o sinal apontado em ““A equipe da sala 2 (a maior do prédio) recebeu os livros.” Analise os parênteses.”?",
+    "conceito_chave": "“A equipe da sala 2 (a maior do prédio) recebeu os livros.” Analise os parênteses. Qual é a função desse sinal no trecho?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -7630,7 +7630,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a mudança de sentido.",
-    "exemplo_rapido": "“A sala 2, a maior do prédio, receberá a turma.”",
+    "exemplo_rapido": "O trecho suplementar identifica a sala sem interromper o sentido básico.",
     "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
     "passo_mental": [
       "Reconheça a função do segmento",
@@ -7655,7 +7655,7 @@
     "titulo": "Sinais e efeitos · Fala em voz alta",
     "subtitulo": "Pontuação e efeitos de sentido",
     "icone_principal": "file-text",
-    "conceito_chave": "Qual função cumpre o sinal apontado em ““A monitora disse: ‘A sala está pronta.’” Analise as aspas internas.”?",
+    "conceito_chave": "“A monitora disse: ‘A sala está pronta.’” Analise as aspas internas. Qual é a função desse sinal no trecho?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -7720,7 +7720,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a mudança de sentido.",
-    "exemplo_rapido": "“Durante toda a manhã de segunda-feira, a equipe revisou os cadastros.”",
+    "exemplo_rapido": "A voz da monitora é reproduzida em palavras próprias.",
     "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
     "passo_mental": [
       "Reconheça a função do segmento",
@@ -7745,7 +7745,7 @@
     "titulo": "Sinais e efeitos · Chegada inesperada",
     "subtitulo": "Pontuação e efeitos de sentido",
     "icone_principal": "file-text",
-    "conceito_chave": "Qual função cumpre o sinal apontado em ““Que ‘pontualidade’!”, disse o colega a quem chegou atrasado. Analise as aspas.”?",
+    "conceito_chave": "“Que ‘pontualidade’!”, disse o colega a quem chegou atrasado. Analise as aspas. Qual é a função desse sinal no trecho?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -7810,7 +7810,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a mudança de sentido.",
-    "exemplo_rapido": "“Li a ficha, mas esqueci a data.”",
+    "exemplo_rapido": "O elogio aparente se opõe à situação descrita.",
     "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
     "passo_mental": [
       "Reconheça a função do segmento",
@@ -7835,7 +7835,7 @@
     "titulo": "Sinais e efeitos · Interrupção",
     "subtitulo": "Pontuação e efeitos de sentido",
     "icone_principal": "file-text",
-    "conceito_chave": "Qual função cumpre o sinal apontado em ““Eu ia enviar a ficha, mas...” Analise as reticências.”?",
+    "conceito_chave": "“Eu ia enviar a ficha, mas...” Analise as reticências. Qual é a função desse sinal no trecho?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -7900,7 +7900,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a mudança de sentido.",
-    "exemplo_rapido": "“Lia, da manhã, leu os nomes; Rui, da tarde, conferiu as datas.”",
+    "exemplo_rapido": "O fim fica em aberto.",
     "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
     "passo_mental": [
       "Reconheça a função do segmento",
@@ -7925,7 +7925,7 @@
     "titulo": "Sinais e efeitos · Informação solicitada",
     "subtitulo": "Pontuação e efeitos de sentido",
     "icone_principal": "file-text",
-    "conceito_chave": "Qual função cumpre o sinal apontado em ““Quando as inscrições terminam?” Analise a interrogação.”?",
+    "conceito_chave": "“Quando as inscrições terminam?” Analise a interrogação. Qual é a função desse sinal no trecho?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -7990,7 +7990,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a mudança de sentido.",
-    "exemplo_rapido": "“Traga dois itens: lápis e papel.”",
+    "exemplo_rapido": "O enunciado solicita diretamente uma informação.",
     "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
     "passo_mental": [
       "Reconheça a função do segmento",
@@ -8015,7 +8015,7 @@
     "titulo": "Sinais e efeitos · Contagem delimitada",
     "subtitulo": "Pontuação e efeitos de sentido",
     "icone_principal": "file-text",
-    "conceito_chave": "Qual função cumpre o sinal apontado em ““Foram votadas três pautas: iluminação, limpeza e acesso.” Analise os dois-pontos.”?",
+    "conceito_chave": "“Foram votadas três pautas: iluminação, limpeza e acesso.” Analise os dois-pontos. Qual é a função desse sinal no trecho?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -8080,7 +8080,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a mudança de sentido.",
-    "exemplo_rapido": "“A equipe — ainda sem internet — concluiu o cadastro.”",
+    "exemplo_rapido": "“Traga dois itens: lápis e papel.”",
     "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
     "passo_mental": [
       "Reconheça a função do segmento",
@@ -8350,7 +8350,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare o efeito da pontuação.",
-    "exemplo_rapido": "“A sala fechou porque faltou energia.”",
+    "exemplo_rapido": "“Os candidatos que estudaram passaram.”",
     "pegadinha": "A vírgula pode mudar a leitura restritiva para explicativa.",
     "passo_mental": [
       "Separe oração principal e dependente",
@@ -8440,7 +8440,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare o efeito da pontuação.",
-    "exemplo_rapido": "“Ainda que chova, o curso será mantido.”",
+    "exemplo_rapido": "“Os candidatos, que estudaram, passaram.”",
     "pegadinha": "A vírgula pode mudar a leitura restritiva para explicativa.",
     "passo_mental": [
       "Separe oração principal e dependente",
@@ -8530,7 +8530,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare o efeito da pontuação.",
-    "exemplo_rapido": "“Caso sobre tempo, revisaremos a ata.”",
+    "exemplo_rapido": "“Os candidatos que estudaram passaram.”",
     "pegadinha": "A vírgula pode mudar a leitura restritiva para explicativa.",
     "passo_mental": [
       "Separe oração principal e dependente",
@@ -8620,7 +8620,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare o efeito da pontuação.",
-    "exemplo_rapido": "“A sala estava tão cheia que faltaram cadeiras.”",
+    "exemplo_rapido": "“Os candidatos, que estudaram, passaram.”",
     "pegadinha": "A vírgula pode mudar a leitura restritiva para explicativa.",
     "passo_mental": [
       "Separe oração principal e dependente",
@@ -8710,7 +8710,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare o efeito da pontuação.",
-    "exemplo_rapido": "“Quando o ônibus chegou, a turma embarcou.”",
+    "exemplo_rapido": "“Os candidatos que estudaram passaram.”",
     "pegadinha": "A vírgula pode mudar a leitura restritiva para explicativa.",
     "passo_mental": [
       "Separe oração principal e dependente",
@@ -8800,7 +8800,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare o efeito da pontuação.",
-    "exemplo_rapido": "“Ele falou baixo para que a turma pudesse ler.”",
+    "exemplo_rapido": "“Os candidatos, que estudaram, passaram.”",
     "pegadinha": "A vírgula pode mudar a leitura restritiva para explicativa.",
     "passo_mental": [
       "Separe oração principal e dependente",
@@ -8890,7 +8890,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare o efeito da pontuação.",
-    "exemplo_rapido": "“À medida que treinava, ganhava confiança.”",
+    "exemplo_rapido": "“Os candidatos que estudaram passaram.”",
     "pegadinha": "A vírgula pode mudar a leitura restritiva para explicativa.",
     "passo_mental": [
       "Separe oração principal e dependente",
@@ -8980,7 +8980,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare o efeito da pontuação.",
-    "exemplo_rapido": "“Lê mais do que eu leio.” “Revisou o texto conforme combinamos.”",
+    "exemplo_rapido": "“Os candidatos, que estudaram, passaram.”",
     "pegadinha": "A vírgula pode mudar a leitura restritiva para explicativa.",
     "passo_mental": [
       "Separe oração principal e dependente",

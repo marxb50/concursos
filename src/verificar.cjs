@@ -46,6 +46,16 @@ const {JOURNEYS,CONTESTS,ContestCore,INFOGRAPHICS,InfographicUI,Catalog,Art,Less
     const questoes=materiais[id].lotes.filter(l=>l.tipo==='questoes').flatMap(l=>l.fichas);
     let comDados=0;
     for(const q of questoes){
+      const gabarito=q.cards.find(c=>c.titulo==='GABARITO').texto;
+      let acertos=0;
+      for(let escolha=0;escolha<4;escolha++){
+        const opcao=q.cards[escolha];
+        const correta=gabarito===opcao.titulo+' · '+opcao.texto;
+        assert.equal(roteiro.resultado({ficha:q},{escolha}),correta?'acerto':'erro',q.numero);
+        assert.equal(pratica.registrar({ficha:q},null,escolha,false,'2026-12-30').erros,Number(!correta),q.numero);
+        if(correta)acertos++;
+      }
+      assert.equal(acertos,1,q.numero);
       const {dados,pistas}=pratica.separarApoio(q);
       assert.equal(dados.length+pistas.length,q.bloco_lateral.itens.length);
       if(!dados.length)continue;

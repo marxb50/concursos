@@ -40,27 +40,27 @@
       {
         "titulo": "A",
         "icone": "file-text",
-        "texto": "porque"
+        "texto": "Porque"
       },
       {
         "titulo": "B",
         "icone": "file-text",
-        "texto": "por que"
+        "texto": "Por que"
       },
       {
         "titulo": "C",
         "icone": "file-text",
-        "texto": "por quê"
+        "texto": "Por quê"
       },
       {
         "titulo": "D",
         "icone": "file-text",
-        "texto": "porquê"
+        "texto": "Porquê"
       },
       {
         "titulo": "GABARITO",
         "icone": "shield",
-        "texto": "B · por que"
+        "texto": "B · Por que"
       },
       {
         "titulo": "COMENTÁRIO",
@@ -160,7 +160,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Saiu por quê?” “Explique o porquê da saída.”",
+    "exemplo_rapido": "“Por que saiu?” “Saí porque anoiteceu.”",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -250,7 +250,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Chegou há dois dias.” “Chegará daqui a dois dias.”",
+    "exemplo_rapido": "“Saiu por quê?” “Explique o porquê da saída.”",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -340,7 +340,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Dormiu mal.” “Teve um mau dia.”",
+    "exemplo_rapido": "“Saiu por quê?” “Explique o porquê da saída.”",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -430,7 +430,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Queria mais tempo, mas precisei sair.”",
+    "exemplo_rapido": "“Por que saiu?” “Saí porque anoiteceu.”",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -520,7 +520,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Onde mora?” “Aonde você vai?”",
+    "exemplo_rapido": "“Por que saiu?” “Saí porque anoiteceu.”",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -610,7 +610,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Seção do jornal”, “sessão de cinema”, “cessão de uso”.",
+    "exemplo_rapido": "“Saiu por quê?” “Explique o porquê da saída.”",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -700,7 +700,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Falou acerca do tema.” “Mora a cerca de dois quilômetros.”",
+    "exemplo_rapido": "“Saiu por quê?” “Explique o porquê da saída.”",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -790,7 +790,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Anti-inflamatório” e “micro-ondas”.",
+    "exemplo_rapido": "“Por que saiu?” “Saí porque anoiteceu.”",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -880,7 +880,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Antirracista” e “minissaia”.",
+    "exemplo_rapido": "“Por que saiu?” “Saí porque anoiteceu.”",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -1150,7 +1150,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Chegou há dois dias.” “Chegará daqui a dois dias.”",
+    "exemplo_rapido": "“Saiu por quê?” “Explique o porquê da saída.”",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -1210,27 +1210,27 @@
       {
         "titulo": "A",
         "icone": "file-text",
-        "texto": "por quê"
+        "texto": "Por quê"
       },
       {
         "titulo": "B",
         "icone": "file-text",
-        "texto": "porque"
+        "texto": "Porque"
       },
       {
         "titulo": "C",
         "icone": "file-text",
-        "texto": "por que"
+        "texto": "Por que"
       },
       {
         "titulo": "D",
         "icone": "file-text",
-        "texto": "porquê"
+        "texto": "Porquê"
       },
       {
         "titulo": "GABARITO",
         "icone": "shield",
-        "texto": "C · por que"
+        "texto": "C · Por que"
       },
       {
         "titulo": "COMENTÁRIO",
@@ -1240,7 +1240,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Dormiu mal.” “Teve um mau dia.”",
+    "exemplo_rapido": "“Por que saiu?” “Saí porque anoiteceu.”",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -1330,7 +1330,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Queria mais tempo, mas precisei sair.”",
+    "exemplo_rapido": "“Chegou há dois dias.” “Chegará daqui a dois dias.”",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -1355,7 +1355,7 @@
     "titulo": "Escolha pela situação · Próximo encontro",
     "subtitulo": "Ortografia, grafia e hífen",
     "icone_principal": "file-text",
-    "conceito_chave": "Qual forma completa a frase no sentido indicado? Nos veremos daqui ___ duas semanas.",
+    "conceito_chave": "Complete a expressão de tempo futuro. Nós nos veremos daqui ___ duas semanas.",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -1420,7 +1420,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Onde mora?” “Aonde você vai?”",
+    "exemplo_rapido": "“Chegou há dois dias.” “Chegará daqui a dois dias.”",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -1510,7 +1510,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Seção do jornal”, “sessão de cinema”, “cessão de uso”.",
+    "exemplo_rapido": "“Dormiu mal.” “Teve um mau dia.”",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -1600,7 +1600,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Falou acerca do tema.” “Mora a cerca de dois quilômetros.”",
+    "exemplo_rapido": "“Dormiu mal.” “Teve um mau dia.”",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -1690,7 +1690,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Anti-inflamatório” e “micro-ondas”.",
+    "exemplo_rapido": "“Queria mais tempo, mas precisei sair.”",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -1780,7 +1780,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Antirracista” e “minissaia”.",
+    "exemplo_rapido": "“Queria mais tempo, mas precisei sair.”",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -1870,7 +1870,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Por que saiu?” “Saí porque anoiteceu.”",
+    "exemplo_rapido": "“Onde mora?” “Aonde você vai?”",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -1960,7 +1960,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Saiu por quê?” “Explique o porquê da saída.”",
+    "exemplo_rapido": "“Onde mora?” “Aonde você vai?”",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -2050,7 +2050,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Chegou há dois dias.” “Chegará daqui a dois dias.”",
+    "exemplo_rapido": "“Seção do jornal”, “sessão de cinema”, “cessão de uso”.",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -2140,7 +2140,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Dormiu mal.” “Teve um mau dia.”",
+    "exemplo_rapido": "“Seção do jornal”, “sessão de cinema”, “cessão de uso”.",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -2230,7 +2230,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Queria mais tempo, mas precisei sair.”",
+    "exemplo_rapido": "“Seção do jornal”, “sessão de cinema”, “cessão de uso”.",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -2320,7 +2320,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Onde mora?” “Aonde você vai?”",
+    "exemplo_rapido": "“Falou acerca do tema.” “Mora a cerca de dois quilômetros.”",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -2410,7 +2410,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Seção do jornal”, “sessão de cinema”, “cessão de uso”.",
+    "exemplo_rapido": "“Falou acerca do tema.” “Mora a cerca de dois quilômetros.”",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -2525,7 +2525,7 @@
     "titulo": "Escolha pela situação · Ratificação do horário",
     "subtitulo": "Ortografia, grafia e hífen",
     "icone_principal": "file-text",
-    "conceito_chave": "Qual forma completa a frase no sentido indicado? Após conferir o horário, a coordenação veio ___ o que já constava do aviso.",
+    "conceito_chave": "A coordenação confirmou que o aviso estava correto. Que verbo significa confirmar em “A coordenação decidiu ___ o horário do aviso”?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -2585,12 +2585,12 @@
       {
         "titulo": "COMENTÁRIO",
         "icone": "scale",
-        "texto": "Ratificar significa confirmar."
+        "texto": "Ratificar significa confirmar algo já declarado. Retificar é fazer uma correção."
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Anti-inflamatório” e “micro-ondas”.",
+    "exemplo_rapido": "Ratificar significa confirmar algo já declarado. Retificar é fazer uma correção.",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -2680,7 +2680,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Antirracista” e “minissaia”.",
+    "exemplo_rapido": "Retificar é corrigir.",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -2770,7 +2770,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Por que saiu?” “Saí porque anoiteceu.”",
+    "exemplo_rapido": "Discrição indica reserva e cuidado.",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -2860,7 +2860,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Saiu por quê?” “Explique o porquê da saída.”",
+    "exemplo_rapido": "Descrição apresenta características.",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -2950,7 +2950,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Chegou há dois dias.” “Chegará daqui a dois dias.”",
+    "exemplo_rapido": "Aprender indica adquirir conhecimento. Depois de “vai”, use infinitivo.",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -3040,7 +3040,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Dormiu mal.” “Teve um mau dia.”",
+    "exemplo_rapido": "Apreender significa tomar ou recolher sob autoridade.",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -3130,7 +3130,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Queria mais tempo, mas precisei sair.”",
+    "exemplo_rapido": "Comprimento é medida de extensão.",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -3220,7 +3220,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Onde mora?” “Aonde você vai?”",
+    "exemplo_rapido": "Cumprimento pode significar saudação.",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -3245,7 +3245,7 @@
     "titulo": "Escolha pela situação · Comparação de solução ideal",
     "subtitulo": "Ortografia, grafia e hífen",
     "icone_principal": "file-text",
-    "conceito_chave": "Qual forma completa a frase no sentido indicado? O segundo projeto seria melhor ___ respeitasse o custo estimado.",
+    "conceito_chave": "O segundo projeto seria melhor ___ respeitasse o custo estimado. Que palavra introduz a condição?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -3305,12 +3305,12 @@
       {
         "titulo": "COMENTÁRIO",
         "icone": "scale",
-        "texto": "“Se” introduz a condição de o custo ser confirmado."
+        "texto": "A conjunção “se” introduz a condição de respeitar o custo estimado."
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Seção do jornal”, “sessão de cinema”, “cessão de uso”.",
+    "exemplo_rapido": "A conjunção “se” introduz a condição de respeitar o custo estimado.",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -3400,7 +3400,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Falou acerca do tema.” “Mora a cerca de dois quilômetros.”",
+    "exemplo_rapido": "“Senão” equivale a “caso contrário”.",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -3425,7 +3425,7 @@
     "titulo": "Escolha pela situação · “Se não” condicional",
     "subtitulo": "Ortografia, grafia e hífen",
     "icone_principal": "file-text",
-    "conceito_chave": "Qual forma completa a frase no sentido indicado? ___ houver retorno até terça, entre em contato.",
+    "conceito_chave": "Complete com a conjunção condicional “se” e a negação. ___ houver retorno até terça, entre em contato.",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -3490,7 +3490,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Anti-inflamatório” e “micro-ondas”.",
+    "exemplo_rapido": "A construção combina a conjunção “se” com a negação “não”.",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -3580,7 +3580,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Antirracista” e “minissaia”.",
+    "exemplo_rapido": "Lista é uma série de itens. Listra é uma faixa estreita.",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -3670,7 +3670,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Aplique a regra da terminação.",
-    "exemplo_rapido": "“Ca-fé” é oxítona. “Me-sa” é paroxítona. “Mú-si-ca” é proparoxítona.",
+    "exemplo_rapido": "“Sofá”, “café”, “avô”, “também”, “parabéns”.",
     "pegadinha": "A sílaba mais forte nem sempre recebe acento gráfico.",
     "passo_mental": [
       "Separe as sílabas",
@@ -3850,7 +3850,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Aplique a regra da terminação.",
-    "exemplo_rapido": "“Fácil”, “açúcar”, “hífen”, “tórax”.",
+    "exemplo_rapido": "“Sofá”, “café”, “avô”, “também”, “parabéns”.",
     "pegadinha": "A sílaba mais forte nem sempre recebe acento gráfico.",
     "passo_mental": [
       "Separe as sílabas",
@@ -3940,7 +3940,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Aplique a regra da terminação.",
-    "exemplo_rapido": "“Público”, “médico”, “lâmpada”.",
+    "exemplo_rapido": "“Fácil”, “açúcar”, “hífen”, “tórax”.",
     "pegadinha": "A sílaba mais forte nem sempre recebe acento gráfico.",
     "passo_mental": [
       "Separe as sílabas",
@@ -4025,12 +4025,12 @@
       {
         "titulo": "COMENTÁRIO",
         "icone": "scale",
-        "texto": "A tônica é çú e a última letra é r."
+        "texto": "A divisão é a-çú-car. A penúltima sílaba, “çú”, é tônica e a paroxítona termina em r."
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Aplique a regra da terminação.",
-    "exemplo_rapido": "“Pá”, “pés”, “só”, “nós”.",
+    "exemplo_rapido": "“Fácil”, “açúcar”, “hífen”, “tórax”.",
     "pegadinha": "A sílaba mais forte nem sempre recebe acento gráfico.",
     "passo_mental": [
       "Separe as sílabas",
@@ -4120,7 +4120,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Aplique a regra da terminação.",
-    "exemplo_rapido": "“Sa-í-da”, “ba-ú”, “pa-ís”.",
+    "exemplo_rapido": "“Fácil”, “açúcar”, “hífen”, “tórax”.",
     "pegadinha": "A sílaba mais forte nem sempre recebe acento gráfico.",
     "passo_mental": [
       "Separe as sílabas",
@@ -4205,12 +4205,12 @@
       {
         "titulo": "COMENTÁRIO",
         "icone": "scale",
-        "texto": "A sílaba lâ é a antepenúltima."
+        "texto": "A divisão é lâm-pa-da. A sílaba tônica é “lâm”, a antepenúltima. Toda proparoxítona recebe acento."
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Aplique a regra da terminação.",
-    "exemplo_rapido": "“Herói” e “papéis”. “Heroico” e “ideia”.",
+    "exemplo_rapido": "“Público”, “médico”, “lâmpada”.",
     "pegadinha": "A sílaba mais forte nem sempre recebe acento gráfico.",
     "passo_mental": [
       "Separe as sílabas",
@@ -4300,7 +4300,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Aplique a regra da terminação.",
-    "exemplo_rapido": "“Ontem pôde. Hoje pode.” “Vou pôr o livro por ali.”",
+    "exemplo_rapido": "“Público”, “médico”, “lâmpada”.",
     "pegadinha": "A sílaba mais forte nem sempre recebe acento gráfico.",
     "passo_mental": [
       "Separe as sílabas",
@@ -4390,7 +4390,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Aplique a regra da terminação.",
-    "exemplo_rapido": "“Ela tem. Elas têm.” “Ele vem. Eles vêm.”",
+    "exemplo_rapido": "“Público”, “médico”, “lâmpada”.",
     "pegadinha": "A sílaba mais forte nem sempre recebe acento gráfico.",
     "passo_mental": [
       "Separe as sílabas",
@@ -4480,7 +4480,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Aplique a regra da terminação.",
-    "exemplo_rapido": "“Frequente”, “linguiça” e “Müller”.",
+    "exemplo_rapido": "“Pá”, “pés”, “só”, “nós”.",
     "pegadinha": "A sílaba mais forte nem sempre recebe acento gráfico.",
     "passo_mental": [
       "Separe as sílabas",
@@ -4570,7 +4570,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Aplique a regra da terminação.",
-    "exemplo_rapido": "“Ca-fé” é oxítona. “Me-sa” é paroxítona. “Mú-si-ca” é proparoxítona.",
+    "exemplo_rapido": "“Pá”, “pés”, “só”, “nós”.",
     "pegadinha": "A sílaba mais forte nem sempre recebe acento gráfico.",
     "passo_mental": [
       "Separe as sílabas",
@@ -4660,7 +4660,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Aplique a regra da terminação.",
-    "exemplo_rapido": "“Sofá”, “café”, “avô”, “também”, “parabéns”.",
+    "exemplo_rapido": "“Sa-í-da”, “ba-ú”, “pa-ís”.",
     "pegadinha": "A sílaba mais forte nem sempre recebe acento gráfico.",
     "passo_mental": [
       "Separe as sílabas",
@@ -4750,7 +4750,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Aplique a regra da terminação.",
-    "exemplo_rapido": "“Fácil”, “açúcar”, “hífen”, “tórax”.",
+    "exemplo_rapido": "“Sa-í-da”, “ba-ú”, “pa-ís”.",
     "pegadinha": "A sílaba mais forte nem sempre recebe acento gráfico.",
     "passo_mental": [
       "Separe as sílabas",
@@ -4840,7 +4840,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Aplique a regra da terminação.",
-    "exemplo_rapido": "“Público”, “médico”, “lâmpada”.",
+    "exemplo_rapido": "“Sa-í-da”, “ba-ú”, “pa-ís”.",
     "pegadinha": "A sílaba mais forte nem sempre recebe acento gráfico.",
     "passo_mental": [
       "Separe as sílabas",
@@ -4930,7 +4930,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Aplique a regra da terminação.",
-    "exemplo_rapido": "“Pá”, “pés”, “só”, “nós”.",
+    "exemplo_rapido": "“Herói” e “papéis”. “Heroico” e “ideia”.",
     "pegadinha": "A sílaba mais forte nem sempre recebe acento gráfico.",
     "passo_mental": [
       "Separe as sílabas",
@@ -5020,7 +5020,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Aplique a regra da terminação.",
-    "exemplo_rapido": "“Sa-í-da”, “ba-ú”, “pa-ís”.",
+    "exemplo_rapido": "“Herói” e “papéis”. “Heroico” e “ideia”.",
     "pegadinha": "A sílaba mais forte nem sempre recebe acento gráfico.",
     "passo_mental": [
       "Separe as sílabas",
@@ -5110,7 +5110,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Aplique a regra da terminação.",
-    "exemplo_rapido": "“Herói” e “papéis”. “Heroico” e “ideia”.",
+    "exemplo_rapido": "“Ontem pôde. Hoje pode.” “Vou pôr o livro por ali.”",
     "pegadinha": "A sílaba mais forte nem sempre recebe acento gráfico.",
     "passo_mental": [
       "Separe as sílabas",
@@ -5380,7 +5380,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Aplique a regra da terminação.",
-    "exemplo_rapido": "“Frequente”, “linguiça” e “Müller”.",
+    "exemplo_rapido": "“Ela tem. Elas têm.” “Ele vem. Eles vêm.”",
     "pegadinha": "A sílaba mais forte nem sempre recebe acento gráfico.",
     "passo_mental": [
       "Separe as sílabas",
@@ -5470,7 +5470,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Aplique a regra da terminação.",
-    "exemplo_rapido": "“Ca-fé” é oxítona. “Me-sa” é paroxítona. “Mú-si-ca” é proparoxítona.",
+    "exemplo_rapido": "“Herói” e “papéis”. “Heroico” e “ideia”.",
     "pegadinha": "A sílaba mais forte nem sempre recebe acento gráfico.",
     "passo_mental": [
       "Separe as sílabas",
@@ -5560,7 +5560,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Aplique a regra da terminação.",
-    "exemplo_rapido": "“Sofá”, “café”, “avô”, “também”, “parabéns”.",
+    "exemplo_rapido": "“Herói” e “papéis”. “Heroico” e “ideia”.",
     "pegadinha": "A sílaba mais forte nem sempre recebe acento gráfico.",
     "passo_mental": [
       "Separe as sílabas",
@@ -5650,7 +5650,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Aplique a regra da terminação.",
-    "exemplo_rapido": "“Fácil”, “açúcar”, “hífen”, “tórax”.",
+    "exemplo_rapido": "O encontro oo não leva circunflexo na grafia atual.",
     "pegadinha": "A sílaba mais forte nem sempre recebe acento gráfico.",
     "passo_mental": [
       "Separe as sílabas",
@@ -5740,7 +5740,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Aplique a regra da terminação.",
-    "exemplo_rapido": "“Público”, “médico”, “lâmpada”.",
+    "exemplo_rapido": "A terceira pessoa do plural de “ler” ficou sem circunflexo.",
     "pegadinha": "A sílaba mais forte nem sempre recebe acento gráfico.",
     "passo_mental": [
       "Separe as sílabas",
@@ -5765,7 +5765,7 @@
     "titulo": "Revisão de grafias acentuadas · Antes do intervalo",
     "subtitulo": "Tonicidade e acentuação",
     "icone_principal": "file-text",
-    "conceito_chave": "Qual forma completa corretamente a passagem? Hoje ela ___ abrir o arquivo.",
+    "conceito_chave": "Complete com o presente do indicativo de “poder”. Neste momento, ela ___ abrir o arquivo.",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -5825,12 +5825,12 @@
       {
         "titulo": "COMENTÁRIO",
         "icone": "scale",
-        "texto": "A construção usa presente do indicativo."
+        "texto": "“Pode” indica o presente. “Pôde”, com acento diferencial, indica o pretérito perfeito."
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Aplique a regra da terminação.",
-    "exemplo_rapido": "“Pá”, “pés”, “só”, “nós”.",
+    "exemplo_rapido": "“Ontem pôde. Hoje pode.” “Vou pôr o livro por ali.”",
     "pegadinha": "A sílaba mais forte nem sempre recebe acento gráfico.",
     "passo_mental": [
       "Separe as sílabas",
@@ -5920,7 +5920,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Aplique a regra da terminação.",
-    "exemplo_rapido": "“Sa-í-da”, “ba-ú”, “pa-ís”.",
+    "exemplo_rapido": "“Ontem pôde. Hoje pode.” “Vou pôr o livro por ali.”",
     "pegadinha": "A sílaba mais forte nem sempre recebe acento gráfico.",
     "passo_mental": [
       "Separe as sílabas",
@@ -6010,7 +6010,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Aplique a regra da terminação.",
-    "exemplo_rapido": "“Herói” e “papéis”. “Heroico” e “ideia”.",
+    "exemplo_rapido": "“Ontem pôde. Hoje pode.” “Vou pôr o livro por ali.”",
     "pegadinha": "A sílaba mais forte nem sempre recebe acento gráfico.",
     "passo_mental": [
       "Separe as sílabas",
@@ -6215,7 +6215,7 @@
     "titulo": "Revisão de grafias acentuadas · Pessoas na chegada",
     "subtitulo": "Tonicidade e acentuação",
     "icone_principal": "file-text",
-    "conceito_chave": "Qual forma completa corretamente a passagem? As equipes ___ cedo todos os dias.",
+    "conceito_chave": "Complete com o presente do indicativo de “vir”. As equipes ___ cedo todos os dias.",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -6280,7 +6280,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Aplique a regra da terminação.",
-    "exemplo_rapido": "“Frequente”, “linguiça” e “Müller”.",
+    "exemplo_rapido": "“Ela tem. Elas têm.” “Ele vem. Eles vêm.”",
     "pegadinha": "A sílaba mais forte nem sempre recebe acento gráfico.",
     "passo_mental": [
       "Separe as sílabas",
@@ -6370,7 +6370,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Por que saiu?” “Saí porque anoiteceu.”",
+    "exemplo_rapido": "“Anti-inflamatório” e “micro-ondas”.",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -6460,7 +6460,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Saiu por quê?” “Explique o porquê da saída.”",
+    "exemplo_rapido": "“Anti-inflamatório” e “micro-ondas”.",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -6550,7 +6550,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Chegou há dois dias.” “Chegará daqui a dois dias.”",
+    "exemplo_rapido": "“Antirracista” e “minissaia”.",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -6640,7 +6640,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Dormiu mal.” “Teve um mau dia.”",
+    "exemplo_rapido": "O prefixo co- une-se a autor.",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -6730,7 +6730,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Queria mais tempo, mas precisei sair.”",
+    "exemplo_rapido": "O prefixo terminado em o se junta à base iniciada por e.",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -6820,7 +6820,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Onde mora?” “Aonde você vai?”",
+    "exemplo_rapido": "Na formação com vice-, mantém-se o hífen.",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -6910,7 +6910,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Seção do jornal”, “sessão de cinema”, “cessão de uso”.",
+    "exemplo_rapido": "“Antirracista” e “minissaia”.",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -7000,7 +7000,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Falou acerca do tema.” “Mora a cerca de dois quilômetros.”",
+    "exemplo_rapido": "“Antirracista” e “minissaia”.",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -7090,7 +7090,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Anti-inflamatório” e “micro-ondas”.",
+    "exemplo_rapido": "O prefixo termina em i e a base começa em a.",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -7180,7 +7180,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Antirracista” e “minissaia”.",
+    "exemplo_rapido": "“Ex-” com o valor de cargo anterior usa hífen.",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -7265,12 +7265,12 @@
       {
         "titulo": "COMENTÁRIO",
         "icone": "scale",
-        "texto": "A primeira formulação é direta e adequada à correspondência formal."
+        "texto": "“Confirmamos o recebimento” comunica a ação diretamente e usa registro adequado à correspondência institucional."
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Justifique a adequação.",
-    "exemplo_rapido": "“Aipim”, “macaxeira” e “mandioca” podem designar a mesma raiz.",
+    "exemplo_rapido": "“Solicitamos o comparecimento à reunião.”",
     "pegadinha": "Adequação ao gênero difere de julgamento sobre os falantes.",
     "passo_mental": [
       "Identifique o interlocutor",
@@ -7355,12 +7355,12 @@
       {
         "titulo": "COMENTÁRIO",
         "icone": "scale",
-        "texto": "A primeira expressão combina proximidade e pedido claro."
+        "texto": "“Me avisa quando chegar?” é um pedido direto e informal, adequado à conversa entre amigas."
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Justifique a adequação.",
-    "exemplo_rapido": "“Vossa Mercê” está na história da formação de “você”.",
+    "exemplo_rapido": "“Me avisa quando chegar.”",
     "pegadinha": "Adequação ao gênero difere de julgamento sobre os falantes.",
     "passo_mental": [
       "Identifique o interlocutor",
@@ -7450,7 +7450,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Justifique a adequação.",
-    "exemplo_rapido": "Gírias podem circular em determinados grupos de jovens.",
+    "exemplo_rapido": "Em um formulário, “data de nascimento” orienta o preenchimento.",
     "pegadinha": "Adequação ao gênero difere de julgamento sobre os falantes.",
     "passo_mental": [
       "Identifique o interlocutor",
@@ -7535,12 +7535,12 @@
       {
         "titulo": "COMENTÁRIO",
         "icone": "scale",
-        "texto": "A primeira registra a deliberação e a contagem."
+        "texto": "A resposta registra a decisão da comissão e a votação de seis a dois, sem acrescentar opiniões."
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Justifique a adequação.",
-    "exemplo_rapido": "“Manda a foto?” em conversa e “Solicito o envio da foto” em ofício.",
+    "exemplo_rapido": "“Solicitamos o comparecimento à reunião.”",
     "pegadinha": "Adequação ao gênero difere de julgamento sobre os falantes.",
     "passo_mental": [
       "Identifique o interlocutor",
@@ -7630,7 +7630,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Justifique a adequação.",
-    "exemplo_rapido": "“Solicitamos o comparecimento à reunião.”",
+    "exemplo_rapido": "Em um formulário, “data de nascimento” orienta o preenchimento.",
     "pegadinha": "Adequação ao gênero difere de julgamento sobre os falantes.",
     "passo_mental": [
       "Identifique o interlocutor",
@@ -7720,7 +7720,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Justifique a adequação.",
-    "exemplo_rapido": "“Me avisa quando chegar.”",
+    "exemplo_rapido": "“Indexação” é usual entre profissionais que organizam acervos.",
     "pegadinha": "Adequação ao gênero difere de julgamento sobre os falantes.",
     "passo_mental": [
       "Identifique o interlocutor",
@@ -7810,7 +7810,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Justifique a adequação.",
-    "exemplo_rapido": "Em um formulário, “data de nascimento” orienta o preenchimento.",
+    "exemplo_rapido": "Uma pausa pode aparecer como indicação de ritmo na leitura.",
     "pegadinha": "Adequação ao gênero difere de julgamento sobre os falantes.",
     "passo_mental": [
       "Identifique o interlocutor",
@@ -7895,12 +7895,12 @@
       {
         "titulo": "COMENTÁRIO",
         "icone": "scale",
-        "texto": "A primeira é breve e informa a ação esperada."
+        "texto": "O imperativo “separe” indica a ação esperada e o restante da frase identifica os materiais."
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Justifique a adequação.",
-    "exemplo_rapido": "Uma pausa pode aparecer como indicação de ritmo na leitura.",
+    "exemplo_rapido": "Em um formulário, “data de nascimento” orienta o preenchimento.",
     "pegadinha": "Adequação ao gênero difere de julgamento sobre os falantes.",
     "passo_mental": [
       "Identifique o interlocutor",
@@ -7990,7 +7990,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Justifique a adequação.",
-    "exemplo_rapido": "“Indexação” é usual entre profissionais que organizam acervos.",
+    "exemplo_rapido": "“Solicitamos o comparecimento à reunião.”",
     "pegadinha": "Adequação ao gênero difere de julgamento sobre os falantes.",
     "passo_mental": [
       "Identifique o interlocutor",
@@ -8075,12 +8075,12 @@
       {
         "titulo": "COMENTÁRIO",
         "icone": "scale",
-        "texto": "A primeira combina interação informal e sentido claro."
+        "texto": "A mensagem explica o motivo e propõe remarcar a feira em linguagem informal adequada ao grupo."
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Justifique a adequação.",
-    "exemplo_rapido": "Ridicularizar um sotaque é uma forma de discriminação linguística.",
+    "exemplo_rapido": "“Me avisa quando chegar.”",
     "pegadinha": "Adequação ao gênero difere de julgamento sobre os falantes.",
     "passo_mental": [
       "Identifique o interlocutor",
@@ -8285,7 +8285,7 @@
     "titulo": "Variação linguística em uso · Conversa e ofício",
     "subtitulo": "Variação linguística e registro",
     "icone_principal": "users",
-    "conceito_chave": "Qual classificação explica o contraste? A mesma pessoa escreve “me manda a foto” no chat e “solicito o envio da foto” num ofício.",
+    "conceito_chave": "A mesma pessoa escreve “me manda a foto” a uma amiga e “solicito o envio da foto” à direção da escola, usando mensagens no mesmo aplicativo. Que tipo de variação explica o contraste?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -8345,12 +8345,12 @@
       {
         "titulo": "COMENTÁRIO",
         "icone": "scale",
-        "texto": "O gênero e a situação de comunicação mudam."
+        "texto": "O meio é o mesmo. A escolha do registro muda em função do interlocutor e da situação comunicativa."
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Justifique a adequação.",
-    "exemplo_rapido": "Gírias podem circular em determinados grupos de jovens.",
+    "exemplo_rapido": "“Manda a foto?” em conversa e “Solicito o envio da foto” em ofício.",
     "pegadinha": "Adequação ao gênero difere de julgamento sobre os falantes.",
     "passo_mental": [
       "Identifique o interlocutor",
@@ -8440,7 +8440,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Justifique a adequação.",
-    "exemplo_rapido": "“Manda a foto?” em conversa e “Solicito o envio da foto” em ofício.",
+    "exemplo_rapido": "Uma pausa pode aparecer como indicação de ritmo na leitura.",
     "pegadinha": "Adequação ao gênero difere de julgamento sobre os falantes.",
     "passo_mental": [
       "Identifique o interlocutor",
@@ -8530,7 +8530,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Justifique a adequação.",
-    "exemplo_rapido": "“Solicitamos o comparecimento à reunião.”",
+    "exemplo_rapido": "“Indexação” é usual entre profissionais que organizam acervos.",
     "pegadinha": "Adequação ao gênero difere de julgamento sobre os falantes.",
     "passo_mental": [
       "Identifique o interlocutor",
@@ -8620,7 +8620,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Justifique a adequação.",
-    "exemplo_rapido": "“Me avisa quando chegar.”",
+    "exemplo_rapido": "Ridicularizar um sotaque é uma forma de discriminação linguística.",
     "pegadinha": "Adequação ao gênero difere de julgamento sobre os falantes.",
     "passo_mental": [
       "Identifique o interlocutor",
@@ -8710,7 +8710,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Justifique a adequação.",
-    "exemplo_rapido": "Em um formulário, “data de nascimento” orienta o preenchimento.",
+    "exemplo_rapido": "“Vossa Mercê” está na história da formação de “você”.",
     "pegadinha": "Adequação ao gênero difere de julgamento sobre os falantes.",
     "passo_mental": [
       "Identifique o interlocutor",
@@ -8800,7 +8800,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Justifique a adequação.",
-    "exemplo_rapido": "Uma pausa pode aparecer como indicação de ritmo na leitura.",
+    "exemplo_rapido": "“Manda a foto?” em conversa e “Solicito o envio da foto” em ofício.",
     "pegadinha": "Adequação ao gênero difere de julgamento sobre os falantes.",
     "passo_mental": [
       "Identifique o interlocutor",
@@ -8890,7 +8890,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Justifique a adequação.",
-    "exemplo_rapido": "“Indexação” é usual entre profissionais que organizam acervos.",
+    "exemplo_rapido": "Uma pausa pode aparecer como indicação de ritmo na leitura.",
     "pegadinha": "Adequação ao gênero difere de julgamento sobre os falantes.",
     "passo_mental": [
       "Identifique o interlocutor",

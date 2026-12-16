@@ -250,7 +250,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "(x + 3)² = x² + 6x + 9. (x − 3)² = x² − 6x + 9.",
+    "exemplo_rapido": "2x² + 3x² = 5x².",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -340,7 +340,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "2x + 8 = 2(x + 4). x² − 9 = (x − 3)(x + 3).",
+    "exemplo_rapido": "P(x) = x² − 3x + 2 tem grau 2. P(4) = 16 − 12 + 2 = 6.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -430,7 +430,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "3x − 5 = 10 → 3x = 15 → x = 5.",
+    "exemplo_rapido": "2x² + 3x² = 5x².",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -520,7 +520,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "x² − 5x + 6 = (x − 2)(x − 3) = 0. Soluções: 2 e 3.",
+    "exemplo_rapido": "P(x) = x² − 3x + 2 tem grau 2. P(4) = 16 − 12 + 2 = 6.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -610,7 +610,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "x² − 4x + 3 = 0: Δ = 4. Então x = (4 ± 2)/2, ou seja, 1 ou 3.",
+    "exemplo_rapido": "2x² + 3x² = 5x².",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -700,7 +700,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "x + y = 7 e x − y = 1. Somando, 2x = 8. Logo, x = 4 e y = 3.",
+    "exemplo_rapido": "P(x) = x² − 3x + 2 tem grau 2. P(4) = 16 − 12 + 2 = 6.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -790,7 +790,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "Uma linha (2, 3) vezes a coluna (4, 5)ᵀ dá 2 × 4 + 3 × 5 = 23.",
+    "exemplo_rapido": "2x² + 3x² = 5x².",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -880,7 +880,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "Para linhas (4, 1) e (2, 3), det = 4 × 3 − 1 × 2 = 10.",
+    "exemplo_rapido": "P(x) = x² − 3x + 2 tem grau 2. P(4) = 16 − 12 + 2 = 6.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -965,12 +965,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "No quadrado da diferença, os dois produtos cruzados negativos dão o termo do meio. O termo final é positivo."
+        "texto": "No quadrado da diferença, os dois produtos cruzados negativos dão o termo do meio. O termo final é positivo. Resultado final — x² − 4x + 4."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "2x² + 3x² = 5x².",
+    "exemplo_rapido": "(x + 3)² = x² + 6x + 9. (x − 3)² = x² − 6x + 9.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -1060,7 +1060,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "P(x) = x² − 3x + 2 tem grau 2. P(4) = 16 − 12 + 2 = 6.",
+    "exemplo_rapido": "2x + 8 = 2(x + 4). x² − 9 = (x − 3)(x + 3).",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -1145,7 +1145,7 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "No quadrado da diferença, os dois produtos cruzados negativos dão o termo do meio. O termo final é positivo."
+        "texto": "No quadrado da diferença, os dois produtos cruzados negativos dão o termo do meio. O termo final é positivo. Resultado final — x² − 8x + 16."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
@@ -1325,12 +1325,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "No quadrado da diferença, os dois produtos cruzados negativos dão o termo do meio. O termo final é positivo."
+        "texto": "No quadrado da diferença, os dois produtos cruzados negativos dão o termo do meio. O termo final é positivo. Resultado final — x² − 12x + 36."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "3x − 5 = 10 → 3x = 15 → x = 5.",
+    "exemplo_rapido": "(x + 3)² = x² + 6x + 9. (x − 3)² = x² − 6x + 9.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -1420,7 +1420,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "x² − 5x + 6 = (x − 2)(x − 3) = 0. Soluções: 2 e 3.",
+    "exemplo_rapido": "2x + 8 = 2(x + 4). x² − 9 = (x − 3)(x + 3).",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -1505,12 +1505,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "No quadrado da diferença, os dois produtos cruzados negativos dão o termo do meio. O termo final é positivo."
+        "texto": "No quadrado da diferença, os dois produtos cruzados negativos dão o termo do meio. O termo final é positivo. Resultado final — x² − 16x + 64."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "x² − 4x + 3 = 0: Δ = 4. Então x = (4 ± 2)/2, ou seja, 1 ou 3.",
+    "exemplo_rapido": "(x + 3)² = x² + 6x + 9. (x − 3)² = x² − 6x + 9.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -1600,7 +1600,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "x + y = 7 e x − y = 1. Somando, 2x = 8. Logo, x = 4 e y = 3.",
+    "exemplo_rapido": "2x + 8 = 2(x + 4). x² − 9 = (x − 3)(x + 3).",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -1685,12 +1685,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "No quadrado da diferença, os dois produtos cruzados negativos dão o termo do meio. O termo final é positivo."
+        "texto": "No quadrado da diferença, os dois produtos cruzados negativos dão o termo do meio. O termo final é positivo. Resultado final — x² − 20x + 100."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "Uma linha (2, 3) vezes a coluna (4, 5)ᵀ dá 2 × 4 + 3 × 5 = 23.",
+    "exemplo_rapido": "(x + 3)² = x² + 6x + 9. (x − 3)² = x² − 6x + 9.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -1780,7 +1780,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "Para linhas (4, 1) e (2, 3), det = 4 × 3 − 1 × 2 = 10.",
+    "exemplo_rapido": "2x + 8 = 2(x + 4). x² − 9 = (x − 3)(x + 3).",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -1870,7 +1870,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "2x² + 3x² = 5x².",
+    "exemplo_rapido": "3x − 5 = 10 → 3x = 15 → x = 5.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -1960,7 +1960,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "P(x) = x² − 3x + 2 tem grau 2. P(4) = 16 − 12 + 2 = 6.",
+    "exemplo_rapido": "3x − 5 = 10 → 3x = 15 → x = 5.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -2050,7 +2050,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "(x + 3)² = x² + 6x + 9. (x − 3)² = x² − 6x + 9.",
+    "exemplo_rapido": "3x − 5 = 10 → 3x = 15 → x = 5.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -2140,7 +2140,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "2x + 8 = 2(x + 4). x² − 9 = (x − 3)(x + 3).",
+    "exemplo_rapido": "3x − 5 = 10 → 3x = 15 → x = 5.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -2320,7 +2320,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "x² − 5x + 6 = (x − 2)(x − 3) = 0. Soluções: 2 e 3.",
+    "exemplo_rapido": "3x − 5 = 10 → 3x = 15 → x = 5.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -2410,7 +2410,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "x² − 4x + 3 = 0: Δ = 4. Então x = (4 ± 2)/2, ou seja, 1 ou 3.",
+    "exemplo_rapido": "3x − 5 = 10 → 3x = 15 → x = 5.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -2500,7 +2500,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "x + y = 7 e x − y = 1. Somando, 2x = 8. Logo, x = 4 e y = 3.",
+    "exemplo_rapido": "3x − 5 = 10 → 3x = 15 → x = 5.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -2590,7 +2590,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "Uma linha (2, 3) vezes a coluna (4, 5)ᵀ dá 2 × 4 + 3 × 5 = 23.",
+    "exemplo_rapido": "3x − 5 = 10 → 3x = 15 → x = 5.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -2680,7 +2680,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "Para linhas (4, 1) e (2, 3), det = 4 × 3 − 1 × 2 = 10.",
+    "exemplo_rapido": "3x − 5 = 10 → 3x = 15 → x = 5.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -2770,7 +2770,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "2x² + 3x² = 5x².",
+    "exemplo_rapido": "x² − 5x + 6 = (x − 2)(x − 3) = 0. Soluções: 2 e 3.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -2860,7 +2860,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "P(x) = x² − 3x + 2 tem grau 2. P(4) = 16 − 12 + 2 = 6.",
+    "exemplo_rapido": "x² − 5x + 6 = (x − 2)(x − 3) = 0. Soluções: 2 e 3.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -2950,7 +2950,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "(x + 3)² = x² + 6x + 9. (x − 3)² = x² − 6x + 9.",
+    "exemplo_rapido": "x² − 5x + 6 = (x − 2)(x − 3) = 0. Soluções: 2 e 3.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -3040,7 +3040,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "2x + 8 = 2(x + 4). x² − 9 = (x − 3)(x + 3).",
+    "exemplo_rapido": "x² − 5x + 6 = (x − 2)(x − 3) = 0. Soluções: 2 e 3.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -3130,7 +3130,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "3x − 5 = 10 → 3x = 15 → x = 5.",
+    "exemplo_rapido": "x² − 5x + 6 = (x − 2)(x − 3) = 0. Soluções: 2 e 3.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -3310,7 +3310,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "x² − 4x + 3 = 0: Δ = 4. Então x = (4 ± 2)/2, ou seja, 1 ou 3.",
+    "exemplo_rapido": "x² − 5x + 6 = (x − 2)(x − 3) = 0. Soluções: 2 e 3.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -3400,7 +3400,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "x + y = 7 e x − y = 1. Somando, 2x = 8. Logo, x = 4 e y = 3.",
+    "exemplo_rapido": "Um produto é zero quando algum fator se anula. As raízes são −9, 12 e 15.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -3490,7 +3490,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "Uma linha (2, 3) vezes a coluna (4, 5)ᵀ dá 2 × 4 + 3 × 5 = 23.",
+    "exemplo_rapido": "Um produto é zero quando algum fator se anula. As raízes são −10, 13 e 16.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -3580,7 +3580,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "Para linhas (4, 1) e (2, 3), det = 4 × 3 − 1 × 2 = 10.",
+    "exemplo_rapido": "Um produto é zero quando algum fator se anula. As raízes são −11, 14 e 17.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -3605,7 +3605,7 @@
     "titulo": "Sistema de bilhetes 01",
     "subtitulo": "Álgebra, equações e matrizes",
     "icone_principal": "scale",
-    "conceito_chave": "Houve venda de bilhetes inteiros e meias. Usando os dados, quantos bilhetes inteiros foram vendidos?",
+    "conceito_chave": "Foram vendidos ingressos comuns e promocionais, pelos preços da tabela. Quantos ingressos comuns foram vendidos?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -3630,8 +3630,8 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Inteiro: R$ 12",
-        "Meia: R$ 5",
+        "Ingresso comum: R$ 12",
+        "Ingresso promocional: R$ 5",
         "Bilhetes vendidos: 16",
         "Arrecadação: R$ 143"
       ]
@@ -3665,12 +3665,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Se x é o número de inteiros, 12x + 5(16 − x) = 143. Logo, 7x = 63 e x = 9."
+        "texto": "Se x é o número de ingressos comuns, 12x + 5(16 − x) = 143. Logo, 7x = 63 e x = 9."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "2x² + 3x² = 5x².",
+    "exemplo_rapido": "x + y = 7 e x − y = 1. Somando, 2x = 8. Logo, x = 4 e y = 3.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -3695,7 +3695,7 @@
     "titulo": "Sistema de bilhetes 02",
     "subtitulo": "Álgebra, equações e matrizes",
     "icone_principal": "scale",
-    "conceito_chave": "Houve venda de bilhetes inteiros e meias. Usando os dados, quantos bilhetes inteiros foram vendidos?",
+    "conceito_chave": "Foram vendidos ingressos comuns e promocionais, pelos preços da tabela. Quantos ingressos comuns foram vendidos?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -3720,8 +3720,8 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Inteiro: R$ 13",
-        "Meia: R$ 5",
+        "Ingresso comum: R$ 13",
+        "Ingresso promocional: R$ 5",
         "Bilhetes vendidos: 19",
         "Arrecadação: R$ 183"
       ]
@@ -3755,12 +3755,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Se x é o número de inteiros, 13x + 5(19 − x) = 183. Logo, 8x = 88 e x = 11."
+        "texto": "Se x é o número de ingressos comuns, 13x + 5(19 − x) = 183. Logo, 8x = 88 e x = 11."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "P(x) = x² − 3x + 2 tem grau 2. P(4) = 16 − 12 + 2 = 6.",
+    "exemplo_rapido": "x + y = 7 e x − y = 1. Somando, 2x = 8. Logo, x = 4 e y = 3.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -3785,7 +3785,7 @@
     "titulo": "Sistema de bilhetes 03",
     "subtitulo": "Álgebra, equações e matrizes",
     "icone_principal": "scale",
-    "conceito_chave": "Houve venda de bilhetes inteiros e meias. Usando os dados, quantos bilhetes inteiros foram vendidos?",
+    "conceito_chave": "Foram vendidos ingressos comuns e promocionais, pelos preços da tabela. Quantos ingressos comuns foram vendidos?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -3810,8 +3810,8 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Inteiro: R$ 14",
-        "Meia: R$ 6",
+        "Ingresso comum: R$ 14",
+        "Ingresso promocional: R$ 6",
         "Bilhetes vendidos: 22",
         "Arrecadação: R$ 236"
       ]
@@ -3845,12 +3845,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Se x é o número de inteiros, 14x + 6(22 − x) = 236. Logo, 8x = 104 e x = 13."
+        "texto": "Se x é o número de ingressos comuns, 14x + 6(22 − x) = 236. Logo, 8x = 104 e x = 13."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "(x + 3)² = x² + 6x + 9. (x − 3)² = x² − 6x + 9.",
+    "exemplo_rapido": "x + y = 7 e x − y = 1. Somando, 2x = 8. Logo, x = 4 e y = 3.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -3875,7 +3875,7 @@
     "titulo": "Sistema de bilhetes 04",
     "subtitulo": "Álgebra, equações e matrizes",
     "icone_principal": "scale",
-    "conceito_chave": "Houve venda de bilhetes inteiros e meias. Usando os dados, quantos bilhetes inteiros foram vendidos?",
+    "conceito_chave": "Foram vendidos ingressos comuns e promocionais, pelos preços da tabela. Quantos ingressos comuns foram vendidos?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -3900,8 +3900,8 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Inteiro: R$ 15",
-        "Meia: R$ 6",
+        "Ingresso comum: R$ 15",
+        "Ingresso promocional: R$ 6",
         "Bilhetes vendidos: 25",
         "Arrecadação: R$ 285"
       ]
@@ -3935,12 +3935,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Se x é o número de inteiros, 15x + 6(25 − x) = 285. Logo, 9x = 135 e x = 15."
+        "texto": "Se x é o número de ingressos comuns, 15x + 6(25 − x) = 285. Logo, 9x = 135 e x = 15."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "2x + 8 = 2(x + 4). x² − 9 = (x − 3)(x + 3).",
+    "exemplo_rapido": "x + y = 7 e x − y = 1. Somando, 2x = 8. Logo, x = 4 e y = 3.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -3965,7 +3965,7 @@
     "titulo": "Sistema de bilhetes 05",
     "subtitulo": "Álgebra, equações e matrizes",
     "icone_principal": "scale",
-    "conceito_chave": "Houve venda de bilhetes inteiros e meias. Usando os dados, quantos bilhetes inteiros foram vendidos?",
+    "conceito_chave": "Foram vendidos ingressos comuns e promocionais, pelos preços da tabela. Quantos ingressos comuns foram vendidos?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -3990,8 +3990,8 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Inteiro: R$ 16",
-        "Meia: R$ 7",
+        "Ingresso comum: R$ 16",
+        "Ingresso promocional: R$ 7",
         "Bilhetes vendidos: 28",
         "Arrecadação: R$ 349"
       ]
@@ -4025,12 +4025,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Se x é o número de inteiros, 16x + 7(28 − x) = 349. Logo, 9x = 153 e x = 17."
+        "texto": "Se x é o número de ingressos comuns, 16x + 7(28 − x) = 349. Logo, 9x = 153 e x = 17."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "3x − 5 = 10 → 3x = 15 → x = 5.",
+    "exemplo_rapido": "x + y = 7 e x − y = 1. Somando, 2x = 8. Logo, x = 4 e y = 3.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -4055,7 +4055,7 @@
     "titulo": "Sistema de bilhetes 06",
     "subtitulo": "Álgebra, equações e matrizes",
     "icone_principal": "scale",
-    "conceito_chave": "Houve venda de bilhetes inteiros e meias. Usando os dados, quantos bilhetes inteiros foram vendidos?",
+    "conceito_chave": "Foram vendidos ingressos comuns e promocionais, pelos preços da tabela. Quantos ingressos comuns foram vendidos?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -4080,8 +4080,8 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Inteiro: R$ 17",
-        "Meia: R$ 7",
+        "Ingresso comum: R$ 17",
+        "Ingresso promocional: R$ 7",
         "Bilhetes vendidos: 31",
         "Arrecadação: R$ 407"
       ]
@@ -4115,12 +4115,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Se x é o número de inteiros, 17x + 7(31 − x) = 407. Logo, 10x = 190 e x = 19."
+        "texto": "Se x é o número de ingressos comuns, 17x + 7(31 − x) = 407. Logo, 10x = 190 e x = 19."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "x² − 5x + 6 = (x − 2)(x − 3) = 0. Soluções: 2 e 3.",
+    "exemplo_rapido": "x + y = 7 e x − y = 1. Somando, 2x = 8. Logo, x = 4 e y = 3.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -4145,7 +4145,7 @@
     "titulo": "Sistema de bilhetes 07",
     "subtitulo": "Álgebra, equações e matrizes",
     "icone_principal": "scale",
-    "conceito_chave": "Houve venda de bilhetes inteiros e meias. Usando os dados, quantos bilhetes inteiros foram vendidos?",
+    "conceito_chave": "Foram vendidos ingressos comuns e promocionais, pelos preços da tabela. Quantos ingressos comuns foram vendidos?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -4170,8 +4170,8 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Inteiro: R$ 18",
-        "Meia: R$ 8",
+        "Ingresso comum: R$ 18",
+        "Ingresso promocional: R$ 8",
         "Bilhetes vendidos: 34",
         "Arrecadação: R$ 482"
       ]
@@ -4205,12 +4205,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Se x é o número de inteiros, 18x + 8(34 − x) = 482. Logo, 10x = 210 e x = 21."
+        "texto": "Se x é o número de ingressos comuns, 18x + 8(34 − x) = 482. Logo, 10x = 210 e x = 21."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "x² − 4x + 3 = 0: Δ = 4. Então x = (4 ± 2)/2, ou seja, 1 ou 3.",
+    "exemplo_rapido": "x + y = 7 e x − y = 1. Somando, 2x = 8. Logo, x = 4 e y = 3.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -4235,7 +4235,7 @@
     "titulo": "Sistema de bilhetes 08",
     "subtitulo": "Álgebra, equações e matrizes",
     "icone_principal": "scale",
-    "conceito_chave": "Houve venda de bilhetes inteiros e meias. Usando os dados, quantos bilhetes inteiros foram vendidos?",
+    "conceito_chave": "Foram vendidos ingressos comuns e promocionais, pelos preços da tabela. Quantos ingressos comuns foram vendidos?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -4260,8 +4260,8 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Inteiro: R$ 19",
-        "Meia: R$ 8",
+        "Ingresso comum: R$ 19",
+        "Ingresso promocional: R$ 8",
         "Bilhetes vendidos: 37",
         "Arrecadação: R$ 549"
       ]
@@ -4295,7 +4295,7 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Se x é o número de inteiros, 19x + 8(37 − x) = 549. Logo, 11x = 253 e x = 23."
+        "texto": "Se x é o número de ingressos comuns, 19x + 8(37 − x) = 549. Logo, 11x = 253 e x = 23."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
@@ -4325,7 +4325,7 @@
     "titulo": "Sistema de bilhetes 09",
     "subtitulo": "Álgebra, equações e matrizes",
     "icone_principal": "scale",
-    "conceito_chave": "Houve venda de bilhetes inteiros e meias. Usando os dados, quantos bilhetes inteiros foram vendidos?",
+    "conceito_chave": "Foram vendidos ingressos comuns e promocionais, pelos preços da tabela. Quantos ingressos comuns foram vendidos?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -4350,8 +4350,8 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Inteiro: R$ 20",
-        "Meia: R$ 9",
+        "Ingresso comum: R$ 20",
+        "Ingresso promocional: R$ 9",
         "Bilhetes vendidos: 40",
         "Arrecadação: R$ 635"
       ]
@@ -4385,12 +4385,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Se x é o número de inteiros, 20x + 9(40 − x) = 635. Logo, 11x = 275 e x = 25."
+        "texto": "Se x é o número de ingressos comuns, 20x + 9(40 − x) = 635. Logo, 11x = 275 e x = 25."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "Uma linha (2, 3) vezes a coluna (4, 5)ᵀ dá 2 × 4 + 3 × 5 = 23.",
+    "exemplo_rapido": "x + y = 7 e x − y = 1. Somando, 2x = 8. Logo, x = 4 e y = 3.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -4415,7 +4415,7 @@
     "titulo": "Sistema de bilhetes 10",
     "subtitulo": "Álgebra, equações e matrizes",
     "icone_principal": "scale",
-    "conceito_chave": "Houve venda de bilhetes inteiros e meias. Usando os dados, quantos bilhetes inteiros foram vendidos?",
+    "conceito_chave": "Foram vendidos ingressos comuns e promocionais, pelos preços da tabela. Quantos ingressos comuns foram vendidos?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -4440,8 +4440,8 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Inteiro: R$ 21",
-        "Meia: R$ 9",
+        "Ingresso comum: R$ 21",
+        "Ingresso promocional: R$ 9",
         "Bilhetes vendidos: 43",
         "Arrecadação: R$ 711"
       ]
@@ -4475,12 +4475,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Se x é o número de inteiros, 21x + 9(43 − x) = 711. Logo, 12x = 324 e x = 27."
+        "texto": "Se x é o número de ingressos comuns, 21x + 9(43 − x) = 711. Logo, 12x = 324 e x = 27."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "Para linhas (4, 1) e (2, 3), det = 4 × 3 − 1 × 2 = 10.",
+    "exemplo_rapido": "x + y = 7 e x − y = 1. Somando, 2x = 8. Logo, x = 4 e y = 3.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -4570,7 +4570,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "2x² + 3x² = 5x².",
+    "exemplo_rapido": "Uma linha (2, 3) vezes a coluna (4, 5)ᵀ dá 2 × 4 + 3 × 5 = 23.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -4655,12 +4655,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Aᵀ troca linhas por colunas. A posição (1,2) de Aᵀ vale 6. Some B(1,2) = 5."
+        "texto": "Aᵀ troca linhas por colunas. A posição (1,2) de Aᵀ vale 6. Some B(1,2) = 5. Resultado final — 11."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "P(x) = x² − 3x + 2 tem grau 2. P(4) = 16 − 12 + 2 = 6.",
+    "exemplo_rapido": "Uma linha (2, 3) vezes a coluna (4, 5)ᵀ dá 2 × 4 + 3 × 5 = 23.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -4750,7 +4750,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "(x + 3)² = x² + 6x + 9. (x − 3)² = x² − 6x + 9.",
+    "exemplo_rapido": "Uma linha (2, 3) vezes a coluna (4, 5)ᵀ dá 2 × 4 + 3 × 5 = 23.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -4835,12 +4835,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Aᵀ troca linhas por colunas. A posição (1,2) de Aᵀ vale 8. Some B(1,2) = 9."
+        "texto": "Aᵀ troca linhas por colunas. A posição (1,2) de Aᵀ vale 8. Some B(1,2) = 9. Resultado final — 17."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "2x + 8 = 2(x + 4). x² − 9 = (x − 3)(x + 3).",
+    "exemplo_rapido": "Uma linha (2, 3) vezes a coluna (4, 5)ᵀ dá 2 × 4 + 3 × 5 = 23.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -4930,7 +4930,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "3x − 5 = 10 → 3x = 15 → x = 5.",
+    "exemplo_rapido": "Uma linha (2, 3) vezes a coluna (4, 5)ᵀ dá 2 × 4 + 3 × 5 = 23.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -5015,12 +5015,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Aᵀ troca linhas por colunas. A posição (1,2) de Aᵀ vale 10. Some B(1,2) = 13."
+        "texto": "Aᵀ troca linhas por colunas. A posição (1,2) de Aᵀ vale 10. Some B(1,2) = 13. Resultado final — 23."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "x² − 5x + 6 = (x − 2)(x − 3) = 0. Soluções: 2 e 3.",
+    "exemplo_rapido": "Uma linha (2, 3) vezes a coluna (4, 5)ᵀ dá 2 × 4 + 3 × 5 = 23.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -5110,7 +5110,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "x² − 4x + 3 = 0: Δ = 4. Então x = (4 ± 2)/2, ou seja, 1 ou 3.",
+    "exemplo_rapido": "Uma linha (2, 3) vezes a coluna (4, 5)ᵀ dá 2 × 4 + 3 × 5 = 23.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -5195,12 +5195,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Aᵀ troca linhas por colunas. A posição (1,2) de Aᵀ vale 12. Some B(1,2) = 17."
+        "texto": "Aᵀ troca linhas por colunas. A posição (1,2) de Aᵀ vale 12. Some B(1,2) = 17. Resultado final — 29."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "x + y = 7 e x − y = 1. Somando, 2x = 8. Logo, x = 4 e y = 3.",
+    "exemplo_rapido": "Uma linha (2, 3) vezes a coluna (4, 5)ᵀ dá 2 × 4 + 3 × 5 = 23.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -5375,12 +5375,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Aᵀ troca linhas por colunas. A posição (1,2) de Aᵀ vale 14. Some B(1,2) = 21."
+        "texto": "Aᵀ troca linhas por colunas. A posição (1,2) de Aᵀ vale 14. Some B(1,2) = 21. Resultado final — 35."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "Para linhas (4, 1) e (2, 3), det = 4 × 3 − 1 × 2 = 10.",
+    "exemplo_rapido": "Uma linha (2, 3) vezes a coluna (4, 5)ᵀ dá 2 × 4 + 3 × 5 = 23.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -5470,7 +5470,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "2x² + 3x² = 5x².",
+    "exemplo_rapido": "Para linhas (4, 1) e (2, 3), det = 4 × 3 − 1 × 2 = 10.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -5560,7 +5560,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "P(x) = x² − 3x + 2 tem grau 2. P(4) = 16 − 12 + 2 = 6.",
+    "exemplo_rapido": "Para linhas (4, 1) e (2, 3), det = 4 × 3 − 1 × 2 = 10.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -5650,7 +5650,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "(x + 3)² = x² + 6x + 9. (x − 3)² = x² − 6x + 9.",
+    "exemplo_rapido": "Para linhas (4, 1) e (2, 3), det = 4 × 3 − 1 × 2 = 10.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -5740,7 +5740,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "2x + 8 = 2(x + 4). x² − 9 = (x − 3)(x + 3).",
+    "exemplo_rapido": "Para linhas (4, 1) e (2, 3), det = 4 × 3 − 1 × 2 = 10.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -5830,7 +5830,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "3x − 5 = 10 → 3x = 15 → x = 5.",
+    "exemplo_rapido": "Para linhas (4, 1) e (2, 3), det = 4 × 3 − 1 × 2 = 10.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -5920,7 +5920,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "x² − 5x + 6 = (x − 2)(x − 3) = 0. Soluções: 2 e 3.",
+    "exemplo_rapido": "Para linhas (4, 1) e (2, 3), det = 4 × 3 − 1 × 2 = 10.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -6010,7 +6010,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "x² − 4x + 3 = 0: Δ = 4. Então x = (4 ± 2)/2, ou seja, 1 ou 3.",
+    "exemplo_rapido": "Em matriz triangular, multiplique os elementos da diagonal: 8 × 1 × 17 = 136.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -6100,7 +6100,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "x + y = 7 e x − y = 1. Somando, 2x = 8. Logo, x = 4 e y = 3.",
+    "exemplo_rapido": "Em matriz triangular, multiplique os elementos da diagonal: 9 × 2 × 19 = 342.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -6190,7 +6190,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "Uma linha (2, 3) vezes a coluna (4, 5)ᵀ dá 2 × 4 + 3 × 5 = 23.",
+    "exemplo_rapido": "Em matriz triangular, multiplique os elementos da diagonal: 10 × 3 × 21 = 630.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -6280,7 +6280,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Substitua para conferir.",
-    "exemplo_rapido": "Para linhas (4, 1) e (2, 3), det = 4 × 3 − 1 × 2 = 10.",
+    "exemplo_rapido": "As duas linhas são linearmente dependentes. O determinante se anula.",
     "pegadinha": "A ordem dos fatores importa na multiplicação de matrizes.",
     "passo_mental": [
       "Declare as incógnitas",
@@ -6460,7 +6460,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira sinal, domínio ou índice.",
-    "exemplo_rapido": "Para f(x) = 3x − 12, temos 3x − 12 = 0 e x = 4.",
+    "exemplo_rapido": "f(x) = 2x + 3. f(4) = 11. O intercepto vertical é 3.",
     "pegadinha": "O n-ésimo termo está a n − 1 passos do primeiro.",
     "passo_mental": [
       "Identifique a variável ou posição",
@@ -6550,7 +6550,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira sinal, domínio ou índice.",
-    "exemplo_rapido": "Em f(x) = x² − 6x + 8, o vértice é (3, −1).",
+    "exemplo_rapido": "f(x) = 2x + 3. f(4) = 11. O intercepto vertical é 3.",
     "pegadinha": "O n-ésimo termo está a n − 1 passos do primeiro.",
     "passo_mental": [
       "Identifique a variável ou posição",
@@ -6640,7 +6640,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira sinal, domínio ou índice.",
-    "exemplo_rapido": "Se f(x) = 2ˣ, então f(0) = 1 e f(3) = 8.",
+    "exemplo_rapido": "f(x) = 2x + 3. f(4) = 11. O intercepto vertical é 3.",
     "pegadinha": "O n-ésimo termo está a n − 1 passos do primeiro.",
     "passo_mental": [
       "Identifique a variável ou posição",
@@ -6730,7 +6730,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira sinal, domínio ou índice.",
-    "exemplo_rapido": "log₂ 8 = 3 porque 2³ = 8.",
+    "exemplo_rapido": "f(x) = 2x + 3. f(4) = 11. O intercepto vertical é 3.",
     "pegadinha": "O n-ésimo termo está a n − 1 passos do primeiro.",
     "passo_mental": [
       "Identifique a variável ou posição",
@@ -6820,7 +6820,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira sinal, domínio ou índice.",
-    "exemplo_rapido": "sen(0) = 0 e sen(2π) = 0. cos(0) = 1 e cos(2π) = 1.",
+    "exemplo_rapido": "Em f(x) = x² − 6x + 8, o vértice é (3, −1).",
     "pegadinha": "O n-ésimo termo está a n − 1 passos do primeiro.",
     "passo_mental": [
       "Identifique a variável ou posição",
@@ -6910,7 +6910,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira sinal, domínio ou índice.",
-    "exemplo_rapido": "aₙ = n² dá 1, 4, 9, 16, 25 para n = 1, 2, 3, 4, 5.",
+    "exemplo_rapido": "Em f(x) = x² − 6x + 8, o vértice é (3, −1).",
     "pegadinha": "O n-ésimo termo está a n − 1 passos do primeiro.",
     "passo_mental": [
       "Identifique a variável ou posição",
@@ -7000,7 +7000,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira sinal, domínio ou índice.",
-    "exemplo_rapido": "PA 3, 7, 11, ...: a₆ = 3 + 5 × 4 = 23.",
+    "exemplo_rapido": "Em f(x) = x² − 6x + 8, o vértice é (3, −1).",
     "pegadinha": "O n-ésimo termo está a n − 1 passos do primeiro.",
     "passo_mental": [
       "Identifique a variável ou posição",
@@ -7090,7 +7090,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira sinal, domínio ou índice.",
-    "exemplo_rapido": "PG 2, 6, 18, ...: a₅ = 2 × 3⁴ = 162.",
+    "exemplo_rapido": "Em f(x) = x² − 6x + 8, o vértice é (3, −1).",
     "pegadinha": "O n-ésimo termo está a n − 1 passos do primeiro.",
     "passo_mental": [
       "Identifique a variável ou posição",
@@ -7180,7 +7180,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira sinal, domínio ou índice.",
-    "exemplo_rapido": "PA 2, 4, 6, 8: soma 20. PG 2, 4, 8, 16: soma 30.",
+    "exemplo_rapido": "Em f(x) = x² − 6x + 8, o vértice é (3, −1).",
     "pegadinha": "O n-ésimo termo está a n − 1 passos do primeiro.",
     "passo_mental": [
       "Identifique a variável ou posição",
@@ -7270,7 +7270,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira sinal, domínio ou índice.",
-    "exemplo_rapido": "f(x) = 2x + 3. f(4) = 11. O intercepto vertical é 3.",
+    "exemplo_rapido": "Se f(x) = 2ˣ, então f(0) = 1 e f(3) = 8.",
     "pegadinha": "O n-ésimo termo está a n − 1 passos do primeiro.",
     "passo_mental": [
       "Identifique a variável ou posição",
@@ -7360,7 +7360,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira sinal, domínio ou índice.",
-    "exemplo_rapido": "Para f(x) = 3x − 12, temos 3x − 12 = 0 e x = 4.",
+    "exemplo_rapido": "Se f(x) = 2ˣ, então f(0) = 1 e f(3) = 8.",
     "pegadinha": "O n-ésimo termo está a n − 1 passos do primeiro.",
     "passo_mental": [
       "Identifique a variável ou posição",
@@ -7450,7 +7450,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira sinal, domínio ou índice.",
-    "exemplo_rapido": "Em f(x) = x² − 6x + 8, o vértice é (3, −1).",
+    "exemplo_rapido": "Se f(x) = 2ˣ, então f(0) = 1 e f(3) = 8.",
     "pegadinha": "O n-ésimo termo está a n − 1 passos do primeiro.",
     "passo_mental": [
       "Identifique a variável ou posição",
@@ -7540,7 +7540,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira sinal, domínio ou índice.",
-    "exemplo_rapido": "Se f(x) = 2ˣ, então f(0) = 1 e f(3) = 8.",
+    "exemplo_rapido": "log₂ 8 = 3 porque 2³ = 8.",
     "pegadinha": "O n-ésimo termo está a n − 1 passos do primeiro.",
     "passo_mental": [
       "Identifique a variável ou posição",
@@ -7715,12 +7715,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "O argumento do logaritmo deve ser estritamente positivo."
+        "texto": "O argumento do logaritmo deve ser estritamente positivo. Resultado final — x > 3."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira sinal, domínio ou índice.",
-    "exemplo_rapido": "sen(0) = 0 e sen(2π) = 0. cos(0) = 1 e cos(2π) = 1.",
+    "exemplo_rapido": "log₂ 8 = 3 porque 2³ = 8.",
     "pegadinha": "O n-ésimo termo está a n − 1 passos do primeiro.",
     "passo_mental": [
       "Identifique a variável ou posição",
@@ -7810,7 +7810,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira sinal, domínio ou índice.",
-    "exemplo_rapido": "aₙ = n² dá 1, 4, 9, 16, 25 para n = 1, 2, 3, 4, 5.",
+    "exemplo_rapido": "sen(0) = 0 e sen(2π) = 0. cos(0) = 1 e cos(2π) = 1.",
     "pegadinha": "O n-ésimo termo está a n − 1 passos do primeiro.",
     "passo_mental": [
       "Identifique a variável ou posição",
@@ -7900,7 +7900,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira sinal, domínio ou índice.",
-    "exemplo_rapido": "PA 3, 7, 11, ...: a₆ = 3 + 5 × 4 = 23.",
+    "exemplo_rapido": "sen(0) = 0 e sen(2π) = 0. cos(0) = 1 e cos(2π) = 1.",
     "pegadinha": "O n-ésimo termo está a n − 1 passos do primeiro.",
     "passo_mental": [
       "Identifique a variável ou posição",
@@ -7990,7 +7990,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira sinal, domínio ou índice.",
-    "exemplo_rapido": "PG 2, 6, 18, ...: a₅ = 2 × 3⁴ = 162.",
+    "exemplo_rapido": "sen(0) = 0 e sen(2π) = 0. cos(0) = 1 e cos(2π) = 1.",
     "pegadinha": "O n-ésimo termo está a n − 1 passos do primeiro.",
     "passo_mental": [
       "Identifique a variável ou posição",
@@ -8080,7 +8080,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira sinal, domínio ou índice.",
-    "exemplo_rapido": "PA 2, 4, 6, 8: soma 20. PG 2, 4, 8, 16: soma 30.",
+    "exemplo_rapido": "sen(0) = 0 e sen(2π) = 0. cos(0) = 1 e cos(2π) = 1.",
     "pegadinha": "O n-ésimo termo está a n − 1 passos do primeiro.",
     "passo_mental": [
       "Identifique a variável ou posição",
@@ -8170,7 +8170,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira sinal, domínio ou índice.",
-    "exemplo_rapido": "f(x) = 2x + 3. f(4) = 11. O intercepto vertical é 3.",
+    "exemplo_rapido": "PA 3, 7, 11, ...: a₆ = 3 + 5 × 4 = 23.",
     "pegadinha": "O n-ésimo termo está a n − 1 passos do primeiro.",
     "passo_mental": [
       "Identifique a variável ou posição",
@@ -8260,7 +8260,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira sinal, domínio ou índice.",
-    "exemplo_rapido": "Para f(x) = 3x − 12, temos 3x − 12 = 0 e x = 4.",
+    "exemplo_rapido": "PG 2, 6, 18, ...: a₅ = 2 × 3⁴ = 162.",
     "pegadinha": "O n-ésimo termo está a n − 1 passos do primeiro.",
     "passo_mental": [
       "Identifique a variável ou posição",
@@ -8350,7 +8350,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira sinal, domínio ou índice.",
-    "exemplo_rapido": "Em f(x) = x² − 6x + 8, o vértice é (3, −1).",
+    "exemplo_rapido": "PA 3, 7, 11, ...: a₆ = 3 + 5 × 4 = 23.",
     "pegadinha": "O n-ésimo termo está a n − 1 passos do primeiro.",
     "passo_mental": [
       "Identifique a variável ou posição",
@@ -8440,7 +8440,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira sinal, domínio ou índice.",
-    "exemplo_rapido": "Se f(x) = 2ˣ, então f(0) = 1 e f(3) = 8.",
+    "exemplo_rapido": "PG 2, 6, 18, ...: a₅ = 2 × 3⁴ = 162.",
     "pegadinha": "O n-ésimo termo está a n − 1 passos do primeiro.",
     "passo_mental": [
       "Identifique a variável ou posição",
@@ -8530,7 +8530,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira sinal, domínio ou índice.",
-    "exemplo_rapido": "log₂ 8 = 3 porque 2³ = 8.",
+    "exemplo_rapido": "PA 3, 7, 11, ...: a₆ = 3 + 5 × 4 = 23.",
     "pegadinha": "O n-ésimo termo está a n − 1 passos do primeiro.",
     "passo_mental": [
       "Identifique a variável ou posição",
@@ -8620,7 +8620,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira sinal, domínio ou índice.",
-    "exemplo_rapido": "sen(0) = 0 e sen(2π) = 0. cos(0) = 1 e cos(2π) = 1.",
+    "exemplo_rapido": "PA 2, 4, 6, 8: soma 20. PG 2, 4, 8, 16: soma 30.",
     "pegadinha": "O n-ésimo termo está a n − 1 passos do primeiro.",
     "passo_mental": [
       "Identifique a variável ou posição",
@@ -8710,7 +8710,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira sinal, domínio ou índice.",
-    "exemplo_rapido": "aₙ = n² dá 1, 4, 9, 16, 25 para n = 1, 2, 3, 4, 5.",
+    "exemplo_rapido": "PA 2, 4, 6, 8: soma 20. PG 2, 4, 8, 16: soma 30.",
     "pegadinha": "O n-ésimo termo está a n − 1 passos do primeiro.",
     "passo_mental": [
       "Identifique a variável ou posição",
@@ -8800,7 +8800,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira sinal, domínio ou índice.",
-    "exemplo_rapido": "PA 3, 7, 11, ...: a₆ = 3 + 5 × 4 = 23.",
+    "exemplo_rapido": "PA 2, 4, 6, 8: soma 20. PG 2, 4, 8, 16: soma 30.",
     "pegadinha": "O n-ésimo termo está a n − 1 passos do primeiro.",
     "passo_mental": [
       "Identifique a variável ou posição",
@@ -8890,7 +8890,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira sinal, domínio ou índice.",
-    "exemplo_rapido": "PG 2, 6, 18, ...: a₅ = 2 × 3⁴ = 162.",
+    "exemplo_rapido": "PA 2, 4, 6, 8: soma 20. PG 2, 4, 8, 16: soma 30.",
     "pegadinha": "O n-ésimo termo está a n − 1 passos do primeiro.",
     "passo_mental": [
       "Identifique a variável ou posição",

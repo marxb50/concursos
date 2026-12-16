@@ -65,7 +65,7 @@
       {
         "titulo": "COMENTÁRIO",
         "icone": "scale",
-        "texto": "As encomendas é sujeito plural posposto. O passado concluído pede “chegaram”."
+        "texto": "O sujeito “as encomendas” vem depois do verbo. O núcleo plural exige “chegaram” no pretérito perfeito."
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
@@ -160,7 +160,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique as construções impessoais.",
-    "exemplo_rapido": "“O livro e a pasta sumiram.”",
+    "exemplo_rapido": "“A lista de materiais mudou.”",
     "pegadinha": "O núcleo do sujeito pode estar distante do verbo.",
     "passo_mental": [
       "Isole o verbo",
@@ -250,7 +250,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique as construções impessoais.",
-    "exemplo_rapido": "“A lista de materiais mudou.”",
+    "exemplo_rapido": "“O livro e a pasta sumiram.”",
     "pegadinha": "O núcleo do sujeito pode estar distante do verbo.",
     "passo_mental": [
       "Isole o verbo",
@@ -610,7 +610,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique as construções impessoais.",
-    "exemplo_rapido": "“Vendem-se livros.” Equivale a “Livros são vendidos.”",
+    "exemplo_rapido": "“Havia duas vagas.” “Deve haver duas vagas.”",
     "pegadinha": "O núcleo do sujeito pode estar distante do verbo.",
     "passo_mental": [
       "Isole o verbo",
@@ -700,7 +700,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique as construções impessoais.",
-    "exemplo_rapido": "“Precisa-se de voluntários.”",
+    "exemplo_rapido": "“Existem duas vagas.” “Devem existir duas vagas.”",
     "pegadinha": "O núcleo do sujeito pode estar distante do verbo.",
     "passo_mental": [
       "Isole o verbo",
@@ -790,7 +790,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique as construções impessoais.",
-    "exemplo_rapido": "“A maioria dos alunos chegou.” “A maioria dos alunos chegaram.”",
+    "exemplo_rapido": "“Vendem-se livros.” Equivale a “Livros são vendidos.”",
     "pegadinha": "O núcleo do sujeito pode estar distante do verbo.",
     "passo_mental": [
       "Isole o verbo",
@@ -880,7 +880,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique as construções impessoais.",
-    "exemplo_rapido": "“É uma hora.” “São duas horas.”",
+    "exemplo_rapido": "“Precisa-se de voluntários.”",
     "pegadinha": "O núcleo do sujeito pode estar distante do verbo.",
     "passo_mental": [
       "Isole o verbo",
@@ -970,7 +970,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique as construções impessoais.",
-    "exemplo_rapido": "“Chegaram as encomendas.”",
+    "exemplo_rapido": "“A lista de materiais mudou.”",
     "pegadinha": "O núcleo do sujeito pode estar distante do verbo.",
     "passo_mental": [
       "Isole o verbo",
@@ -1060,7 +1060,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique as construções impessoais.",
-    "exemplo_rapido": "“O livro e a pasta sumiram.”",
+    "exemplo_rapido": "“A lista de materiais mudou.”",
     "pegadinha": "O núcleo do sujeito pode estar distante do verbo.",
     "passo_mental": [
       "Isole o verbo",
@@ -1150,7 +1150,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique as construções impessoais.",
-    "exemplo_rapido": "“A lista de materiais mudou.”",
+    "exemplo_rapido": "O pronome de tratamento pede terceira pessoa do singular.",
     "pegadinha": "O núcleo do sujeito pode estar distante do verbo.",
     "passo_mental": [
       "Isole o verbo",
@@ -1240,7 +1240,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique as construções impessoais.",
-    "exemplo_rapido": "“Havia duas vagas.” “Deve haver duas vagas.”",
+    "exemplo_rapido": "“O livro e a pasta sumiram.”",
     "pegadinha": "O núcleo do sujeito pode estar distante do verbo.",
     "passo_mental": [
       "Isole o verbo",
@@ -1330,7 +1330,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique as construções impessoais.",
-    "exemplo_rapido": "“Existem duas vagas.” “Devem existir duas vagas.”",
+    "exemplo_rapido": "“É uma hora.” “São duas horas.”",
     "pegadinha": "O núcleo do sujeito pode estar distante do verbo.",
     "passo_mental": [
       "Isole o verbo",
@@ -1415,12 +1415,12 @@
       {
         "titulo": "COMENTÁRIO",
         "icone": "scale",
-        "texto": "O numeral plural indica “são”."
+        "texto": "Na indicação de horas, o verbo “ser” concorda com a expressão plural “três horas”."
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique as construções impessoais.",
-    "exemplo_rapido": "“Faz dois meses que a sala fechou.”",
+    "exemplo_rapido": "“É uma hora.” “São duas horas.”",
     "pegadinha": "O núcleo do sujeito pode estar distante do verbo.",
     "passo_mental": [
       "Isole o verbo",
@@ -1445,7 +1445,7 @@
     "titulo": "Verbos e seus sujeitos · Sujeito oculto",
     "subtitulo": "Concordância verbal",
     "icone_principal": "scale",
-    "conceito_chave": "Complete no tempo indicado e conforme a norma-padrão. ___ cedo agora, eu e você. (sair, presente)",
+    "conceito_chave": "Complete no presente do indicativo. Eu e você ___ cedo todos os dias. (sair)",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -1480,37 +1480,37 @@
       {
         "titulo": "A",
         "icone": "file-text",
-        "texto": "Saímos"
+        "texto": "saímos"
       },
       {
         "titulo": "B",
         "icone": "file-text",
-        "texto": "Saís"
+        "texto": "saís"
       },
       {
         "titulo": "C",
         "icone": "file-text",
-        "texto": "Saem"
+        "texto": "saem"
       },
       {
         "titulo": "D",
         "icone": "file-text",
-        "texto": "Sai"
+        "texto": "sai"
       },
       {
         "titulo": "GABARITO",
         "icone": "shield",
-        "texto": "A · Saímos"
+        "texto": "A · saímos"
       },
       {
         "titulo": "COMENTÁRIO",
         "icone": "scale",
-        "texto": "“Eu e você” equivale a “nós”."
+        "texto": "O sujeito composto inclui quem fala. “Eu e você” equivale a “nós”, por isso se usa “saímos”."
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique as construções impessoais.",
-    "exemplo_rapido": "“Vendem-se livros.” Equivale a “Livros são vendidos.”",
+    "exemplo_rapido": "“O livro e a pasta sumiram.”",
     "pegadinha": "O núcleo do sujeito pode estar distante do verbo.",
     "passo_mental": [
       "Isole o verbo",
@@ -1600,7 +1600,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique as construções impessoais.",
-    "exemplo_rapido": "“Precisa-se de voluntários.”",
+    "exemplo_rapido": "“A lista de materiais mudou.”",
     "pegadinha": "O núcleo do sujeito pode estar distante do verbo.",
     "passo_mental": [
       "Isole o verbo",
@@ -1690,7 +1690,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique as construções impessoais.",
-    "exemplo_rapido": "“A maioria dos alunos chegou.” “A maioria dos alunos chegaram.”",
+    "exemplo_rapido": "Com “que”, a forma concorda com o antecedente “eu”.",
     "pegadinha": "O núcleo do sujeito pode estar distante do verbo.",
     "passo_mental": [
       "Isole o verbo",
@@ -1780,7 +1780,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique as construções impessoais.",
-    "exemplo_rapido": "“É uma hora.” “São duas horas.”",
+    "exemplo_rapido": "“Havia duas vagas.” “Deve haver duas vagas.”",
     "pegadinha": "O núcleo do sujeito pode estar distante do verbo.",
     "passo_mental": [
       "Isole o verbo",
@@ -1960,7 +1960,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique as construções impessoais.",
-    "exemplo_rapido": "“O livro e a pasta sumiram.”",
+    "exemplo_rapido": "“Vendem-se livros.” Equivale a “Livros são vendidos.”",
     "pegadinha": "O núcleo do sujeito pode estar distante do verbo.",
     "passo_mental": [
       "Isole o verbo",
@@ -2050,7 +2050,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique as construções impessoais.",
-    "exemplo_rapido": "“A lista de materiais mudou.”",
+    "exemplo_rapido": "“Precisa-se de voluntários.”",
     "pegadinha": "O núcleo do sujeito pode estar distante do verbo.",
     "passo_mental": [
       "Isole o verbo",
@@ -2140,7 +2140,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique as construções impessoais.",
-    "exemplo_rapido": "“Havia duas vagas.” “Deve haver duas vagas.”",
+    "exemplo_rapido": "“A lista de materiais mudou.”",
     "pegadinha": "O núcleo do sujeito pode estar distante do verbo.",
     "passo_mental": [
       "Isole o verbo",
@@ -2230,7 +2230,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique as construções impessoais.",
-    "exemplo_rapido": "“Existem duas vagas.” “Devem existir duas vagas.”",
+    "exemplo_rapido": "“A lista de materiais mudou.”",
     "pegadinha": "O núcleo do sujeito pode estar distante do verbo.",
     "passo_mental": [
       "Isole o verbo",
@@ -2255,7 +2255,7 @@
     "titulo": "Verbos e seus sujeitos · Resposta recebida",
     "subtitulo": "Concordância verbal",
     "icone_principal": "scale",
-    "conceito_chave": "Complete no tempo indicado e conforme a norma-padrão. A maioria dos pedidos, segundo o setor, ___. Use concordância com o núcleo “maioria”.",
+    "conceito_chave": "A maioria dos pedidos, segundo o setor, ___ ontem. Use “chegar” no pretérito perfeito e faça a concordância com o núcleo “maioria”.",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -2315,12 +2315,12 @@
       {
         "titulo": "COMENTÁRIO",
         "icone": "scale",
-        "texto": "Com o núcleo singular “maioria”, usa-se “chegou”."
+        "texto": "O comando pede concordância com “maioria”, no singular. Sem essa restrição, também seria possível concordar com “pedidos”, no plural."
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique as construções impessoais.",
-    "exemplo_rapido": "“Faz dois meses que a sala fechou.”",
+    "exemplo_rapido": "“A maioria dos alunos chegou.” “A maioria dos alunos chegaram.”",
     "pegadinha": "O núcleo do sujeito pode estar distante do verbo.",
     "passo_mental": [
       "Isole o verbo",
@@ -2410,7 +2410,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique as construções impessoais.",
-    "exemplo_rapido": "“Vendem-se livros.” Equivale a “Livros são vendidos.”",
+    "exemplo_rapido": "Na leitura distributiva apresentada, “mais de um” pede singular.",
     "pegadinha": "O núcleo do sujeito pode estar distante do verbo.",
     "passo_mental": [
       "Isole o verbo",
@@ -2500,7 +2500,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique as construções impessoais.",
-    "exemplo_rapido": "“Precisa-se de voluntários.”",
+    "exemplo_rapido": "“O livro e a pasta sumiram.”",
     "pegadinha": "O núcleo do sujeito pode estar distante do verbo.",
     "passo_mental": [
       "Isole o verbo",
@@ -2590,7 +2590,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique as construções impessoais.",
-    "exemplo_rapido": "“A maioria dos alunos chegou.” “A maioria dos alunos chegaram.”",
+    "exemplo_rapido": "“A lista de materiais mudou.”",
     "pegadinha": "O núcleo do sujeito pode estar distante do verbo.",
     "passo_mental": [
       "Isole o verbo",
@@ -2680,7 +2680,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique as construções impessoais.",
-    "exemplo_rapido": "“É uma hora.” “São duas horas.”",
+    "exemplo_rapido": "“A lista de materiais mudou.”",
     "pegadinha": "O núcleo do sujeito pode estar distante do verbo.",
     "passo_mental": [
       "Isole o verbo",
@@ -2770,7 +2770,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare gênero, número e classe.",
-    "exemplo_rapido": "“As fichas amarelas.”",
+    "exemplo_rapido": "“As fotos seguem anexas.” “As fotos seguem em anexo.”",
     "pegadinha": "Palavras como “meio” podem variar conforme a função.",
     "passo_mental": [
       "Localize o substantivo",
@@ -2860,7 +2860,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare gênero, número e classe.",
-    "exemplo_rapido": "“Recebemos carta e envelope lacrados.”",
+    "exemplo_rapido": "“As fotos seguem anexas.” “As fotos seguem em anexo.”",
     "pegadinha": "Palavras como “meio” podem variar conforme a função.",
     "passo_mental": [
       "Localize o substantivo",
@@ -2950,7 +2950,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare gênero, número e classe.",
-    "exemplo_rapido": "“As fotos seguem anexas.” “As fotos seguem em anexo.”",
+    "exemplo_rapido": "Lia diz “obrigada” e Rui diz “obrigado”.",
     "pegadinha": "Palavras como “meio” podem variar conforme a função.",
     "passo_mental": [
       "Localize o substantivo",
@@ -3220,7 +3220,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare gênero, número e classe.",
-    "exemplo_rapido": "“Bastantes vagas.” “Vagas bastante disputadas.”",
+    "exemplo_rapido": "“Meia garrafa.” “Ela estava meio cansada.”",
     "pegadinha": "Palavras como “meio” podem variar conforme a função.",
     "passo_mental": [
       "Localize o substantivo",
@@ -3310,7 +3310,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare gênero, número e classe.",
-    "exemplo_rapido": "“Elas mesmas revisaram.” “Elas revisaram mesmo.”",
+    "exemplo_rapido": "“Bastantes vagas.” “Vagas bastante disputadas.”",
     "pegadinha": "Palavras como “meio” podem variar conforme a função.",
     "passo_mental": [
       "Localize o substantivo",
@@ -3400,7 +3400,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare gênero, número e classe.",
-    "exemplo_rapido": "“Ficaram sós.” “Só elas ficaram.”",
+    "exemplo_rapido": "“Bastantes vagas.” “Vagas bastante disputadas.”",
     "pegadinha": "Palavras como “meio” podem variar conforme a função.",
     "passo_mental": [
       "Localize o substantivo",
@@ -3490,7 +3490,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare gênero, número e classe.",
-    "exemplo_rapido": "“Menos fichas” e “menos tempo”.",
+    "exemplo_rapido": "“Elas mesmas revisaram.” “Elas revisaram mesmo.”",
     "pegadinha": "Palavras como “meio” podem variar conforme a função.",
     "passo_mental": [
       "Localize o substantivo",
@@ -3515,7 +3515,7 @@
     "titulo": "Nomes e termos que os acompanham · Confirmação de ação",
     "subtitulo": "Concordância nominal",
     "icone_principal": "scale",
-    "conceito_chave": "Complete a expressão segundo a norma-padrão. As equipes entregaram ___, de fato, os relatórios.",
+    "conceito_chave": "Complete com a forma de “mesmo” que equivale a “realmente”. As equipes entregaram ___ os relatórios.",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -3575,12 +3575,12 @@
       {
         "titulo": "COMENTÁRIO",
         "icone": "scale",
-        "texto": "Com valor de “realmente”, “mesmo” funciona como advérbio."
+        "texto": "O sentido pedido é o de confirmação. Como advérbio, “mesmo” permanece invariável."
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare gênero, número e classe.",
-    "exemplo_rapido": "“É proibida a entrada.” “É proibido fumar.”",
+    "exemplo_rapido": "“Elas mesmas revisaram.” “Elas revisaram mesmo.”",
     "pegadinha": "Palavras como “meio” podem variar conforme a função.",
     "passo_mental": [
       "Localize o substantivo",
@@ -3670,7 +3670,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare gênero, número e classe.",
-    "exemplo_rapido": "“As fichas amarelas.”",
+    "exemplo_rapido": "“Ficaram sós.” “Só elas ficaram.”",
     "pegadinha": "Palavras como “meio” podem variar conforme a função.",
     "passo_mental": [
       "Localize o substantivo",
@@ -3760,7 +3760,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare gênero, número e classe.",
-    "exemplo_rapido": "“Recebemos carta e envelope lacrados.”",
+    "exemplo_rapido": "“Ficaram sós.” “Só elas ficaram.”",
     "pegadinha": "Palavras como “meio” podem variar conforme a função.",
     "passo_mental": [
       "Localize o substantivo",
@@ -3850,7 +3850,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare gênero, número e classe.",
-    "exemplo_rapido": "“As fotos seguem anexas.” “As fotos seguem em anexo.”",
+    "exemplo_rapido": "“Menos fichas” e “menos tempo”.",
     "pegadinha": "Palavras como “meio” podem variar conforme a função.",
     "passo_mental": [
       "Localize o substantivo",
@@ -3940,7 +3940,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare gênero, número e classe.",
-    "exemplo_rapido": "Lia diz “obrigada” e Rui diz “obrigado”.",
+    "exemplo_rapido": "“É proibida a entrada.” “É proibido fumar.”",
     "pegadinha": "Palavras como “meio” podem variar conforme a função.",
     "passo_mental": [
       "Localize o substantivo",
@@ -4030,7 +4030,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare gênero, número e classe.",
-    "exemplo_rapido": "“Meia garrafa.” “Ela estava meio cansada.”",
+    "exemplo_rapido": "“É proibida a entrada.” “É proibido fumar.”",
     "pegadinha": "Palavras como “meio” podem variar conforme a função.",
     "passo_mental": [
       "Localize o substantivo",
@@ -4120,7 +4120,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare gênero, número e classe.",
-    "exemplo_rapido": "“Bastantes vagas.” “Vagas bastante disputadas.”",
+    "exemplo_rapido": "“As fichas amarelas.”",
     "pegadinha": "Palavras como “meio” podem variar conforme a função.",
     "passo_mental": [
       "Localize o substantivo",
@@ -4210,7 +4210,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare gênero, número e classe.",
-    "exemplo_rapido": "“Elas mesmas revisaram.” “Elas revisaram mesmo.”",
+    "exemplo_rapido": "“Recebemos carta e envelope lacrados.”",
     "pegadinha": "Palavras como “meio” podem variar conforme a função.",
     "passo_mental": [
       "Localize o substantivo",
@@ -4300,7 +4300,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare gênero, número e classe.",
-    "exemplo_rapido": "“Ficaram sós.” “Só elas ficaram.”",
+    "exemplo_rapido": "“As fichas amarelas.”",
     "pegadinha": "Palavras como “meio” podem variar conforme a função.",
     "passo_mental": [
       "Localize o substantivo",
@@ -4390,7 +4390,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare gênero, número e classe.",
-    "exemplo_rapido": "“Menos fichas” e “menos tempo”.",
+    "exemplo_rapido": "“As fichas amarelas.”",
     "pegadinha": "Palavras como “meio” podem variar conforme a função.",
     "passo_mental": [
       "Localize o substantivo",
@@ -4480,7 +4480,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare gênero, número e classe.",
-    "exemplo_rapido": "“É proibida a entrada.” “É proibido fumar.”",
+    "exemplo_rapido": "“As fichas amarelas.”",
     "pegadinha": "Palavras como “meio” podem variar conforme a função.",
     "passo_mental": [
       "Localize o substantivo",
@@ -4660,7 +4660,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Aspira ao cargo.” “Aspirou o ar.”",
+    "exemplo_rapido": "“Assistimos à aula.”",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -4750,7 +4750,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Prefiro a leitura à espera.”",
+    "exemplo_rapido": "“Aspira ao cargo.” “Aspirou o ar.”",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -4840,7 +4840,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Obedeceu às regras e se referiu aos prazos.”",
+    "exemplo_rapido": "“Aspira ao cargo.” “Aspirou o ar.”",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -4930,7 +4930,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Informei o horário à turma.” “Informei a turma do horário.”",
+    "exemplo_rapido": "“Prefiro a leitura à espera.”",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -5020,7 +5020,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Necessidade de ajuda” e “favorável à ideia”.",
+    "exemplo_rapido": "“Obedeceu às regras e se referiu aos prazos.”",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -5110,7 +5110,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Foi à escola.” No masculino: “Foi ao colégio.”",
+    "exemplo_rapido": "“Obedeceu às regras e se referiu aos prazos.”",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -5200,7 +5200,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“A sessão começa às 14h.” “Chegou às duas horas.”",
+    "exemplo_rapido": "“Obedeceu às regras e se referiu aos prazos.”",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -5225,7 +5225,7 @@
     "titulo": "Regência na construção da frase · Horário informado",
     "subtitulo": "Regência e crase",
     "icone_principal": "scale",
-    "conceito_chave": "Escolha o termo que completa a construção solicitada. Informei o novo horário ___ turma.",
+    "conceito_chave": "Complete com a forma que introduz o destinatário da informação. Informei o novo horário ___ turma.",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -5290,7 +5290,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Começou a ler.” “Saiu às pressas.”",
+    "exemplo_rapido": "“Informei o horário à turma.” “Informei a turma do horário.”",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -5380,7 +5380,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Refiro-me àquela página.”",
+    "exemplo_rapido": "“Informei o horário à turma.” “Informei a turma do horário.”",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -5470,7 +5470,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Assistimos à aula.”",
+    "exemplo_rapido": "“Foi à escola.” No masculino: “Foi ao colégio.”",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -5560,7 +5560,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Aspira ao cargo.” “Aspirou o ar.”",
+    "exemplo_rapido": "“Foi à escola.” No masculino: “Foi ao colégio.”",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -5650,7 +5650,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Prefiro a leitura à espera.”",
+    "exemplo_rapido": "“Necessidade de ajuda” e “favorável à ideia”.",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -5740,7 +5740,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Obedeceu às regras e se referiu aos prazos.”",
+    "exemplo_rapido": "“Necessidade de ajuda” e “favorável à ideia”.",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -5830,7 +5830,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Informei o horário à turma.” “Informei a turma do horário.”",
+    "exemplo_rapido": "“Necessidade de ajuda” e “favorável à ideia”.",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -6010,7 +6010,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Foi à escola.” No masculino: “Foi ao colégio.”",
+    "exemplo_rapido": "“Necessidade de ajuda” e “favorável à ideia”.",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -6100,7 +6100,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“A sessão começa às 14h.” “Chegou às duas horas.”",
+    "exemplo_rapido": "“Necessidade de ajuda” e “favorável à ideia”.",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -6190,7 +6190,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Começou a ler.” “Saiu às pressas.”",
+    "exemplo_rapido": "“Depender de” mais artigo a produz “da”.",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -6280,7 +6280,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Refiro-me àquela página.”",
+    "exemplo_rapido": "“Confiar em” com artigo o produz “no”.",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -6370,7 +6370,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Assistimos à aula.”",
+    "exemplo_rapido": "“Foi à escola.” No masculino: “Foi ao colégio.”",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -6460,7 +6460,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Aspira ao cargo.” “Aspirou o ar.”",
+    "exemplo_rapido": "“Foi à escola.” No masculino: “Foi ao colégio.”",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -6550,7 +6550,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Prefiro a leitura à espera.”",
+    "exemplo_rapido": "“Foi à escola.” No masculino: “Foi ao colégio.”",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -6640,7 +6640,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Obedeceu às regras e se referiu aos prazos.”",
+    "exemplo_rapido": "“Começou a ler.” “Saiu às pressas.”",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -6730,7 +6730,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Informei o horário à turma.” “Informei a turma do horário.”",
+    "exemplo_rapido": "“Começou a ler.” “Saiu às pressas.”",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -6820,7 +6820,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Necessidade de ajuda” e “favorável à ideia”.",
+    "exemplo_rapido": "“Começou a ler.” “Saiu às pressas.”",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -6910,7 +6910,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Foi à escola.” No masculino: “Foi ao colégio.”",
+    "exemplo_rapido": "“A sessão começa às 14h.” “Chegou às duas horas.”",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -7090,7 +7090,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Começou a ler.” “Saiu às pressas.”",
+    "exemplo_rapido": "“A sessão começa às 14h.” “Chegou às duas horas.”",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -7180,7 +7180,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Refiro-me àquela página.”",
+    "exemplo_rapido": "“A sessão começa às 14h.” “Chegou às duas horas.”",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -7240,27 +7240,27 @@
       {
         "titulo": "A",
         "icone": "file-text",
-        "texto": "as"
+        "texto": "As"
       },
       {
         "titulo": "B",
         "icone": "file-text",
-        "texto": "a"
+        "texto": "A"
       },
       {
         "titulo": "C",
         "icone": "file-text",
-        "texto": "à"
+        "texto": "À"
       },
       {
         "titulo": "D",
         "icone": "file-text",
-        "texto": "às"
+        "texto": "Às"
       },
       {
         "titulo": "GABARITO",
         "icone": "shield",
-        "texto": "A · as"
+        "texto": "A · As"
       },
       {
         "titulo": "COMENTÁRIO",
@@ -7270,7 +7270,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Assistimos à aula.”",
+    "exemplo_rapido": "“Foi à escola.” No masculino: “Foi ao colégio.”",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -7330,27 +7330,27 @@
       {
         "titulo": "A",
         "icone": "file-text",
-        "texto": "a"
+        "texto": "A"
       },
       {
         "titulo": "B",
         "icone": "file-text",
-        "texto": "as"
+        "texto": "As"
       },
       {
         "titulo": "C",
         "icone": "file-text",
-        "texto": "à"
+        "texto": "À"
       },
       {
         "titulo": "D",
         "icone": "file-text",
-        "texto": "às"
+        "texto": "Às"
       },
       {
         "titulo": "GABARITO",
         "icone": "shield",
-        "texto": "A · a"
+        "texto": "A · A"
       },
       {
         "titulo": "COMENTÁRIO",
@@ -7360,7 +7360,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Aspira ao cargo.” “Aspirou o ar.”",
+    "exemplo_rapido": "“Foi à escola.” No masculino: “Foi ao colégio.”",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -7450,7 +7450,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Prefiro a leitura à espera.”",
+    "exemplo_rapido": "“Foi à escola.” No masculino: “Foi ao colégio.”",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -7475,7 +7475,7 @@
     "titulo": "Crase em frases de uso · Informação à equipe",
     "subtitulo": "Regência e crase",
     "icone_principal": "scale",
-    "conceito_chave": "Complete com a, as, à ou às. Rui comunicou a decisão ___ equipes identificadas na lista.",
+    "conceito_chave": "Rui comunicou a decisão ___ equipes identificadas na lista. Use o artigo definido plural antes de “equipes”.",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -7540,7 +7540,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Obedeceu às regras e se referiu aos prazos.”",
+    "exemplo_rapido": "“Foi à escola.” No masculino: “Foi ao colégio.”",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -7630,7 +7630,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Informei o horário à turma.” “Informei a turma do horário.”",
+    "exemplo_rapido": "“Foi à escola.” No masculino: “Foi ao colégio.”",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -7720,7 +7720,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Necessidade de ajuda” e “favorável à ideia”.",
+    "exemplo_rapido": "Em distância de tempo futuro, usa-se a.",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -7810,7 +7810,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Foi à escola.” No masculino: “Foi ao colégio.”",
+    "exemplo_rapido": "“Começou a ler.” “Saiu às pressas.”",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -7900,7 +7900,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“A sessão começa às 14h.” “Chegou às duas horas.”",
+    "exemplo_rapido": "“Foi à escola.” No masculino: “Foi ao colégio.”",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -7925,7 +7925,7 @@
     "titulo": "Crase em frases de uso · Lista determinada",
     "subtitulo": "Regência e crase",
     "icone_principal": "scale",
-    "conceito_chave": "Complete com a, as, à ou às. O manual se destina ___ pessoas inscritas neste grupo específico.",
+    "conceito_chave": "O manual se destina ___ pessoas inscritas neste grupo. Use o artigo definido plural antes de “pessoas”.",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -7990,7 +7990,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Começou a ler.” “Saiu às pressas.”",
+    "exemplo_rapido": "“Foi à escola.” No masculino: “Foi ao colégio.”",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -8080,7 +8080,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Refiro-me àquela página.”",
+    "exemplo_rapido": "“Foi à escola.” No masculino: “Foi ao colégio.”",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -8170,7 +8170,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Assistimos à aula.”",
+    "exemplo_rapido": "“Refiro-me àquela página.”",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -8260,7 +8260,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Aspira ao cargo.” “Aspirou o ar.”",
+    "exemplo_rapido": "“Refiro-me àquela página.”",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -8350,7 +8350,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Prefiro a leitura à espera.”",
+    "exemplo_rapido": "Antes de possessivo adjetivo feminino, o artigo e a fusão podem ser facultativos.",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -8440,7 +8440,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Obedeceu às regras e se referiu aos prazos.”",
+    "exemplo_rapido": "O uso comum sem artigo após de também permite a sem fusão após ir.",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -8530,7 +8530,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Informei o horário à turma.” “Informei a turma do horário.”",
+    "exemplo_rapido": "“Bahia” usualmente vem com artigo feminino nesse uso.",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -8555,7 +8555,7 @@
     "titulo": "Diagnóstico de crase · Paralelo masculino",
     "subtitulo": "Regência e crase",
     "icone_principal": "scale",
-    "conceito_chave": "Selecione a análise correta. Qual par comprova a presença de artigo feminino nessa construção?",
+    "conceito_chave": "Em qual par a troca do substantivo feminino por um masculino confirma a fusão da preposição “a” com o artigo feminino?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -8615,12 +8615,12 @@
       {
         "titulo": "COMENTÁRIO",
         "icone": "scale",
-        "texto": "“Ao” preserva a preposição a e o artigo o na substituição."
+        "texto": "Em “referi-me ao salão”, “ao” resulta de a + o. Com “sala”, ocorre a + a = à. Em “vi a janela”, há apenas artigo."
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Necessidade de ajuda” e “favorável à ideia”.",
+    "exemplo_rapido": "“Foi à escola.” No masculino: “Foi ao colégio.”",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -8710,7 +8710,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Foi à escola.” No masculino: “Foi ao colégio.”",
+    "exemplo_rapido": "“Começou a ler.” “Saiu às pressas.”",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -8800,7 +8800,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“A sessão começa às 14h.” “Chegou às duas horas.”",
+    "exemplo_rapido": "“Começou a ler.” “Saiu às pressas.”",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -8890,7 +8890,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Começou a ler.” “Saiu às pressas.”",
+    "exemplo_rapido": "Após até, pode haver a preposição a adicional, com fusão ao artigo.",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",

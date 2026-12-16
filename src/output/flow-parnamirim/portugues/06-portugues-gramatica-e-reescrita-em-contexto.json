@@ -5,7 +5,7 @@
     "titulo": "Relações no período · Revisão de cadastro",
     "subtitulo": "Conectores e relações de sentido",
     "icone_principal": "scale",
-    "conceito_chave": "Leia “[Como faltavam os comprovantes], a equipe voltou ao cadastro.”. Qual valor o segmento entre colchetes expressa?",
+    "conceito_chave": "Leia o trecho “[Como faltavam os comprovantes], a equipe voltou ao cadastro.” Qual valor o segmento entre colchetes expressa?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -70,7 +70,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste uma troca equivalente.",
-    "exemplo_rapido": "“A sala recebe turmas e empresta livros.”",
+    "exemplo_rapido": "“O atendimento parou porque faltou energia.”",
     "pegadinha": "Um mesmo conector pode assumir valores diferentes em outros usos.",
     "passo_mental": [
       "Separe as duas ideias",
@@ -95,7 +95,7 @@
     "titulo": "Relações no período · Aviso contra o vento",
     "subtitulo": "Conectores e relações de sentido",
     "icone_principal": "scale",
-    "conceito_chave": "Leia “O mural era tão leve [que caiu com a primeira rajada].”. Qual valor o segmento entre colchetes expressa?",
+    "conceito_chave": "Leia o trecho “O mural era tão leve [que caiu com a primeira rajada].” Qual valor o segmento entre colchetes expressa?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -160,7 +160,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste uma troca equivalente.",
-    "exemplo_rapido": "“O pedido era simples, mas exigia revisão.”",
+    "exemplo_rapido": "“Houve tanta procura que as senhas acabaram.”",
     "pegadinha": "Um mesmo conector pode assumir valores diferentes em outros usos.",
     "passo_mental": [
       "Separe as duas ideias",
@@ -185,7 +185,7 @@
     "titulo": "Relações no período · Vaga na oficina",
     "subtitulo": "Conectores e relações de sentido",
     "icone_principal": "scale",
-    "conceito_chave": "Leia “[Se a turma abrir], Joana fará a inscrição.”. Qual valor o segmento entre colchetes expressa?",
+    "conceito_chave": "Leia o trecho “[Se a turma abrir], Joana fará a inscrição.” Qual valor o segmento entre colchetes expressa?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -250,7 +250,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste uma troca equivalente.",
-    "exemplo_rapido": "“Embora estivesse frio, fomos à feira.”",
+    "exemplo_rapido": "“Se a ficha estiver assinada, o pedido será aceito.”",
     "pegadinha": "Um mesmo conector pode assumir valores diferentes em outros usos.",
     "passo_mental": [
       "Separe as duas ideias",
@@ -275,7 +275,7 @@
     "titulo": "Relações no período · Acesso à cópia",
     "subtitulo": "Conectores e relações de sentido",
     "icone_principal": "scale",
-    "conceito_chave": "Leia “Coloquei a pasta na rede [para que todos a consultassem].”. Qual valor o segmento entre colchetes expressa?",
+    "conceito_chave": "Leia o trecho “Coloquei a pasta na rede [para que todos a consultassem].” Qual valor o segmento entre colchetes expressa?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -340,7 +340,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste uma troca equivalente.",
-    "exemplo_rapido": "“O atendimento parou porque faltou energia.”",
+    "exemplo_rapido": "“Anotei a data para que ninguém a esquecesse.”",
     "pegadinha": "Um mesmo conector pode assumir valores diferentes em outros usos.",
     "passo_mental": [
       "Separe as duas ideias",
@@ -365,7 +365,7 @@
     "titulo": "Relações no período · Reparo na escola",
     "subtitulo": "Conectores e relações de sentido",
     "icone_principal": "scale",
-    "conceito_chave": "Leia “[Embora a sala fosse antiga], o piso estava em bom estado.”. Qual valor o segmento entre colchetes expressa?",
+    "conceito_chave": "Leia o trecho “[Embora a sala fosse antiga], o piso estava em bom estado.” Qual valor o segmento entre colchetes expressa?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -430,7 +430,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste uma troca equivalente.",
-    "exemplo_rapido": "“Houve tanta procura que as senhas acabaram.”",
+    "exemplo_rapido": "“Embora estivesse frio, fomos à feira.”",
     "pegadinha": "Um mesmo conector pode assumir valores diferentes em outros usos.",
     "passo_mental": [
       "Separe as duas ideias",
@@ -455,7 +455,7 @@
     "titulo": "Relações no período · Música na entrada",
     "subtitulo": "Conectores e relações de sentido",
     "icone_principal": "scale",
-    "conceito_chave": "Leia “[Assim que começou a música], o público entrou.”. Qual valor o segmento entre colchetes expressa?",
+    "conceito_chave": "Leia o trecho “[Assim que começou a música], o público entrou.” Qual valor o segmento entre colchetes expressa?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -520,7 +520,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste uma troca equivalente.",
-    "exemplo_rapido": "“Todas as vagas estão ocupadas. Portanto, a turma está completa.”",
+    "exemplo_rapido": "“Quando a chuva parou, retomamos o trabalho.”",
     "pegadinha": "Um mesmo conector pode assumir valores diferentes em outros usos.",
     "passo_mental": [
       "Separe as duas ideias",
@@ -545,7 +545,7 @@
     "titulo": "Relações no período · Dois prazos",
     "subtitulo": "Conectores e relações de sentido",
     "icone_principal": "scale",
-    "conceito_chave": "Leia “O balcão anunciou a inscrição, [mas ainda não publicou o prazo].”. Qual valor o segmento entre colchetes expressa?",
+    "conceito_chave": "Leia o trecho “O balcão anunciou a inscrição, [mas ainda não publicou o prazo].” Qual valor o segmento entre colchetes expressa?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -610,7 +610,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste uma troca equivalente.",
-    "exemplo_rapido": "“Se a ficha estiver assinada, o pedido será aceito.”",
+    "exemplo_rapido": "“O pedido era simples, mas exigia revisão.”",
     "pegadinha": "Um mesmo conector pode assumir valores diferentes em outros usos.",
     "passo_mental": [
       "Separe as duas ideias",
@@ -635,7 +635,7 @@
     "titulo": "Relações no período · Checklist",
     "subtitulo": "Conectores e relações de sentido",
     "icone_principal": "scale",
-    "conceito_chave": "Leia “Lia conferiu a inscrição [e imprimiu o comprovante].”. Qual valor o segmento entre colchetes expressa?",
+    "conceito_chave": "Leia o trecho “Lia conferiu a inscrição [e imprimiu o comprovante].” Qual valor o segmento entre colchetes expressa?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -700,7 +700,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste uma troca equivalente.",
-    "exemplo_rapido": "“Anotei a data para que ninguém a esquecesse.”",
+    "exemplo_rapido": "“A sala recebe turmas e empresta livros.”",
     "pegadinha": "Um mesmo conector pode assumir valores diferentes em outros usos.",
     "passo_mental": [
       "Separe as duas ideias",
@@ -725,7 +725,7 @@
     "titulo": "Relações no período · Sala ocupada",
     "subtitulo": "Conectores e relações de sentido",
     "icone_principal": "scale",
-    "conceito_chave": "Leia “Todas as mesas estão reservadas. [Logo], ninguém pode sentar sem reserva.”. Qual valor o segmento entre colchetes expressa?",
+    "conceito_chave": "Leia o trecho “Todas as mesas estão reservadas. [Logo], ninguém pode sentar sem reserva.” Qual valor o segmento entre colchetes expressa?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -790,7 +790,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste uma troca equivalente.",
-    "exemplo_rapido": "“Alguns materiais podem ser reutilizados, por exemplo, as caixas de papelão.”",
+    "exemplo_rapido": "“Todas as vagas estão ocupadas. Portanto, a turma está completa.”",
     "pegadinha": "Um mesmo conector pode assumir valores diferentes em outros usos.",
     "passo_mental": [
       "Separe as duas ideias",
@@ -815,7 +815,7 @@
     "titulo": "Relações no período · Agenda",
     "subtitulo": "Conectores e relações de sentido",
     "icone_principal": "scale",
-    "conceito_chave": "Leia “O evento mudou de dia, [conforme prevê o calendário atualizado].”. Qual valor o segmento entre colchetes expressa?",
+    "conceito_chave": "Leia o trecho “O evento mudou de dia, [conforme prevê o calendário atualizado].” Qual valor o segmento entre colchetes expressa?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -880,7 +880,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste uma troca equivalente.",
-    "exemplo_rapido": "“Quando a chuva parou, retomamos o trabalho.”",
+    "exemplo_rapido": "A mudança está de acordo com o calendário.",
     "pegadinha": "Um mesmo conector pode assumir valores diferentes em outros usos.",
     "passo_mental": [
       "Separe as duas ideias",
@@ -970,7 +970,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare o efeito da pontuação.",
-    "exemplo_rapido": "“Os candidatos que estudaram passaram.”",
+    "exemplo_rapido": "“A sala fechou porque faltou energia.”",
     "pegadinha": "A vírgula pode mudar a leitura restritiva para explicativa.",
     "passo_mental": [
       "Separe oração principal e dependente",
@@ -1060,7 +1060,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare o efeito da pontuação.",
-    "exemplo_rapido": "“Os candidatos, que estudaram, passaram.”",
+    "exemplo_rapido": "“Ainda que chova, o curso será mantido.”",
     "pegadinha": "A vírgula pode mudar a leitura restritiva para explicativa.",
     "passo_mental": [
       "Separe oração principal e dependente",
@@ -1145,12 +1145,12 @@
       {
         "titulo": "COMENTÁRIO",
         "icone": "scale",
-        "texto": "As duas primeiras orações conservam a hipótese como condição."
+        "texto": "“Caso sobre” e “se sobrar” apresentam a existência de uma vaga como condição para a chamada."
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare o efeito da pontuação.",
-    "exemplo_rapido": "“A sala fechou porque faltou energia.”",
+    "exemplo_rapido": "“Caso sobre tempo, revisaremos a ata.”",
     "pegadinha": "A vírgula pode mudar a leitura restritiva para explicativa.",
     "passo_mental": [
       "Separe oração principal e dependente",
@@ -1240,7 +1240,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare o efeito da pontuação.",
-    "exemplo_rapido": "“Ainda que chova, o curso será mantido.”",
+    "exemplo_rapido": "“Ele falou baixo para que a turma pudesse ler.”",
     "pegadinha": "A vírgula pode mudar a leitura restritiva para explicativa.",
     "passo_mental": [
       "Separe oração principal e dependente",
@@ -1330,7 +1330,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare o efeito da pontuação.",
-    "exemplo_rapido": "“Caso sobre tempo, revisaremos a ata.”",
+    "exemplo_rapido": "“Quando o ônibus chegou, a turma embarcou.”",
     "pegadinha": "A vírgula pode mudar a leitura restritiva para explicativa.",
     "passo_mental": [
       "Separe oração principal e dependente",
@@ -1353,7 +1353,7 @@
     "numero": "516",
     "categoria": "PORTUGUÊS · REESCRITA",
     "titulo": "Reformulação de relações · Relógio percebido",
-    "subtitulo": "Orações adjetivas e adverbiais",
+    "subtitulo": "Conectores e relações de sentido",
     "icone_principal": "scale",
     "conceito_chave": "Qual frase preserva a relação de sentido de “Acabaram as senhas. Portanto, o balcão encerrará a fila.”?",
     "fluxo_central": {
@@ -1362,17 +1362,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Separe oração principal e dependente"
+          "sub": "Separe as duas ideias"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Identifique o vínculo"
+          "sub": "Identifique a relação semântica"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Compare o efeito da pontuação"
+          "sub": "Teste uma troca equivalente"
         }
       ],
       "alerta_rodape": "Responda antes de conferir o gabarito."
@@ -1380,10 +1380,10 @@
     "bloco_lateral": {
       "titulo": "PISTAS DE ANÁLISE",
       "itens": [
-        "Adjetiva caracteriza um antecedente.",
-        "Restritiva delimita o grupo.",
-        "Explicativa acrescenta informação.",
-        "Adverbial indica circunstância."
+        "Adição e oposição.",
+        "Causa e consequência.",
+        "Concessão e condição.",
+        "Finalidade, conclusão e tempo."
       ]
     },
     "cards": [
@@ -1419,18 +1419,18 @@
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
-    "como_cai": "Compare o efeito da pontuação.",
-    "exemplo_rapido": "“A sala estava tão cheia que faltaram cadeiras.”",
-    "pegadinha": "A vírgula pode mudar a leitura restritiva para explicativa.",
+    "como_cai": "Teste uma troca equivalente.",
+    "exemplo_rapido": "“Todas as vagas estão ocupadas. Portanto, a turma está completa.”",
+    "pegadinha": "Um mesmo conector pode assumir valores diferentes em outros usos.",
     "passo_mental": [
-      "Separe oração principal e dependente",
-      "Identifique o vínculo",
-      "Compare o efeito da pontuação"
+      "Separe as duas ideias",
+      "Identifique a relação semântica",
+      "Teste uma troca equivalente"
     ],
     "lembre_rapido": [
-      "Restritiva delimita o grupo.",
-      "Explicativa acrescenta informação.",
-      "Adverbial indica circunstância."
+      "Causa e consequência.",
+      "Concessão e condição.",
+      "Finalidade, conclusão e tempo."
     ],
     "para_fixar": [
       "Qual é a pista?",
@@ -1510,7 +1510,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare o efeito da pontuação.",
-    "exemplo_rapido": "“Quando o ônibus chegou, a turma embarcou.”",
+    "exemplo_rapido": "“Ainda que chova, o curso será mantido.”",
     "pegadinha": "A vírgula pode mudar a leitura restritiva para explicativa.",
     "passo_mental": [
       "Separe oração principal e dependente",
@@ -1600,7 +1600,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare o efeito da pontuação.",
-    "exemplo_rapido": "“Ele falou baixo para que a turma pudesse ler.”",
+    "exemplo_rapido": "“Caso sobre tempo, revisaremos a ata.”",
     "pegadinha": "A vírgula pode mudar a leitura restritiva para explicativa.",
     "passo_mental": [
       "Separe oração principal e dependente",
@@ -1623,7 +1623,7 @@
     "numero": "519",
     "categoria": "PORTUGUÊS · REESCRITA",
     "titulo": "Reformulação de relações · Modalidade alternativa",
-    "subtitulo": "Orações adjetivas e adverbiais",
+    "subtitulo": "Coordenação e orações substantivas",
     "icone_principal": "scale",
     "conceito_chave": "Qual frase preserva a relação de sentido de “O usuário pode renovar pelo site ou no balcão.”?",
     "fluxo_central": {
@@ -1632,17 +1632,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Separe oração principal e dependente"
+          "sub": "Marque as formas verbais"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Identifique o vínculo"
+          "sub": "Separe as orações"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Compare o efeito da pontuação"
+          "sub": "Determine relação e função"
         }
       ],
       "alerta_rodape": "Responda antes de conferir o gabarito."
@@ -1650,10 +1650,10 @@
     "bloco_lateral": {
       "titulo": "PISTAS DE ANÁLISE",
       "itens": [
-        "Adjetiva caracteriza um antecedente.",
-        "Restritiva delimita o grupo.",
-        "Explicativa acrescenta informação.",
-        "Adverbial indica circunstância."
+        "Coordenação com ou sem conectivo.",
+        "Relação de sentido da coordenada.",
+        "Substantiva pode ser substituída por “isso”.",
+        "Identifique a função sintática."
       ]
     },
     "cards": [
@@ -1689,18 +1689,18 @@
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
-    "como_cai": "Compare o efeito da pontuação.",
-    "exemplo_rapido": "“À medida que treinava, ganhava confiança.”",
-    "pegadinha": "A vírgula pode mudar a leitura restritiva para explicativa.",
+    "como_cai": "Determine relação e função.",
+    "exemplo_rapido": "“Ou você envia hoje, ou entrega pessoalmente amanhã.”",
+    "pegadinha": "“Que” pode introduzir uma subordinada sem retomar um antecedente.",
     "passo_mental": [
-      "Separe oração principal e dependente",
-      "Identifique o vínculo",
-      "Compare o efeito da pontuação"
+      "Marque as formas verbais",
+      "Separe as orações",
+      "Determine relação e função"
     ],
     "lembre_rapido": [
-      "Restritiva delimita o grupo.",
-      "Explicativa acrescenta informação.",
-      "Adverbial indica circunstância."
+      "Relação de sentido da coordenada.",
+      "Substantiva pode ser substituída por “isso”.",
+      "Identifique a função sintática."
     ],
     "para_fixar": [
       "Qual é a pista?",
@@ -1713,7 +1713,7 @@
     "numero": "520",
     "categoria": "PORTUGUÊS · REESCRITA",
     "titulo": "Reformulação de relações · Aviso acrescentado",
-    "subtitulo": "Orações adjetivas e adverbiais",
+    "subtitulo": "Conectores e relações de sentido",
     "icone_principal": "scale",
     "conceito_chave": "Qual frase preserva a relação de sentido de “O guia explica o horário e também descreve o material.”?",
     "fluxo_central": {
@@ -1722,17 +1722,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Separe oração principal e dependente"
+          "sub": "Separe as duas ideias"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Identifique o vínculo"
+          "sub": "Identifique a relação semântica"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Compare o efeito da pontuação"
+          "sub": "Teste uma troca equivalente"
         }
       ],
       "alerta_rodape": "Responda antes de conferir o gabarito."
@@ -1740,10 +1740,10 @@
     "bloco_lateral": {
       "titulo": "PISTAS DE ANÁLISE",
       "itens": [
-        "Adjetiva caracteriza um antecedente.",
-        "Restritiva delimita o grupo.",
-        "Explicativa acrescenta informação.",
-        "Adverbial indica circunstância."
+        "Adição e oposição.",
+        "Causa e consequência.",
+        "Concessão e condição.",
+        "Finalidade, conclusão e tempo."
       ]
     },
     "cards": [
@@ -1779,18 +1779,18 @@
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
-    "como_cai": "Compare o efeito da pontuação.",
-    "exemplo_rapido": "“Lê mais do que eu leio.” “Revisou o texto conforme combinamos.”",
-    "pegadinha": "A vírgula pode mudar a leitura restritiva para explicativa.",
+    "como_cai": "Teste uma troca equivalente.",
+    "exemplo_rapido": "“A sala recebe turmas e empresta livros.”",
+    "pegadinha": "Um mesmo conector pode assumir valores diferentes em outros usos.",
     "passo_mental": [
-      "Separe oração principal e dependente",
-      "Identifique o vínculo",
-      "Compare o efeito da pontuação"
+      "Separe as duas ideias",
+      "Identifique a relação semântica",
+      "Teste uma troca equivalente"
     ],
     "lembre_rapido": [
-      "Restritiva delimita o grupo.",
-      "Explicativa acrescenta informação.",
-      "Adverbial indica circunstância."
+      "Causa e consequência.",
+      "Concessão e condição.",
+      "Finalidade, conclusão e tempo."
     ],
     "para_fixar": [
       "Qual é a pista?",
@@ -1870,7 +1870,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste uma troca equivalente.",
-    "exemplo_rapido": "“A sala recebe turmas e empresta livros.”",
+    "exemplo_rapido": "“Embora estivesse frio, fomos à feira.”",
     "pegadinha": "Um mesmo conector pode assumir valores diferentes em outros usos.",
     "passo_mental": [
       "Separe as duas ideias",
@@ -1960,7 +1960,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste uma troca equivalente.",
-    "exemplo_rapido": "“O pedido era simples, mas exigia revisão.”",
+    "exemplo_rapido": "“Todas as vagas estão ocupadas. Portanto, a turma está completa.”",
     "pegadinha": "Um mesmo conector pode assumir valores diferentes em outros usos.",
     "passo_mental": [
       "Separe as duas ideias",
@@ -2050,7 +2050,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste uma troca equivalente.",
-    "exemplo_rapido": "“Embora estivesse frio, fomos à feira.”",
+    "exemplo_rapido": "“O atendimento parou porque faltou energia.”",
     "pegadinha": "Um mesmo conector pode assumir valores diferentes em outros usos.",
     "passo_mental": [
       "Separe as duas ideias",
@@ -2140,7 +2140,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste uma troca equivalente.",
-    "exemplo_rapido": "“O atendimento parou porque faltou energia.”",
+    "exemplo_rapido": "A abertura ocorreu de acordo com a escala.",
     "pegadinha": "Um mesmo conector pode assumir valores diferentes em outros usos.",
     "passo_mental": [
       "Separe as duas ideias",
@@ -2230,7 +2230,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste uma troca equivalente.",
-    "exemplo_rapido": "“Houve tanta procura que as senhas acabaram.”",
+    "exemplo_rapido": "“Anotei a data para que ninguém a esquecesse.”",
     "pegadinha": "Um mesmo conector pode assumir valores diferentes em outros usos.",
     "passo_mental": [
       "Separe as duas ideias",
@@ -2320,7 +2320,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste uma troca equivalente.",
-    "exemplo_rapido": "“Todas as vagas estão ocupadas. Portanto, a turma está completa.”",
+    "exemplo_rapido": "“A sala recebe turmas e empresta livros.”",
     "pegadinha": "Um mesmo conector pode assumir valores diferentes em outros usos.",
     "passo_mental": [
       "Separe as duas ideias",
@@ -2410,7 +2410,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste uma troca equivalente.",
-    "exemplo_rapido": "“Se a ficha estiver assinada, o pedido será aceito.”",
+    "exemplo_rapido": "“O pedido era simples, mas exigia revisão.”",
     "pegadinha": "Um mesmo conector pode assumir valores diferentes em outros usos.",
     "passo_mental": [
       "Separe as duas ideias",
@@ -2500,7 +2500,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste uma troca equivalente.",
-    "exemplo_rapido": "“Anotei a data para que ninguém a esquecesse.”",
+    "exemplo_rapido": "“Quando a chuva parou, retomamos o trabalho.”",
     "pegadinha": "Um mesmo conector pode assumir valores diferentes em outros usos.",
     "passo_mental": [
       "Separe as duas ideias",
@@ -2590,7 +2590,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste uma troca equivalente.",
-    "exemplo_rapido": "“Alguns materiais podem ser reutilizados, por exemplo, as caixas de papelão.”",
+    "exemplo_rapido": "“Se a ficha estiver assinada, o pedido será aceito.”",
     "pegadinha": "Um mesmo conector pode assumir valores diferentes em outros usos.",
     "passo_mental": [
       "Separe as duas ideias",
@@ -2680,7 +2680,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste uma troca equivalente.",
-    "exemplo_rapido": "“Quando a chuva parou, retomamos o trabalho.”",
+    "exemplo_rapido": "“Alguns materiais podem ser reutilizados, por exemplo, as caixas de papelão.”",
     "pegadinha": "Um mesmo conector pode assumir valores diferentes em outros usos.",
     "passo_mental": [
       "Separe as duas ideias",
@@ -2770,7 +2770,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confira referência, tempo ou modo.",
-    "exemplo_rapido": "“Ela conferiu as fichas.”",
+    "exemplo_rapido": "“A sala abrirá amanhã.”",
     "pegadinha": "Uma locução verbal pode equivaler a um só núcleo verbal.",
     "passo_mental": [
       "Encontre o verbo ou o pronome",
@@ -2860,7 +2860,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confira referência, tempo ou modo.",
-    "exemplo_rapido": "“Rui leu o aviso e o arquivou.”",
+    "exemplo_rapido": "“A sala abrirá amanhã.”",
     "pegadinha": "Uma locução verbal pode equivaler a um só núcleo verbal.",
     "passo_mental": [
       "Encontre o verbo ou o pronome",
@@ -2950,7 +2950,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confira referência, tempo ou modo.",
-    "exemplo_rapido": "“Vossa Senhoria receberá a resposta.”",
+    "exemplo_rapido": "“A sala abrirá amanhã.”",
     "pegadinha": "Uma locução verbal pode equivaler a um só núcleo verbal.",
     "passo_mental": [
       "Encontre o verbo ou o pronome",
@@ -3040,7 +3040,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confira referência, tempo ou modo.",
-    "exemplo_rapido": "“Lia entregou a Ana seu formulário.”",
+    "exemplo_rapido": "“Talvez a sala abra amanhã.”",
     "pegadinha": "Uma locução verbal pode equivaler a um só núcleo verbal.",
     "passo_mental": [
       "Encontre o verbo ou o pronome",
@@ -3130,7 +3130,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confira referência, tempo ou modo.",
-    "exemplo_rapido": "“Isto é importante: mantenha a ficha assinada.”",
+    "exemplo_rapido": "“Talvez a sala abra amanhã.”",
     "pegadinha": "Uma locução verbal pode equivaler a um só núcleo verbal.",
     "passo_mental": [
       "Encontre o verbo ou o pronome",
@@ -3220,7 +3220,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confira referência, tempo ou modo.",
-    "exemplo_rapido": "“Alguns visitantes voltaram.”",
+    "exemplo_rapido": "“Confira seu nome na lista.”",
     "pegadinha": "Uma locução verbal pode equivaler a um só núcleo verbal.",
     "passo_mental": [
       "Encontre o verbo ou o pronome",
@@ -3310,7 +3310,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confira referência, tempo ou modo.",
-    "exemplo_rapido": "“A equipe vai revisar o cadastro.”",
+    "exemplo_rapido": "“A sala abrirá amanhã.”",
     "pegadinha": "Uma locução verbal pode equivaler a um só núcleo verbal.",
     "passo_mental": [
       "Encontre o verbo ou o pronome",
@@ -3400,7 +3400,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confira referência, tempo ou modo.",
-    "exemplo_rapido": "“A sala abrirá amanhã.”",
+    "exemplo_rapido": "“A equipe vai revisar o cadastro.”",
     "pegadinha": "Uma locução verbal pode equivaler a um só núcleo verbal.",
     "passo_mental": [
       "Encontre o verbo ou o pronome",
@@ -3490,7 +3490,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confira referência, tempo ou modo.",
-    "exemplo_rapido": "“Talvez a sala abra amanhã.”",
+    "exemplo_rapido": "“A sala abrirá amanhã.”",
     "pegadinha": "Uma locução verbal pode equivaler a um só núcleo verbal.",
     "passo_mental": [
       "Encontre o verbo ou o pronome",
@@ -3580,7 +3580,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confira referência, tempo ou modo.",
-    "exemplo_rapido": "“Confira seu nome na lista.”",
+    "exemplo_rapido": "“Talvez a sala abra amanhã.”",
     "pegadinha": "Uma locução verbal pode equivaler a um só núcleo verbal.",
     "passo_mental": [
       "Encontre o verbo ou o pronome",
@@ -3605,7 +3605,7 @@
     "titulo": "Referentes e retomadas · Doação de mapas",
     "subtitulo": "Referenciação e coesão",
     "icone_principal": "file-text",
-    "conceito_chave": "Leia “Rui doou dois mapas à biblioteca. [Eles] serão expostos no sábado.”. Qual elemento o termo entre colchetes retoma ou antecipa?",
+    "conceito_chave": "Leia o trecho “Rui doou dois mapas à biblioteca. [Eles] serão expostos no sábado.” Qual elemento o termo entre colchetes retoma ou antecipa?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -3695,7 +3695,7 @@
     "titulo": "Referentes e retomadas · Entrada lateral",
     "subtitulo": "Referenciação e coesão",
     "icone_principal": "file-text",
-    "conceito_chave": "Leia “Fecharam a entrada principal. [Essa decisão] mudou o caminho da turma.”. Qual elemento o termo entre colchetes retoma ou antecipa?",
+    "conceito_chave": "Leia o trecho “Fecharam a entrada principal. [Essa decisão] mudou o caminho da turma.” Qual elemento o termo entre colchetes retoma ou antecipa?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -3760,7 +3760,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Substitua para testar.",
-    "exemplo_rapido": "“Só desejo isto: silêncio.”",
+    "exemplo_rapido": "“O prazo foi ampliado. Isso facilitou a inscrição.”",
     "pegadinha": "O antecedente mais próximo pode ter sentido incompatível.",
     "passo_mental": [
       "Localize o termo destacado",
@@ -3785,7 +3785,7 @@
     "titulo": "Referentes e retomadas · Aviso de amanhã",
     "subtitulo": "Referenciação e coesão",
     "icone_principal": "file-text",
-    "conceito_chave": "Leia “Só posso afirmar [isto]: o aviso sairá amanhã.”. Qual elemento o termo entre colchetes retoma ou antecipa?",
+    "conceito_chave": "Leia o trecho “Só posso afirmar [isto]: o aviso sairá amanhã.” Qual elemento o termo entre colchetes retoma ou antecipa?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -3850,7 +3850,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Substitua para testar.",
-    "exemplo_rapido": "“A bibliotecária recebeu a caixa. A responsável pelo acervo conferiu os volumes.”",
+    "exemplo_rapido": "“Só desejo isto: silêncio.”",
     "pegadinha": "O antecedente mais próximo pode ter sentido incompatível.",
     "passo_mental": [
       "Localize o termo destacado",
@@ -3875,7 +3875,7 @@
     "titulo": "Referentes e retomadas · A ficha pronta",
     "subtitulo": "Referenciação e coesão",
     "icone_principal": "file-text",
-    "conceito_chave": "Leia “A monitora conferiu a ficha e [a] guardou na pasta.”. Qual elemento o termo entre colchetes retoma ou antecipa?",
+    "conceito_chave": "Leia o trecho “A monitora conferiu a ficha e [a] guardou na pasta.” Qual elemento o termo entre colchetes retoma ou antecipa?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -3940,7 +3940,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Substitua para testar.",
-    "exemplo_rapido": "“A pasta que encontrei estava vazia.”",
+    "exemplo_rapido": "“Lia trouxe o livro. Ela o entregou ao atendente.”",
     "pegadinha": "O antecedente mais próximo pode ter sentido incompatível.",
     "passo_mental": [
       "Localize o termo destacado",
@@ -3965,7 +3965,7 @@
     "titulo": "Referentes e retomadas · Retorno à oficina",
     "subtitulo": "Referenciação e coesão",
     "icone_principal": "file-text",
-    "conceito_chave": "Leia “O curso tem duas turmas. [A segunda] ocorre aos sábados.”. Qual elemento o termo entre colchetes retoma ou antecipa?",
+    "conceito_chave": "Leia o trecho “O curso tem duas turmas. [A segunda] ocorre aos sábados.” Qual elemento o termo entre colchetes retoma ou antecipa?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -4055,7 +4055,7 @@
     "titulo": "Referentes e retomadas · Papéis da escola",
     "subtitulo": "Referenciação e coesão",
     "icone_principal": "file-text",
-    "conceito_chave": "Leia “As monitoras levaram atas e ofícios. [Esses documentos] serão arquivados.”. Qual elemento o termo entre colchetes retoma ou antecipa?",
+    "conceito_chave": "Leia o trecho “As monitoras levaram atas e ofícios. [Esses documentos] serão arquivados.” Qual elemento o termo entre colchetes retoma ou antecipa?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -4120,7 +4120,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Substitua para testar.",
-    "exemplo_rapido": "“O ônibus chegou. O veículo trouxe vinte passageiros.”",
+    "exemplo_rapido": "“A bibliotecária recebeu a caixa. A responsável pelo acervo conferiu os volumes.”",
     "pegadinha": "O antecedente mais próximo pode ter sentido incompatível.",
     "passo_mental": [
       "Localize o termo destacado",
@@ -4145,7 +4145,7 @@
     "titulo": "Referentes e retomadas · Pedido recusado",
     "subtitulo": "Referenciação e coesão",
     "icone_principal": "file-text",
-    "conceito_chave": "Leia “A inscrição foi recusada. [Isso] foi comunicado por e-mail.”. Qual elemento o termo entre colchetes retoma ou antecipa?",
+    "conceito_chave": "Leia o trecho “A inscrição foi recusada. [Isso] foi comunicado por e-mail.” Qual elemento o termo entre colchetes retoma ou antecipa?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -4210,7 +4210,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Substitua para testar.",
-    "exemplo_rapido": "“A leitura estimula o repertório. A leitura também melhora a escrita.”",
+    "exemplo_rapido": "“O prazo foi ampliado. Isso facilitou a inscrição.”",
     "pegadinha": "O antecedente mais próximo pode ter sentido incompatível.",
     "passo_mental": [
       "Localize o termo destacado",
@@ -4235,7 +4235,7 @@
     "titulo": "Referentes e retomadas · Registro pela secretaria",
     "subtitulo": "Referenciação e coesão",
     "icone_principal": "file-text",
-    "conceito_chave": "Leia “Ao receber o livro, Lia [o] entregou à secretaria.”. Qual elemento o termo entre colchetes retoma ou antecipa?",
+    "conceito_chave": "Leia o trecho “Ao receber o livro, Lia [o] entregou à secretaria.” Qual elemento o termo entre colchetes retoma ou antecipa?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -4300,7 +4300,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Substitua para testar.",
-    "exemplo_rapido": "“Rui falou com Caio quando ele voltou.”",
+    "exemplo_rapido": "“Lia trouxe o livro. Ela o entregou ao atendente.”",
     "pegadinha": "O antecedente mais próximo pode ter sentido incompatível.",
     "passo_mental": [
       "Localize o termo destacado",
@@ -4325,7 +4325,7 @@
     "titulo": "Referentes e retomadas · Caminho indicado",
     "subtitulo": "Referenciação e coesão",
     "icone_principal": "file-text",
-    "conceito_chave": "Leia “Abra a página de inscrição. [Nela], você verá os campos disponíveis.”. Qual elemento o termo entre colchetes retoma ou antecipa?",
+    "conceito_chave": "Leia o trecho “Abra a página de inscrição. [Nela], você verá os campos disponíveis.” Qual elemento o termo entre colchetes retoma ou antecipa?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -4390,7 +4390,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Substitua para testar.",
-    "exemplo_rapido": "“O prazo foi ampliado. Isso facilitou a inscrição.”",
+    "exemplo_rapido": "“Lia trouxe o livro. Ela o entregou ao atendente.”",
     "pegadinha": "O antecedente mais próximo pode ter sentido incompatível.",
     "passo_mental": [
       "Localize o termo destacado",
@@ -4480,7 +4480,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Substitua para testar.",
-    "exemplo_rapido": "“O setor precisa receber, conferir e arquivar os formulários.”",
+    "exemplo_rapido": "A expressão introduz outro participante, distinto dos pais.",
     "pegadinha": "O antecedente mais próximo pode ter sentido incompatível.",
     "passo_mental": [
       "Localize o termo destacado",
@@ -4505,7 +4505,7 @@
     "titulo": "Função de palavras de ligação · Guia revisado",
     "subtitulo": "Advérbios, preposições, conjunções e interjeições",
     "icone_principal": "file-text",
-    "conceito_chave": "Leia “O guia [que] revisei está pronto.”. Qual análise do termo entre colchetes se aplica?",
+    "conceito_chave": "Leia o trecho “O guia [que] revisei está pronto.” Qual análise do termo entre colchetes se aplica?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -4570,7 +4570,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Explique o efeito de sentido.",
-    "exemplo_rapido": "“O grupo chegou cedo.”",
+    "exemplo_rapido": "“O livro que li” e “Acho que li o livro”.",
     "pegadinha": "Uma lista de palavras isoladas não resolve função contextual.",
     "passo_mental": [
       "Localize a palavra funcional",
@@ -4595,7 +4595,7 @@
     "titulo": "Função de palavras de ligação · Confirmação de acesso",
     "subtitulo": "Advérbios, preposições, conjunções e interjeições",
     "icone_principal": "file-text",
-    "conceito_chave": "Leia “A equipe confirmou [que] o sistema voltou.”. Qual análise do termo entre colchetes se aplica?",
+    "conceito_chave": "Leia o trecho “A equipe confirmou [que] o sistema voltou.” Qual análise do termo entre colchetes se aplica?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -4660,7 +4660,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Explique o efeito de sentido.",
-    "exemplo_rapido": "“A equipe respondeu calmamente.”",
+    "exemplo_rapido": "“O livro que li” e “Acho que li o livro”.",
     "pegadinha": "Uma lista de palavras isoladas não resolve função contextual.",
     "passo_mental": [
       "Localize a palavra funcional",
@@ -4685,7 +4685,7 @@
     "titulo": "Função de palavras de ligação · Envio pela rede",
     "subtitulo": "Advérbios, preposições, conjunções e interjeições",
     "icone_principal": "file-text",
-    "conceito_chave": "Leia “[Se] a conexão voltar, o aviso seguirá.”. Qual análise do termo entre colchetes se aplica?",
+    "conceito_chave": "Leia o trecho “[Se] a conexão voltar, o aviso seguirá.” Qual análise do termo entre colchetes se aplica?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -4750,7 +4750,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Explique o efeito de sentido.",
-    "exemplo_rapido": "“A sala ficou muito clara.”",
+    "exemplo_rapido": "“Leu e escreveu” e “Espero que escreva”.",
     "pegadinha": "Uma lista de palavras isoladas não resolve função contextual.",
     "passo_mental": [
       "Localize a palavra funcional",
@@ -4773,26 +4773,26 @@
     "numero": "554",
     "categoria": "PORTUGUÊS · REESCRITA",
     "titulo": "Função de palavras de ligação · Área de troca",
-    "subtitulo": "Advérbios, preposições, conjunções e interjeições",
-    "icone_principal": "file-text",
-    "conceito_chave": "Leia “Trocam-[se] livros naquele pátio.”. Qual análise do termo entre colchetes se aplica?",
+    "subtitulo": "Concordância verbal",
+    "icone_principal": "scale",
+    "conceito_chave": "Leia o trecho “Trocam-[se] livros naquele pátio.” Qual análise do termo entre colchetes se aplica?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Localize a palavra funcional"
+          "sub": "Isole o verbo"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Veja a que trecho ela se liga"
+          "sub": "Localize o núcleo que controla a flexão"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Explique o efeito de sentido"
+          "sub": "Verifique as construções impessoais"
         }
       ],
       "alerta_rodape": "Responda antes de conferir o gabarito."
@@ -4800,10 +4800,10 @@
     "bloco_lateral": {
       "titulo": "PISTAS DE ANÁLISE",
       "itens": [
-        "Advérbio modifica.",
-        "Preposição liga termos.",
-        "Conjunção articula unidades.",
-        "Interjeição mostra reação ou apelo."
+        "Sujeito anteposto ou depois do verbo.",
+        "“Haver” existencial fica no singular.",
+        "“Existir” concorda.",
+        "Compare os valores de “se”."
       ]
     },
     "cards": [
@@ -4839,18 +4839,18 @@
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
-    "como_cai": "Explique o efeito de sentido.",
-    "exemplo_rapido": "“O atendente voltou à tarde.”",
-    "pegadinha": "Uma lista de palavras isoladas não resolve função contextual.",
+    "como_cai": "Verifique as construções impessoais.",
+    "exemplo_rapido": "“Vendem-se livros.” Equivale a “Livros são vendidos.”",
+    "pegadinha": "O núcleo do sujeito pode estar distante do verbo.",
     "passo_mental": [
-      "Localize a palavra funcional",
-      "Veja a que trecho ela se liga",
-      "Explique o efeito de sentido"
+      "Isole o verbo",
+      "Localize o núcleo que controla a flexão",
+      "Verifique as construções impessoais"
     ],
     "lembre_rapido": [
-      "Preposição liga termos.",
-      "Conjunção articula unidades.",
-      "Interjeição mostra reação ou apelo."
+      "“Haver” existencial fica no singular.",
+      "“Existir” concorda.",
+      "Compare os valores de “se”."
     ],
     "para_fixar": [
       "Qual é a pista?",
@@ -4863,26 +4863,26 @@
     "numero": "555",
     "categoria": "PORTUGUÊS · REESCRITA",
     "titulo": "Função de palavras de ligação · Confiança nos dados",
-    "subtitulo": "Advérbios, preposições, conjunções e interjeições",
-    "icone_principal": "file-text",
-    "conceito_chave": "Leia “Confia-[se] nos números registrados.”. Qual análise do termo entre colchetes se aplica?",
+    "subtitulo": "Concordância verbal",
+    "icone_principal": "scale",
+    "conceito_chave": "Leia o trecho “Confia-[se] nos números registrados.” Qual análise do termo entre colchetes se aplica?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Localize a palavra funcional"
+          "sub": "Isole o verbo"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Veja a que trecho ela se liga"
+          "sub": "Localize o núcleo que controla a flexão"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Explique o efeito de sentido"
+          "sub": "Verifique as construções impessoais"
         }
       ],
       "alerta_rodape": "Responda antes de conferir o gabarito."
@@ -4890,10 +4890,10 @@
     "bloco_lateral": {
       "titulo": "PISTAS DE ANÁLISE",
       "itens": [
-        "Advérbio modifica.",
-        "Preposição liga termos.",
-        "Conjunção articula unidades.",
-        "Interjeição mostra reação ou apelo."
+        "Sujeito anteposto ou depois do verbo.",
+        "“Haver” existencial fica no singular.",
+        "“Existir” concorda.",
+        "Compare os valores de “se”."
       ]
     },
     "cards": [
@@ -4929,18 +4929,18 @@
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
-    "como_cai": "Explique o efeito de sentido.",
-    "exemplo_rapido": "“Saiu para Natal.” A preposição indica destino.",
-    "pegadinha": "Uma lista de palavras isoladas não resolve função contextual.",
+    "como_cai": "Verifique as construções impessoais.",
+    "exemplo_rapido": "“Precisa-se de voluntários.”",
+    "pegadinha": "O núcleo do sujeito pode estar distante do verbo.",
     "passo_mental": [
-      "Localize a palavra funcional",
-      "Veja a que trecho ela se liga",
-      "Explique o efeito de sentido"
+      "Isole o verbo",
+      "Localize o núcleo que controla a flexão",
+      "Verifique as construções impessoais"
     ],
     "lembre_rapido": [
-      "Preposição liga termos.",
-      "Conjunção articula unidades.",
-      "Interjeição mostra reação ou apelo."
+      "“Haver” existencial fica no singular.",
+      "“Existir” concorda.",
+      "Compare os valores de “se”."
     ],
     "para_fixar": [
       "Qual é a pista?",
@@ -4953,26 +4953,26 @@
     "numero": "556",
     "categoria": "PORTUGUÊS · REESCRITA",
     "titulo": "Função de palavras de ligação · Espelho",
-    "subtitulo": "Advérbios, preposições, conjunções e interjeições",
+    "subtitulo": "Pronomes, verbos e locuções",
     "icone_principal": "file-text",
-    "conceito_chave": "Leia “Lia [se] viu na foto projetada.”. Qual análise do termo entre colchetes se aplica?",
+    "conceito_chave": "Leia o trecho “Lia [se] viu na foto projetada.” Qual análise do termo entre colchetes se aplica?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Localize a palavra funcional"
+          "sub": "Encontre o verbo ou o pronome"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Veja a que trecho ela se liga"
+          "sub": "Identifique seu papel no trecho"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Explique o efeito de sentido"
+          "sub": "Confira referência, tempo ou modo"
         }
       ],
       "alerta_rodape": "Responda antes de conferir o gabarito."
@@ -4980,10 +4980,10 @@
     "bloco_lateral": {
       "titulo": "PISTAS DE ANÁLISE",
       "itens": [
-        "Advérbio modifica.",
-        "Preposição liga termos.",
-        "Conjunção articula unidades.",
-        "Interjeição mostra reação ou apelo."
+        "Pronome recupera ou determina.",
+        "Indicativo apresenta o fato pelo ponto de vista do falante.",
+        "Subjuntivo pode marcar hipótese.",
+        "Imperativo orienta ou solicita."
       ]
     },
     "cards": [
@@ -5019,18 +5019,18 @@
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
-    "como_cai": "Explique o efeito de sentido.",
-    "exemplo_rapido": "“Chegou do trabalho.” Do = de + o.",
-    "pegadinha": "Uma lista de palavras isoladas não resolve função contextual.",
+    "como_cai": "Confira referência, tempo ou modo.",
+    "exemplo_rapido": "“Rui leu o aviso e o arquivou.”",
+    "pegadinha": "Uma locução verbal pode equivaler a um só núcleo verbal.",
     "passo_mental": [
-      "Localize a palavra funcional",
-      "Veja a que trecho ela se liga",
-      "Explique o efeito de sentido"
+      "Encontre o verbo ou o pronome",
+      "Identifique seu papel no trecho",
+      "Confira referência, tempo ou modo"
     ],
     "lembre_rapido": [
-      "Preposição liga termos.",
-      "Conjunção articula unidades.",
-      "Interjeição mostra reação ou apelo."
+      "Indicativo apresenta o fato pelo ponto de vista do falante.",
+      "Subjuntivo pode marcar hipótese.",
+      "Imperativo orienta ou solicita."
     ],
     "para_fixar": [
       "Qual é a pista?",
@@ -5045,7 +5045,7 @@
     "titulo": "Função de palavras de ligação · Monitores quietos",
     "subtitulo": "Advérbios, preposições, conjunções e interjeições",
     "icone_principal": "file-text",
-    "conceito_chave": "Leia “[Até] Rui, que raramente fala, propôs uma solução.”. Qual análise do termo entre colchetes se aplica?",
+    "conceito_chave": "Leia o trecho “[Até] Rui, que raramente fala, propôs uma solução.” Qual análise do termo entre colchetes se aplica?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -5110,7 +5110,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Explique o efeito de sentido.",
-    "exemplo_rapido": "“Leu e escreveu” e “Espero que escreva”.",
+    "exemplo_rapido": "“Ficará até amanhã” indica limite. “Até Rui veio” inclui Rui com destaque.",
     "pegadinha": "Uma lista de palavras isoladas não resolve função contextual.",
     "passo_mental": [
       "Localize a palavra funcional",
@@ -5135,7 +5135,7 @@
     "titulo": "Função de palavras de ligação · Fechamento da fila",
     "subtitulo": "Advérbios, preposições, conjunções e interjeições",
     "icone_principal": "file-text",
-    "conceito_chave": "Leia “A unidade recebe fichas [até] as 16h.”. Qual análise do termo entre colchetes se aplica?",
+    "conceito_chave": "Leia o trecho “A unidade recebe fichas [até] as 16h.” Qual análise do termo entre colchetes se aplica?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -5200,7 +5200,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Explique o efeito de sentido.",
-    "exemplo_rapido": "“Ufa! Encontramos o documento.”",
+    "exemplo_rapido": "“Ficará até amanhã” indica limite. “Até Rui veio” inclui Rui com destaque.",
     "pegadinha": "Uma lista de palavras isoladas não resolve função contextual.",
     "passo_mental": [
       "Localize a palavra funcional",
@@ -5225,7 +5225,7 @@
     "titulo": "Função de palavras de ligação · Hipótese de saída",
     "subtitulo": "Advérbios, preposições, conjunções e interjeições",
     "icone_principal": "file-text",
-    "conceito_chave": "Leia “[Se] o grupo sair cedo, ainda pega o ônibus.”. Qual análise do termo entre colchetes se aplica?",
+    "conceito_chave": "Leia o trecho “[Se] o grupo sair cedo, ainda pega o ônibus.” Qual análise do termo entre colchetes se aplica?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -5290,7 +5290,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Explique o efeito de sentido.",
-    "exemplo_rapido": "“Ficará até amanhã” indica limite. “Até Rui veio” inclui Rui com destaque.",
+    "exemplo_rapido": "“Leu e escreveu” e “Espero que escreva”.",
     "pegadinha": "Uma lista de palavras isoladas não resolve função contextual.",
     "passo_mental": [
       "Localize a palavra funcional",
@@ -5313,26 +5313,26 @@
     "numero": "560",
     "categoria": "PORTUGUÊS · REESCRITA",
     "titulo": "Função de palavras de ligação · Declarações prontas",
-    "subtitulo": "Advérbios, preposições, conjunções e interjeições",
-    "icone_principal": "file-text",
-    "conceito_chave": "Leia “Entregaram-[se] as declarações ontem.”. Qual análise do termo entre colchetes se aplica?",
+    "subtitulo": "Concordância verbal",
+    "icone_principal": "scale",
+    "conceito_chave": "Leia o trecho “Entregaram-[se] as declarações ontem.” Qual análise do termo entre colchetes se aplica?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Localize a palavra funcional"
+          "sub": "Isole o verbo"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Veja a que trecho ela se liga"
+          "sub": "Localize o núcleo que controla a flexão"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Explique o efeito de sentido"
+          "sub": "Verifique as construções impessoais"
         }
       ],
       "alerta_rodape": "Responda antes de conferir o gabarito."
@@ -5340,10 +5340,10 @@
     "bloco_lateral": {
       "titulo": "PISTAS DE ANÁLISE",
       "itens": [
-        "Advérbio modifica.",
-        "Preposição liga termos.",
-        "Conjunção articula unidades.",
-        "Interjeição mostra reação ou apelo."
+        "Sujeito anteposto ou depois do verbo.",
+        "“Haver” existencial fica no singular.",
+        "“Existir” concorda.",
+        "Compare os valores de “se”."
       ]
     },
     "cards": [
@@ -5379,18 +5379,18 @@
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
-    "como_cai": "Explique o efeito de sentido.",
-    "exemplo_rapido": "“O livro que li” e “Acho que li o livro”.",
-    "pegadinha": "Uma lista de palavras isoladas não resolve função contextual.",
+    "como_cai": "Verifique as construções impessoais.",
+    "exemplo_rapido": "“Vendem-se livros.” Equivale a “Livros são vendidos.”",
+    "pegadinha": "O núcleo do sujeito pode estar distante do verbo.",
     "passo_mental": [
-      "Localize a palavra funcional",
-      "Veja a que trecho ela se liga",
-      "Explique o efeito de sentido"
+      "Isole o verbo",
+      "Localize o núcleo que controla a flexão",
+      "Verifique as construções impessoais"
     ],
     "lembre_rapido": [
-      "Preposição liga termos.",
-      "Conjunção articula unidades.",
-      "Interjeição mostra reação ou apelo."
+      "“Haver” existencial fica no singular.",
+      "“Existir” concorda.",
+      "Compare os valores de “se”."
     ],
     "para_fixar": [
       "Qual é a pista?",
@@ -5470,7 +5470,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Nomeie a função no contexto.",
-    "exemplo_rapido": "“Lia revisou a planilha.” “A planilha” é objeto direto.",
+    "exemplo_rapido": "“O relatório foi revisado pela equipe.”",
     "pegadinha": "A presença da preposição não basta para classificar o termo.",
     "passo_mental": [
       "Localize o termo regente",
@@ -5560,7 +5560,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Nomeie a função no contexto.",
-    "exemplo_rapido": "“A equipe precisa de apoio.”",
+    "exemplo_rapido": "“O relatório foi revisado pela equipe.”",
     "pegadinha": "A presença da preposição não basta para classificar o termo.",
     "passo_mental": [
       "Localize o termo regente",
@@ -5650,7 +5650,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Nomeie a função no contexto.",
-    "exemplo_rapido": "“Favorável à proposta.” “À proposta” completa “favorável”.",
+    "exemplo_rapido": "“O relatório foi revisado pela equipe.”",
     "pegadinha": "A presença da preposição não basta para classificar o termo.",
     "passo_mental": [
       "Localize o termo regente",
@@ -5740,7 +5740,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Nomeie a função no contexto.",
-    "exemplo_rapido": "“Os três livros novos da sala.” “Novos” caracteriza “livros”.",
+    "exemplo_rapido": "“O relatório foi revisado pela equipe.”",
     "pegadinha": "A presença da preposição não basta para classificar o termo.",
     "passo_mental": [
       "Localize o termo regente",
@@ -5830,7 +5830,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Nomeie a função no contexto.",
-    "exemplo_rapido": "“A equipe voltou pela manhã.”",
+    "exemplo_rapido": "“O relatório foi revisado pela equipe.”",
     "pegadinha": "A presença da preposição não basta para classificar o termo.",
     "passo_mental": [
       "Localize o termo regente",
@@ -5920,7 +5920,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Nomeie a função no contexto.",
-    "exemplo_rapido": "“Rui, supervisor da sala, aprovou a agenda.”",
+    "exemplo_rapido": "“O relatório foi revisado pela equipe.”",
     "pegadinha": "A presença da preposição não basta para classificar o termo.",
     "passo_mental": [
       "Localize o termo regente",
@@ -6010,7 +6010,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Nomeie a função no contexto.",
-    "exemplo_rapido": "“Lia, confira o prazo.”",
+    "exemplo_rapido": "“O relatório foi revisado pela equipe.”",
     "pegadinha": "A presença da preposição não basta para classificar o termo.",
     "passo_mental": [
       "Localize o termo regente",
@@ -6070,7 +6070,7 @@
       {
         "titulo": "A",
         "icone": "file-text",
-        "texto": "Os objetos eram separados por tamanho por Rui."
+        "texto": "Os objetos eram separados por Rui de acordo com o tamanho."
       },
       {
         "titulo": "B",
@@ -6090,7 +6090,7 @@
       {
         "titulo": "GABARITO",
         "icone": "shield",
-        "texto": "A · Os objetos eram separados por tamanho por Rui."
+        "texto": "A · Os objetos eram separados por Rui de acordo com o tamanho."
       },
       {
         "titulo": "COMENTÁRIO",
@@ -6100,7 +6100,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Nomeie a função no contexto.",
-    "exemplo_rapido": "“As salas ficaram vazias.”",
+    "exemplo_rapido": "“O relatório foi revisado pela equipe.”",
     "pegadinha": "A presença da preposição não basta para classificar o termo.",
     "passo_mental": [
       "Localize o termo regente",
@@ -6190,7 +6190,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Nomeie a função no contexto.",
-    "exemplo_rapido": "“A comissão considerou o prazo suficiente.”",
+    "exemplo_rapido": "“O relatório foi revisado pela equipe.”",
     "pegadinha": "A presença da preposição não basta para classificar o termo.",
     "passo_mental": [
       "Localize o termo regente",
@@ -6370,7 +6370,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Localize a síntese.",
-    "exemplo_rapido": "“O agendamento agilizou o serviço.” As frases seguintes apresentam resultados.",
+    "exemplo_rapido": "“Com a senha digital, a espera média caiu de 20 para 8 minutos.”",
     "pegadinha": "O tópico frasal pode aparecer no fim ou ficar distribuído.",
     "passo_mental": [
       "Leia o parágrafo inteiro",
@@ -6550,7 +6550,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Localize a síntese.",
-    "exemplo_rapido": "“O prédio recebeu melhorias. A entrada ganhou corrimão e o salão, iluminação.”",
+    "exemplo_rapido": "“Com a senha digital, a espera média caiu de 20 para 8 minutos.”",
     "pegadinha": "O tópico frasal pode aparecer no fim ou ficar distribuído.",
     "passo_mental": [
       "Leia o parágrafo inteiro",
@@ -6640,7 +6640,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Localize a síntese.",
-    "exemplo_rapido": "Após citar rampas e placas táteis, o texto conclui que a circulação ficou mais acessível.",
+    "exemplo_rapido": "“Com a senha digital, a espera média caiu de 20 para 8 minutos.”",
     "pegadinha": "O tópico frasal pode aparecer no fim ou ficar distribuído.",
     "passo_mental": [
       "Leia o parágrafo inteiro",
@@ -6730,7 +6730,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Localize a síntese.",
-    "exemplo_rapido": "“Na central, o atendimento é presencial. Na unidade do bairro, é misto.”",
+    "exemplo_rapido": "“Com a senha digital, a espera média caiu de 20 para 8 minutos.”",
     "pegadinha": "O tópico frasal pode aparecer no fim ou ficar distribuído.",
     "passo_mental": [
       "Leia o parágrafo inteiro",
@@ -6820,7 +6820,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Localize a síntese.",
-    "exemplo_rapido": "“O pedido exige três dados: nome, telefone e e-mail.”",
+    "exemplo_rapido": "“Com a senha digital, a espera média caiu de 20 para 8 minutos.”",
     "pegadinha": "O tópico frasal pode aparecer no fim ou ficar distribuído.",
     "passo_mental": [
       "Leia o parágrafo inteiro",
@@ -6910,7 +6910,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Localize a síntese.",
-    "exemplo_rapido": "“A sala recebeu novas estantes. Com isso, liberou espaço para mesas.”",
+    "exemplo_rapido": "“Com a senha digital, a espera média caiu de 20 para 8 minutos.”",
     "pegadinha": "O tópico frasal pode aparecer no fim ou ficar distribuído.",
     "passo_mental": [
       "Leia o parágrafo inteiro",
@@ -7000,7 +7000,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Localize a síntese.",
-    "exemplo_rapido": "Um parágrafo explica prazos. O seguinte trata dos documentos.",
+    "exemplo_rapido": "“Com a senha digital, a espera média caiu de 20 para 8 minutos.”",
     "pegadinha": "O tópico frasal pode aparecer no fim ou ficar distribuído.",
     "passo_mental": [
       "Leia o parágrafo inteiro",
@@ -7090,7 +7090,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Localize a síntese.",
-    "exemplo_rapido": "“Por outro lado” introduz uma segunda perspectiva sobre o mesmo tema.",
+    "exemplo_rapido": "“Com a senha digital, a espera média caiu de 20 para 8 minutos.”",
     "pegadinha": "O tópico frasal pode aparecer no fim ou ficar distribuído.",
     "passo_mental": [
       "Leia o parágrafo inteiro",
@@ -7180,7 +7180,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Localize a síntese.",
-    "exemplo_rapido": "Em um parágrafo sobre renovação de empréstimo, aparece uma previsão do tempo.",
+    "exemplo_rapido": "“Com a senha digital, a espera média caiu de 20 para 8 minutos.”",
     "pegadinha": "O tópico frasal pode aparecer no fim ou ficar distribuído.",
     "passo_mental": [
       "Leia o parágrafo inteiro",
@@ -7270,7 +7270,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique as marcas de distância.",
-    "exemplo_rapido": "A atendente disse: “A inscrição termina amanhã.”",
+    "exemplo_rapido": "“Volto amanhã” → disse que voltaria no dia seguinte.",
     "pegadinha": "Aspas também podem indicar ironia ou uso especial.",
     "passo_mental": [
       "Identifique quem fala",
@@ -7360,7 +7360,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique as marcas de distância.",
-    "exemplo_rapido": "A atendente disse que a inscrição terminaria no dia seguinte.",
+    "exemplo_rapido": "“Deixe aqui”, disse Lia. Depois, narraram que Lia pediu que o deixassem ali.",
     "pegadinha": "Aspas também podem indicar ironia ou uso especial.",
     "passo_mental": [
       "Identifique quem fala",
@@ -7450,7 +7450,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique as marcas de distância.",
-    "exemplo_rapido": "Rui encarou a porta fechada. Sempre chegava tarde demais!",
+    "exemplo_rapido": "“O balcão abriu?” → Perguntei se o balcão abriu.",
     "pegadinha": "Aspas também podem indicar ironia ou uso especial.",
     "passo_mental": [
       "Identifique quem fala",
@@ -7540,7 +7540,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique as marcas de distância.",
-    "exemplo_rapido": "Lia disse: “Eu entreguei o livro.” → Lia disse que ela entregara o livro.",
+    "exemplo_rapido": "“O balcão abriu?” → Perguntei se o balcão abriu.",
     "pegadinha": "Aspas também podem indicar ironia ou uso especial.",
     "passo_mental": [
       "Identifique quem fala",
@@ -7630,7 +7630,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique as marcas de distância.",
-    "exemplo_rapido": "“Deixe aqui”, disse Lia. Depois, narraram que Lia pediu que o deixassem ali.",
+    "exemplo_rapido": "“Segundo a bibliotecária, o acervo foi reorganizado.”",
     "pegadinha": "Aspas também podem indicar ironia ou uso especial.",
     "passo_mental": [
       "Identifique quem fala",
@@ -7720,7 +7720,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique as marcas de distância.",
-    "exemplo_rapido": "“Volto amanhã” → disse que voltaria no dia seguinte.",
+    "exemplo_rapido": "Lia disse: “Eu entreguei o livro.” → Lia disse que ela entregara o livro.",
     "pegadinha": "Aspas também podem indicar ironia ou uso especial.",
     "passo_mental": [
       "Identifique quem fala",
@@ -7805,12 +7805,12 @@
       {
         "titulo": "COMENTÁRIO",
         "icone": "scale",
-        "texto": "A primeira versão recupera futuro e pessoa do discurso direto."
+        "texto": "Olga fala em primeira pessoa. O futuro “telefonarei” e o advérbio “amanhã” correspondem a “telefonaria” e “no dia seguinte” no relato."
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique as marcas de distância.",
-    "exemplo_rapido": "“Lia admitiu que perdera o prazo.”",
+    "exemplo_rapido": "Lia disse: “Eu entreguei o livro.” → Lia disse que ela entregara o livro.",
     "pegadinha": "Aspas também podem indicar ironia ou uso especial.",
     "passo_mental": [
       "Identifique quem fala",
@@ -7900,7 +7900,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique as marcas de distância.",
-    "exemplo_rapido": "“Segundo a bibliotecária, o acervo foi reorganizado.”",
+    "exemplo_rapido": "A atendente disse que a inscrição terminaria no dia seguinte.",
     "pegadinha": "Aspas também podem indicar ironia ou uso especial.",
     "passo_mental": [
       "Identifique quem fala",
@@ -7990,7 +7990,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique as marcas de distância.",
-    "exemplo_rapido": "“O balcão abriu?” → Perguntei se o balcão abriu.",
+    "exemplo_rapido": "A atendente disse que a inscrição terminaria no dia seguinte.",
     "pegadinha": "Aspas também podem indicar ironia ou uso especial.",
     "passo_mental": [
       "Identifique quem fala",
@@ -8080,7 +8080,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique as marcas de distância.",
-    "exemplo_rapido": "A “gentileza” dele foi deixar toda a fila esperando.",
+    "exemplo_rapido": "A atendente disse que a inscrição terminaria no dia seguinte.",
     "pegadinha": "Aspas também podem indicar ironia ou uso especial.",
     "passo_mental": [
       "Identifique quem fala",
@@ -8105,7 +8105,7 @@
     "titulo": "Sentidos em relação · Tomate na caixa",
     "subtitulo": "Relações de sentido entre palavras",
     "icone_principal": "globe",
-    "conceito_chave": "Em ““Alimento” em relação a “tomate” nomeia uma categoria mais ampla.”, qual relação ou leitura é pedida?",
+    "conceito_chave": "Que relação de sentido ou interpretação se aplica ao seguinte caso? “Alimento” em relação a “tomate” nomeia uma categoria mais ampla.",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -8170,7 +8170,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a substituição no contexto.",
-    "exemplo_rapido": "“O prazo se encerrou” e “O prazo terminou”.",
+    "exemplo_rapido": "“Móvel” é hiperônimo de “cadeira”.",
     "pegadinha": "Palavras próximas podem produzir efeitos diferentes em outra frase.",
     "passo_mental": [
       "Leia o vocabulário no trecho",
@@ -8195,7 +8195,7 @@
     "titulo": "Sentidos em relação · Cadeira ao lado",
     "subtitulo": "Relações de sentido entre palavras",
     "icone_principal": "globe",
-    "conceito_chave": "Em ““Cadeira” em relação a “móvel” nomeia um elemento mais específico.”, qual relação ou leitura é pedida?",
+    "conceito_chave": "Que relação de sentido ou interpretação se aplica ao seguinte caso? “Cadeira” em relação a “móvel” nomeia um elemento mais específico.",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -8260,7 +8260,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a substituição no contexto.",
-    "exemplo_rapido": "“Vaga livre” e “vaga disponível” têm proximidade. “Homem livre” tem outra leitura.",
+    "exemplo_rapido": "“Cadeira” é hipônimo de “móvel”.",
     "pegadinha": "Palavras próximas podem produzir efeitos diferentes em outra frase.",
     "passo_mental": [
       "Leia o vocabulário no trecho",
@@ -8285,7 +8285,7 @@
     "titulo": "Sentidos em relação · Prazo de cadastro",
     "subtitulo": "Relações de sentido entre palavras",
     "icone_principal": "globe",
-    "conceito_chave": "Em ““Terminou” e “se encerrou”, referidos ao mesmo prazo.”, qual relação ou leitura é pedida?",
+    "conceito_chave": "Que relação de sentido ou interpretação se aplica ao seguinte caso? “Terminou” e “se encerrou”, referidos ao mesmo prazo.",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -8350,7 +8350,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a substituição no contexto.",
-    "exemplo_rapido": "“Aberto” e “fechado” para o estado de uma porta.",
+    "exemplo_rapido": "“O prazo se encerrou” e “O prazo terminou”.",
     "pegadinha": "Palavras próximas podem produzir efeitos diferentes em outra frase.",
     "passo_mental": [
       "Leia o vocabulário no trecho",
@@ -8375,7 +8375,7 @@
     "titulo": "Sentidos em relação · Portas da sala",
     "subtitulo": "Relações de sentido entre palavras",
     "icone_principal": "globe",
-    "conceito_chave": "Em ““Aberta” e “fechada”, em relação à porta.”, qual relação ou leitura é pedida?",
+    "conceito_chave": "Que relação de sentido ou interpretação se aplica ao seguinte caso? “Aberta” e “fechada”, em relação à porta.",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -8440,7 +8440,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a substituição no contexto.",
-    "exemplo_rapido": "Entre “quente” e “frio”, pode haver “morno”.",
+    "exemplo_rapido": "“Aberto” e “fechado” para o estado de uma porta.",
     "pegadinha": "Palavras próximas podem produzir efeitos diferentes em outra frase.",
     "passo_mental": [
       "Leia o vocabulário no trecho",
@@ -8463,26 +8463,26 @@
     "numero": "595",
     "categoria": "PORTUGUÊS · REESCRITA",
     "titulo": "Sentidos em relação · Chave para o curso",
-    "subtitulo": "Relações de sentido entre palavras",
+    "subtitulo": "Denotação, conotação e efeitos expressivos",
     "icone_principal": "globe",
-    "conceito_chave": "Em ““A leitura abriu portas para novas experiências.””, qual relação ou leitura é pedida?",
+    "conceito_chave": "Que relação de sentido ou interpretação se aplica ao seguinte caso? “A leitura abriu portas para novas experiências.”",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Leia o vocabulário no trecho"
+          "sub": "Leia o enunciado inteiro"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Identifique a relação de sentido"
+          "sub": "Teste o sentido literal"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Teste a substituição no contexto"
+          "sub": "Explique o efeito no contexto"
         }
       ],
       "alerta_rodape": "Responda antes de conferir o gabarito."
@@ -8490,10 +8490,10 @@
     "bloco_lateral": {
       "titulo": "PISTAS DE ANÁLISE",
       "itens": [
-        "Sinônimo: proximidade.",
-        "Antônimo: oposição.",
-        "Hiperônimo: categoria ampla.",
-        "Hipônimo: categoria específica."
+        "Sentido literal.",
+        "Sentido figurado.",
+        "Pista no contexto.",
+        "Efeito produzido no leitor."
       ]
     },
     "cards": [
@@ -8529,18 +8529,18 @@
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
-    "como_cai": "Teste a substituição no contexto.",
-    "exemplo_rapido": "Quem vende um livro tem como contraparte quem o compra.",
-    "pegadinha": "Palavras próximas podem produzir efeitos diferentes em outra frase.",
+    "como_cai": "Explique o efeito no contexto.",
+    "exemplo_rapido": "“Engolir a fruta” e “engolir a ofensa”.",
+    "pegadinha": "Uma expressão figurada pode admitir leitura literal em outra situação.",
     "passo_mental": [
-      "Leia o vocabulário no trecho",
-      "Identifique a relação de sentido",
-      "Teste a substituição no contexto"
+      "Leia o enunciado inteiro",
+      "Teste o sentido literal",
+      "Explique o efeito no contexto"
     ],
     "lembre_rapido": [
-      "Antônimo: oposição.",
-      "Hiperônimo: categoria ampla.",
-      "Hipônimo: categoria específica."
+      "Sentido figurado.",
+      "Pista no contexto.",
+      "Efeito produzido no leitor."
     ],
     "para_fixar": [
       "Qual é a pista?",
@@ -8553,26 +8553,26 @@
     "numero": "596",
     "categoria": "PORTUGUÊS · REESCRITA",
     "titulo": "Sentidos em relação · Portão do pátio",
-    "subtitulo": "Relações de sentido entre palavras",
+    "subtitulo": "Denotação, conotação e efeitos expressivos",
     "icone_principal": "globe",
-    "conceito_chave": "Em ““A equipe abriu a porta para o público entrar.””, qual relação ou leitura é pedida?",
+    "conceito_chave": "Que relação de sentido ou interpretação se aplica ao seguinte caso? “A equipe abriu a porta para o público entrar.”",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Leia o vocabulário no trecho"
+          "sub": "Leia o enunciado inteiro"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Identifique a relação de sentido"
+          "sub": "Teste o sentido literal"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Teste a substituição no contexto"
+          "sub": "Explique o efeito no contexto"
         }
       ],
       "alerta_rodape": "Responda antes de conferir o gabarito."
@@ -8580,10 +8580,10 @@
     "bloco_lateral": {
       "titulo": "PISTAS DE ANÁLISE",
       "itens": [
-        "Sinônimo: proximidade.",
-        "Antônimo: oposição.",
-        "Hiperônimo: categoria ampla.",
-        "Hipônimo: categoria específica."
+        "Sentido literal.",
+        "Sentido figurado.",
+        "Pista no contexto.",
+        "Efeito produzido no leitor."
       ]
     },
     "cards": [
@@ -8619,18 +8619,18 @@
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
-    "como_cai": "Teste a substituição no contexto.",
-    "exemplo_rapido": "“Móvel” é hiperônimo de “cadeira”.",
-    "pegadinha": "Palavras próximas podem produzir efeitos diferentes em outra frase.",
+    "como_cai": "Explique o efeito no contexto.",
+    "exemplo_rapido": "“Engolir a fruta” e “engolir a ofensa”.",
+    "pegadinha": "Uma expressão figurada pode admitir leitura literal em outra situação.",
     "passo_mental": [
-      "Leia o vocabulário no trecho",
-      "Identifique a relação de sentido",
-      "Teste a substituição no contexto"
+      "Leia o enunciado inteiro",
+      "Teste o sentido literal",
+      "Explique o efeito no contexto"
     ],
     "lembre_rapido": [
-      "Antônimo: oposição.",
-      "Hiperônimo: categoria ampla.",
-      "Hipônimo: categoria específica."
+      "Sentido figurado.",
+      "Pista no contexto.",
+      "Efeito produzido no leitor."
     ],
     "para_fixar": [
       "Qual é a pista?",
@@ -8645,7 +8645,7 @@
     "titulo": "Sentidos em relação · Banco na rua",
     "subtitulo": "Relações de sentido entre palavras",
     "icone_principal": "globe",
-    "conceito_chave": "Em ““Ela ficou no banco por uma hora”, sem outra informação.”, qual relação ou leitura é pedida?",
+    "conceito_chave": "Que relação de sentido ou interpretação se aplica ao seguinte caso? “Ela ficou no banco por uma hora”, sem outra informação.",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -8710,7 +8710,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a substituição no contexto.",
-    "exemplo_rapido": "“Cadeira” é hipônimo de “móvel”.",
+    "exemplo_rapido": "“Cabeça” pode designar parte do corpo ou liderança de uma equipe.",
     "pegadinha": "Palavras próximas podem produzir efeitos diferentes em outra frase.",
     "passo_mental": [
       "Leia o vocabulário no trecho",
@@ -8733,26 +8733,26 @@
     "numero": "598",
     "categoria": "PORTUGUÊS · REESCRITA",
     "titulo": "Sentidos em relação · Pessoa agitada",
-    "subtitulo": "Relações de sentido entre palavras",
+    "subtitulo": "Denotação, conotação e efeitos expressivos",
     "icone_principal": "globe",
-    "conceito_chave": "Em ““A notícia acendeu uma discussão.””, qual relação ou leitura é pedida?",
+    "conceito_chave": "Que relação de sentido ou interpretação se aplica ao seguinte caso? “A notícia acendeu uma discussão.”",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Leia o vocabulário no trecho"
+          "sub": "Leia o enunciado inteiro"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Identifique a relação de sentido"
+          "sub": "Teste o sentido literal"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Teste a substituição no contexto"
+          "sub": "Explique o efeito no contexto"
         }
       ],
       "alerta_rodape": "Responda antes de conferir o gabarito."
@@ -8760,10 +8760,10 @@
     "bloco_lateral": {
       "titulo": "PISTAS DE ANÁLISE",
       "itens": [
-        "Sinônimo: proximidade.",
-        "Antônimo: oposição.",
-        "Hiperônimo: categoria ampla.",
-        "Hipônimo: categoria específica."
+        "Sentido literal.",
+        "Sentido figurado.",
+        "Pista no contexto.",
+        "Efeito produzido no leitor."
       ]
     },
     "cards": [
@@ -8799,18 +8799,18 @@
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
-    "como_cai": "Teste a substituição no contexto.",
-    "exemplo_rapido": "“Pera” e “maçã” pertencem à categoria “fruta”.",
-    "pegadinha": "Palavras próximas podem produzir efeitos diferentes em outra frase.",
+    "como_cai": "Explique o efeito no contexto.",
+    "exemplo_rapido": "“A sala virou um forno.”",
+    "pegadinha": "Uma expressão figurada pode admitir leitura literal em outra situação.",
     "passo_mental": [
-      "Leia o vocabulário no trecho",
-      "Identifique a relação de sentido",
-      "Teste a substituição no contexto"
+      "Leia o enunciado inteiro",
+      "Teste o sentido literal",
+      "Explique o efeito no contexto"
     ],
     "lembre_rapido": [
-      "Antônimo: oposição.",
-      "Hiperônimo: categoria ampla.",
-      "Hipônimo: categoria específica."
+      "Sentido figurado.",
+      "Pista no contexto.",
+      "Efeito produzido no leitor."
     ],
     "para_fixar": [
       "Qual é a pista?",
@@ -8825,7 +8825,7 @@
     "titulo": "Sentidos em relação · Variedade de frutas",
     "subtitulo": "Relações de sentido entre palavras",
     "icone_principal": "globe",
-    "conceito_chave": "Em ““Pera” em relação a “fruta”.”, qual relação ou leitura é pedida?",
+    "conceito_chave": "Que relação de sentido ou interpretação se aplica ao seguinte caso? “Pera” em relação a “fruta”.",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -8890,7 +8890,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a substituição no contexto.",
-    "exemplo_rapido": "“Catálogo”, “empréstimo” e “acervo” remetem a biblioteca.",
+    "exemplo_rapido": "“Cadeira” é hipônimo de “móvel”.",
     "pegadinha": "Palavras próximas podem produzir efeitos diferentes em outra frase.",
     "passo_mental": [
       "Leia o vocabulário no trecho",
@@ -8915,7 +8915,7 @@
     "titulo": "Sentidos em relação · Quarto silencioso",
     "subtitulo": "Relações de sentido entre palavras",
     "icone_principal": "globe",
-    "conceito_chave": "Em ““Ruidoso” e “silencioso” para avaliar um mesmo ambiente.”, qual relação ou leitura é pedida?",
+    "conceito_chave": "Que relação de sentido ou interpretação se aplica ao seguinte caso? “Ruidoso” e “silencioso” para avaliar um mesmo ambiente.",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -8980,7 +8980,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a substituição no contexto.",
-    "exemplo_rapido": "“Cabeça” pode designar parte do corpo ou liderança de uma equipe.",
+    "exemplo_rapido": "Entre “quente” e “frio”, pode haver “morno”.",
     "pegadinha": "Palavras próximas podem produzir efeitos diferentes em outra frase.",
     "passo_mental": [
       "Leia o vocabulário no trecho",

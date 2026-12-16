@@ -160,7 +160,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Interprete a unidade do resultado.",
-    "exemplo_rapido": "12 de 40 formulários chegaram por e-mail. Frequência: 12/40 = 30%.",
+    "exemplo_rapido": "Segunda: 14 atendimentos. Terça: 21. Diferença: 7.",
     "pegadinha": "Gráficos com escala alterada podem mudar a impressão visual.",
     "passo_mental": [
       "Leia títulos, dados e eixos",
@@ -250,7 +250,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Interprete a unidade do resultado.",
-    "exemplo_rapido": "Segunda tem 10 e terça tem 15. Terça tem 5 a mais, um aumento de 50% sobre segunda.",
+    "exemplo_rapido": "Segunda: 14 atendimentos. Terça: 21. Diferença: 7.",
     "pegadinha": "Gráficos com escala alterada podem mudar a impressão visual.",
     "passo_mental": [
       "Leia títulos, dados e eixos",
@@ -340,7 +340,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Interprete a unidade do resultado.",
-    "exemplo_rapido": "De 18 para 24 atendimentos, a variação foi +6.",
+    "exemplo_rapido": "Segunda: 14 atendimentos. Terça: 21. Diferença: 7.",
     "pegadinha": "Gráficos com escala alterada podem mudar a impressão visual.",
     "passo_mental": [
       "Leia títulos, dados e eixos",
@@ -430,7 +430,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Interprete a unidade do resultado.",
-    "exemplo_rapido": "Uma categoria com 25% dos casos ocupa 90°.",
+    "exemplo_rapido": "Segunda: 14 atendimentos. Terça: 21. Diferença: 7.",
     "pegadinha": "Gráficos com escala alterada podem mudar a impressão visual.",
     "passo_mental": [
       "Leia títulos, dados e eixos",
@@ -520,7 +520,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Interprete a unidade do resultado.",
-    "exemplo_rapido": "Para 6, 7 e 11, a média é 24/3 = 8.",
+    "exemplo_rapido": "Segunda: 14 atendimentos. Terça: 21. Diferença: 7.",
     "pegadinha": "Gráficos com escala alterada podem mudar a impressão visual.",
     "passo_mental": [
       "Leia títulos, dados e eixos",
@@ -610,7 +610,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Interprete a unidade do resultado.",
-    "exemplo_rapido": "Notas 6 e 8 com pesos 1 e 3: média = (6 + 24)/4 = 7,5.",
+    "exemplo_rapido": "Segunda: 14 atendimentos. Terça: 21. Diferença: 7.",
     "pegadinha": "Gráficos com escala alterada podem mudar a impressão visual.",
     "passo_mental": [
       "Leia títulos, dados e eixos",
@@ -700,7 +700,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Interprete a unidade do resultado.",
-    "exemplo_rapido": "Em 2, 4, 9, 10, a mediana é (4 + 9)/2 = 6,5.",
+    "exemplo_rapido": "Segunda: 14 atendimentos. Terça: 21. Diferença: 7.",
     "pegadinha": "Gráficos com escala alterada podem mudar a impressão visual.",
     "passo_mental": [
       "Leia títulos, dados e eixos",
@@ -790,7 +790,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Interprete a unidade do resultado.",
-    "exemplo_rapido": "Em 2, 3, 3, 7, 8, a moda é 3.",
+    "exemplo_rapido": "Segunda: 14 atendimentos. Terça: 21. Diferença: 7.",
     "pegadinha": "Gráficos com escala alterada podem mudar a impressão visual.",
     "passo_mental": [
       "Leia títulos, dados e eixos",
@@ -880,7 +880,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Interprete a unidade do resultado.",
-    "exemplo_rapido": "Barras para 90 e 100 parecem muito diferentes se o eixo começa em 89.",
+    "exemplo_rapido": "Segunda: 14 atendimentos. Terça: 21. Diferença: 7.",
     "pegadinha": "Gráficos com escala alterada podem mudar a impressão visual.",
     "passo_mental": [
       "Leia títulos, dados e eixos",
@@ -965,12 +965,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Some 24 e divida por 4. Média = 6."
+        "texto": "A soma é 3 + 5 + 10 + 6 = 24. Dividindo por 4, a média é 6."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Interprete a unidade do resultado.",
-    "exemplo_rapido": "Segunda: 14 atendimentos. Terça: 21. Diferença: 7.",
+    "exemplo_rapido": "Para 6, 7 e 11, a média é 24/3 = 8.",
     "pegadinha": "Gráficos com escala alterada podem mudar a impressão visual.",
     "passo_mental": [
       "Leia títulos, dados e eixos",
@@ -1060,7 +1060,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Interprete a unidade do resultado.",
-    "exemplo_rapido": "12 de 40 formulários chegaram por e-mail. Frequência: 12/40 = 30%.",
+    "exemplo_rapido": "Em 2, 4, 9, 10, a mediana é (4 + 9)/2 = 6,5.",
     "pegadinha": "Gráficos com escala alterada podem mudar a impressão visual.",
     "passo_mental": [
       "Leia títulos, dados e eixos",
@@ -1150,7 +1150,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Interprete a unidade do resultado.",
-    "exemplo_rapido": "Segunda tem 10 e terça tem 15. Terça tem 5 a mais, um aumento de 50% sobre segunda.",
+    "exemplo_rapido": "Em 2, 3, 3, 7, 8, a moda é 3.",
     "pegadinha": "Gráficos com escala alterada podem mudar a impressão visual.",
     "passo_mental": [
       "Leia títulos, dados e eixos",
@@ -1235,12 +1235,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Some 36 e divida por 4. Média = 9."
+        "texto": "A soma é 6 + 8 + 13 + 9 = 36. Dividindo por 4, a média é 9."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Interprete a unidade do resultado.",
-    "exemplo_rapido": "De 18 para 24 atendimentos, a variação foi +6.",
+    "exemplo_rapido": "Para 6, 7 e 11, a média é 24/3 = 8.",
     "pegadinha": "Gráficos com escala alterada podem mudar a impressão visual.",
     "passo_mental": [
       "Leia títulos, dados e eixos",
@@ -1330,7 +1330,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Interprete a unidade do resultado.",
-    "exemplo_rapido": "Uma categoria com 25% dos casos ocupa 90°.",
+    "exemplo_rapido": "Em 2, 4, 9, 10, a mediana é (4 + 9)/2 = 6,5.",
     "pegadinha": "Gráficos com escala alterada podem mudar a impressão visual.",
     "passo_mental": [
       "Leia títulos, dados e eixos",
@@ -1420,7 +1420,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Interprete a unidade do resultado.",
-    "exemplo_rapido": "Para 6, 7 e 11, a média é 24/3 = 8.",
+    "exemplo_rapido": "Em 2, 3, 3, 7, 8, a moda é 3.",
     "pegadinha": "Gráficos com escala alterada podem mudar a impressão visual.",
     "passo_mental": [
       "Leia títulos, dados e eixos",
@@ -1505,12 +1505,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Some 48 e divida por 4. Média = 12."
+        "texto": "A soma é 9 + 11 + 16 + 12 = 48. Dividindo por 4, a média é 12."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Interprete a unidade do resultado.",
-    "exemplo_rapido": "Notas 6 e 8 com pesos 1 e 3: média = (6 + 24)/4 = 7,5.",
+    "exemplo_rapido": "Para 6, 7 e 11, a média é 24/3 = 8.",
     "pegadinha": "Gráficos com escala alterada podem mudar a impressão visual.",
     "passo_mental": [
       "Leia títulos, dados e eixos",
@@ -1775,12 +1775,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Some 60 e divida por 4. Média = 15."
+        "texto": "A soma é 12 + 14 + 19 + 15 = 60. Dividindo por 4, a média é 15."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Interprete a unidade do resultado.",
-    "exemplo_rapido": "Barras para 90 e 100 parecem muito diferentes se o eixo começa em 89.",
+    "exemplo_rapido": "Para 6, 7 e 11, a média é 24/3 = 8.",
     "pegadinha": "Gráficos com escala alterada podem mudar a impressão visual.",
     "passo_mental": [
       "Leia títulos, dados e eixos",
@@ -1865,12 +1865,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "A soma ponderada vale 42. Divida pela soma dos pesos, 6."
+        "texto": "A soma ponderada vale 42. Divida pela soma dos pesos, 6. Resultado final — 7."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Interprete a unidade do resultado.",
-    "exemplo_rapido": "Segunda: 14 atendimentos. Terça: 21. Diferença: 7.",
+    "exemplo_rapido": "Notas 6 e 8 com pesos 1 e 3: média = (6 + 24)/4 = 7,5.",
     "pegadinha": "Gráficos com escala alterada podem mudar a impressão visual.",
     "passo_mental": [
       "Leia títulos, dados e eixos",
@@ -1960,7 +1960,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Interprete a unidade do resultado.",
-    "exemplo_rapido": "12 de 40 formulários chegaram por e-mail. Frequência: 12/40 = 30%.",
+    "exemplo_rapido": "Uma categoria com 25% dos casos ocupa 90°.",
     "pegadinha": "Gráficos com escala alterada podem mudar a impressão visual.",
     "passo_mental": [
       "Leia títulos, dados e eixos",
@@ -2045,12 +2045,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "A soma ponderada vale 66. Divida pela soma dos pesos, 8."
+        "texto": "A soma ponderada vale 66. Divida pela soma dos pesos, 8. Resultado final — 33/4."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Interprete a unidade do resultado.",
-    "exemplo_rapido": "Segunda tem 10 e terça tem 15. Terça tem 5 a mais, um aumento de 50% sobre segunda.",
+    "exemplo_rapido": "Notas 6 e 8 com pesos 1 e 3: média = (6 + 24)/4 = 7,5.",
     "pegadinha": "Gráficos com escala alterada podem mudar a impressão visual.",
     "passo_mental": [
       "Leia títulos, dados e eixos",
@@ -2140,7 +2140,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Interprete a unidade do resultado.",
-    "exemplo_rapido": "De 18 para 24 atendimentos, a variação foi +6.",
+    "exemplo_rapido": "Uma categoria com 25% dos casos ocupa 90°.",
     "pegadinha": "Gráficos com escala alterada podem mudar a impressão visual.",
     "passo_mental": [
       "Leia títulos, dados e eixos",
@@ -2225,12 +2225,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "A soma ponderada vale 66. Divida pela soma dos pesos, 6."
+        "texto": "A soma ponderada vale 66. Divida pela soma dos pesos, 6. Resultado final — 11."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Interprete a unidade do resultado.",
-    "exemplo_rapido": "Uma categoria com 25% dos casos ocupa 90°.",
+    "exemplo_rapido": "Notas 6 e 8 com pesos 1 e 3: média = (6 + 24)/4 = 7,5.",
     "pegadinha": "Gráficos com escala alterada podem mudar a impressão visual.",
     "passo_mental": [
       "Leia títulos, dados e eixos",
@@ -2320,7 +2320,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Interprete a unidade do resultado.",
-    "exemplo_rapido": "Para 6, 7 e 11, a média é 24/3 = 8.",
+    "exemplo_rapido": "Uma categoria com 25% dos casos ocupa 90°.",
     "pegadinha": "Gráficos com escala alterada podem mudar a impressão visual.",
     "passo_mental": [
       "Leia títulos, dados e eixos",
@@ -2405,7 +2405,7 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "A soma ponderada vale 98. Divida pela soma dos pesos, 8."
+        "texto": "A soma ponderada vale 98. Divida pela soma dos pesos, 8. Resultado final — 49/4."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
@@ -2500,7 +2500,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Interprete a unidade do resultado.",
-    "exemplo_rapido": "Em 2, 4, 9, 10, a mediana é (4 + 9)/2 = 6,5.",
+    "exemplo_rapido": "Uma categoria com 25% dos casos ocupa 90°.",
     "pegadinha": "Gráficos com escala alterada podem mudar a impressão visual.",
     "passo_mental": [
       "Leia títulos, dados e eixos",
@@ -2585,12 +2585,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "A soma ponderada vale 90. Divida pela soma dos pesos, 6."
+        "texto": "A soma ponderada vale 90. Divida pela soma dos pesos, 6. Resultado final — 15."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Interprete a unidade do resultado.",
-    "exemplo_rapido": "Em 2, 3, 3, 7, 8, a moda é 3.",
+    "exemplo_rapido": "Notas 6 e 8 com pesos 1 e 3: média = (6 + 24)/4 = 7,5.",
     "pegadinha": "Gráficos com escala alterada podem mudar a impressão visual.",
     "passo_mental": [
       "Leia títulos, dados e eixos",
@@ -2680,7 +2680,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Interprete a unidade do resultado.",
-    "exemplo_rapido": "Barras para 90 e 100 parecem muito diferentes se o eixo começa em 89.",
+    "exemplo_rapido": "Uma categoria com 25% dos casos ocupa 90°.",
     "pegadinha": "Gráficos com escala alterada podem mudar a impressão visual.",
     "passo_mental": [
       "Leia títulos, dados e eixos",
@@ -2795,7 +2795,7 @@
     "titulo": "Escolha com uma restrição 02",
     "subtitulo": "Combinatória e probabilidade",
     "icone_principal": "scale",
-    "conceito_chave": "Há 4 livros e 6 tipos de capa. Uma capa foi retirada para todos. Quantos pares livro e capa restam?",
+    "conceito_chave": "Há 4 livros e 6 tipos de capa. Um dos tipos de capa deixou de estar disponível para qualquer livro. Quantos pares livro e capa restam?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -2860,7 +2860,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Para presidente e vice entre 5 pessoas, há 5 × 4 = 20 escolhas.",
+    "exemplo_rapido": "3 camisas e 2 calças formam 3 × 2 = 6 combinações de peças.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -2950,7 +2950,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Com 4 símbolos e 3 posições, há 4³ = 64 códigos.",
+    "exemplo_rapido": "3 camisas e 2 calças formam 3 × 2 = 6 combinações de peças.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -2975,7 +2975,7 @@
     "titulo": "Escolha com uma restrição 04",
     "subtitulo": "Combinatória e probabilidade",
     "icone_principal": "scale",
-    "conceito_chave": "Há 6 livros e 8 tipos de capa. Uma capa foi retirada para todos. Quantos pares livro e capa restam?",
+    "conceito_chave": "Há 6 livros e 8 tipos de capa. Um dos tipos de capa deixou de estar disponível para qualquer livro. Quantos pares livro e capa restam?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -3040,7 +3040,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "4 livros diferentes podem ser ordenados de 4! = 24 modos.",
+    "exemplo_rapido": "3 camisas e 2 calças formam 3 × 2 = 6 combinações de peças.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -3130,7 +3130,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "A palavra ANA tem 3!/2! = 3 anagramas distintos.",
+    "exemplo_rapido": "3 camisas e 2 calças formam 3 × 2 = 6 combinações de peças.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -3155,7 +3155,7 @@
     "titulo": "Escolha com uma restrição 06",
     "subtitulo": "Combinatória e probabilidade",
     "icone_principal": "scale",
-    "conceito_chave": "Há 8 livros e 10 tipos de capa. Uma capa foi retirada para todos. Quantos pares livro e capa restam?",
+    "conceito_chave": "Há 8 livros e 10 tipos de capa. Um dos tipos de capa deixou de estar disponível para qualquer livro. Quantos pares livro e capa restam?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -3220,7 +3220,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Escolher 2 de 5 pessoas dá 5 × 4/2! = 10 duplas.",
+    "exemplo_rapido": "3 camisas e 2 calças formam 3 × 2 = 6 combinações de peças.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -3310,7 +3310,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Escolher 2 bolas entre 3 sabores, permitindo repetição: C(4, 2) = 6.",
+    "exemplo_rapido": "3 camisas e 2 calças formam 3 × 2 = 6 combinações de peças.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -3335,7 +3335,7 @@
     "titulo": "Escolha com uma restrição 08",
     "subtitulo": "Combinatória e probabilidade",
     "icone_principal": "scale",
-    "conceito_chave": "Há 10 livros e 12 tipos de capa. Uma capa foi retirada para todos. Quantos pares livro e capa restam?",
+    "conceito_chave": "Há 10 livros e 12 tipos de capa. Um dos tipos de capa deixou de estar disponível para qualquer livro. Quantos pares livro e capa restam?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -3400,7 +3400,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Em um dado honesto, P(número par) = 3/6 = 1/2.",
+    "exemplo_rapido": "3 camisas e 2 calças formam 3 × 2 = 6 combinações de peças.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -3490,7 +3490,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Em dois lançamentos de moeda honesta, P(pelo menos uma cara) = 1 − 1/4 = 3/4.",
+    "exemplo_rapido": "3 camisas e 2 calças formam 3 × 2 = 6 combinações de peças.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -3515,7 +3515,7 @@
     "titulo": "Escolha com uma restrição 10",
     "subtitulo": "Combinatória e probabilidade",
     "icone_principal": "scale",
-    "conceito_chave": "Há 12 livros e 14 tipos de capa. Uma capa foi retirada para todos. Quantos pares livro e capa restam?",
+    "conceito_chave": "Há 12 livros e 14 tipos de capa. Um dos tipos de capa deixou de estar disponível para qualquer livro. Quantos pares livro e capa restam?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -3580,7 +3580,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "De 12 fichas digitais, 3 estão atrasadas. P(atraso dado que é digital) = 3/12 = 25%.",
+    "exemplo_rapido": "3 camisas e 2 calças formam 3 × 2 = 6 combinações de peças.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -3670,7 +3670,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "3 camisas e 2 calças formam 3 × 2 = 6 combinações de peças.",
+    "exemplo_rapido": "4 livros diferentes podem ser ordenados de 4! = 24 modos.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -3760,7 +3760,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Para presidente e vice entre 5 pessoas, há 5 × 4 = 20 escolhas.",
+    "exemplo_rapido": "A palavra ANA tem 3!/2! = 3 anagramas distintos.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -3850,7 +3850,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Com 4 símbolos e 3 posições, há 4³ = 64 códigos.",
+    "exemplo_rapido": "4 livros diferentes podem ser ordenados de 4! = 24 modos.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -3940,7 +3940,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "4 livros diferentes podem ser ordenados de 4! = 24 modos.",
+    "exemplo_rapido": "A palavra ANA tem 3!/2! = 3 anagramas distintos.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -4030,7 +4030,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "A palavra ANA tem 3!/2! = 3 anagramas distintos.",
+    "exemplo_rapido": "4 livros diferentes podem ser ordenados de 4! = 24 modos.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -4120,7 +4120,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Escolher 2 de 5 pessoas dá 5 × 4/2! = 10 duplas.",
+    "exemplo_rapido": "A palavra ANA tem 3!/2! = 3 anagramas distintos.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -4210,7 +4210,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Escolher 2 bolas entre 3 sabores, permitindo repetição: C(4, 2) = 6.",
+    "exemplo_rapido": "4 livros diferentes podem ser ordenados de 4! = 24 modos.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -4300,7 +4300,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Em um dado honesto, P(número par) = 3/6 = 1/2.",
+    "exemplo_rapido": "A palavra ANA tem 3!/2! = 3 anagramas distintos.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -4390,7 +4390,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Em dois lançamentos de moeda honesta, P(pelo menos uma cara) = 1 − 1/4 = 3/4.",
+    "exemplo_rapido": "4 livros diferentes podem ser ordenados de 4! = 24 modos.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -4480,7 +4480,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "De 12 fichas digitais, 3 estão atrasadas. P(atraso dado que é digital) = 3/12 = 25%.",
+    "exemplo_rapido": "A palavra ANA tem 3!/2! = 3 anagramas distintos.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -4570,7 +4570,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "3 camisas e 2 calças formam 3 × 2 = 6 combinações de peças.",
+    "exemplo_rapido": "Para presidente e vice entre 5 pessoas, há 5 × 4 = 20 escolhas.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -4660,7 +4660,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Para presidente e vice entre 5 pessoas, há 5 × 4 = 20 escolhas.",
+    "exemplo_rapido": "Com 4 símbolos e 3 posições, há 4³ = 64 códigos.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -4750,7 +4750,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Com 4 símbolos e 3 posições, há 4³ = 64 códigos.",
+    "exemplo_rapido": "Para presidente e vice entre 5 pessoas, há 5 × 4 = 20 escolhas.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -4840,7 +4840,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "4 livros diferentes podem ser ordenados de 4! = 24 modos.",
+    "exemplo_rapido": "Com 4 símbolos e 3 posições, há 4³ = 64 códigos.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -4930,7 +4930,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "A palavra ANA tem 3!/2! = 3 anagramas distintos.",
+    "exemplo_rapido": "Para presidente e vice entre 5 pessoas, há 5 × 4 = 20 escolhas.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -5020,7 +5020,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Escolher 2 de 5 pessoas dá 5 × 4/2! = 10 duplas.",
+    "exemplo_rapido": "Com 4 símbolos e 3 posições, há 4³ = 64 códigos.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -5110,7 +5110,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Escolher 2 bolas entre 3 sabores, permitindo repetição: C(4, 2) = 6.",
+    "exemplo_rapido": "Para presidente e vice entre 5 pessoas, há 5 × 4 = 20 escolhas.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -5200,7 +5200,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Em um dado honesto, P(número par) = 3/6 = 1/2.",
+    "exemplo_rapido": "Com 4 símbolos e 3 posições, há 4³ = 64 códigos.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -5290,7 +5290,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Em dois lançamentos de moeda honesta, P(pelo menos uma cara) = 1 − 1/4 = 3/4.",
+    "exemplo_rapido": "Para presidente e vice entre 5 pessoas, há 5 × 4 = 20 escolhas.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -5380,7 +5380,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "De 12 fichas digitais, 3 estão atrasadas. P(atraso dado que é digital) = 3/12 = 25%.",
+    "exemplo_rapido": "Com 4 símbolos e 3 posições, há 4³ = 64 códigos.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -5465,12 +5465,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Use C(4, 2). Reordenar as mesmas pessoas não produz nova comissão."
+        "texto": "Use C(4, 2). Reordenar as mesmas pessoas não produz nova comissão. Resultado final — 6."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "3 camisas e 2 calças formam 3 × 2 = 6 combinações de peças.",
+    "exemplo_rapido": "Escolher 2 de 5 pessoas dá 5 × 4/2! = 10 duplas.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -5560,7 +5560,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Para presidente e vice entre 5 pessoas, há 5 × 4 = 20 escolhas.",
+    "exemplo_rapido": "Escolher 2 bolas entre 3 sabores, permitindo repetição: C(4, 2) = 6.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -5645,12 +5645,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Use C(6, 4). Reordenar as mesmas pessoas não produz nova comissão."
+        "texto": "Use C(6, 4). Reordenar as mesmas pessoas não produz nova comissão. Resultado final — 15."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Com 4 símbolos e 3 posições, há 4³ = 64 códigos.",
+    "exemplo_rapido": "Escolher 2 de 5 pessoas dá 5 × 4/2! = 10 duplas.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -5740,7 +5740,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "4 livros diferentes podem ser ordenados de 4! = 24 modos.",
+    "exemplo_rapido": "Escolher 2 bolas entre 3 sabores, permitindo repetição: C(4, 2) = 6.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -5825,12 +5825,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Use C(8, 3). Reordenar as mesmas pessoas não produz nova comissão."
+        "texto": "Use C(8, 3). Reordenar as mesmas pessoas não produz nova comissão. Resultado final — 56."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "A palavra ANA tem 3!/2! = 3 anagramas distintos.",
+    "exemplo_rapido": "Escolher 2 de 5 pessoas dá 5 × 4/2! = 10 duplas.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -5920,7 +5920,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Escolher 2 de 5 pessoas dá 5 × 4/2! = 10 duplas.",
+    "exemplo_rapido": "Escolher 2 bolas entre 3 sabores, permitindo repetição: C(4, 2) = 6.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -6005,12 +6005,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Use C(10, 2). Reordenar as mesmas pessoas não produz nova comissão."
+        "texto": "Use C(10, 2). Reordenar as mesmas pessoas não produz nova comissão. Resultado final — 45."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Escolher 2 bolas entre 3 sabores, permitindo repetição: C(4, 2) = 6.",
+    "exemplo_rapido": "Escolher 2 de 5 pessoas dá 5 × 4/2! = 10 duplas.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -6100,7 +6100,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Em um dado honesto, P(número par) = 3/6 = 1/2.",
+    "exemplo_rapido": "Escolher 2 bolas entre 3 sabores, permitindo repetição: C(4, 2) = 6.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -6185,12 +6185,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Use C(12, 4). Reordenar as mesmas pessoas não produz nova comissão."
+        "texto": "Use C(12, 4). Reordenar as mesmas pessoas não produz nova comissão. Resultado final — 495."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Em dois lançamentos de moeda honesta, P(pelo menos uma cara) = 1 − 1/4 = 3/4.",
+    "exemplo_rapido": "Escolher 2 de 5 pessoas dá 5 × 4/2! = 10 duplas.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -6280,7 +6280,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "De 12 fichas digitais, 3 estão atrasadas. P(atraso dado que é digital) = 3/12 = 25%.",
+    "exemplo_rapido": "Escolher 2 bolas entre 3 sabores, permitindo repetição: C(4, 2) = 6.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -6365,12 +6365,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Existem 4 cartões favoráveis entre 14 possíveis. P = 4/14."
+        "texto": "Existem 4 cartões favoráveis entre 14 possíveis. P = 4/14. Simplificando, obtemos 2/7."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "3 camisas e 2 calças formam 3 × 2 = 6 combinações de peças.",
+    "exemplo_rapido": "Em um dado honesto, P(número par) = 3/6 = 1/2.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -6460,7 +6460,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Para presidente e vice entre 5 pessoas, há 5 × 4 = 20 escolhas.",
+    "exemplo_rapido": "Em um dado honesto, P(número par) = 3/6 = 1/2.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -6545,12 +6545,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Existem 6 cartões favoráveis entre 20 possíveis. P = 6/20."
+        "texto": "Existem 6 cartões favoráveis entre 20 possíveis. P = 6/20. Simplificando, obtemos 3/10."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Com 4 símbolos e 3 posições, há 4³ = 64 códigos.",
+    "exemplo_rapido": "Em um dado honesto, P(número par) = 3/6 = 1/2.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -6640,7 +6640,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "4 livros diferentes podem ser ordenados de 4! = 24 modos.",
+    "exemplo_rapido": "Em um dado honesto, P(número par) = 3/6 = 1/2.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -6725,12 +6725,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Existem 8 cartões favoráveis entre 22 possíveis. P = 8/22."
+        "texto": "Existem 8 cartões favoráveis entre 22 possíveis. P = 8/22. Simplificando, obtemos 4/11."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "A palavra ANA tem 3!/2! = 3 anagramas distintos.",
+    "exemplo_rapido": "Em um dado honesto, P(número par) = 3/6 = 1/2.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -6820,7 +6820,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Escolher 2 de 5 pessoas dá 5 × 4/2! = 10 duplas.",
+    "exemplo_rapido": "Em um dado honesto, P(número par) = 3/6 = 1/2.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -6905,12 +6905,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Existem 10 cartões favoráveis entre 28 possíveis. P = 10/28."
+        "texto": "Existem 10 cartões favoráveis entre 28 possíveis. P = 10/28. Simplificando, obtemos 5/14."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Escolher 2 bolas entre 3 sabores, permitindo repetição: C(4, 2) = 6.",
+    "exemplo_rapido": "Em um dado honesto, P(número par) = 3/6 = 1/2.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -7085,12 +7085,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Existem 12 cartões favoráveis entre 30 possíveis. P = 12/30."
+        "texto": "Existem 12 cartões favoráveis entre 30 possíveis. P = 12/30. Simplificando, obtemos 2/5."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Em dois lançamentos de moeda honesta, P(pelo menos uma cara) = 1 − 1/4 = 3/4.",
+    "exemplo_rapido": "Em um dado honesto, P(número par) = 3/6 = 1/2.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -7180,7 +7180,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "De 12 fichas digitais, 3 estão atrasadas. P(atraso dado que é digital) = 3/12 = 25%.",
+    "exemplo_rapido": "Em um dado honesto, P(número par) = 3/6 = 1/2.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -7265,12 +7265,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Nenhuma cara tem chance (1/2)^2. Subtraia esse valor de 1."
+        "texto": "Nenhuma cara tem chance (1/2)^2. Subtraia esse valor de 1. Resultado final — 3/4."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "3 camisas e 2 calças formam 3 × 2 = 6 combinações de peças.",
+    "exemplo_rapido": "Em dois lançamentos de moeda honesta, P(pelo menos uma cara) = 1 − 1/4 = 3/4.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -7355,12 +7355,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Nenhuma cara tem chance (1/2)^3. Subtraia esse valor de 1."
+        "texto": "Nenhuma cara tem chance (1/2)^3. Subtraia esse valor de 1. Resultado final — 7/8."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Para presidente e vice entre 5 pessoas, há 5 × 4 = 20 escolhas.",
+    "exemplo_rapido": "Em dois lançamentos de moeda honesta, P(pelo menos uma cara) = 1 − 1/4 = 3/4.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -7445,12 +7445,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Nenhuma cara tem chance (1/2)^4. Subtraia esse valor de 1."
+        "texto": "Nenhuma cara tem chance (1/2)^4. Subtraia esse valor de 1. Resultado final — 15/16."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Com 4 símbolos e 3 posições, há 4³ = 64 códigos.",
+    "exemplo_rapido": "Em dois lançamentos de moeda honesta, P(pelo menos uma cara) = 1 − 1/4 = 3/4.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -7535,12 +7535,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Nenhuma cara tem chance (1/2)^5. Subtraia esse valor de 1."
+        "texto": "Nenhuma cara tem chance (1/2)^5. Subtraia esse valor de 1. Resultado final — 31/32."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "4 livros diferentes podem ser ordenados de 4! = 24 modos.",
+    "exemplo_rapido": "Em dois lançamentos de moeda honesta, P(pelo menos uma cara) = 1 − 1/4 = 3/4.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -7625,12 +7625,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Nenhuma cara tem chance (1/2)^6. Subtraia esse valor de 1."
+        "texto": "Nenhuma cara tem chance (1/2)^6. Subtraia esse valor de 1. Resultado final — 63/64."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "A palavra ANA tem 3!/2! = 3 anagramas distintos.",
+    "exemplo_rapido": "Em dois lançamentos de moeda honesta, P(pelo menos uma cara) = 1 − 1/4 = 3/4.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -7715,12 +7715,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "A primeira chance é 4/13. Após uma azul, a segunda é 3/12. Multiplique."
+        "texto": "A primeira chance é 4/13. Após uma azul, a segunda é 3/12. Multiplique. Resultado final — 1/13."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Escolher 2 de 5 pessoas dá 5 × 4/2! = 10 duplas.",
+    "exemplo_rapido": "Em um dado honesto, P(número par) = 3/6 = 1/2.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -7805,12 +7805,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "A primeira chance é 5/15. Após uma azul, a segunda é 4/14. Multiplique."
+        "texto": "A primeira chance é 5/15. Após uma azul, a segunda é 4/14. Multiplique. Resultado final — 2/21."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Escolher 2 bolas entre 3 sabores, permitindo repetição: C(4, 2) = 6.",
+    "exemplo_rapido": "Em um dado honesto, P(número par) = 3/6 = 1/2.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -7895,7 +7895,7 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "A primeira chance é 6/17. Após uma azul, a segunda é 5/16. Multiplique."
+        "texto": "A primeira chance é 6/17. Após uma azul, a segunda é 5/16. Multiplique. Resultado final — 15/136."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
@@ -7985,12 +7985,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "A primeira chance é 7/19. Após uma azul, a segunda é 6/18. Multiplique."
+        "texto": "A primeira chance é 7/19. Após uma azul, a segunda é 6/18. Multiplique. Resultado final — 7/57."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Em dois lançamentos de moeda honesta, P(pelo menos uma cara) = 1 − 1/4 = 3/4.",
+    "exemplo_rapido": "Em um dado honesto, P(número par) = 3/6 = 1/2.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -8075,12 +8075,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "A primeira chance é 8/21. Após uma azul, a segunda é 7/20. Multiplique."
+        "texto": "A primeira chance é 8/21. Após uma azul, a segunda é 7/20. Multiplique. Resultado final — 2/15."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "De 12 fichas digitais, 3 estão atrasadas. P(atraso dado que é digital) = 3/12 = 25%.",
+    "exemplo_rapido": "Em um dado honesto, P(número par) = 3/6 = 1/2.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -8105,7 +8105,7 @@
     "titulo": "Probabilidade condicional 01",
     "subtitulo": "Combinatória e probabilidade",
     "icone_principal": "scale",
-    "conceito_chave": "Entre os pedidos digitais, qual é a probabilidade de escolher um pedido em atraso?",
+    "conceito_chave": "Entre os pedidos digitais, qual é a probabilidade de sortear, com chances iguais, um pedido em atraso?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -8165,12 +8165,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Restrinja a 14 digitais. Dos quais 4 estão atrasados. A chance é 4/14."
+        "texto": "Restrinja a 14 pedidos digitais, dos quais 4 estão atrasados. A chance é 4/14. Simplificando, obtemos 2/7."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "3 camisas e 2 calças formam 3 × 2 = 6 combinações de peças.",
+    "exemplo_rapido": "De 12 fichas digitais, 3 estão atrasadas. P(atraso dado que é digital) = 3/12 = 25%.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -8195,7 +8195,7 @@
     "titulo": "Probabilidade condicional 02",
     "subtitulo": "Combinatória e probabilidade",
     "icone_principal": "scale",
-    "conceito_chave": "Entre os pedidos em atraso, qual é a probabilidade de escolher um pedido digital?",
+    "conceito_chave": "Entre os pedidos em atraso, qual é a probabilidade de sortear, com chances iguais, um pedido digital?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -8260,7 +8260,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Para presidente e vice entre 5 pessoas, há 5 × 4 = 20 escolhas.",
+    "exemplo_rapido": "De 12 fichas digitais, 3 estão atrasadas. P(atraso dado que é digital) = 3/12 = 25%.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -8285,7 +8285,7 @@
     "titulo": "Probabilidade condicional 03",
     "subtitulo": "Combinatória e probabilidade",
     "icone_principal": "scale",
-    "conceito_chave": "Entre os pedidos digitais, qual é a probabilidade de escolher um pedido em atraso?",
+    "conceito_chave": "Entre os pedidos digitais, qual é a probabilidade de sortear, com chances iguais, um pedido em atraso?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -8345,12 +8345,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Restrinja a 18 digitais. Dos quais 6 estão atrasados. A chance é 6/18."
+        "texto": "Restrinja a 18 pedidos digitais, dos quais 6 estão atrasados. A chance é 6/18. Simplificando, obtemos 1/3."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Com 4 símbolos e 3 posições, há 4³ = 64 códigos.",
+    "exemplo_rapido": "De 12 fichas digitais, 3 estão atrasadas. P(atraso dado que é digital) = 3/12 = 25%.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -8375,7 +8375,7 @@
     "titulo": "Probabilidade condicional 04",
     "subtitulo": "Combinatória e probabilidade",
     "icone_principal": "scale",
-    "conceito_chave": "Entre os pedidos em atraso, qual é a probabilidade de escolher um pedido digital?",
+    "conceito_chave": "Entre os pedidos em atraso, qual é a probabilidade de sortear, com chances iguais, um pedido digital?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -8440,7 +8440,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "4 livros diferentes podem ser ordenados de 4! = 24 modos.",
+    "exemplo_rapido": "De 12 fichas digitais, 3 estão atrasadas. P(atraso dado que é digital) = 3/12 = 25%.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -8465,7 +8465,7 @@
     "titulo": "Probabilidade condicional 05",
     "subtitulo": "Combinatória e probabilidade",
     "icone_principal": "scale",
-    "conceito_chave": "Entre os pedidos digitais, qual é a probabilidade de escolher um pedido em atraso?",
+    "conceito_chave": "Entre os pedidos digitais, qual é a probabilidade de sortear, com chances iguais, um pedido em atraso?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -8525,12 +8525,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Restrinja a 22 digitais. Dos quais 8 estão atrasados. A chance é 8/22."
+        "texto": "Restrinja a 22 pedidos digitais, dos quais 8 estão atrasados. A chance é 8/22. Simplificando, obtemos 4/11."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "A palavra ANA tem 3!/2! = 3 anagramas distintos.",
+    "exemplo_rapido": "De 12 fichas digitais, 3 estão atrasadas. P(atraso dado que é digital) = 3/12 = 25%.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -8555,7 +8555,7 @@
     "titulo": "Probabilidade condicional 06",
     "subtitulo": "Combinatória e probabilidade",
     "icone_principal": "scale",
-    "conceito_chave": "Entre os pedidos em atraso, qual é a probabilidade de escolher um pedido digital?",
+    "conceito_chave": "Entre os pedidos em atraso, qual é a probabilidade de sortear, com chances iguais, um pedido digital?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -8615,12 +8615,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Agora o universo tem 21 atrasados. Desses, 9 são digitais. P = 9/21."
+        "texto": "Agora o universo tem 21 atrasados. Desses, 9 são digitais. P = 9/21. Simplificando, obtemos 3/7."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Escolher 2 de 5 pessoas dá 5 × 4/2! = 10 duplas.",
+    "exemplo_rapido": "De 12 fichas digitais, 3 estão atrasadas. P(atraso dado que é digital) = 3/12 = 25%.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -8645,7 +8645,7 @@
     "titulo": "Probabilidade condicional 07",
     "subtitulo": "Combinatória e probabilidade",
     "icone_principal": "scale",
-    "conceito_chave": "Entre os pedidos digitais, qual é a probabilidade de escolher um pedido em atraso?",
+    "conceito_chave": "Entre os pedidos digitais, qual é a probabilidade de sortear, com chances iguais, um pedido em atraso?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -8705,12 +8705,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Restrinja a 26 digitais. Dos quais 10 estão atrasados. A chance é 10/26."
+        "texto": "Restrinja a 26 pedidos digitais, dos quais 10 estão atrasados. A chance é 10/26. Simplificando, obtemos 5/13."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Escolher 2 bolas entre 3 sabores, permitindo repetição: C(4, 2) = 6.",
+    "exemplo_rapido": "De 12 fichas digitais, 3 estão atrasadas. P(atraso dado que é digital) = 3/12 = 25%.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -8735,7 +8735,7 @@
     "titulo": "Probabilidade condicional 08",
     "subtitulo": "Combinatória e probabilidade",
     "icone_principal": "scale",
-    "conceito_chave": "Entre os pedidos em atraso, qual é a probabilidade de escolher um pedido digital?",
+    "conceito_chave": "Entre os pedidos em atraso, qual é a probabilidade de sortear, com chances iguais, um pedido digital?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -8800,7 +8800,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Em um dado honesto, P(número par) = 3/6 = 1/2.",
+    "exemplo_rapido": "De 12 fichas digitais, 3 estão atrasadas. P(atraso dado que é digital) = 3/12 = 25%.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -8825,7 +8825,7 @@
     "titulo": "Probabilidade condicional 09",
     "subtitulo": "Combinatória e probabilidade",
     "icone_principal": "scale",
-    "conceito_chave": "Entre os pedidos digitais, qual é a probabilidade de escolher um pedido em atraso?",
+    "conceito_chave": "Entre os pedidos digitais, qual é a probabilidade de sortear, com chances iguais, um pedido em atraso?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -8885,12 +8885,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Restrinja a 30 digitais. Dos quais 12 estão atrasados. A chance é 12/30."
+        "texto": "Restrinja a 30 pedidos digitais, dos quais 12 estão atrasados. A chance é 12/30. Simplificando, obtemos 2/5."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Conte e simplifique.",
-    "exemplo_rapido": "Em dois lançamentos de moeda honesta, P(pelo menos uma cara) = 1 − 1/4 = 3/4.",
+    "exemplo_rapido": "De 12 fichas digitais, 3 estão atrasadas. P(atraso dado que é digital) = 3/12 = 25%.",
     "pegadinha": "Em probabilidade condicional, o denominador muda com a condição.",
     "passo_mental": [
       "Determine o espaço ou as escolhas",
@@ -8915,7 +8915,7 @@
     "titulo": "Probabilidade condicional 10",
     "subtitulo": "Combinatória e probabilidade",
     "icone_principal": "scale",
-    "conceito_chave": "Entre os pedidos em atraso, qual é a probabilidade de escolher um pedido digital?",
+    "conceito_chave": "Entre os pedidos em atraso, qual é a probabilidade de sortear, com chances iguais, um pedido digital?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [

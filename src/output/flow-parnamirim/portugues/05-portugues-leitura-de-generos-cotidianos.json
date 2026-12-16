@@ -160,7 +160,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Preserve agentes, limites e datas.",
-    "exemplo_rapido": "Um texto descreve filas, senhas e horários de um balcão. Tema: atendimento.",
+    "exemplo_rapido": "“Sábados, das 8h às 11h. Domingos, fechado.”",
     "pegadinha": "Uma paráfrase que acrescenta uma causa pode alterar o sentido.",
     "passo_mental": [
       "Leia o comando completo",
@@ -250,7 +250,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Preserve agentes, limites e datas.",
-    "exemplo_rapido": "“O agendamento reduziu as filas” une dados sobre tempo e volume.",
+    "exemplo_rapido": "“Sábados, das 8h às 11h. Domingos, fechado.”",
     "pegadinha": "Uma paráfrase que acrescenta uma causa pode alterar o sentido.",
     "passo_mental": [
       "Leia o comando completo",
@@ -363,8 +363,8 @@
     "numero": "405",
     "categoria": "PORTUGUÊS · GÊNEROS",
     "titulo": "Aviso da sala de leitura · “Habitual”",
-    "subtitulo": "Referenciação e coesão",
-    "icone_principal": "file-text",
+    "subtitulo": "Relações de sentido entre palavras",
+    "icone_principal": "globe",
     "conceito_chave": "A palavra “habitual” descreve qual horário?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
@@ -372,17 +372,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Localize o termo destacado"
+          "sub": "Leia o vocabulário no trecho"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Procure o antecedente ou a antecipação"
+          "sub": "Identifique a relação de sentido"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Substitua para testar"
+          "sub": "Teste a substituição no contexto"
         }
       ],
       "alerta_rodape": "Responda antes de conferir o gabarito."
@@ -429,18 +429,18 @@
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
-    "como_cai": "Substitua para testar.",
-    "exemplo_rapido": "“Rui revisou o texto e Ø corrigiu as datas.”",
-    "pegadinha": "O antecedente mais próximo pode ter sentido incompatível.",
+    "como_cai": "Teste a substituição no contexto.",
+    "exemplo_rapido": "“O prazo se encerrou” e “O prazo terminou”.",
+    "pegadinha": "Palavras próximas podem produzir efeitos diferentes em outra frase.",
     "passo_mental": [
-      "Localize o termo destacado",
-      "Procure o antecedente ou a antecipação",
-      "Substitua para testar"
+      "Leia o vocabulário no trecho",
+      "Identifique a relação de sentido",
+      "Teste a substituição no contexto"
     ],
     "lembre_rapido": [
-      "Catáfora antecipa.",
-      "Elipse omite termo recuperável.",
-      "A retomada pode abranger uma ideia inteira."
+      "Antônimo: oposição.",
+      "Hiperônimo: categoria ampla.",
+      "Hipônimo: categoria específica."
     ],
     "para_fixar": [
       "Qual é a pista?",
@@ -520,7 +520,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Necessidade de ajuda” e “favorável à ideia”.",
+    "exemplo_rapido": "“Foi à escola.” No masculino: “Foi ao colégio.”",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -610,7 +610,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confira referência, tempo ou modo.",
-    "exemplo_rapido": "“A equipe vai revisar o cadastro.”",
+    "exemplo_rapido": "“Confira seu nome na lista.”",
     "pegadinha": "Uma locução verbal pode equivaler a um só núcleo verbal.",
     "passo_mental": [
       "Encontre o verbo ou o pronome",
@@ -700,7 +700,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste o limite da conclusão.",
-    "exemplo_rapido": "“Entreguem as fichas aos monitores, estudantes.”",
+    "exemplo_rapido": "“Entrou com o guarda-chuva pingando.” É plausível que estivesse chovendo.",
     "pegadinha": "Uma conclusão plausível precisa de apoio no trecho.",
     "passo_mental": [
       "Encontre uma pista",
@@ -790,7 +790,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a mudança de sentido.",
-    "exemplo_rapido": "“Traga dois itens: lápis e papel.”",
+    "exemplo_rapido": "“Durante toda a manhã de segunda-feira, a equipe revisou os cadastros.”",
     "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
     "passo_mental": [
       "Reconheça a função do segmento",
@@ -875,12 +875,12 @@
       {
         "titulo": "COMENTÁRIO",
         "icone": "scale",
-        "texto": "A primeira preserva serviço, ação e local em registro adequado."
+        "texto": "A reformulação identifica o assunto, indica o local e dirige uma orientação clara ao leitor."
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Justifique a adequação.",
-    "exemplo_rapido": "Ridicularizar um sotaque é uma forma de discriminação linguística.",
+    "exemplo_rapido": "“Solicitamos o comparecimento à reunião.”",
     "pegadinha": "Adequação ao gênero difere de julgamento sobre os falantes.",
     "passo_mental": [
       "Identifique o interlocutor",
@@ -970,7 +970,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Relacione forma, público e uso.",
-    "exemplo_rapido": "“Nesta terça, o balcão abre às 10h.”",
+    "exemplo_rapido": "“A equipe aprovou o calendário por unanimidade.”",
     "pegadinha": "Assunto semelhante pode aparecer em gêneros distintos.",
     "passo_mental": [
       "Identifique quem envia",
@@ -1060,7 +1060,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Preserve agentes, limites e datas.",
-    "exemplo_rapido": "Um texto descreve filas, senhas e horários de um balcão. Tema: atendimento.",
+    "exemplo_rapido": "“O curso começa em março.”",
     "pegadinha": "Uma paráfrase que acrescenta uma causa pode alterar o sentido.",
     "passo_mental": [
       "Leia o comando completo",
@@ -1150,7 +1150,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Substitua para testar.",
-    "exemplo_rapido": "“A bibliotecária recebeu a caixa. A responsável pelo acervo conferiu os volumes.”",
+    "exemplo_rapido": "“Rui revisou o texto e Ø corrigiu as datas.”",
     "pegadinha": "O antecedente mais próximo pode ter sentido incompatível.",
     "passo_mental": [
       "Localize o termo destacado",
@@ -1240,7 +1240,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste uma troca equivalente.",
-    "exemplo_rapido": "“O atendimento parou porque faltou energia.”",
+    "exemplo_rapido": "“Quando a chuva parou, retomamos o trabalho.”",
     "pegadinha": "Um mesmo conector pode assumir valores diferentes em outros usos.",
     "passo_mental": [
       "Separe as duas ideias",
@@ -1330,7 +1330,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Nomeie a função no contexto.",
-    "exemplo_rapido": "“A equipe voltou pela manhã.”",
+    "exemplo_rapido": "“Por avisar os voluntários” completa a atribuição.",
     "pegadinha": "A presença da preposição não basta para classificar o termo.",
     "passo_mental": [
       "Localize o termo regente",
@@ -1420,7 +1420,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Escolha a sequência dominante.",
-    "exemplo_rapido": "“A praça estava vazia. Às nove, ficou cheia.”",
+    "exemplo_rapido": "“Lia chegou, entregou a ficha e voltou ao balcão.”",
     "pegadinha": "Um gênero pode reunir várias sequências.",
     "passo_mental": [
       "Marque as ações e as descrições",
@@ -1510,7 +1510,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a mudança de sentido.",
-    "exemplo_rapido": "“Li a ficha, mas esqueci a data.”",
+    "exemplo_rapido": "“Durante toda a manhã de segunda-feira, a equipe revisou os cadastros.”",
     "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
     "passo_mental": [
       "Reconheça a função do segmento",
@@ -1535,7 +1535,7 @@
     "titulo": "Ata da reunião do acervo · “Encerrada a reunião”",
     "subtitulo": "Orações adjetivas e adverbiais",
     "icone_principal": "scale",
-    "conceito_chave": "Que relação a construção indica nesse contexto?",
+    "conceito_chave": "Que relação temporal há entre “Encerrada a reunião” e “os presentes aprovaram o registro”?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -1600,7 +1600,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare o efeito da pontuação.",
-    "exemplo_rapido": "“Ele falou baixo para que a turma pudesse ler.”",
+    "exemplo_rapido": "“Quando o ônibus chegou, a turma embarcou.”",
     "pegadinha": "A vírgula pode mudar a leitura restritiva para explicativa.",
     "passo_mental": [
       "Separe oração principal e dependente",
@@ -1690,7 +1690,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique as construções impessoais.",
-    "exemplo_rapido": "“A maioria dos alunos chegou.” “A maioria dos alunos chegaram.”",
+    "exemplo_rapido": "“Chegaram as encomendas.”",
     "pegadinha": "O núcleo do sujeito pode estar distante do verbo.",
     "passo_mental": [
       "Isole o verbo",
@@ -1780,7 +1780,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Justifique a adequação.",
-    "exemplo_rapido": "Ridicularizar um sotaque é uma forma de discriminação linguística.",
+    "exemplo_rapido": "“Solicitamos o comparecimento à reunião.”",
     "pegadinha": "Adequação ao gênero difere de julgamento sobre os falantes.",
     "passo_mental": [
       "Identifique o interlocutor",
@@ -1870,7 +1870,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Nomeie o efeito pretendido.",
-    "exemplo_rapido": "“A sala de leitura fecha às 15h nesta sexta.”",
+    "exemplo_rapido": "“Solicito a emissão de segunda via da declaração.”",
     "pegadinha": "Um detalhe isolado pode sugerir um objetivo secundário.",
     "passo_mental": [
       "Identifique o emissor",
@@ -1960,7 +1960,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Relacione forma, público e uso.",
-    "exemplo_rapido": "“Encaminhamos o relatório para conhecimento desse setor.”",
+    "exemplo_rapido": "Assunto “Envio da declaração” e texto “Segue a declaração solicitada.”",
     "pegadinha": "Assunto semelhante pode aparecer em gêneros distintos.",
     "passo_mental": [
       "Identifique quem envia",
@@ -2050,7 +2050,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Preserve agentes, limites e datas.",
-    "exemplo_rapido": "“O agendamento reduziu as filas” une dados sobre tempo e volume.",
+    "exemplo_rapido": "“Sábados, das 8h às 11h. Domingos, fechado.”",
     "pegadinha": "Uma paráfrase que acrescenta uma causa pode alterar o sentido.",
     "passo_mental": [
       "Leia o comando completo",
@@ -2075,7 +2075,7 @@
     "titulo": "Mensagem de solicitação · Objeto de “envio”",
     "subtitulo": "Referenciação e coesão",
     "icone_principal": "file-text",
-    "conceito_chave": "O que deve ser enviado?",
+    "conceito_chave": "No e-mail de Joana, a expressão “o envio em PDF” se refere ao envio de quê?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -2140,7 +2140,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Substitua para testar.",
-    "exemplo_rapido": "“A pasta que encontrei estava vazia.”",
+    "exemplo_rapido": "“Rui revisou o texto e Ø corrigiu as datas.”",
     "pegadinha": "O antecedente mais próximo pode ter sentido incompatível.",
     "passo_mental": [
       "Localize o termo destacado",
@@ -2165,7 +2165,7 @@
     "titulo": "Mensagem de solicitação · “Se possível”",
     "subtitulo": "Conectores e relações de sentido",
     "icone_principal": "scale",
-    "conceito_chave": "Que papel tem a expressão intercalada?",
+    "conceito_chave": "Que efeito produz a expressão “se possível”, intercalada no pedido de Joana?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -2230,7 +2230,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste uma troca equivalente.",
-    "exemplo_rapido": "“Houve tanta procura que as senhas acabaram.”",
+    "exemplo_rapido": "“Se a ficha estiver assinada, o pedido será aceito.”",
     "pegadinha": "Um mesmo conector pode assumir valores diferentes em outros usos.",
     "passo_mental": [
       "Separe as duas ideias",
@@ -2320,7 +2320,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a mudança de sentido.",
-    "exemplo_rapido": "“Durante toda a manhã de segunda-feira, a equipe revisou os cadastros.”",
+    "exemplo_rapido": "“Envie a ficha, Lia.”",
     "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
     "passo_mental": [
       "Reconheça a função do segmento",
@@ -2410,7 +2410,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Foi à escola.” No masculino: “Foi ao colégio.”",
+    "exemplo_rapido": "“Necessidade de ajuda” e “favorável à ideia”.",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -2435,7 +2435,7 @@
     "titulo": "Mensagem de solicitação · “Segunda”",
     "subtitulo": "Substantivos, adjetivos, artigos e numerais",
     "icone_principal": "file-text",
-    "conceito_chave": "Qual é a classe de “segunda” nessa expressão?",
+    "conceito_chave": "Em “segunda via do comprovante”, qual é a classe de “segunda”?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -2500,7 +2500,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Nomeie a classe pela função.",
-    "exemplo_rapido": "“Uma leitora pediu informações.”",
+    "exemplo_rapido": "“Três salas” e “terceira sala”.",
     "pegadinha": "A mesma forma pode pertencer a classes diferentes em outros contextos.",
     "passo_mental": [
       "Localize a palavra no contexto",
@@ -2585,12 +2585,12 @@
       {
         "titulo": "COMENTÁRIO",
         "icone": "scale",
-        "texto": "A primeira informa o objeto do pedido com precisão."
+        "texto": "“Segunda via do comprovante de inscrição” nomeia exatamente o documento solicitado."
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Justifique a adequação.",
-    "exemplo_rapido": "“Indexação” é usual entre profissionais que organizam acervos.",
+    "exemplo_rapido": "“Solicitamos o comparecimento à reunião.”",
     "pegadinha": "Adequação ao gênero difere de julgamento sobre os falantes.",
     "passo_mental": [
       "Identifique o interlocutor",
@@ -2680,7 +2680,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste o limite da conclusão.",
-    "exemplo_rapido": "“A porta estava aberta” não informa quem a abriu.",
+    "exemplo_rapido": "“Após a entrega, a equipe revisou os dados.”",
     "pegadinha": "Uma conclusão plausível precisa de apoio no trecho.",
     "passo_mental": [
       "Encontre uma pista",
@@ -2770,7 +2770,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Relacione formato e finalidade.",
-    "exemplo_rapido": "“Feira de livros reúne 40 expositores no sábado.”",
+    "exemplo_rapido": "“Como surgiu o projeto?” “Começou na escola.”",
     "pegadinha": "Um mesmo suporte digital pode abrigar gêneros diferentes.",
     "passo_mental": [
       "Identifique autoria e suporte",
@@ -2860,7 +2860,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Escolha a sequência dominante.",
-    "exemplo_rapido": "“A sala era estreita, silenciosa e clara.”",
+    "exemplo_rapido": "“Já abriu?” “Sim, pode entrar.”",
     "pegadinha": "Um gênero pode reunir várias sequências.",
     "passo_mental": [
       "Marque as ações e as descrições",
@@ -2950,7 +2950,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Escolha a sequência dominante.",
-    "exemplo_rapido": "“Preencha o formulário e anexe a cópia.”",
+    "exemplo_rapido": "“Lia chegou, entregou a ficha e voltou ao balcão.”",
     "pegadinha": "Um gênero pode reunir várias sequências.",
     "passo_mental": [
       "Marque as ações e as descrições",
@@ -3040,7 +3040,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste o limite da conclusão.",
-    "exemplo_rapido": "Ao ver a fila, Rui abriu outro guichê. É plausível que quisesse reduzir a espera.",
+    "exemplo_rapido": "“Entrou com o guarda-chuva pingando.” É plausível que estivesse chovendo.",
     "pegadinha": "Uma conclusão plausível precisa de apoio no trecho.",
     "passo_mental": [
       "Encontre uma pista",
@@ -3065,7 +3065,7 @@
     "titulo": "Entrevista sobre memória · “Alguns”",
     "subtitulo": "Referenciação e coesão",
     "icone_principal": "file-text",
-    "conceito_chave": "A quem “alguns” retoma?",
+    "conceito_chave": "Que grupo é retomado pelo pronome “alguns” na última fala de Marta?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -3130,7 +3130,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Substitua para testar.",
-    "exemplo_rapido": "“Rui revisou o texto e Ø corrigiu as datas.”",
+    "exemplo_rapido": "“Lia trouxe o livro. Ela o entregou ao atendente.”",
     "pegadinha": "O antecedente mais próximo pode ter sentido incompatível.",
     "passo_mental": [
       "Localize o termo destacado",
@@ -3220,7 +3220,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare o efeito da pontuação.",
-    "exemplo_rapido": "“A sala estava tão cheia que faltaram cadeiras.”",
+    "exemplo_rapido": "“Os candidatos que estudaram passaram.”",
     "pegadinha": "A vírgula pode mudar a leitura restritiva para explicativa.",
     "passo_mental": [
       "Separe oração principal e dependente",
@@ -3310,7 +3310,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique as marcas de distância.",
-    "exemplo_rapido": "“Lia admitiu que perdera o prazo.”",
+    "exemplo_rapido": "“Segundo a bibliotecária, o acervo foi reorganizado.”",
     "pegadinha": "Aspas também podem indicar ironia ou uso especial.",
     "passo_mental": [
       "Identifique quem fala",
@@ -3400,7 +3400,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a mudança de sentido.",
-    "exemplo_rapido": "“Lia, da manhã, leu os nomes; Rui, da tarde, conferiu as datas.”",
+    "exemplo_rapido": "“A equipe — ainda sem internet — concluiu o cadastro.”",
     "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
     "passo_mental": [
       "Reconheça a função do segmento",
@@ -3490,7 +3490,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confira referência, tempo ou modo.",
-    "exemplo_rapido": "“Talvez a sala abra amanhã.”",
+    "exemplo_rapido": "“A sala abrirá amanhã.”",
     "pegadinha": "Uma locução verbal pode equivaler a um só núcleo verbal.",
     "passo_mental": [
       "Encontre o verbo ou o pronome",
@@ -3580,7 +3580,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Antirracista” e “minissaia”.",
+    "exemplo_rapido": "O prefixo “ex-” com esse valor se escreve com hífen.",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -3670,7 +3670,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Relacione formato e finalidade.",
-    "exemplo_rapido": "“Feira de livros reúne 40 expositores no sábado.”",
+    "exemplo_rapido": "Uma imagem de livro acompanha “Doe um exemplar”.",
     "pegadinha": "Um mesmo suporte digital pode abrigar gêneros diferentes.",
     "passo_mental": [
       "Identifique autoria e suporte",
@@ -3760,7 +3760,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Nomeie o efeito pretendido.",
-    "exemplo_rapido": "“A biblioteca ampliou o horário de atendimento nesta segunda.”",
+    "exemplo_rapido": "“Participe da roda de leitura de sábado, às 9h.”",
     "pegadinha": "Um detalhe isolado pode sugerir um objetivo secundário.",
     "passo_mental": [
       "Identifique o emissor",
@@ -3850,7 +3850,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Preserve agentes, limites e datas.",
-    "exemplo_rapido": "“O agendamento reduziu as filas” une dados sobre tempo e volume.",
+    "exemplo_rapido": "“O empréstimo é apenas para cadastrados.”",
     "pegadinha": "Uma paráfrase que acrescenta uma causa pode alterar o sentido.",
     "passo_mental": [
       "Leia o comando completo",
@@ -3875,7 +3875,7 @@
     "titulo": "Cartaz da oficina de leitura · “Traga um livro”",
     "subtitulo": "Tipos e sequências de texto",
     "icone_principal": "file-text",
-    "conceito_chave": "Que sequência essa frase exemplifica?",
+    "conceito_chave": "Que tipo de sequência textual aparece em “Traga um livro para trocar”?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -3940,7 +3940,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Escolha a sequência dominante.",
-    "exemplo_rapido": "“Já abriu?” “Sim, pode entrar.”",
+    "exemplo_rapido": "“Preencha o formulário e anexe a cópia.”",
     "pegadinha": "Um gênero pode reunir várias sequências.",
     "passo_mental": [
       "Marque as ações e as descrições",
@@ -4030,7 +4030,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare o efeito da pontuação.",
-    "exemplo_rapido": "“Caso sobre tempo, revisaremos a ata.”",
+    "exemplo_rapido": "“Ele falou baixo para que a turma pudesse ler.”",
     "pegadinha": "A vírgula pode mudar a leitura restritiva para explicativa.",
     "passo_mental": [
       "Separe oração principal e dependente",
@@ -4055,7 +4055,7 @@
     "titulo": "Cartaz da oficina de leitura · Grafia de “a partir”",
     "subtitulo": "Regência e crase",
     "icone_principal": "scale",
-    "conceito_chave": "Qual forma deve permanecer no texto?",
+    "conceito_chave": "Como deve ser escrita a expressão que indica a idade mínima de participação?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -4120,7 +4120,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Necessidade de ajuda” e “favorável à ideia”.",
+    "exemplo_rapido": "“Começou a ler.” “Saiu às pressas.”",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -4210,7 +4210,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Preserve agentes, limites e datas.",
-    "exemplo_rapido": "“A sala fechou” não autoriza dizer “A sala fechou por reforma”.",
+    "exemplo_rapido": "“Sábados, das 8h às 11h. Domingos, fechado.”",
     "pegadinha": "Uma paráfrase que acrescenta uma causa pode alterar o sentido.",
     "passo_mental": [
       "Leia o comando completo",
@@ -4300,7 +4300,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Preserve agentes, limites e datas.",
-    "exemplo_rapido": "“Rui avisou Lia” difere de “Lia avisou Rui”.",
+    "exemplo_rapido": "“O curso começa em março.”",
     "pegadinha": "Uma paráfrase que acrescenta uma causa pode alterar o sentido.",
     "passo_mental": [
       "Leia o comando completo",
@@ -4325,7 +4325,7 @@
     "titulo": "Cartaz da oficina de leitura · Sentido de “ao ar livre”",
     "subtitulo": "Denotação, conotação e efeitos expressivos",
     "icone_principal": "globe",
-    "conceito_chave": "Qual leitura é adequada ao cartaz?",
+    "conceito_chave": "No cartaz, o que significa a expressão “ao ar livre”?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -4390,7 +4390,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Explique o efeito no contexto.",
-    "exemplo_rapido": "“Ela comprou uma manga.” Pode ser fruta ou parte de roupa.",
+    "exemplo_rapido": "“A equipe abriu a porta às oito.”",
     "pegadinha": "Uma expressão figurada pode admitir leitura literal em outra situação.",
     "passo_mental": [
       "Leia o enunciado inteiro",
@@ -4660,7 +4660,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Preserve agentes, limites e datas.",
-    "exemplo_rapido": "Um texto descreve filas, senhas e horários de um balcão. Tema: atendimento.",
+    "exemplo_rapido": "“Sábados, das 8h às 11h. Domingos, fechado.”",
     "pegadinha": "Uma paráfrase que acrescenta uma causa pode alterar o sentido.",
     "passo_mental": [
       "Leia o comando completo",
@@ -4750,7 +4750,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique as marcas de distância.",
-    "exemplo_rapido": "Rui encarou a porta fechada. Sempre chegava tarde demais!",
+    "exemplo_rapido": "“Segundo a bibliotecária, o acervo foi reorganizado.”",
     "pegadinha": "Aspas também podem indicar ironia ou uso especial.",
     "passo_mental": [
       "Identifique quem fala",
@@ -4840,7 +4840,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare o efeito da pontuação.",
-    "exemplo_rapido": "“Ainda que chova, o curso será mantido.”",
+    "exemplo_rapido": "“Ele falou baixo para que a turma pudesse ler.”",
     "pegadinha": "A vírgula pode mudar a leitura restritiva para explicativa.",
     "passo_mental": [
       "Separe oração principal e dependente",
@@ -4930,7 +4930,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Substitua para testar.",
-    "exemplo_rapido": "“Rui revisou o texto e Ø corrigiu as datas.”",
+    "exemplo_rapido": "“A bibliotecária recebeu a caixa. A responsável pelo acervo conferiu os volumes.”",
     "pegadinha": "O antecedente mais próximo pode ter sentido incompatível.",
     "passo_mental": [
       "Localize o termo destacado",
@@ -5020,7 +5020,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confira referência, tempo ou modo.",
-    "exemplo_rapido": "“Alguns visitantes voltaram.”",
+    "exemplo_rapido": "“A equipe vai revisar o cadastro.”",
     "pegadinha": "Uma locução verbal pode equivaler a um só núcleo verbal.",
     "passo_mental": [
       "Encontre o verbo ou o pronome",
@@ -5110,7 +5110,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a mudança de sentido.",
-    "exemplo_rapido": "“Li a ficha, mas esqueci a data.”",
+    "exemplo_rapido": "“Durante toda a manhã de segunda-feira, a equipe revisou os cadastros.”",
     "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
     "passo_mental": [
       "Reconheça a função do segmento",
@@ -5200,7 +5200,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Nomeie a classe pela função.",
-    "exemplo_rapido": "“Uma leitora pediu informações.”",
+    "exemplo_rapido": "“Documento oficial.” Oficial caracteriza documento.",
     "pegadinha": "A mesma forma pode pertencer a classes diferentes em outros contextos.",
     "passo_mental": [
       "Localize a palavra no contexto",
@@ -5290,7 +5290,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste o limite da conclusão.",
-    "exemplo_rapido": "“Somente cadastros presenciais” é incompatível com “aceita cadastro online”.",
+    "exemplo_rapido": "Ao ver a fila, Rui abriu outro guichê. É plausível que quisesse reduzir a espera.",
     "pegadinha": "Uma conclusão plausível precisa de apoio no trecho.",
     "passo_mental": [
       "Encontre uma pista",
@@ -5375,12 +5375,12 @@
       {
         "titulo": "COMENTÁRIO",
         "icone": "scale",
-        "texto": "O primeiro sintetiza o evento e a providência relatada."
+        "texto": "O título reúne o acontecimento principal, a feira, e a sinalização do acesso às bancas."
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique se a inferência é compatível.",
-    "exemplo_rapido": "“Apresente o documento na etapa 1. Recolha-o na etapa 2.”",
+    "exemplo_rapido": "Um aviso sobre matrícula mantém o foco em prazos e documentos.",
     "pegadinha": "A presença de um conector por si só não garante coerência.",
     "passo_mental": [
       "Identifique o assunto",
@@ -5470,7 +5470,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Relacione formato e finalidade.",
-    "exemplo_rapido": "“Feira de livros reúne 40 expositores no sábado.”",
+    "exemplo_rapido": "“O livro tem bons exemplos, mas trata o tema de modo breve.”",
     "pegadinha": "Um mesmo suporte digital pode abrigar gêneros diferentes.",
     "passo_mental": [
       "Identifique autoria e suporte",
@@ -5495,7 +5495,7 @@
     "titulo": "Resenha de um livro de vizinhança · Julgamento do resenhista",
     "subtitulo": "Explicação e argumentação",
     "icone_principal": "scale",
-    "conceito_chave": "Qual trecho avalia diretamente a qualidade das crônicas?",
+    "conceito_chave": "Qual trecho expressa diretamente uma avaliação positiva dos episódios narrados?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -5535,7 +5535,7 @@
       {
         "titulo": "B",
         "icone": "file-text",
-        "texto": "O olhar atento faz delas histórias memoráveis."
+        "texto": "O olhar atento faz deles histórias memoráveis."
       },
       {
         "titulo": "C",
@@ -5550,17 +5550,17 @@
       {
         "titulo": "GABARITO",
         "icone": "shield",
-        "texto": "B · O olhar atento faz delas histórias memoráveis."
+        "texto": "B · O olhar atento faz deles histórias memoráveis."
       },
       {
         "titulo": "COMENTÁRIO",
         "icone": "scale",
-        "texto": "“Memoráveis” expressa uma avaliação positiva."
+        "texto": "O pronome “deles” retoma “episódios”. O adjetivo “memoráveis” revela a avaliação positiva do resenhista."
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Combine tese e evidência.",
-    "exemplo_rapido": "“A sala deve receber rampas, pois há uma escada na entrada.”",
+    "exemplo_rapido": "O pronome “deles” retoma “episódios”. O adjetivo “memoráveis” revela a avaliação positiva do resenhista.",
     "pegadinha": "Um dado pode sustentar uma tese sem ser a própria tese.",
     "passo_mental": [
       "Delimite a posição",
@@ -5650,7 +5650,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Substitua para testar.",
-    "exemplo_rapido": "“A bibliotecária recebeu a caixa. A responsável pelo acervo conferiu os volumes.”",
+    "exemplo_rapido": "“Lia trouxe o livro. Ela o entregou ao atendente.”",
     "pegadinha": "O antecedente mais próximo pode ter sentido incompatível.",
     "passo_mental": [
       "Localize o termo destacado",
@@ -5740,7 +5740,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste uma troca equivalente.",
-    "exemplo_rapido": "“O atendimento parou porque faltou energia.”",
+    "exemplo_rapido": "“O pedido era simples, mas exigia revisão.”",
     "pegadinha": "Um mesmo conector pode assumir valores diferentes em outros usos.",
     "passo_mental": [
       "Separe as duas ideias",
@@ -5830,7 +5830,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Escolha a sequência dominante.",
-    "exemplo_rapido": "“Vi Rui fechar o portão.”",
+    "exemplo_rapido": "“A sala era estreita, silenciosa e clara.”",
     "pegadinha": "Um gênero pode reunir várias sequências.",
     "passo_mental": [
       "Marque as ações e as descrições",
@@ -5920,7 +5920,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a substituição no contexto.",
-    "exemplo_rapido": "“Móvel” é hiperônimo de “cadeira”.",
+    "exemplo_rapido": "“O prazo se encerrou” e “O prazo terminou”.",
     "pegadinha": "Palavras próximas podem produzir efeitos diferentes em outra frase.",
     "passo_mental": [
       "Leia o vocabulário no trecho",
@@ -6010,7 +6010,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Nomeie a classe pela função.",
-    "exemplo_rapido": "“Entregue o formulário.” O leitor deve reconhecer qual formulário.",
+    "exemplo_rapido": "“Documento oficial.” Oficial caracteriza documento.",
     "pegadinha": "A mesma forma pode pertencer a classes diferentes em outros contextos.",
     "passo_mental": [
       "Localize a palavra no contexto",
@@ -6100,7 +6100,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Preserve agentes, limites e datas.",
-    "exemplo_rapido": "“Rui avisou Lia” difere de “Lia avisou Rui”.",
+    "exemplo_rapido": "“O curso começa em março.”",
     "pegadinha": "Uma paráfrase que acrescenta uma causa pode alterar o sentido.",
     "passo_mental": [
       "Leia o comando completo",
@@ -6190,7 +6190,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste o limite da conclusão.",
-    "exemplo_rapido": "“Somente cadastros presenciais” é incompatível com “aceita cadastro online”.",
+    "exemplo_rapido": "“Entrou com o guarda-chuva pingando.” É plausível que estivesse chovendo.",
     "pegadinha": "Uma conclusão plausível precisa de apoio no trecho.",
     "passo_mental": [
       "Encontre uma pista",
@@ -6280,7 +6280,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Determine relação e função.",
-    "exemplo_rapido": "“Tenho certeza de que vem.” “Meu desejo é que venha.” “Só peço isto: que venha.”",
+    "exemplo_rapido": "A oração designa o leitor contemplado pela recomendação.",
     "pegadinha": "“Que” pode introduzir uma subordinada sem retomar um antecedente.",
     "passo_mental": [
       "Marque as formas verbais",
@@ -6370,7 +6370,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Escolha a sequência dominante.",
-    "exemplo_rapido": "“Lia chegou, entregou a ficha e voltou ao balcão.”",
+    "exemplo_rapido": "“Preencha o formulário e anexe a cópia.”",
     "pegadinha": "Um gênero pode reunir várias sequências.",
     "passo_mental": [
       "Marque as ações e as descrições",
@@ -6460,7 +6460,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Preserve agentes, limites e datas.",
-    "exemplo_rapido": "Um texto descreve filas, senhas e horários de um balcão. Tema: atendimento.",
+    "exemplo_rapido": "“O curso começa em março.”",
     "pegadinha": "Uma paráfrase que acrescenta uma causa pode alterar o sentido.",
     "passo_mental": [
       "Leia o comando completo",
@@ -6550,7 +6550,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste o limite da conclusão.",
-    "exemplo_rapido": "“Após a entrega, a equipe revisou os dados.”",
+    "exemplo_rapido": "“Entrou com o guarda-chuva pingando.” É plausível que estivesse chovendo.",
     "pegadinha": "Uma conclusão plausível precisa de apoio no trecho.",
     "passo_mental": [
       "Encontre uma pista",
@@ -6575,7 +6575,7 @@
     "titulo": "Manual do cadastro · “Em seguida”",
     "subtitulo": "Conectores e relações de sentido",
     "icone_principal": "scale",
-    "conceito_chave": "Que relação a expressão assinala?",
+    "conceito_chave": "Que relação a expressão “Em seguida” estabelece entre as instruções?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -6640,7 +6640,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste uma troca equivalente.",
-    "exemplo_rapido": "“O atendimento parou porque faltou energia.”",
+    "exemplo_rapido": "“Quando a chuva parou, retomamos o trabalho.”",
     "pegadinha": "Um mesmo conector pode assumir valores diferentes em outros usos.",
     "passo_mental": [
       "Separe as duas ideias",
@@ -6665,7 +6665,7 @@
     "titulo": "Manual do cadastro · “Antes de enviar”",
     "subtitulo": "Orações adjetivas e adverbiais",
     "icone_principal": "scale",
-    "conceito_chave": "Qual relação o trecho indica?",
+    "conceito_chave": "Que relação temporal a expressão “Antes de enviar” estabelece para a conferência do e-mail?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -6730,7 +6730,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Compare o efeito da pontuação.",
-    "exemplo_rapido": "“Caso sobre tempo, revisaremos a ata.”",
+    "exemplo_rapido": "“Quando o ônibus chegou, a turma embarcou.”",
     "pegadinha": "A vírgula pode mudar a leitura restritiva para explicativa.",
     "passo_mental": [
       "Separe oração principal e dependente",
@@ -6910,7 +6910,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Substitua para testar.",
-    "exemplo_rapido": "“A leitura estimula o repertório. A leitura também melhora a escrita.”",
+    "exemplo_rapido": "“Lia trouxe o livro. Ela o entregou ao atendente.”",
     "pegadinha": "O antecedente mais próximo pode ter sentido incompatível.",
     "passo_mental": [
       "Localize o termo destacado",
@@ -6935,7 +6935,7 @@
     "titulo": "Manual do cadastro · Efeito verbal de “poderá”",
     "subtitulo": "Pronomes, verbos e locuções",
     "icone_principal": "file-text",
-    "conceito_chave": "Qual leitura a forma verbal sustenta?",
+    "conceito_chave": "Que sentido a forma “poderá” acrescenta à última orientação?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -7000,7 +7000,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confira referência, tempo ou modo.",
-    "exemplo_rapido": "“A sala abrirá amanhã.”",
+    "exemplo_rapido": "“A equipe vai revisar o cadastro.”",
     "pegadinha": "Uma locução verbal pode equivaler a um só núcleo verbal.",
     "passo_mental": [
       "Encontre o verbo ou o pronome",
@@ -7090,7 +7090,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a mudança de sentido.",
-    "exemplo_rapido": "“Traga dois itens: lápis e papel.”",
+    "exemplo_rapido": "“Durante toda a manhã de segunda-feira, a equipe revisou os cadastros.”",
     "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
     "passo_mental": [
       "Reconheça a função do segmento",
@@ -7180,7 +7180,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confirme a grafia escolhida.",
-    "exemplo_rapido": "“Antirracista” e “minissaia”.",
+    "exemplo_rapido": "A forma padrão é “asterisco”, sem acento gráfico.",
     "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
     "passo_mental": [
       "Leia o sentido da frase",
@@ -7270,7 +7270,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Explique o efeito no contexto.",
-    "exemplo_rapido": "“A equipe abriu a porta às oito.”",
+    "exemplo_rapido": "“O vento sussurrava na janela.”",
     "pegadinha": "Uma expressão figurada pode admitir leitura literal em outra situação.",
     "passo_mental": [
       "Leia o enunciado inteiro",
@@ -7360,7 +7360,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Escolha a sequência dominante.",
-    "exemplo_rapido": "“A sala era estreita, silenciosa e clara.”",
+    "exemplo_rapido": "“Lia chegou, entregou a ficha e voltou ao balcão.”",
     "pegadinha": "Um gênero pode reunir várias sequências.",
     "passo_mental": [
       "Marque as ações e as descrições",
@@ -7450,7 +7450,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique as marcas de distância.",
-    "exemplo_rapido": "Rui encarou a porta fechada. Sempre chegava tarde demais!",
+    "exemplo_rapido": "A atendente disse: “A inscrição termina amanhã.”",
     "pegadinha": "Aspas também podem indicar ironia ou uso especial.",
     "passo_mental": [
       "Identifique quem fala",
@@ -7540,7 +7540,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste o limite da conclusão.",
-    "exemplo_rapido": "Ao ver a fila, Rui abriu outro guichê. É plausível que quisesse reduzir a espera.",
+    "exemplo_rapido": "“A torneira ficou aberta. Logo depois, o balde transbordou.”",
     "pegadinha": "Uma conclusão plausível precisa de apoio no trecho.",
     "passo_mental": [
       "Encontre uma pista",
@@ -7630,7 +7630,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Explique o efeito no contexto.",
-    "exemplo_rapido": "“Li Machado de Assis nas férias.” A referência é à obra.",
+    "exemplo_rapido": "“O vento sussurrava na janela.”",
     "pegadinha": "Uma expressão figurada pode admitir leitura literal em outra situação.",
     "passo_mental": [
       "Leia o enunciado inteiro",
@@ -7720,7 +7720,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Necessidade de ajuda” e “favorável à ideia”.",
+    "exemplo_rapido": "“Foi à escola.” No masculino: “Foi ao colégio.”",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -7745,7 +7745,7 @@
     "titulo": "Crônica do elevador · “No sétimo andar”",
     "subtitulo": "Pontuação e efeitos de sentido",
     "icone_principal": "file-text",
-    "conceito_chave": "O que a vírgula após o segmento inicial separa?",
+    "conceito_chave": "Em “No sétimo andar, pensei que a pontualidade havia escolhido morar no térreo”, o que a vírgula separa?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -7810,7 +7810,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a mudança de sentido.",
-    "exemplo_rapido": "“Li a ficha, mas esqueci a data.”",
+    "exemplo_rapido": "“Durante toda a manhã de segunda-feira, a equipe revisou os cadastros.”",
     "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
     "passo_mental": [
       "Reconheça a função do segmento",
@@ -7900,7 +7900,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Confira referência, tempo ou modo.",
-    "exemplo_rapido": "“A sala abrirá amanhã.”",
+    "exemplo_rapido": "“A equipe vai revisar o cadastro.”",
     "pegadinha": "Uma locução verbal pode equivaler a um só núcleo verbal.",
     "passo_mental": [
       "Encontre o verbo ou o pronome",
@@ -7990,7 +7990,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Preserve agentes, limites e datas.",
-    "exemplo_rapido": "“O empréstimo é apenas para cadastrados.”",
+    "exemplo_rapido": "“O curso começa em março.”",
     "pegadinha": "Uma paráfrase que acrescenta uma causa pode alterar o sentido.",
     "passo_mental": [
       "Leia o comando completo",
@@ -8080,7 +8080,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Relacione formato e finalidade.",
-    "exemplo_rapido": "“O livro tem bons exemplos, mas trata o tema de modo breve.”",
+    "exemplo_rapido": "O episódio comum ganha perspectiva subjetiva e bem-humorada.",
     "pegadinha": "Um mesmo suporte digital pode abrigar gêneros diferentes.",
     "passo_mental": [
       "Identifique autoria e suporte",
@@ -8170,7 +8170,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Relacione formato e finalidade.",
-    "exemplo_rapido": "“Feira de livros reúne 40 expositores no sábado.”",
+    "exemplo_rapido": "“Li a matéria de ontem e gostaria de complementar um dado.”",
     "pegadinha": "Um mesmo suporte digital pode abrigar gêneros diferentes.",
     "passo_mental": [
       "Identifique autoria e suporte",
@@ -8260,7 +8260,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Preserve agentes, limites e datas.",
-    "exemplo_rapido": "Um texto descreve filas, senhas e horários de um balcão. Tema: atendimento.",
+    "exemplo_rapido": "“O curso começa em março.”",
     "pegadinha": "Uma paráfrase que acrescenta uma causa pode alterar o sentido.",
     "passo_mental": [
       "Leia o comando completo",
@@ -8425,12 +8425,12 @@
       {
         "titulo": "D",
         "icone": "file-text",
-        "texto": "Acomodar quem espera mais perto da unidade."
+        "texto": "Oferecer assentos a quem enfrenta uma espera mais longa perto da unidade de saúde."
       },
       {
         "titulo": "GABARITO",
         "icone": "shield",
-        "texto": "D · Acomodar quem espera mais perto da unidade."
+        "texto": "D · Oferecer assentos a quem enfrenta uma espera mais longa perto da unidade de saúde."
       },
       {
         "titulo": "COMENTÁRIO",
@@ -8465,7 +8465,7 @@
     "titulo": "Carta sobre os pontos de ônibus · Referente espacial",
     "subtitulo": "Referenciação e coesão",
     "icone_principal": "file-text",
-    "conceito_chave": "Em “onde a espera costuma ser maior”, o relativo retoma qual recorte espacial?",
+    "conceito_chave": "Na sugestão da leitora, que lugar se associa à espera mais longa?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -8530,7 +8530,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Substitua para testar.",
-    "exemplo_rapido": "“Rui revisou o texto e Ø corrigiu as datas.”",
+    "exemplo_rapido": "“A pasta que encontrei estava vazia.”",
     "pegadinha": "O antecedente mais próximo pode ter sentido incompatível.",
     "passo_mental": [
       "Localize o termo destacado",
@@ -8620,7 +8620,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o papel do contexto.",
-    "exemplo_rapido": "“O aviso foi publicado de novo.” Já havia publicação anterior.",
+    "exemplo_rapido": "“A oficina ainda está aberta.”",
     "pegadinha": "Um pedido indireto pode depender da situação de fala.",
     "passo_mental": [
       "Localize o gatilho linguístico",
@@ -8710,7 +8710,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Verifique o artigo ou demonstrativo.",
-    "exemplo_rapido": "“Foi à escola.” No masculino: “Foi ao colégio.”",
+    "exemplo_rapido": "“Necessidade de ajuda” e “favorável à ideia”.",
     "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
     "passo_mental": [
       "Identifique o termo que rege",
@@ -8733,26 +8733,26 @@
     "numero": "498",
     "categoria": "PORTUGUÊS · GÊNEROS",
     "titulo": "Carta sobre os pontos de ônibus · “Alguns abrigos”",
-    "subtitulo": "Substantivos, adjetivos, artigos e numerais",
+    "subtitulo": "Pronomes, verbos e locuções",
     "icone_principal": "file-text",
-    "conceito_chave": "Qual valor “alguns” acrescenta ao nome?",
+    "conceito_chave": "Em “alguns abrigos”, que sentido o pronome indefinido “alguns” acrescenta ao substantivo?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Localize a palavra no contexto"
+          "sub": "Encontre o verbo ou o pronome"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Veja o termo com que se relaciona"
+          "sub": "Identifique seu papel no trecho"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Nomeie a classe pela função"
+          "sub": "Confira referência, tempo ou modo"
         }
       ],
       "alerta_rodape": "Responda antes de conferir o gabarito."
@@ -8799,18 +8799,18 @@
       }
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
-    "como_cai": "Nomeie a classe pela função.",
-    "exemplo_rapido": "“Uma leitora pediu informações.”",
-    "pegadinha": "A mesma forma pode pertencer a classes diferentes em outros contextos.",
+    "como_cai": "Confira referência, tempo ou modo.",
+    "exemplo_rapido": "“Alguns visitantes voltaram.”",
+    "pegadinha": "Uma locução verbal pode equivaler a um só núcleo verbal.",
     "passo_mental": [
-      "Localize a palavra no contexto",
-      "Veja o termo com que se relaciona",
-      "Nomeie a classe pela função"
+      "Encontre o verbo ou o pronome",
+      "Identifique seu papel no trecho",
+      "Confira referência, tempo ou modo"
     ],
     "lembre_rapido": [
-      "Adjetivo caracteriza.",
-      "Artigo determina.",
-      "Numeral expressa quantidade ou ordem."
+      "Indicativo apresenta o fato pelo ponto de vista do falante.",
+      "Subjuntivo pode marcar hipótese.",
+      "Imperativo orienta ou solicita."
     ],
     "para_fixar": [
       "Qual é a pista?",
@@ -8890,7 +8890,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Teste a mudança de sentido.",
-    "exemplo_rapido": "“Traga dois itens: lápis e papel.”",
+    "exemplo_rapido": "O trecho acrescenta a observação sobre a espera.",
     "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
     "passo_mental": [
       "Reconheça a função do segmento",
@@ -8980,7 +8980,7 @@
     ],
     "faixa_destaque": "ESCOLHA UMA ALTERNATIVA E JUSTIFIQUE",
     "como_cai": "Combine tese e evidência.",
-    "exemplo_rapido": "Depois de anunciar a abertura da feira, o texto descreve as barracas.",
+    "exemplo_rapido": "“Das 80 vagas, 75 foram ocupadas. Vale manter a oficina.”",
     "pegadinha": "Um dado pode sustentar uma tese sem ser a própria tese.",
     "passo_mental": [
       "Delimite a posição",

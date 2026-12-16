@@ -70,7 +70,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "O edital cita Windows 7 e Ubuntu 12.04, além de versões posteriores.",
+    "exemplo_rapido": "Copie um PDF para o pendrive quando quiser conservar também a versão da pasta.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -160,7 +160,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "Minimizar esconde a janela da área de trabalho e mantém o programa aberto.",
+    "exemplo_rapido": "Copie um PDF para o pendrive quando quiser conservar também a versão da pasta.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -250,7 +250,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "No Windows 7, a navegação por pastas pode ser feita no Windows Explorer.",
+    "exemplo_rapido": "Remover um atalho da área de trabalho costuma deixar o arquivo original presente.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -340,7 +340,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "/home/lia/Estudos é um caminho dentro do diretório de Lia.",
+    "exemplo_rapido": "Mudar relatorio.txt para relatorio.pdf continua deixando o conteúdo em texto simples.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -425,12 +425,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "A restauração pode devolver o arquivo à localização original."
+        "texto": "Na lixeira, selecione o PDF e use Restaurar. O arquivo volta à pasta de origem se ela estiver disponível."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "Com a pasta atual /home/lia, Estudos/prova.pdf aponta para /home/lia/Estudos/prova.pdf.",
+    "exemplo_rapido": "Restaure uma pasta excluída para recuperá-la no caminho original.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -455,7 +455,7 @@
     "titulo": "Organização no gerenciador de arquivos · Pacote de relatórios",
     "subtitulo": "Windows, Ubuntu, arquivos e pastas",
     "icone_principal": "file-text",
-    "conceito_chave": "É preciso obter os arquivos que estão dentro de Relatorios.zip como arquivos separados.",
+    "conceito_chave": "Que comando específico de descompactação permite obter os arquivos de Relatorios.zip em uma pasta de destino?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -515,12 +515,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "A extração tira os itens de dentro do pacote para uma pasta de destino."
+        "texto": "Extrair descompacta os arquivos para a pasta de destino. O arquivo ZIP original pode permanecer intacto."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "Copie um PDF para o pendrive quando quiser conservar também a versão da pasta.",
+    "exemplo_rapido": "Ao extrair estudos.zip, surgem os documentos contidos nele.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -610,7 +610,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "Mudar relatorio.txt para relatorio.pdf continua deixando o conteúdo em texto simples.",
+    "exemplo_rapido": "No Windows 7, a navegação por pastas pode ser feita no Windows Explorer.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -700,7 +700,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "Remover um atalho da área de trabalho costuma deixar o arquivo original presente.",
+    "exemplo_rapido": "No Windows 7, a navegação por pastas pode ser feita no Windows Explorer.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -790,7 +790,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "Restaure uma pasta excluída para recuperá-la no caminho original.",
+    "exemplo_rapido": "Copie um PDF para o pendrive quando quiser conservar também a versão da pasta.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -880,7 +880,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "Uma pasta com textos pode ser reunida em estudos.zip para envio.",
+    "exemplo_rapido": "Remover um atalho da área de trabalho costuma deixar o arquivo original presente.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -970,7 +970,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "Ao extrair estudos.zip, surgem os documentos contidos nele.",
+    "exemplo_rapido": "/home/lia/Estudos é um caminho dentro do diretório de Lia.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -1060,7 +1060,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "Um usuário com leitura e sem escrita consegue consultar o arquivo sem salvar mudanças nele.",
+    "exemplo_rapido": "Com a pasta atual /home/lia, Estudos/prova.pdf aponta para /home/lia/Estudos/prova.pdf.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -1150,7 +1150,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "O edital cita Windows 7 e Ubuntu 12.04, além de versões posteriores.",
+    "exemplo_rapido": "Com a pasta atual /home/lia, Estudos/prova.pdf aponta para /home/lia/Estudos/prova.pdf.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -1235,12 +1235,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Dois pontos indicam o diretório pai."
+        "texto": "O segmento “..” representa o diretório pai. Um único ponto representa a pasta atual."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "Minimizar esconde a janela da área de trabalho e mantém o programa aberto.",
+    "exemplo_rapido": "/home/lia/Estudos é um caminho dentro do diretório de Lia.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -1330,7 +1330,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "No Windows 7, a navegação por pastas pode ser feita no Windows Explorer.",
+    "exemplo_rapido": "Com a pasta atual /home/lia, Estudos/prova.pdf aponta para /home/lia/Estudos/prova.pdf.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -1420,7 +1420,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "/home/lia/Estudos é um caminho dentro do diretório de Lia.",
+    "exemplo_rapido": "Um usuário com leitura e sem escrita consegue consultar o arquivo sem salvar mudanças nele.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -1510,7 +1510,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "Com a pasta atual /home/lia, Estudos/prova.pdf aponta para /home/lia/Estudos/prova.pdf.",
+    "exemplo_rapido": "Um usuário com leitura e sem escrita consegue consultar o arquivo sem salvar mudanças nele.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -1600,7 +1600,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "Copie um PDF para o pendrive quando quiser conservar também a versão da pasta.",
+    "exemplo_rapido": "Um usuário com leitura e sem escrita consegue consultar o arquivo sem salvar mudanças nele.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -1690,7 +1690,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "Mudar relatorio.txt para relatorio.pdf continua deixando o conteúdo em texto simples.",
+    "exemplo_rapido": "Com a pasta atual /home/lia, Estudos/prova.pdf aponta para /home/lia/Estudos/prova.pdf.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -1780,7 +1780,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "Remover um atalho da área de trabalho costuma deixar o arquivo original presente.",
+    "exemplo_rapido": "/home/lia/Estudos é um caminho dentro do diretório de Lia.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -1870,7 +1870,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "Restaure uma pasta excluída para recuperá-la no caminho original.",
+    "exemplo_rapido": "Mudar relatorio.txt para relatorio.pdf continua deixando o conteúdo em texto simples.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -1960,7 +1960,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "Uma pasta com textos pode ser reunida em estudos.zip para envio.",
+    "exemplo_rapido": "Mudar relatorio.txt para relatorio.pdf continua deixando o conteúdo em texto simples.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -2050,7 +2050,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "Ao extrair estudos.zip, surgem os documentos contidos nele.",
+    "exemplo_rapido": "Mudar relatorio.txt para relatorio.pdf continua deixando o conteúdo em texto simples.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -2140,7 +2140,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "Um usuário com leitura e sem escrita consegue consultar o arquivo sem salvar mudanças nele.",
+    "exemplo_rapido": "Mudar relatorio.txt para relatorio.pdf continua deixando o conteúdo em texto simples.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -2230,7 +2230,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "O edital cita Windows 7 e Ubuntu 12.04, além de versões posteriores.",
+    "exemplo_rapido": "Mudar relatorio.txt para relatorio.pdf continua deixando o conteúdo em texto simples.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -2320,7 +2320,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "Minimizar esconde a janela da área de trabalho e mantém o programa aberto.",
+    "exemplo_rapido": "Mudar relatorio.txt para relatorio.pdf continua deixando o conteúdo em texto simples.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -2410,7 +2410,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "No Windows 7, a navegação por pastas pode ser feita no Windows Explorer.",
+    "exemplo_rapido": "Uma pasta com textos pode ser reunida em estudos.zip para envio.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -2500,7 +2500,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "/home/lia/Estudos é um caminho dentro do diretório de Lia.",
+    "exemplo_rapido": "Uma pasta com textos pode ser reunida em estudos.zip para envio.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -2590,7 +2590,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "Com a pasta atual /home/lia, Estudos/prova.pdf aponta para /home/lia/Estudos/prova.pdf.",
+    "exemplo_rapido": "Uma pasta com textos pode ser reunida em estudos.zip para envio.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -2770,7 +2770,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "Mudar relatorio.txt para relatorio.pdf continua deixando o conteúdo em texto simples.",
+    "exemplo_rapido": "O edital cita Windows 7 e Ubuntu 12.04, além de versões posteriores.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -2860,7 +2860,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "Remover um atalho da área de trabalho costuma deixar o arquivo original presente.",
+    "exemplo_rapido": "O edital cita Windows 7 e Ubuntu 12.04, além de versões posteriores.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -2950,7 +2950,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "Restaure uma pasta excluída para recuperá-la no caminho original.",
+    "exemplo_rapido": "Minimizar esconde a janela da área de trabalho e mantém o programa aberto.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -3040,7 +3040,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "Uma pasta com textos pode ser reunida em estudos.zip para envio.",
+    "exemplo_rapido": "Minimizar esconde a janela da área de trabalho e mantém o programa aberto.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -3130,7 +3130,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "Ao extrair estudos.zip, surgem os documentos contidos nele.",
+    "exemplo_rapido": "No Windows 7, a navegação por pastas pode ser feita no Windows Explorer.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -3220,7 +3220,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "Um usuário com leitura e sem escrita consegue consultar o arquivo sem salvar mudanças nele.",
+    "exemplo_rapido": "No Windows 7, a navegação por pastas pode ser feita no Windows Explorer.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -3310,7 +3310,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "O edital cita Windows 7 e Ubuntu 12.04, além de versões posteriores.",
+    "exemplo_rapido": "No Windows 7, a navegação por pastas pode ser feita no Windows Explorer.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -3400,7 +3400,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "Minimizar esconde a janela da área de trabalho e mantém o programa aberto.",
+    "exemplo_rapido": "No Windows 7, a navegação por pastas pode ser feita no Windows Explorer.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -3580,7 +3580,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "/home/lia/Estudos é um caminho dentro do diretório de Lia.",
+    "exemplo_rapido": "No Windows 7, a navegação por pastas pode ser feita no Windows Explorer.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -3670,7 +3670,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
-    "exemplo_rapido": "Uma carta pode ser redigida no Word, no Writer ou no Documentos Google.",
+    "exemplo_rapido": "Selecione o título e aplique negrito para diferenciá-lo.",
     "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
     "passo_mental": [
       "Identifique a parte do documento",
@@ -3850,7 +3850,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
-    "exemplo_rapido": "Um texto justificado alinha as linhas às duas margens, conforme a regra do editor.",
+    "exemplo_rapido": "Selecione o título e aplique negrito para diferenciá-lo.",
     "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
     "passo_mental": [
       "Identifique a parte do documento",
@@ -3940,7 +3940,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
-    "exemplo_rapido": "Aplicar “Título 1” a seções permite criar um sumário automático em editores compatíveis.",
+    "exemplo_rapido": "Um texto justificado alinha as linhas às duas margens, conforme a regra do editor.",
     "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
     "passo_mental": [
       "Identifique a parte do documento",
@@ -4030,7 +4030,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
-    "exemplo_rapido": "Antes de imprimir, confira se o rodapé cabe dentro das margens.",
+    "exemplo_rapido": "Um texto justificado alinha as linhas às duas margens, conforme a regra do editor.",
     "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
     "passo_mental": [
       "Identifique a parte do documento",
@@ -4120,7 +4120,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
-    "exemplo_rapido": "Insira quebra de página para começar um capítulo na página seguinte.",
+    "exemplo_rapido": "Um texto justificado alinha as linhas às duas margens, conforme a regra do editor.",
     "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
     "passo_mental": [
       "Identifique a parte do documento",
@@ -4210,7 +4210,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
-    "exemplo_rapido": "Busque “sala 1” e revise cada ocorrência antes de mudar para “sala 2”.",
+    "exemplo_rapido": "Um texto justificado alinha as linhas às duas margens, conforme a regra do editor.",
     "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
     "passo_mental": [
       "Identifique a parte do documento",
@@ -4295,12 +4295,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Esse recurso retira formatação de maneira indicada pelo editor."
+        "texto": "Limpar formatação remove alterações diretas como negrito e cor. O texto continua no documento."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
-    "exemplo_rapido": "Guarde a versão editável e exporte um PDF para leitura.",
+    "exemplo_rapido": "Selecione o título e aplique negrito para diferenciá-lo.",
     "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
     "passo_mental": [
       "Identifique a parte do documento",
@@ -4390,7 +4390,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
-    "exemplo_rapido": "Uma carta pode ser redigida no Word, no Writer ou no Documentos Google.",
+    "exemplo_rapido": "Um texto justificado alinha as linhas às duas margens, conforme a regra do editor.",
     "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
     "passo_mental": [
       "Identifique a parte do documento",
@@ -4475,7 +4475,7 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "O comando é destinado a remover especializações de formato do trecho."
+        "texto": "A limpeza remove a formatação manual para que o trecho possa receber um estilo uniforme."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
@@ -4570,7 +4570,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
-    "exemplo_rapido": "Um texto justificado alinha as linhas às duas margens, conforme a regra do editor.",
+    "exemplo_rapido": "Aplicar “Título 1” a seções permite criar um sumário automático em editores compatíveis.",
     "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
     "passo_mental": [
       "Identifique a parte do documento",
@@ -4750,7 +4750,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
-    "exemplo_rapido": "Antes de imprimir, confira se o rodapé cabe dentro das margens.",
+    "exemplo_rapido": "Insira quebra de página para começar um capítulo na página seguinte.",
     "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
     "passo_mental": [
       "Identifique a parte do documento",
@@ -4930,7 +4930,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
-    "exemplo_rapido": "Busque “sala 1” e revise cada ocorrência antes de mudar para “sala 2”.",
+    "exemplo_rapido": "Antes de imprimir, confira se o rodapé cabe dentro das margens.",
     "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
     "passo_mental": [
       "Identifique a parte do documento",
@@ -5020,7 +5020,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
-    "exemplo_rapido": "Guarde a versão editável e exporte um PDF para leitura.",
+    "exemplo_rapido": "Antes de imprimir, confira se o rodapé cabe dentro das margens.",
     "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
     "passo_mental": [
       "Identifique a parte do documento",
@@ -5110,7 +5110,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
-    "exemplo_rapido": "Uma carta pode ser redigida no Word, no Writer ou no Documentos Google.",
+    "exemplo_rapido": "Antes de imprimir, confira se o rodapé cabe dentro das margens.",
     "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
     "passo_mental": [
       "Identifique a parte do documento",
@@ -5200,7 +5200,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
-    "exemplo_rapido": "Selecione o título e aplique negrito para diferenciá-lo.",
+    "exemplo_rapido": "Antes de imprimir, confira se o rodapé cabe dentro das margens.",
     "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
     "passo_mental": [
       "Identifique a parte do documento",
@@ -5290,7 +5290,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
-    "exemplo_rapido": "Um texto justificado alinha as linhas às duas margens, conforme a regra do editor.",
+    "exemplo_rapido": "Antes de imprimir, confira se o rodapé cabe dentro das margens.",
     "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
     "passo_mental": [
       "Identifique a parte do documento",
@@ -5470,7 +5470,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
-    "exemplo_rapido": "Antes de imprimir, confira se o rodapé cabe dentro das margens.",
+    "exemplo_rapido": "Guarde a versão editável e exporte um PDF para leitura.",
     "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
     "passo_mental": [
       "Identifique a parte do documento",
@@ -5560,7 +5560,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
-    "exemplo_rapido": "Insira quebra de página para começar um capítulo na página seguinte.",
+    "exemplo_rapido": "Guarde a versão editável e exporte um PDF para leitura.",
     "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
     "passo_mental": [
       "Identifique a parte do documento",
@@ -5740,7 +5740,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
-    "exemplo_rapido": "Guarde a versão editável e exporte um PDF para leitura.",
+    "exemplo_rapido": "Busque “sala 1” e revise cada ocorrência antes de mudar para “sala 2”.",
     "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
     "passo_mental": [
       "Identifique a parte do documento",
@@ -5830,7 +5830,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
-    "exemplo_rapido": "Uma carta pode ser redigida no Word, no Writer ou no Documentos Google.",
+    "exemplo_rapido": "Guarde a versão editável e exporte um PDF para leitura.",
     "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
     "passo_mental": [
       "Identifique a parte do documento",
@@ -6005,12 +6005,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Resolver marca o estado do comentário, conforme o editor."
+        "texto": "Marcar como resolvido encerra a pendência do comentário e pode manter o histórico para consulta."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
-    "exemplo_rapido": "Um texto justificado alinha as linhas às duas margens, conforme a regra do editor.",
+    "exemplo_rapido": "Guarde a versão editável e exporte um PDF para leitura.",
     "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
     "passo_mental": [
       "Identifique a parte do documento",
@@ -6035,7 +6035,7 @@
     "titulo": "Revisão sem editar indevidamente · Recuperação de edição",
     "subtitulo": "Word, Writer e Documentos Google",
     "icone_principal": "file-text",
-    "conceito_chave": "Você recém apagou uma linha por engano e ainda está editando. Qual é a primeira ação razoável no documento?",
+    "conceito_chave": "Você acabou de apagar uma linha por engano e ainda está editando. Qual comando pode reverter essa última ação?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -6100,7 +6100,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
-    "exemplo_rapido": "Aplicar “Título 1” a seções permite criar um sumário automático em editores compatíveis.",
+    "exemplo_rapido": "Uma carta pode ser redigida no Word, no Writer ou no Documentos Google.",
     "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
     "passo_mental": [
       "Identifique a parte do documento",
@@ -6190,7 +6190,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
-    "exemplo_rapido": "Antes de imprimir, confira se o rodapé cabe dentro das margens.",
+    "exemplo_rapido": "Uma carta pode ser redigida no Word, no Writer ou no Documentos Google.",
     "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
     "passo_mental": [
       "Identifique a parte do documento",
@@ -6280,7 +6280,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
-    "exemplo_rapido": "Insira quebra de página para começar um capítulo na página seguinte.",
+    "exemplo_rapido": "Guarde a versão editável e exporte um PDF para leitura.",
     "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
     "passo_mental": [
       "Identifique a parte do documento",
@@ -6370,7 +6370,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
-    "exemplo_rapido": "Busque “sala 1” e revise cada ocorrência antes de mudar para “sala 2”.",
+    "exemplo_rapido": "Guarde a versão editável e exporte um PDF para leitura.",
     "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
     "passo_mental": [
       "Identifique a parte do documento",
@@ -6640,7 +6640,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
-    "exemplo_rapido": "Selecione o título e aplique negrito para diferenciá-lo.",
+    "exemplo_rapido": "Uma carta pode ser redigida no Word, no Writer ou no Documentos Google.",
     "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
     "passo_mental": [
       "Identifique a parte do documento",
@@ -6730,7 +6730,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
-    "exemplo_rapido": "Um texto justificado alinha as linhas às duas margens, conforme a regra do editor.",
+    "exemplo_rapido": "Guarde a versão editável e exporte um PDF para leitura.",
     "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
     "passo_mental": [
       "Identifique a parte do documento",
@@ -6820,7 +6820,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
-    "exemplo_rapido": "Aplicar “Título 1” a seções permite criar um sumário automático em editores compatíveis.",
+    "exemplo_rapido": "Guarde a versão editável e exporte um PDF para leitura.",
     "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
     "passo_mental": [
       "Identifique a parte do documento",
@@ -6910,7 +6910,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
-    "exemplo_rapido": "Antes de imprimir, confira se o rodapé cabe dentro das margens.",
+    "exemplo_rapido": "Selecione o título e aplique negrito para diferenciá-lo.",
     "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
     "passo_mental": [
       "Identifique a parte do documento",
@@ -7000,7 +7000,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
-    "exemplo_rapido": "Insira quebra de página para começar um capítulo na página seguinte.",
+    "exemplo_rapido": "Antes de imprimir, confira se o rodapé cabe dentro das margens.",
     "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
     "passo_mental": [
       "Identifique a parte do documento",
@@ -7090,7 +7090,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
-    "exemplo_rapido": "Busque “sala 1” e revise cada ocorrência antes de mudar para “sala 2”.",
+    "exemplo_rapido": "Guarde a versão editável e exporte um PDF para leitura.",
     "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
     "passo_mental": [
       "Identifique a parte do documento",
@@ -7115,7 +7115,7 @@
     "titulo": "Arquivos de texto para editar e distribuir · Revisão da entrega",
     "subtitulo": "Word, Writer e Documentos Google",
     "icone_principal": "file-text",
-    "conceito_chave": "Depois de exportar um documento, o que comprova a aparência pela qual o destinatário o lerá?",
+    "conceito_chave": "Após a exportação para PDF, qual procedimento ajuda a verificar a aparência do arquivo que será entregue?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -7175,7 +7175,7 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "A inspeção deve incidir sobre o arquivo que será entregue."
+        "texto": "Abrir o PDF gerado permite conferir páginas, fontes e quebras no arquivo que será enviado."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
@@ -7270,7 +7270,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "Restaure uma pasta excluída para recuperá-la no caminho original.",
+    "exemplo_rapido": "Remover um atalho da área de trabalho costuma deixar o arquivo original presente.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -7360,7 +7360,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "Uma pasta com textos pode ser reunida em estudos.zip para envio.",
+    "exemplo_rapido": "/home/lia/Estudos é um caminho dentro do diretório de Lia.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -7450,7 +7450,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "Ao extrair estudos.zip, surgem os documentos contidos nele.",
+    "exemplo_rapido": "Minimizar esconde a janela da área de trabalho e mantém o programa aberto.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -7540,7 +7540,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "Um usuário com leitura e sem escrita consegue consultar o arquivo sem salvar mudanças nele.",
+    "exemplo_rapido": "No Windows 7, a navegação por pastas pode ser feita no Windows Explorer.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -7630,7 +7630,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "O edital cita Windows 7 e Ubuntu 12.04, além de versões posteriores.",
+    "exemplo_rapido": "Uma pasta com textos pode ser reunida em estudos.zip para envio.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -7720,7 +7720,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "Minimizar esconde a janela da área de trabalho e mantém o programa aberto.",
+    "exemplo_rapido": "No Windows 7, a navegação por pastas pode ser feita no Windows Explorer.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -7810,7 +7810,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "No Windows 7, a navegação por pastas pode ser feita no Windows Explorer.",
+    "exemplo_rapido": "Com a pasta atual /home/lia, Estudos/prova.pdf aponta para /home/lia/Estudos/prova.pdf.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -7900,7 +7900,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "/home/lia/Estudos é um caminho dentro do diretório de Lia.",
+    "exemplo_rapido": "Restaure uma pasta excluída para recuperá-la no caminho original.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -7990,7 +7990,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "Com a pasta atual /home/lia, Estudos/prova.pdf aponta para /home/lia/Estudos/prova.pdf.",
+    "exemplo_rapido": "Mudar relatorio.txt para relatorio.pdf continua deixando o conteúdo em texto simples.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -8080,7 +8080,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o efeito na origem e no destino.",
-    "exemplo_rapido": "Copie um PDF para o pendrive quando quiser conservar também a versão da pasta.",
+    "exemplo_rapido": "O edital cita Windows 7 e Ubuntu 12.04, além de versões posteriores.",
     "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
     "passo_mental": [
       "Identifique o objeto da operação",
@@ -8260,7 +8260,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
-    "exemplo_rapido": "Aplicar “Título 1” a seções permite criar um sumário automático em editores compatíveis.",
+    "exemplo_rapido": "Um texto justificado alinha as linhas às duas margens, conforme a regra do editor.",
     "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
     "passo_mental": [
       "Identifique a parte do documento",
@@ -8440,7 +8440,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
-    "exemplo_rapido": "Insira quebra de página para começar um capítulo na página seguinte.",
+    "exemplo_rapido": "Antes de imprimir, confira se o rodapé cabe dentro das margens.",
     "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
     "passo_mental": [
       "Identifique a parte do documento",
@@ -8530,7 +8530,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
-    "exemplo_rapido": "Busque “sala 1” e revise cada ocorrência antes de mudar para “sala 2”.",
+    "exemplo_rapido": "Aplicar “Título 1” a seções permite criar um sumário automático em editores compatíveis.",
     "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
     "passo_mental": [
       "Identifique a parte do documento",
@@ -8620,7 +8620,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
-    "exemplo_rapido": "Guarde a versão editável e exporte um PDF para leitura.",
+    "exemplo_rapido": "Antes de imprimir, confira se o rodapé cabe dentro das margens.",
     "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
     "passo_mental": [
       "Identifique a parte do documento",
@@ -8710,7 +8710,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
-    "exemplo_rapido": "Uma carta pode ser redigida no Word, no Writer ou no Documentos Google.",
+    "exemplo_rapido": "Antes de imprimir, confira se o rodapé cabe dentro das margens.",
     "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
     "passo_mental": [
       "Identifique a parte do documento",
@@ -8800,7 +8800,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
-    "exemplo_rapido": "Selecione o título e aplique negrito para diferenciá-lo.",
+    "exemplo_rapido": "Uma carta pode ser redigida no Word, no Writer ou no Documentos Google.",
     "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
     "passo_mental": [
       "Identifique a parte do documento",
@@ -8980,7 +8980,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
-    "exemplo_rapido": "Aplicar “Título 1” a seções permite criar um sumário automático em editores compatíveis.",
+    "exemplo_rapido": "Antes de imprimir, confira se o rodapé cabe dentro das margens.",
     "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
     "passo_mental": [
       "Identifique a parte do documento",

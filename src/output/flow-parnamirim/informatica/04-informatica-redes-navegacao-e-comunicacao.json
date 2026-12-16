@@ -70,7 +70,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o alcance da conexão.",
-    "exemplo_rapido": "Computadores da mesma unidade podem usar uma impressora em rede.",
+    "exemplo_rapido": "O site aberto informa o público. A intranet pode conter um formulário interno.",
     "pegadinha": "Wi-Fi pode funcionar na rede local sem acesso externo.",
     "passo_mental": [
       "Localize origem e destino",
@@ -250,7 +250,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o alcance da conexão.",
-    "exemplo_rapido": "O navegador solicita uma página e o servidor envia a resposta.",
+    "exemplo_rapido": "Computadores da mesma unidade podem usar uma impressora em rede.",
     "pegadinha": "Wi-Fi pode funcionar na rede local sem acesso externo.",
     "passo_mental": [
       "Localize origem e destino",
@@ -340,7 +340,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o alcance da conexão.",
-    "exemplo_rapido": "Ao abrir um endereço de site, o sistema pode consultar o DNS.",
+    "exemplo_rapido": "Computadores da mesma unidade podem usar uma impressora em rede.",
     "pegadinha": "Wi-Fi pode funcionar na rede local sem acesso externo.",
     "passo_mental": [
       "Localize origem e destino",
@@ -430,7 +430,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o alcance da conexão.",
-    "exemplo_rapido": "Uma página com HTTPS criptografa a conexão entre navegador e servidor.",
+    "exemplo_rapido": "O notebook pode acessar uma impressora via Wi-Fi quando a Internet externa está fora do ar.",
     "pegadinha": "Wi-Fi pode funcionar na rede local sem acesso externo.",
     "passo_mental": [
       "Localize origem e destino",
@@ -520,7 +520,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o alcance da conexão.",
-    "exemplo_rapido": "O notebook pode acessar uma impressora via Wi-Fi quando a Internet externa está fora do ar.",
+    "exemplo_rapido": "O navegador solicita uma página e o servidor envia a resposta.",
     "pegadinha": "Wi-Fi pode funcionar na rede local sem acesso externo.",
     "passo_mental": [
       "Localize origem e destino",
@@ -610,7 +610,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o alcance da conexão.",
-    "exemplo_rapido": "Computadores da mesma unidade podem usar uma impressora em rede.",
+    "exemplo_rapido": "O navegador solicita uma página e o servidor envia a resposta.",
     "pegadinha": "Wi-Fi pode funcionar na rede local sem acesso externo.",
     "passo_mental": [
       "Localize origem e destino",
@@ -700,7 +700,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o alcance da conexão.",
-    "exemplo_rapido": "O site aberto informa o público. A intranet pode conter um formulário interno.",
+    "exemplo_rapido": "Computadores da mesma unidade podem usar uma impressora em rede.",
     "pegadinha": "Wi-Fi pode funcionar na rede local sem acesso externo.",
     "passo_mental": [
       "Localize origem e destino",
@@ -790,7 +790,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o alcance da conexão.",
-    "exemplo_rapido": "O navegador solicita uma página e o servidor envia a resposta.",
+    "exemplo_rapido": "O site aberto informa o público. A intranet pode conter um formulário interno.",
     "pegadinha": "Wi-Fi pode funcionar na rede local sem acesso externo.",
     "passo_mental": [
       "Localize origem e destino",
@@ -880,7 +880,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o alcance da conexão.",
-    "exemplo_rapido": "Ao abrir um endereço de site, o sistema pode consultar o DNS.",
+    "exemplo_rapido": "O notebook pode acessar uma impressora via Wi-Fi quando a Internet externa está fora do ar.",
     "pegadinha": "Wi-Fi pode funcionar na rede local sem acesso externo.",
     "passo_mental": [
       "Localize origem e destino",
@@ -970,7 +970,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o alcance da conexão.",
-    "exemplo_rapido": "Uma página com HTTPS criptografa a conexão entre navegador e servidor.",
+    "exemplo_rapido": "Ao abrir um endereço de site, o sistema pode consultar o DNS.",
     "pegadinha": "Wi-Fi pode funcionar na rede local sem acesso externo.",
     "passo_mental": [
       "Localize origem e destino",
@@ -1060,7 +1060,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o alcance da conexão.",
-    "exemplo_rapido": "O notebook pode acessar uma impressora via Wi-Fi quando a Internet externa está fora do ar.",
+    "exemplo_rapido": "Ao abrir um endereço de site, o sistema pode consultar o DNS.",
     "pegadinha": "Wi-Fi pode funcionar na rede local sem acesso externo.",
     "passo_mental": [
       "Localize origem e destino",
@@ -1150,7 +1150,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o alcance da conexão.",
-    "exemplo_rapido": "Computadores da mesma unidade podem usar uma impressora em rede.",
+    "exemplo_rapido": "Uma página com HTTPS criptografa a conexão entre navegador e servidor.",
     "pegadinha": "Wi-Fi pode funcionar na rede local sem acesso externo.",
     "passo_mental": [
       "Localize origem e destino",
@@ -1240,7 +1240,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o alcance da conexão.",
-    "exemplo_rapido": "O site aberto informa o público. A intranet pode conter um formulário interno.",
+    "exemplo_rapido": "Uma página com HTTPS criptografa a conexão entre navegador e servidor.",
     "pegadinha": "Wi-Fi pode funcionar na rede local sem acesso externo.",
     "passo_mental": [
       "Localize origem e destino",
@@ -1330,7 +1330,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o alcance da conexão.",
-    "exemplo_rapido": "O navegador solicita uma página e o servidor envia a resposta.",
+    "exemplo_rapido": "Uma página com HTTPS criptografa a conexão entre navegador e servidor.",
     "pegadinha": "Wi-Fi pode funcionar na rede local sem acesso externo.",
     "passo_mental": [
       "Localize origem e destino",
@@ -1442,7 +1442,7 @@
   {
     "numero": "1817",
     "categoria": "INFORMÁTICA · INTERNET E E-MAIL",
-    "titulo": "Endereços e protocolos · Caminho após o host",
+    "titulo": "Endereços e protocolos · Nome do domínio na URL",
     "subtitulo": "Redes, Internet e intranet",
     "icone_principal": "globe",
     "conceito_chave": "Em https://exemplo.org/documentos/ata.pdf, qual segmento é o domínio?",
@@ -1505,12 +1505,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "O nome do host vem depois do esquema e antes do caminho."
+        "texto": "No endereço apresentado, “https” é o esquema, “exemplo.org” é o nome do host e “/documentos/ata.pdf” é o caminho."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o alcance da conexão.",
-    "exemplo_rapido": "Uma página com HTTPS criptografa a conexão entre navegador e servidor.",
+    "exemplo_rapido": "Ao abrir um endereço de site, o sistema pode consultar o DNS.",
     "pegadinha": "Wi-Fi pode funcionar na rede local sem acesso externo.",
     "passo_mental": [
       "Localize origem e destino",
@@ -1600,7 +1600,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o alcance da conexão.",
-    "exemplo_rapido": "O notebook pode acessar uma impressora via Wi-Fi quando a Internet externa está fora do ar.",
+    "exemplo_rapido": "Uma página com HTTPS criptografa a conexão entre navegador e servidor.",
     "pegadinha": "Wi-Fi pode funcionar na rede local sem acesso externo.",
     "passo_mental": [
       "Localize origem e destino",
@@ -1690,7 +1690,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o alcance da conexão.",
-    "exemplo_rapido": "Computadores da mesma unidade podem usar uma impressora em rede.",
+    "exemplo_rapido": "Uma página com HTTPS criptografa a conexão entre navegador e servidor.",
     "pegadinha": "Wi-Fi pode funcionar na rede local sem acesso externo.",
     "passo_mental": [
       "Localize origem e destino",
@@ -1780,7 +1780,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o alcance da conexão.",
-    "exemplo_rapido": "O site aberto informa o público. A intranet pode conter um formulário interno.",
+    "exemplo_rapido": "O notebook pode acessar uma impressora via Wi-Fi quando a Internet externa está fora do ar.",
     "pegadinha": "Wi-Fi pode funcionar na rede local sem acesso externo.",
     "passo_mental": [
       "Localize origem e destino",
@@ -1870,7 +1870,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira quais dados locais mudam.",
-    "exemplo_rapido": "Salve um portal nos favoritos para voltar a ele com menos passos.",
+    "exemplo_rapido": "Abra duas páginas em abas diferentes na mesma janela.",
     "pegadinha": "Navegação privativa limita certos registros locais, mas não apaga registros externos.",
     "passo_mental": [
       "Identifique a função pedida",
@@ -1960,7 +1960,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira quais dados locais mudam.",
-    "exemplo_rapido": "Uma imagem pode vir do cache. Um cookie pode manter uma sessão ativa.",
+    "exemplo_rapido": "Salve um portal nos favoritos para voltar a ele com menos passos.",
     "pegadinha": "Navegação privativa limita certos registros locais, mas não apaga registros externos.",
     "passo_mental": [
       "Identifique a função pedida",
@@ -2230,7 +2230,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira quais dados locais mudam.",
-    "exemplo_rapido": "Abrir uma página em uma aba é uma tarefa típica de navegador.",
+    "exemplo_rapido": "Salve um portal nos favoritos para voltar a ele com menos passos.",
     "pegadinha": "Navegação privativa limita certos registros locais, mas não apaga registros externos.",
     "passo_mental": [
       "Identifique a função pedida",
@@ -2320,7 +2320,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira quais dados locais mudam.",
-    "exemplo_rapido": "Abra duas páginas em abas diferentes na mesma janela.",
+    "exemplo_rapido": "Abrir uma página em uma aba é uma tarefa típica de navegador.",
     "pegadinha": "Navegação privativa limita certos registros locais, mas não apaga registros externos.",
     "passo_mental": [
       "Identifique a função pedida",
@@ -2410,7 +2410,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira quais dados locais mudam.",
-    "exemplo_rapido": "Salve um portal nos favoritos para voltar a ele com menos passos.",
+    "exemplo_rapido": "Uma imagem pode vir do cache. Um cookie pode manter uma sessão ativa.",
     "pegadinha": "Navegação privativa limita certos registros locais, mas não apaga registros externos.",
     "passo_mental": [
       "Identifique a função pedida",
@@ -2500,7 +2500,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira quais dados locais mudam.",
-    "exemplo_rapido": "Uma imagem pode vir do cache. Um cookie pode manter uma sessão ativa.",
+    "exemplo_rapido": "Abra duas páginas em abas diferentes na mesma janela.",
     "pegadinha": "Navegação privativa limita certos registros locais, mas não apaga registros externos.",
     "passo_mental": [
       "Identifique a função pedida",
@@ -2590,7 +2590,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira quais dados locais mudam.",
-    "exemplo_rapido": "Ao encerrar a janela privativa, a navegação daquela sessão geralmente fica fora do histórico local.",
+    "exemplo_rapido": "Salve um portal nos favoritos para voltar a ele com menos passos.",
     "pegadinha": "Navegação privativa limita certos registros locais, mas não apaga registros externos.",
     "passo_mental": [
       "Identifique a função pedida",
@@ -2770,7 +2770,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira quais dados locais mudam.",
-    "exemplo_rapido": "Abrir uma página em uma aba é uma tarefa típica de navegador.",
+    "exemplo_rapido": "Uma imagem pode vir do cache. Um cookie pode manter uma sessão ativa.",
     "pegadinha": "Navegação privativa limita certos registros locais, mas não apaga registros externos.",
     "passo_mental": [
       "Identifique a função pedida",
@@ -2860,7 +2860,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira quais dados locais mudam.",
-    "exemplo_rapido": "Abra duas páginas em abas diferentes na mesma janela.",
+    "exemplo_rapido": "Uma imagem pode vir do cache. Um cookie pode manter uma sessão ativa.",
     "pegadinha": "Navegação privativa limita certos registros locais, mas não apaga registros externos.",
     "passo_mental": [
       "Identifique a função pedida",
@@ -2930,7 +2930,7 @@
       {
         "titulo": "C",
         "icone": "file-text",
-        "texto": "A sessão termina e a conta pode pedir login novamente."
+        "texto": "O site pode solicitar um novo login."
       },
       {
         "titulo": "D",
@@ -2940,17 +2940,17 @@
       {
         "titulo": "GABARITO",
         "icone": "shield",
-        "texto": "C · A sessão termina e a conta pode pedir login novamente."
+        "texto": "C · O site pode solicitar um novo login."
       },
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "O identificador de sessão local pode ser removido."
+        "texto": "O cookie pode conter um identificador da sessão. Se esse identificador for apagado, o site pode pedir nova autenticação."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira quais dados locais mudam.",
-    "exemplo_rapido": "Salve um portal nos favoritos para voltar a ele com menos passos.",
+    "exemplo_rapido": "Uma imagem pode vir do cache. Um cookie pode manter uma sessão ativa.",
     "pegadinha": "Navegação privativa limita certos registros locais, mas não apaga registros externos.",
     "passo_mental": [
       "Identifique a função pedida",
@@ -3125,7 +3125,7 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "A proteção atua em dados locais da sessão e tem alcance limitado."
+        "texto": "O modo privativo reduz o histórico deixado no navegador ao encerrar a sessão. Sites e redes ainda podem registrar acessos."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
@@ -3220,7 +3220,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira quais dados locais mudam.",
-    "exemplo_rapido": "Depois de baixar um PDF, use a opção de mostrar na pasta, se disponível.",
+    "exemplo_rapido": "Ao encerrar a janela privativa, a navegação daquela sessão geralmente fica fora do histórico local.",
     "pegadinha": "Navegação privativa limita certos registros locais, mas não apaga registros externos.",
     "passo_mental": [
       "Identifique a função pedida",
@@ -3310,7 +3310,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira quais dados locais mudam.",
-    "exemplo_rapido": "Abrir uma página em uma aba é uma tarefa típica de navegador.",
+    "exemplo_rapido": "Ao encerrar a janela privativa, a navegação daquela sessão geralmente fica fora do histórico local.",
     "pegadinha": "Navegação privativa limita certos registros locais, mas não apaga registros externos.",
     "passo_mental": [
       "Identifique a função pedida",
@@ -3400,7 +3400,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira quais dados locais mudam.",
-    "exemplo_rapido": "Abra duas páginas em abas diferentes na mesma janela.",
+    "exemplo_rapido": "Abrir uma página em uma aba é uma tarefa típica de navegador.",
     "pegadinha": "Navegação privativa limita certos registros locais, mas não apaga registros externos.",
     "passo_mental": [
       "Identifique a função pedida",
@@ -3490,7 +3490,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira quais dados locais mudam.",
-    "exemplo_rapido": "Salve um portal nos favoritos para voltar a ele com menos passos.",
+    "exemplo_rapido": "Abrir uma página em uma aba é uma tarefa típica de navegador.",
     "pegadinha": "Navegação privativa limita certos registros locais, mas não apaga registros externos.",
     "passo_mental": [
       "Identifique a função pedida",
@@ -3670,7 +3670,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Compare origem e recorte dos resultados.",
-    "exemplo_rapido": "Digite palavras relevantes para recuperar páginas relacionadas a um assunto.",
+    "exemplo_rapido": "“agente administrativo” -estágio procura a expressão e tenta excluir estágio.",
     "pegadinha": "A sintaxe pode variar entre mecanismos de busca.",
     "passo_mental": [
       "Escolha palavras centrais",
@@ -3760,7 +3760,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Compare origem e recorte dos resultados.",
-    "exemplo_rapido": "Troque “concurso” por “Parnamirim Agente Administrativo 2015 programa”.",
+    "exemplo_rapido": "site:ufrn.br Parnamirim restringe a pesquisa ao domínio informado.",
     "pegadinha": "A sintaxe pode variar entre mecanismos de busca.",
     "passo_mental": [
       "Escolha palavras centrais",
@@ -3850,7 +3850,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Compare origem e recorte dos resultados.",
-    "exemplo_rapido": "“agente administrativo” -estágio procura a expressão e tenta excluir estágio.",
+    "exemplo_rapido": "filetype:pdf Parnamirim edital procura resultados em PDF.",
     "pegadinha": "A sintaxe pode variar entre mecanismos de busca.",
     "passo_mental": [
       "Escolha palavras centrais",
@@ -3940,7 +3940,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Compare origem e recorte dos resultados.",
-    "exemplo_rapido": "site:ufrn.br Parnamirim restringe a pesquisa ao domínio informado.",
+    "exemplo_rapido": "“agente administrativo” -estágio procura a expressão e tenta excluir estágio.",
     "pegadinha": "A sintaxe pode variar entre mecanismos de busca.",
     "passo_mental": [
       "Escolha palavras centrais",
@@ -4030,7 +4030,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Compare origem e recorte dos resultados.",
-    "exemplo_rapido": "filetype:pdf Parnamirim edital procura resultados em PDF.",
+    "exemplo_rapido": "Troque “concurso” por “Parnamirim Agente Administrativo 2015 programa”.",
     "pegadinha": "A sintaxe pode variar entre mecanismos de busca.",
     "passo_mental": [
       "Escolha palavras centrais",
@@ -4120,7 +4120,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Compare origem e recorte dos resultados.",
-    "exemplo_rapido": "Digite palavras relevantes para recuperar páginas relacionadas a um assunto.",
+    "exemplo_rapido": "filetype:pdf Parnamirim edital procura resultados em PDF.",
     "pegadinha": "A sintaxe pode variar entre mecanismos de busca.",
     "passo_mental": [
       "Escolha palavras centrais",
@@ -4210,7 +4210,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Compare origem e recorte dos resultados.",
-    "exemplo_rapido": "Troque “concurso” por “Parnamirim Agente Administrativo 2015 programa”.",
+    "exemplo_rapido": "“agente administrativo” -estágio procura a expressão e tenta excluir estágio.",
     "pegadinha": "A sintaxe pode variar entre mecanismos de busca.",
     "passo_mental": [
       "Escolha palavras centrais",
@@ -4300,7 +4300,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Compare origem e recorte dos resultados.",
-    "exemplo_rapido": "“agente administrativo” -estágio procura a expressão e tenta excluir estágio.",
+    "exemplo_rapido": "Troque “concurso” por “Parnamirim Agente Administrativo 2015 programa”.",
     "pegadinha": "A sintaxe pode variar entre mecanismos de busca.",
     "passo_mental": [
       "Escolha palavras centrais",
@@ -4480,7 +4480,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Compare origem e recorte dos resultados.",
-    "exemplo_rapido": "filetype:pdf Parnamirim edital procura resultados em PDF.",
+    "exemplo_rapido": "Troque “concurso” por “Parnamirim Agente Administrativo 2015 programa”.",
     "pegadinha": "A sintaxe pode variar entre mecanismos de busca.",
     "passo_mental": [
       "Escolha palavras centrais",
@@ -4660,7 +4660,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Diferencie entrega e leitura.",
-    "exemplo_rapido": "Para enviar a mensagem original a outra equipe, use encaminhar.",
+    "exemplo_rapido": "Use CCO numa circular quando os destinatários não devem ver os endereços uns dos outros.",
     "pegadinha": "Responder a todos pode incluir pessoas que não precisam da resposta.",
     "passo_mental": [
       "Identifique remetente e destinatários",
@@ -4745,12 +4745,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "CCO envia cópia oculta."
+        "texto": "Os endereços em CCO ficam ocultos dos demais destinatários. Para e CC permanecem visíveis."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Diferencie entrega e leitura.",
-    "exemplo_rapido": "Um PDF anexado pode ser lido após o download. Um link do Drive pode pedir acesso.",
+    "exemplo_rapido": "Use CCO numa circular quando os destinatários não devem ver os endereços uns dos outros.",
     "pegadinha": "Responder a todos pode incluir pessoas que não precisam da resposta.",
     "passo_mental": [
       "Identifique remetente e destinatários",
@@ -4840,7 +4840,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Diferencie entrega e leitura.",
-    "exemplo_rapido": "O IMAP mantém as pastas em sincronia em dispositivos conectados ao servidor.",
+    "exemplo_rapido": "Para enviar a mensagem original a outra equipe, use encaminhar.",
     "pegadinha": "Responder a todos pode incluir pessoas que não precisam da resposta.",
     "passo_mental": [
       "Identifique remetente e destinatários",
@@ -4930,7 +4930,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Diferencie entrega e leitura.",
-    "exemplo_rapido": "Uma regra pode mover os avisos de um remetente para uma pasta própria.",
+    "exemplo_rapido": "Para enviar a mensagem original a outra equipe, use encaminhar.",
     "pegadinha": "Responder a todos pode incluir pessoas que não precisam da resposta.",
     "passo_mental": [
       "Identifique remetente e destinatários",
@@ -5020,7 +5020,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Diferencie entrega e leitura.",
-    "exemplo_rapido": "Uma mensagem sem conexão pode aguardar na caixa de saída.",
+    "exemplo_rapido": "Para enviar a mensagem original a outra equipe, use encaminhar.",
     "pegadinha": "Responder a todos pode incluir pessoas que não precisam da resposta.",
     "passo_mental": [
       "Identifique remetente e destinatários",
@@ -5110,7 +5110,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Diferencie entrega e leitura.",
-    "exemplo_rapido": "O edital cita Microsoft Outlook 2007 e Mozilla Thunderbird 17, além de versões posteriores.",
+    "exemplo_rapido": "Uma mensagem sem conexão pode aguardar na caixa de saída.",
     "pegadinha": "Responder a todos pode incluir pessoas que não precisam da resposta.",
     "passo_mental": [
       "Identifique remetente e destinatários",
@@ -5200,7 +5200,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Diferencie entrega e leitura.",
-    "exemplo_rapido": "Use CCO numa circular quando os destinatários não devem ver os endereços uns dos outros.",
+    "exemplo_rapido": "Uma mensagem sem conexão pode aguardar na caixa de saída.",
     "pegadinha": "Responder a todos pode incluir pessoas que não precisam da resposta.",
     "passo_mental": [
       "Identifique remetente e destinatários",
@@ -5285,12 +5285,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "O campo esconde as demais pessoas copiadas."
+        "texto": "Coloque os convidados em CCO para que os endereços deles não sejam revelados uns aos outros. Endereços em Para e CC ficam visíveis."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Diferencie entrega e leitura.",
-    "exemplo_rapido": "Para enviar a mensagem original a outra equipe, use encaminhar.",
+    "exemplo_rapido": "Use CCO numa circular quando os destinatários não devem ver os endereços uns dos outros.",
     "pegadinha": "Responder a todos pode incluir pessoas que não precisam da resposta.",
     "passo_mental": [
       "Identifique remetente e destinatários",
@@ -5380,7 +5380,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Diferencie entrega e leitura.",
-    "exemplo_rapido": "Um PDF anexado pode ser lido após o download. Um link do Drive pode pedir acesso.",
+    "exemplo_rapido": "Use CCO numa circular quando os destinatários não devem ver os endereços uns dos outros.",
     "pegadinha": "Responder a todos pode incluir pessoas que não precisam da resposta.",
     "passo_mental": [
       "Identifique remetente e destinatários",
@@ -5560,7 +5560,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Diferencie entrega e leitura.",
-    "exemplo_rapido": "Uma regra pode mover os avisos de um remetente para uma pasta própria.",
+    "exemplo_rapido": "O IMAP mantém as pastas em sincronia em dispositivos conectados ao servidor.",
     "pegadinha": "Responder a todos pode incluir pessoas que não precisam da resposta.",
     "passo_mental": [
       "Identifique remetente e destinatários",
@@ -5650,7 +5650,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Diferencie entrega e leitura.",
-    "exemplo_rapido": "Uma mensagem sem conexão pode aguardar na caixa de saída.",
+    "exemplo_rapido": "O IMAP mantém as pastas em sincronia em dispositivos conectados ao servidor.",
     "pegadinha": "Responder a todos pode incluir pessoas que não precisam da resposta.",
     "passo_mental": [
       "Identifique remetente e destinatários",
@@ -5830,7 +5830,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Diferencie entrega e leitura.",
-    "exemplo_rapido": "Use CCO numa circular quando os destinatários não devem ver os endereços uns dos outros.",
+    "exemplo_rapido": "Um PDF anexado pode ser lido após o download. Um link do Drive pode pedir acesso.",
     "pegadinha": "Responder a todos pode incluir pessoas que não precisam da resposta.",
     "passo_mental": [
       "Identifique remetente e destinatários",
@@ -5920,7 +5920,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Diferencie entrega e leitura.",
-    "exemplo_rapido": "Para enviar a mensagem original a outra equipe, use encaminhar.",
+    "exemplo_rapido": "Um PDF anexado pode ser lido após o download. Um link do Drive pode pedir acesso.",
     "pegadinha": "Responder a todos pode incluir pessoas que não precisam da resposta.",
     "passo_mental": [
       "Identifique remetente e destinatários",
@@ -6010,7 +6010,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Diferencie entrega e leitura.",
-    "exemplo_rapido": "Um PDF anexado pode ser lido após o download. Um link do Drive pode pedir acesso.",
+    "exemplo_rapido": "Uma regra pode mover os avisos de um remetente para uma pasta própria.",
     "pegadinha": "Responder a todos pode incluir pessoas que não precisam da resposta.",
     "passo_mental": [
       "Identifique remetente e destinatários",
@@ -6035,7 +6035,7 @@
     "titulo": "Protocolos, anexos e rotinas de e-mail · Caixa de enviados",
     "subtitulo": "Correio eletrônico",
     "icone_principal": "file-text",
-    "conceito_chave": "Uma mensagem está na pasta Enviados. Qual fato ainda não está provado por essa indicação?",
+    "conceito_chave": "Uma mensagem aparece na pasta Enviados. Qual fato sobre o destinatário essa indicação não comprova?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
@@ -6095,12 +6095,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Envio e leitura são estados diferentes."
+        "texto": "A pasta Enviados registra uma cópia da mensagem. Ela não comprova que a pessoa abriu ou leu o conteúdo."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Diferencie entrega e leitura.",
-    "exemplo_rapido": "O IMAP mantém as pastas em sincronia em dispositivos conectados ao servidor.",
+    "exemplo_rapido": "Uma mensagem sem conexão pode aguardar na caixa de saída.",
     "pegadinha": "Responder a todos pode incluir pessoas que não precisam da resposta.",
     "passo_mental": [
       "Identifique remetente e destinatários",
@@ -6190,7 +6190,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Diferencie entrega e leitura.",
-    "exemplo_rapido": "Uma regra pode mover os avisos de um remetente para uma pasta própria.",
+    "exemplo_rapido": "Um PDF anexado pode ser lido após o download. Um link do Drive pode pedir acesso.",
     "pegadinha": "Responder a todos pode incluir pessoas que não precisam da resposta.",
     "passo_mental": [
       "Identifique remetente e destinatários",
@@ -6280,7 +6280,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Diferencie entrega e leitura.",
-    "exemplo_rapido": "Uma mensagem sem conexão pode aguardar na caixa de saída.",
+    "exemplo_rapido": "O edital cita Microsoft Outlook 2007 e Mozilla Thunderbird 17, além de versões posteriores.",
     "pegadinha": "Responder a todos pode incluir pessoas que não precisam da resposta.",
     "passo_mental": [
       "Identifique remetente e destinatários",
@@ -6370,7 +6370,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira quem pode ver e reutilizar.",
-    "exemplo_rapido": "Fotos podem ser agrupadas em álbuns por tema.",
+    "exemplo_rapido": "Uma instituição pode divulgar avisos em uma página e reunir participantes em um grupo.",
     "pegadinha": "Ver um conteúdo não concede automaticamente permissão para reutilizá-lo.",
     "passo_mental": [
       "Diferencie perfil, canal, grupo e publicação",
@@ -6460,7 +6460,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira quem pode ver e reutilizar.",
-    "exemplo_rapido": "Uma playlist reúne aulas de um tema mesmo quando são vídeos distintos.",
+    "exemplo_rapido": "Uma instituição pode divulgar avisos em uma página e reunir participantes em um grupo.",
     "pegadinha": "Ver um conteúdo não concede automaticamente permissão para reutilizá-lo.",
     "passo_mental": [
       "Diferencie perfil, canal, grupo e publicação",
@@ -6550,7 +6550,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira quem pode ver e reutilizar.",
-    "exemplo_rapido": "Uma instituição pode divulgar avisos em uma página e reunir participantes em um grupo.",
+    "exemplo_rapido": "Uma pessoa pode apresentar formação e experiência em seu perfil.",
     "pegadinha": "Ver um conteúdo não concede automaticamente permissão para reutilizá-lo.",
     "passo_mental": [
       "Diferencie perfil, canal, grupo e publicação",
@@ -6640,7 +6640,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira quem pode ver e reutilizar.",
-    "exemplo_rapido": "Publicar um aviso e repassar uma publicação são ações distintas nesse contexto.",
+    "exemplo_rapido": "Fotos podem ser agrupadas em álbuns por tema.",
     "pegadinha": "Ver um conteúdo não concede automaticamente permissão para reutilizá-lo.",
     "passo_mental": [
       "Diferencie perfil, canal, grupo e publicação",
@@ -6730,7 +6730,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira quem pode ver e reutilizar.",
-    "exemplo_rapido": "Uma pessoa pode apresentar formação e experiência em seu perfil.",
+    "exemplo_rapido": "Uma playlist reúne aulas de um tema mesmo quando são vídeos distintos.",
     "pegadinha": "Ver um conteúdo não concede automaticamente permissão para reutilizá-lo.",
     "passo_mental": [
       "Diferencie perfil, canal, grupo e publicação",
@@ -6820,7 +6820,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira quem pode ver e reutilizar.",
-    "exemplo_rapido": "Uma comunidade reúne pessoas em torno de um assunto comum.",
+    "exemplo_rapido": "Uma playlist reúne aulas de um tema mesmo quando são vídeos distintos.",
     "pegadinha": "Ver um conteúdo não concede automaticamente permissão para reutilizá-lo.",
     "passo_mental": [
       "Diferencie perfil, canal, grupo e publicação",
@@ -6910,7 +6910,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira quem pode ver e reutilizar.",
-    "exemplo_rapido": "Fotos podem ser agrupadas em álbuns por tema.",
+    "exemplo_rapido": "Publicar um aviso e repassar uma publicação são ações distintas nesse contexto.",
     "pegadinha": "Ver um conteúdo não concede automaticamente permissão para reutilizá-lo.",
     "passo_mental": [
       "Diferencie perfil, canal, grupo e publicação",
@@ -7000,7 +7000,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira quem pode ver e reutilizar.",
-    "exemplo_rapido": "Uma playlist reúne aulas de um tema mesmo quando são vídeos distintos.",
+    "exemplo_rapido": "Uma comunidade reúne pessoas em torno de um assunto comum.",
     "pegadinha": "Ver um conteúdo não concede automaticamente permissão para reutilizá-lo.",
     "passo_mental": [
       "Diferencie perfil, canal, grupo e publicação",
@@ -7180,7 +7180,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira quem pode ver e reutilizar.",
-    "exemplo_rapido": "Publicar um aviso e repassar uma publicação são ações distintas nesse contexto.",
+    "exemplo_rapido": "Fotos podem ser agrupadas em álbuns por tema.",
     "pegadinha": "Ver um conteúdo não concede automaticamente permissão para reutilizá-lo.",
     "passo_mental": [
       "Diferencie perfil, canal, grupo e publicação",
@@ -7270,7 +7270,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Escolha o recurso que atende à situação.",
-    "exemplo_rapido": "Mensagens e chamadas permitem conversas entre contas conectadas ao serviço.",
+    "exemplo_rapido": "Uma chamada é síncrona. Uma mensagem lida horas depois é assíncrona.",
     "pegadinha": "Compartilhar a tela exibe uma janela. Enviar arquivo entrega cópia ou acesso.",
     "passo_mental": [
       "Separe mensagem, chamada e arquivo",
@@ -7540,7 +7540,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Escolha o recurso que atende à situação.",
-    "exemplo_rapido": "Em uma reunião, mostre a planilha pela tela e envie o arquivo quando necessário.",
+    "exemplo_rapido": "Se a outra pessoa não ouve você, verifique o microfone selecionado e o botão de mudo.",
     "pegadinha": "Compartilhar a tela exibe uma janela. Enviar arquivo entrega cópia ou acesso.",
     "passo_mental": [
       "Separe mensagem, chamada e arquivo",
@@ -7630,7 +7630,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Escolha o recurso que atende à situação.",
-    "exemplo_rapido": "Mensagens e chamadas permitem conversas entre contas conectadas ao serviço.",
+    "exemplo_rapido": "Se a outra pessoa não ouve você, verifique o microfone selecionado e o botão de mudo.",
     "pegadinha": "Compartilhar a tela exibe uma janela. Enviar arquivo entrega cópia ou acesso.",
     "passo_mental": [
       "Separe mensagem, chamada e arquivo",
@@ -7720,7 +7720,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Escolha o recurso que atende à situação.",
-    "exemplo_rapido": "Uma chamada é síncrona. Uma mensagem lida horas depois é assíncrona.",
+    "exemplo_rapido": "Em uma reunião, mostre a planilha pela tela e envie o arquivo quando necessário.",
     "pegadinha": "Compartilhar a tela exibe uma janela. Enviar arquivo entrega cópia ou acesso.",
     "passo_mental": [
       "Separe mensagem, chamada e arquivo",
@@ -7810,7 +7810,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Escolha o recurso que atende à situação.",
-    "exemplo_rapido": "Se a outra pessoa não ouve você, verifique o microfone selecionado e o botão de mudo.",
+    "exemplo_rapido": "Em uma reunião, mostre a planilha pela tela e envie o arquivo quando necessário.",
     "pegadinha": "Compartilhar a tela exibe uma janela. Enviar arquivo entrega cópia ou acesso.",
     "passo_mental": [
       "Separe mensagem, chamada e arquivo",
@@ -8080,7 +8080,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Escolha o recurso que atende à situação.",
-    "exemplo_rapido": "Uma chamada é síncrona. Uma mensagem lida horas depois é assíncrona.",
+    "exemplo_rapido": "Se a outra pessoa não ouve você, verifique o microfone selecionado e o botão de mudo.",
     "pegadinha": "Compartilhar a tela exibe uma janela. Enviar arquivo entrega cópia ou acesso.",
     "passo_mental": [
       "Separe mensagem, chamada e arquivo",
@@ -8170,7 +8170,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o alcance da conexão.",
-    "exemplo_rapido": "Computadores da mesma unidade podem usar uma impressora em rede.",
+    "exemplo_rapido": "O site aberto informa o público. A intranet pode conter um formulário interno.",
     "pegadinha": "Wi-Fi pode funcionar na rede local sem acesso externo.",
     "passo_mental": [
       "Localize origem e destino",
@@ -8260,7 +8260,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o alcance da conexão.",
-    "exemplo_rapido": "O site aberto informa o público. A intranet pode conter um formulário interno.",
+    "exemplo_rapido": "Ao abrir um endereço de site, o sistema pode consultar o DNS.",
     "pegadinha": "Wi-Fi pode funcionar na rede local sem acesso externo.",
     "passo_mental": [
       "Localize origem e destino",
@@ -8283,7 +8283,7 @@
     "numero": "1893",
     "categoria": "INFORMÁTICA · INTERNET E E-MAIL",
     "titulo": "Internet e correio em assertivas · Dados locais em navegação",
-    "subtitulo": "Redes, Internet e intranet",
+    "subtitulo": "Navegação e dados locais",
     "icone_principal": "globe",
     "conceito_chave": "I. Cache e cookie são a mesma coisa. II. O cache pode reaproveitar recursos. III. Um cookie pode guardar estado de sessão. Quais estão corretas?",
     "fluxo_central": {
@@ -8292,17 +8292,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Localize origem e destino"
+          "sub": "Identifique a função pedida"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Identifique endereço, protocolo ou serviço"
+          "sub": "Separe página, navegador e buscador"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Confira o alcance da conexão"
+          "sub": "Confira quais dados locais mudam"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -8310,10 +8310,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "IP identifica destinos.",
-        "DNS pode resolver nomes.",
-        "HTTPS protege a conexão com TLS.",
-        "Intranet atende público interno autorizado."
+        "Abas mantêm páginas na mesma janela.",
+        "Favorito guarda uma referência.",
+        "Cache reaproveita recursos.",
+        "Cookies podem guardar sessão e preferências."
       ]
     },
     "cards": [
@@ -8349,18 +8349,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Confira o alcance da conexão.",
-    "exemplo_rapido": "O navegador solicita uma página e o servidor envia a resposta.",
-    "pegadinha": "Wi-Fi pode funcionar na rede local sem acesso externo.",
+    "como_cai": "Confira quais dados locais mudam.",
+    "exemplo_rapido": "Uma imagem pode vir do cache. Um cookie pode manter uma sessão ativa.",
+    "pegadinha": "Navegação privativa limita certos registros locais, mas não apaga registros externos.",
     "passo_mental": [
-      "Localize origem e destino",
-      "Identifique endereço, protocolo ou serviço",
-      "Confira o alcance da conexão"
+      "Identifique a função pedida",
+      "Separe página, navegador e buscador",
+      "Confira quais dados locais mudam"
     ],
     "lembre_rapido": [
-      "DNS pode resolver nomes.",
-      "HTTPS protege a conexão com TLS.",
-      "Intranet atende público interno autorizado."
+      "Favorito guarda uma referência.",
+      "Cache reaproveita recursos.",
+      "Cookies podem guardar sessão e preferências."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -8373,26 +8373,26 @@
     "numero": "1894",
     "categoria": "INFORMÁTICA · INTERNET E E-MAIL",
     "titulo": "Internet e correio em assertivas · Cópia oculta e protocolo",
-    "subtitulo": "Redes, Internet e intranet",
-    "icone_principal": "globe",
-    "conceito_chave": "I. CCO oculta endereços dos demais. II. SMTP participa do envio de e-mail. III. IMAP é formato de apresentação. Quais estão corretas?",
+    "subtitulo": "Correio eletrônico",
+    "icone_principal": "file-text",
+    "conceito_chave": "I. Endereços em CCO ficam ocultos dos outros destinatários. II. SMTP participa do envio de e-mail. III. IMAP é formato de apresentação. Quais estão corretas?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Localize origem e destino"
+          "sub": "Identifique remetente e destinatários"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Identifique endereço, protocolo ou serviço"
+          "sub": "Confira o campo ou recurso de envio"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Confira o alcance da conexão"
+          "sub": "Diferencie entrega e leitura"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -8400,10 +8400,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "IP identifica destinos.",
-        "DNS pode resolver nomes.",
-        "HTTPS protege a conexão com TLS.",
-        "Intranet atende público interno autorizado."
+        "CC é cópia visível.",
+        "CCO oculta o endereço dos demais destinatários.",
+        "SMTP participa do envio.",
+        "IMAP sincroniza a caixa com o servidor."
       ]
     },
     "cards": [
@@ -8435,22 +8435,22 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "IMAP é protocolo de acesso ao correio."
+        "texto": "Os endereços em CCO ficam ocultos dos demais destinatários. SMTP é usado no envio, enquanto IMAP permite acessar mensagens no servidor."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Confira o alcance da conexão.",
-    "exemplo_rapido": "Ao abrir um endereço de site, o sistema pode consultar o DNS.",
-    "pegadinha": "Wi-Fi pode funcionar na rede local sem acesso externo.",
+    "como_cai": "Diferencie entrega e leitura.",
+    "exemplo_rapido": "O IMAP mantém as pastas em sincronia em dispositivos conectados ao servidor.",
+    "pegadinha": "Responder a todos pode incluir pessoas que não precisam da resposta.",
     "passo_mental": [
-      "Localize origem e destino",
-      "Identifique endereço, protocolo ou serviço",
-      "Confira o alcance da conexão"
+      "Identifique remetente e destinatários",
+      "Confira o campo ou recurso de envio",
+      "Diferencie entrega e leitura"
     ],
     "lembre_rapido": [
-      "DNS pode resolver nomes.",
-      "HTTPS protege a conexão com TLS.",
-      "Intranet atende público interno autorizado."
+      "CCO oculta o endereço dos demais destinatários.",
+      "SMTP participa do envio.",
+      "IMAP sincroniza a caixa com o servidor."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -8463,7 +8463,7 @@
     "numero": "1895",
     "categoria": "INFORMÁTICA · INTERNET E E-MAIL",
     "titulo": "Internet e correio em assertivas · Alcance dos modos",
-    "subtitulo": "Redes, Internet e intranet",
+    "subtitulo": "Navegação e dados locais",
     "icone_principal": "globe",
     "conceito_chave": "I. O modo privativo impede registros em servidores remotos. II. Arquivos baixados nele podem permanecer. III. Histórico é diferente de favoritos. Quais estão corretas?",
     "fluxo_central": {
@@ -8472,17 +8472,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Localize origem e destino"
+          "sub": "Identifique a função pedida"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Identifique endereço, protocolo ou serviço"
+          "sub": "Separe página, navegador e buscador"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Confira o alcance da conexão"
+          "sub": "Confira quais dados locais mudam"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -8490,10 +8490,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "IP identifica destinos.",
-        "DNS pode resolver nomes.",
-        "HTTPS protege a conexão com TLS.",
-        "Intranet atende público interno autorizado."
+        "Abas mantêm páginas na mesma janela.",
+        "Favorito guarda uma referência.",
+        "Cache reaproveita recursos.",
+        "Cookies podem guardar sessão e preferências."
       ]
     },
     "cards": [
@@ -8529,18 +8529,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Confira o alcance da conexão.",
-    "exemplo_rapido": "Uma página com HTTPS criptografa a conexão entre navegador e servidor.",
-    "pegadinha": "Wi-Fi pode funcionar na rede local sem acesso externo.",
+    "como_cai": "Confira quais dados locais mudam.",
+    "exemplo_rapido": "Ao encerrar a janela privativa, a navegação daquela sessão geralmente fica fora do histórico local.",
+    "pegadinha": "Navegação privativa limita certos registros locais, mas não apaga registros externos.",
     "passo_mental": [
-      "Localize origem e destino",
-      "Identifique endereço, protocolo ou serviço",
-      "Confira o alcance da conexão"
+      "Identifique a função pedida",
+      "Separe página, navegador e buscador",
+      "Confira quais dados locais mudam"
     ],
     "lembre_rapido": [
-      "DNS pode resolver nomes.",
-      "HTTPS protege a conexão com TLS.",
-      "Intranet atende público interno autorizado."
+      "Favorito guarda uma referência.",
+      "Cache reaproveita recursos.",
+      "Cookies podem guardar sessão e preferências."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -8553,7 +8553,7 @@
     "numero": "1896",
     "categoria": "INFORMÁTICA · INTERNET E E-MAIL",
     "titulo": "Internet e correio em assertivas · Busca direcionada",
-    "subtitulo": "Redes, Internet e intranet",
+    "subtitulo": "Pesquisa e sintaxe de termos",
     "icone_principal": "globe",
     "conceito_chave": "I. Em mecanismos compatíveis, site: restringe domínio. II. Aspas podem buscar frase exata. III. filetype: é sinônimo de endereço IP. Quais estão corretas?",
     "fluxo_central": {
@@ -8562,17 +8562,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Localize origem e destino"
+          "sub": "Escolha palavras centrais"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Identifique endereço, protocolo ou serviço"
+          "sub": "Aplique o operador adequado"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Confira o alcance da conexão"
+          "sub": "Compare origem e recorte dos resultados"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -8580,10 +8580,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "IP identifica destinos.",
-        "DNS pode resolver nomes.",
-        "HTTPS protege a conexão com TLS.",
-        "Intranet atende público interno autorizado."
+        "Aspas delimitam frase em buscadores compatíveis.",
+        "site: restringe domínio.",
+        "filetype: filtra formato.",
+        "O sinal de menos pode excluir um termo."
       ]
     },
     "cards": [
@@ -8619,18 +8619,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Confira o alcance da conexão.",
-    "exemplo_rapido": "O notebook pode acessar uma impressora via Wi-Fi quando a Internet externa está fora do ar.",
-    "pegadinha": "Wi-Fi pode funcionar na rede local sem acesso externo.",
+    "como_cai": "Compare origem e recorte dos resultados.",
+    "exemplo_rapido": "filetype:pdf Parnamirim edital procura resultados em PDF.",
+    "pegadinha": "A sintaxe pode variar entre mecanismos de busca.",
     "passo_mental": [
-      "Localize origem e destino",
-      "Identifique endereço, protocolo ou serviço",
-      "Confira o alcance da conexão"
+      "Escolha palavras centrais",
+      "Aplique o operador adequado",
+      "Compare origem e recorte dos resultados"
     ],
     "lembre_rapido": [
-      "DNS pode resolver nomes.",
-      "HTTPS protege a conexão com TLS.",
-      "Intranet atende público interno autorizado."
+      "site: restringe domínio.",
+      "filetype: filtra formato.",
+      "O sinal de menos pode excluir um termo."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -8643,8 +8643,8 @@
     "numero": "1897",
     "categoria": "INFORMÁTICA · INTERNET E E-MAIL",
     "titulo": "Internet e correio em assertivas · Tempo de resposta",
-    "subtitulo": "Redes, Internet e intranet",
-    "icone_principal": "globe",
+    "subtitulo": "Mensagens, voz, vídeo e colaboração",
+    "icone_principal": "users",
     "conceito_chave": "I. Chamada ao vivo é síncrona. II. Um recado pode ser respondido depois de forma assíncrona. III. Microfone é um dispositivo de saída de áudio. Quais estão corretas?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
@@ -8652,17 +8652,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Localize origem e destino"
+          "sub": "Separe mensagem, chamada e arquivo"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Identifique endereço, protocolo ou serviço"
+          "sub": "Identifique entrada ou saída de áudio e vídeo"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Confira o alcance da conexão"
+          "sub": "Escolha o recurso que atende à situação"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -8670,10 +8670,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "IP identifica destinos.",
-        "DNS pode resolver nomes.",
-        "HTTPS protege a conexão com TLS.",
-        "Intranet atende público interno autorizado."
+        "Chamada ocorre em tempo real.",
+        "Mensagens podem ser lidas mais tarde.",
+        "Microfone é entrada.",
+        "Alto-falante é saída."
       ]
     },
     "cards": [
@@ -8709,18 +8709,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Confira o alcance da conexão.",
-    "exemplo_rapido": "Computadores da mesma unidade podem usar uma impressora em rede.",
-    "pegadinha": "Wi-Fi pode funcionar na rede local sem acesso externo.",
+    "como_cai": "Escolha o recurso que atende à situação.",
+    "exemplo_rapido": "Uma chamada é síncrona. Uma mensagem lida horas depois é assíncrona.",
+    "pegadinha": "Compartilhar a tela exibe uma janela. Enviar arquivo entrega cópia ou acesso.",
     "passo_mental": [
-      "Localize origem e destino",
-      "Identifique endereço, protocolo ou serviço",
-      "Confira o alcance da conexão"
+      "Separe mensagem, chamada e arquivo",
+      "Identifique entrada ou saída de áudio e vídeo",
+      "Escolha o recurso que atende à situação"
     ],
     "lembre_rapido": [
-      "DNS pode resolver nomes.",
-      "HTTPS protege a conexão com TLS.",
-      "Intranet atende público interno autorizado."
+      "Mensagens podem ser lidas mais tarde.",
+      "Microfone é entrada.",
+      "Alto-falante é saída."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -8733,7 +8733,7 @@
     "numero": "1898",
     "categoria": "INFORMÁTICA · INTERNET E E-MAIL",
     "titulo": "Internet e correio em assertivas · Aba e janela",
-    "subtitulo": "Redes, Internet e intranet",
+    "subtitulo": "Navegação e dados locais",
     "icone_principal": "globe",
     "conceito_chave": "I. Fechar uma aba necessariamente fecha todas as janelas. II. Uma janela pode conter várias abas. III. Favorito registra um endereço. Quais estão corretas?",
     "fluxo_central": {
@@ -8742,17 +8742,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Localize origem e destino"
+          "sub": "Identifique a função pedida"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Identifique endereço, protocolo ou serviço"
+          "sub": "Separe página, navegador e buscador"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Confira o alcance da conexão"
+          "sub": "Confira quais dados locais mudam"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -8760,10 +8760,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "IP identifica destinos.",
-        "DNS pode resolver nomes.",
-        "HTTPS protege a conexão com TLS.",
-        "Intranet atende público interno autorizado."
+        "Abas mantêm páginas na mesma janela.",
+        "Favorito guarda uma referência.",
+        "Cache reaproveita recursos.",
+        "Cookies podem guardar sessão e preferências."
       ]
     },
     "cards": [
@@ -8799,18 +8799,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Confira o alcance da conexão.",
-    "exemplo_rapido": "O site aberto informa o público. A intranet pode conter um formulário interno.",
-    "pegadinha": "Wi-Fi pode funcionar na rede local sem acesso externo.",
+    "como_cai": "Confira quais dados locais mudam.",
+    "exemplo_rapido": "Abra duas páginas em abas diferentes na mesma janela.",
+    "pegadinha": "Navegação privativa limita certos registros locais, mas não apaga registros externos.",
     "passo_mental": [
-      "Localize origem e destino",
-      "Identifique endereço, protocolo ou serviço",
-      "Confira o alcance da conexão"
+      "Identifique a função pedida",
+      "Separe página, navegador e buscador",
+      "Confira quais dados locais mudam"
     ],
     "lembre_rapido": [
-      "DNS pode resolver nomes.",
-      "HTTPS protege a conexão com TLS.",
-      "Intranet atende público interno autorizado."
+      "Favorito guarda uma referência.",
+      "Cache reaproveita recursos.",
+      "Cookies podem guardar sessão e preferências."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -8823,8 +8823,8 @@
     "numero": "1899",
     "categoria": "INFORMÁTICA · INTERNET E E-MAIL",
     "titulo": "Internet e correio em assertivas · E-mail e acesso ao arquivo",
-    "subtitulo": "Redes, Internet e intranet",
-    "icone_principal": "globe",
+    "subtitulo": "Correio eletrônico",
+    "icone_principal": "file-text",
     "conceito_chave": "I. Anexar pode enviar uma cópia. II. Link sempre dá acesso de edição por si só. III. Encaminhar pode enviar o conteúdo a outro destinatário. Quais estão corretas?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
@@ -8832,17 +8832,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Localize origem e destino"
+          "sub": "Identifique remetente e destinatários"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Identifique endereço, protocolo ou serviço"
+          "sub": "Confira o campo ou recurso de envio"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Confira o alcance da conexão"
+          "sub": "Diferencie entrega e leitura"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -8850,10 +8850,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "IP identifica destinos.",
-        "DNS pode resolver nomes.",
-        "HTTPS protege a conexão com TLS.",
-        "Intranet atende público interno autorizado."
+        "CC é cópia visível.",
+        "CCO oculta o endereço dos demais destinatários.",
+        "SMTP participa do envio.",
+        "IMAP sincroniza a caixa com o servidor."
       ]
     },
     "cards": [
@@ -8889,18 +8889,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Confira o alcance da conexão.",
-    "exemplo_rapido": "O navegador solicita uma página e o servidor envia a resposta.",
-    "pegadinha": "Wi-Fi pode funcionar na rede local sem acesso externo.",
+    "como_cai": "Diferencie entrega e leitura.",
+    "exemplo_rapido": "Um PDF anexado pode ser lido após o download. Um link do Drive pode pedir acesso.",
+    "pegadinha": "Responder a todos pode incluir pessoas que não precisam da resposta.",
     "passo_mental": [
-      "Localize origem e destino",
-      "Identifique endereço, protocolo ou serviço",
-      "Confira o alcance da conexão"
+      "Identifique remetente e destinatários",
+      "Confira o campo ou recurso de envio",
+      "Diferencie entrega e leitura"
     ],
     "lembre_rapido": [
-      "DNS pode resolver nomes.",
-      "HTTPS protege a conexão com TLS.",
-      "Intranet atende público interno autorizado."
+      "CCO oculta o endereço dos demais destinatários.",
+      "SMTP participa do envio.",
+      "IMAP sincroniza a caixa com o servidor."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -8980,7 +8980,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Confira o alcance da conexão.",
-    "exemplo_rapido": "Ao abrir um endereço de site, o sistema pode consultar o DNS.",
+    "exemplo_rapido": "Uma página com HTTPS criptografa a conexão entre navegador e servidor.",
     "pegadinha": "Wi-Fi pode funcionar na rede local sem acesso externo.",
     "passo_mental": [
       "Localize origem e destino",

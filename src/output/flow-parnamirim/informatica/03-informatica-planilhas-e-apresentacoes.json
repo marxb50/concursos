@@ -70,7 +70,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Na planilha “Inscrições”, C4 está na coluna C e na linha 4.",
+    "exemplo_rapido": "A1:A3 contém 2, 4 e 6. =SOMA(A1:A3) dá 12 e =MÉDIA(A1:A3) dá 4.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -155,12 +155,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Some 32 e divida por quatro: 8."
+        "texto": "A função MÉDIA soma as quatro células numéricas e divide por quatro. (3 + 7 + 10 + 12) ÷ 4 = 8."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Se A1 vale 6 e B1 vale 4, =A1+B1*2 retorna 14.",
+    "exemplo_rapido": "A1:A3 contém 2, 4 e 6. =SOMA(A1:A3) dá 12 e =MÉDIA(A1:A3) dá 4.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -250,7 +250,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "A1:A3 contém 2, 4 e 6. =SOMA(A1:A3) dá 12 e =MÉDIA(A1:A3) dá 4.",
+    "exemplo_rapido": "Para 4, 9 e 7, MÍNIMO retorna 4 e MÁXIMO retorna 9.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -520,7 +520,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Se A1 é 7, =SE(A1>=7;\"Aprovado\";\"Revisar\") retorna Aprovado em configuração pt-BR usual.",
+    "exemplo_rapido": "A1:A3 contém 2, 4 e 6. =SOMA(A1:A3) dá 12 e =MÉDIA(A1:A3) dá 4.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -605,12 +605,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "Some 52 e divida por quatro: 13."
+        "texto": "A função MÉDIA soma as quatro células numéricas e divide por quatro. (8 + 12 + 15 + 17) ÷ 4 = 13."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Para pagamentos de 8, 10 e 12, o critério “>=10” dá soma 22 e contagem 2.",
+    "exemplo_rapido": "A1:A3 contém 2, 4 e 6. =SOMA(A1:A3) dá 12 e =MÉDIA(A1:A3) dá 4.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -700,7 +700,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Ao copiar =A1*$B$1 uma linha para baixo, obtém-se =A2*$B$1.",
+    "exemplo_rapido": "Para 4, 9 e 7, MÍNIMO retorna 4 e MÁXIMO retorna 9.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -790,7 +790,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "$A1 fixa a coluna A. A$1 fixa a linha 1.",
+    "exemplo_rapido": "Para 4, 9 e 7, MÍNIMO retorna 4 e MÁXIMO retorna 9.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -880,7 +880,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Filtre “Em análise” para ver os pedidos pendentes, sem excluí-los.",
+    "exemplo_rapido": "Com 5, “pendente” e uma célula vazia, as contagens são 1 e 2.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -970,7 +970,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Na importação, confira delimitador, codificação e conversão de datas.",
+    "exemplo_rapido": "Se A1 vale 6 e B1 vale 4, =A1+B1*2 retorna 14.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -1060,7 +1060,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Use colunas para comparar setores e linhas para acompanhar meses.",
+    "exemplo_rapido": "Se A1 vale 6 e B1 vale 4, =A1+B1*2 retorna 14.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -1150,7 +1150,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Na planilha “Inscrições”, C4 está na coluna C e na linha 4.",
+    "exemplo_rapido": "Se A1 vale 6 e B1 vale 4, =A1+B1*2 retorna 14.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -1330,7 +1330,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "A1:A3 contém 2, 4 e 6. =SOMA(A1:A3) dá 12 e =MÉDIA(A1:A3) dá 4.",
+    "exemplo_rapido": "Se A1 vale 6 e B1 vale 4, =A1+B1*2 retorna 14.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -1420,7 +1420,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Para 4, 9 e 7, MÍNIMO retorna 4 e MÁXIMO retorna 9.",
+    "exemplo_rapido": "Se A1 vale 6 e B1 vale 4, =A1+B1*2 retorna 14.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -1510,7 +1510,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Com 5, “pendente” e uma célula vazia, as contagens são 1 e 2.",
+    "exemplo_rapido": "Se A1 vale 6 e B1 vale 4, =A1+B1*2 retorna 14.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -1600,7 +1600,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Se A1 é 7, =SE(A1>=7;\"Aprovado\";\"Revisar\") retorna Aprovado em configuração pt-BR usual.",
+    "exemplo_rapido": "Se A1 vale 6 e B1 vale 4, =A1+B1*2 retorna 14.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -1690,7 +1690,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Para pagamentos de 8, 10 e 12, o critério “>=10” dá soma 22 e contagem 2.",
+    "exemplo_rapido": "Se A1 vale 6 e B1 vale 4, =A1+B1*2 retorna 14.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -1780,7 +1780,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Ao copiar =A1*$B$1 uma linha para baixo, obtém-se =A2*$B$1.",
+    "exemplo_rapido": "Se A1 vale 6 e B1 vale 4, =A1+B1*2 retorna 14.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -1865,12 +1865,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "A2 se desloca 1 coluna(s) e 1 linha(s). $B$4 permanece fixo."
+        "texto": "A2 se desloca 1 coluna(s) e 1 linha(s). $B$4 permanece fixo. A fórmula de destino fica =B3+$B$4."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "$A1 fixa a coluna A. A$1 fixa a linha 1.",
+    "exemplo_rapido": "Ao copiar =A1*$B$1 uma linha para baixo, obtém-se =A2*$B$1.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -1955,12 +1955,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "A2 se desloca 2 coluna(s) e 2 linha(s). $B$4 permanece fixo."
+        "texto": "A2 se desloca 2 coluna(s) e 2 linha(s). $B$4 permanece fixo. A fórmula de destino fica =C4+$B$4."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Filtre “Em análise” para ver os pedidos pendentes, sem excluí-los.",
+    "exemplo_rapido": "Ao copiar =A1*$B$1 uma linha para baixo, obtém-se =A2*$B$1.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -2045,12 +2045,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "A2 se desloca 3 coluna(s) e 3 linha(s). $B$4 permanece fixo."
+        "texto": "A2 se desloca 3 coluna(s) e 3 linha(s). $B$4 permanece fixo. A fórmula de destino fica =D5+$B$4."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Na importação, confira delimitador, codificação e conversão de datas.",
+    "exemplo_rapido": "Ao copiar =A1*$B$1 uma linha para baixo, obtém-se =A2*$B$1.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -2135,12 +2135,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "A2 se desloca 4 coluna(s) e 4 linha(s). $B$4 permanece fixo."
+        "texto": "A2 se desloca 4 coluna(s) e 4 linha(s). $B$4 permanece fixo. A fórmula de destino fica =E6+$B$4."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Use colunas para comparar setores e linhas para acompanhar meses.",
+    "exemplo_rapido": "Ao copiar =A1*$B$1 uma linha para baixo, obtém-se =A2*$B$1.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -2225,12 +2225,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "A2 se desloca 1 coluna(s) e 5 linha(s). $B$4 permanece fixo."
+        "texto": "A2 se desloca 1 coluna(s) e 5 linha(s). $B$4 permanece fixo. A fórmula de destino fica =B7+$B$4."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Na planilha “Inscrições”, C4 está na coluna C e na linha 4.",
+    "exemplo_rapido": "Ao copiar =A1*$B$1 uma linha para baixo, obtém-se =A2*$B$1.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -2315,12 +2315,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "A coluna de A$2 se desloca e a linha 2 permanece. Em $B1, a coluna B fica fixa e a linha muda."
+        "texto": "A coluna de A$2 se desloca e a linha 2 permanece. Em $B1, a coluna B fica fixa e a linha muda. A fórmula de destino fica =C$2+$B7."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Se A1 vale 6 e B1 vale 4, =A1+B1*2 retorna 14.",
+    "exemplo_rapido": "$A1 fixa a coluna A. A$1 fixa a linha 1.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -2405,12 +2405,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "A coluna de A$2 se desloca e a linha 2 permanece. Em $B1, a coluna B fica fixa e a linha muda."
+        "texto": "A coluna de A$2 se desloca e a linha 2 permanece. Em $B1, a coluna B fica fixa e a linha muda. A fórmula de destino fica =D$2+$B8."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "A1:A3 contém 2, 4 e 6. =SOMA(A1:A3) dá 12 e =MÉDIA(A1:A3) dá 4.",
+    "exemplo_rapido": "$A1 fixa a coluna A. A$1 fixa a linha 1.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -2495,12 +2495,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "A coluna de A$2 se desloca e a linha 2 permanece. Em $B1, a coluna B fica fixa e a linha muda."
+        "texto": "A coluna de A$2 se desloca e a linha 2 permanece. Em $B1, a coluna B fica fixa e a linha muda. A fórmula de destino fica =E$2+$B9."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Para 4, 9 e 7, MÍNIMO retorna 4 e MÁXIMO retorna 9.",
+    "exemplo_rapido": "$A1 fixa a coluna A. A$1 fixa a linha 1.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -2585,12 +2585,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "A coluna de A$2 se desloca e a linha 2 permanece. Em $B1, a coluna B fica fixa e a linha muda."
+        "texto": "A coluna de A$2 se desloca e a linha 2 permanece. Em $B1, a coluna B fica fixa e a linha muda. A fórmula de destino fica =B$2+$B10."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Com 5, “pendente” e uma célula vazia, as contagens são 1 e 2.",
+    "exemplo_rapido": "$A1 fixa a coluna A. A$1 fixa a linha 1.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -2675,12 +2675,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "A coluna de A$2 se desloca e a linha 2 permanece. Em $B1, a coluna B fica fixa e a linha muda."
+        "texto": "A coluna de A$2 se desloca e a linha 2 permanece. Em $B1, a coluna B fica fixa e a linha muda. A fórmula de destino fica =C$2+$B11."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Se A1 é 7, =SE(A1>=7;\"Aprovado\";\"Revisar\") retorna Aprovado em configuração pt-BR usual.",
+    "exemplo_rapido": "$A1 fixa a coluna A. A$1 fixa a linha 1.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -2860,7 +2860,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Ao copiar =A1*$B$1 uma linha para baixo, obtém-se =A2*$B$1.",
+    "exemplo_rapido": "Para pagamentos de 8, 10 e 12, o critério “>=10” dá soma 22 e contagem 2.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -2950,7 +2950,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "$A1 fixa a coluna A. A$1 fixa a linha 1.",
+    "exemplo_rapido": "Para pagamentos de 8, 10 e 12, o critério “>=10” dá soma 22 e contagem 2.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -3040,7 +3040,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Filtre “Em análise” para ver os pedidos pendentes, sem excluí-los.",
+    "exemplo_rapido": "Para pagamentos de 8, 10 e 12, o critério “>=10” dá soma 22 e contagem 2.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -3130,7 +3130,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Na importação, confira delimitador, codificação e conversão de datas.",
+    "exemplo_rapido": "Para pagamentos de 8, 10 e 12, o critério “>=10” dá soma 22 e contagem 2.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -3220,7 +3220,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Use colunas para comparar setores e linhas para acompanhar meses.",
+    "exemplo_rapido": "Para pagamentos de 8, 10 e 12, o critério “>=10” dá soma 22 e contagem 2.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -3310,7 +3310,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Na planilha “Inscrições”, C4 está na coluna C e na linha 4.",
+    "exemplo_rapido": "Para pagamentos de 8, 10 e 12, o critério “>=10” dá soma 22 e contagem 2.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -3400,7 +3400,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Se A1 vale 6 e B1 vale 4, =A1+B1*2 retorna 14.",
+    "exemplo_rapido": "Para pagamentos de 8, 10 e 12, o critério “>=10” dá soma 22 e contagem 2.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -3490,7 +3490,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "A1:A3 contém 2, 4 e 6. =SOMA(A1:A3) dá 12 e =MÉDIA(A1:A3) dá 4.",
+    "exemplo_rapido": "Para pagamentos de 8, 10 e 12, o critério “>=10” dá soma 22 e contagem 2.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -3580,7 +3580,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Para 4, 9 e 7, MÍNIMO retorna 4 e MÁXIMO retorna 9.",
+    "exemplo_rapido": "Para pagamentos de 8, 10 e 12, o critério “>=10” dá soma 22 e contagem 2.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -3665,12 +3665,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "O primeiro teste classifica valores ≥ 80. Se falhar, o teste de 50 separa Média e Baixa."
+        "texto": "A nota 49 fica abaixo de 80 e também de 50. A função retorna “Baixa”."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Com 5, “pendente” e uma célula vazia, as contagens são 1 e 2.",
+    "exemplo_rapido": "Se A1 é 7, =SE(A1>=7;\"Aprovado\";\"Revisar\") retorna Aprovado em configuração pt-BR usual.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -3755,7 +3755,7 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "O primeiro teste classifica valores ≥ 80. Se falhar, o teste de 50 separa Média e Baixa."
+        "texto": "A nota 50 é menor que 80, mas atinge o segundo limite, 50. A função retorna “Média”."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
@@ -3845,12 +3845,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "O primeiro teste classifica valores ≥ 80. Se falhar, o teste de 50 separa Média e Baixa."
+        "texto": "A nota 79 é menor que 80, mas atinge o segundo limite, 50. A função retorna “Média”."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Para pagamentos de 8, 10 e 12, o critério “>=10” dá soma 22 e contagem 2.",
+    "exemplo_rapido": "Se A1 é 7, =SE(A1>=7;\"Aprovado\";\"Revisar\") retorna Aprovado em configuração pt-BR usual.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -3935,12 +3935,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "O primeiro teste classifica valores ≥ 80. Se falhar, o teste de 50 separa Média e Baixa."
+        "texto": "A nota 80 atinge o primeiro limite, 80. A função retorna “Alta”."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Ao copiar =A1*$B$1 uma linha para baixo, obtém-se =A2*$B$1.",
+    "exemplo_rapido": "Se A1 é 7, =SE(A1>=7;\"Aprovado\";\"Revisar\") retorna Aprovado em configuração pt-BR usual.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -4025,12 +4025,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "O primeiro teste classifica valores ≥ 80. Se falhar, o teste de 50 separa Média e Baixa."
+        "texto": "A nota 92 atinge o primeiro limite, 80. A função retorna “Alta”."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "$A1 fixa a coluna A. A$1 fixa a linha 1.",
+    "exemplo_rapido": "Se A1 é 7, =SE(A1>=7;\"Aprovado\";\"Revisar\") retorna Aprovado em configuração pt-BR usual.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -4115,12 +4115,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "17 atende a condição A2 ≥ 17. Retorna 136."
+        "texto": "17 atende à condição A2 ≥ 17. Retorna 136."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Filtre “Em análise” para ver os pedidos pendentes, sem excluí-los.",
+    "exemplo_rapido": "Se A1 é 7, =SE(A1>=7;\"Aprovado\";\"Revisar\") retorna Aprovado em configuração pt-BR usual.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -4205,12 +4205,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "18 atende a condição A2 ≥ 15. Retorna 162."
+        "texto": "18 atende à condição A2 ≥ 15. Retorna 162."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Na importação, confira delimitador, codificação e conversão de datas.",
+    "exemplo_rapido": "Se A1 é 7, =SE(A1>=7;\"Aprovado\";\"Revisar\") retorna Aprovado em configuração pt-BR usual.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -4295,12 +4295,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "19 atende a condição A2 ≥ 16. Retorna 190."
+        "texto": "19 atende à condição A2 ≥ 16. Retorna 190."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Use colunas para comparar setores e linhas para acompanhar meses.",
+    "exemplo_rapido": "Se A1 é 7, =SE(A1>=7;\"Aprovado\";\"Revisar\") retorna Aprovado em configuração pt-BR usual.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -4385,12 +4385,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "20 atende a condição A2 ≥ 17. Retorna 220."
+        "texto": "20 atende à condição A2 ≥ 17. Retorna 220."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Na planilha “Inscrições”, C4 está na coluna C e na linha 4.",
+    "exemplo_rapido": "Se A1 é 7, =SE(A1>=7;\"Aprovado\";\"Revisar\") retorna Aprovado em configuração pt-BR usual.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -4475,12 +4475,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "21 atende a condição A2 ≥ 15. Retorna 252."
+        "texto": "21 atende à condição A2 ≥ 15. Retorna 252."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Se A1 vale 6 e B1 vale 4, =A1+B1*2 retorna 14.",
+    "exemplo_rapido": "Se A1 é 7, =SE(A1>=7;\"Aprovado\";\"Revisar\") retorna Aprovado em configuração pt-BR usual.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -4570,7 +4570,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "A1:A3 contém 2, 4 e 6. =SOMA(A1:A3) dá 12 e =MÉDIA(A1:A3) dá 4.",
+    "exemplo_rapido": "Filtre “Em análise” para ver os pedidos pendentes, sem excluí-los.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -4660,7 +4660,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Para 4, 9 e 7, MÍNIMO retorna 4 e MÁXIMO retorna 9.",
+    "exemplo_rapido": "Filtre “Em análise” para ver os pedidos pendentes, sem excluí-los.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -4750,7 +4750,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Com 5, “pendente” e uma célula vazia, as contagens são 1 e 2.",
+    "exemplo_rapido": "Use colunas para comparar setores e linhas para acompanhar meses.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -4840,7 +4840,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Se A1 é 7, =SE(A1>=7;\"Aprovado\";\"Revisar\") retorna Aprovado em configuração pt-BR usual.",
+    "exemplo_rapido": "Use colunas para comparar setores e linhas para acompanhar meses.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -4930,7 +4930,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Para pagamentos de 8, 10 e 12, o critério “>=10” dá soma 22 e contagem 2.",
+    "exemplo_rapido": "Use colunas para comparar setores e linhas para acompanhar meses.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -5020,7 +5020,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Ao copiar =A1*$B$1 uma linha para baixo, obtém-se =A2*$B$1.",
+    "exemplo_rapido": "Na importação, confira delimitador, codificação e conversão de datas.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -5110,7 +5110,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "$A1 fixa a coluna A. A$1 fixa a linha 1.",
+    "exemplo_rapido": "Na importação, confira delimitador, codificação e conversão de datas.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -5195,12 +5195,12 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "O formato texto conserva o código como sequência de caracteres."
+        "texto": "Ao importar, escolha texto para conservar todos os caracteres de um código, inclusive os zeros à esquerda."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Filtre “Em análise” para ver os pedidos pendentes, sem excluí-los.",
+    "exemplo_rapido": "Na planilha “Inscrições”, C4 está na coluna C e na linha 4.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -5290,7 +5290,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Na importação, confira delimitador, codificação e conversão de datas.",
+    "exemplo_rapido": "Uma regra de formatação muda a aparência diante de um critério.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -5380,7 +5380,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Use colunas para comparar setores e linhas para acompanhar meses.",
+    "exemplo_rapido": "A validação orienta ou restringe entradas conforme a configuração.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -5470,7 +5470,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Escolha a função pelo efeito.",
-    "exemplo_rapido": "Uma apresentação pode combinar texto, gráficos e imagens.",
+    "exemplo_rapido": "Fazer um título aparecer é animação. Dissolver entre slides é transição.",
     "pegadinha": "Animação atua em objeto. Transição atua na passagem entre slides.",
     "passo_mental": [
       "Identifique a unidade afetada",
@@ -5560,7 +5560,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Escolha a função pelo efeito.",
-    "exemplo_rapido": "Arraste miniaturas para alterar a sequência dos slides.",
+    "exemplo_rapido": "Fazer um título aparecer é animação. Dissolver entre slides é transição.",
     "pegadinha": "Animação atua em objeto. Transição atua na passagem entre slides.",
     "passo_mental": [
       "Identifique a unidade afetada",
@@ -5740,7 +5740,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Escolha a função pelo efeito.",
-    "exemplo_rapido": "Fazer um título aparecer é animação. Dissolver entre slides é transição.",
+    "exemplo_rapido": "Um cabeçalho repetido pode ser ajustado pelo mestre em editor compatível.",
     "pegadinha": "Animação atua em objeto. Transição atua na passagem entre slides.",
     "passo_mental": [
       "Identifique a unidade afetada",
@@ -5830,7 +5830,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Escolha a função pelo efeito.",
-    "exemplo_rapido": "Coloque dicas da fala no campo de notas para consultar durante a apresentação.",
+    "exemplo_rapido": "Um cabeçalho repetido pode ser ajustado pelo mestre em editor compatível.",
     "pegadinha": "Animação atua em objeto. Transição atua na passagem entre slides.",
     "passo_mental": [
       "Identifique a unidade afetada",
@@ -5920,7 +5920,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Escolha a função pelo efeito.",
-    "exemplo_rapido": "Distribua a sequência de slides em PDF quando não precisar das animações.",
+    "exemplo_rapido": "Coloque dicas da fala no campo de notas para consultar durante a apresentação.",
     "pegadinha": "Animação atua em objeto. Transição atua na passagem entre slides.",
     "passo_mental": [
       "Identifique a unidade afetada",
@@ -6010,7 +6010,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Escolha a função pelo efeito.",
-    "exemplo_rapido": "Uma apresentação pode combinar texto, gráficos e imagens.",
+    "exemplo_rapido": "Arraste miniaturas para alterar a sequência dos slides.",
     "pegadinha": "Animação atua em objeto. Transição atua na passagem entre slides.",
     "passo_mental": [
       "Identifique a unidade afetada",
@@ -6190,7 +6190,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Escolha a função pelo efeito.",
-    "exemplo_rapido": "Um cabeçalho repetido pode ser ajustado pelo mestre em editor compatível.",
+    "exemplo_rapido": "Fazer um título aparecer é animação. Dissolver entre slides é transição.",
     "pegadinha": "Animação atua em objeto. Transição atua na passagem entre slides.",
     "passo_mental": [
       "Identifique a unidade afetada",
@@ -6280,7 +6280,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Escolha a função pelo efeito.",
-    "exemplo_rapido": "Fazer um título aparecer é animação. Dissolver entre slides é transição.",
+    "exemplo_rapido": "Arraste miniaturas para alterar a sequência dos slides.",
     "pegadinha": "Animação atua em objeto. Transição atua na passagem entre slides.",
     "passo_mental": [
       "Identifique a unidade afetada",
@@ -6370,7 +6370,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Escolha a função pelo efeito.",
-    "exemplo_rapido": "Coloque dicas da fala no campo de notas para consultar durante a apresentação.",
+    "exemplo_rapido": "Uma apresentação pode combinar texto, gráficos e imagens.",
     "pegadinha": "Animação atua em objeto. Transição atua na passagem entre slides.",
     "passo_mental": [
       "Identifique a unidade afetada",
@@ -6455,7 +6455,7 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "O PDF mantém páginas estáticas."
+        "texto": "Ao exportar os slides para um PDF estático, cada página conserva o conteúdo visual, sem executar as animações da apresentação."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
@@ -6550,7 +6550,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Escolha a função pelo efeito.",
-    "exemplo_rapido": "Uma apresentação pode combinar texto, gráficos e imagens.",
+    "exemplo_rapido": "Arraste miniaturas para alterar a sequência dos slides.",
     "pegadinha": "Animação atua em objeto. Transição atua na passagem entre slides.",
     "passo_mental": [
       "Identifique a unidade afetada",
@@ -6640,7 +6640,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Escolha a função pelo efeito.",
-    "exemplo_rapido": "Arraste miniaturas para alterar a sequência dos slides.",
+    "exemplo_rapido": "Coloque dicas da fala no campo de notas para consultar durante a apresentação.",
     "pegadinha": "Animação atua em objeto. Transição atua na passagem entre slides.",
     "passo_mental": [
       "Identifique a unidade afetada",
@@ -6820,7 +6820,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Escolha a função pelo efeito.",
-    "exemplo_rapido": "Fazer um título aparecer é animação. Dissolver entre slides é transição.",
+    "exemplo_rapido": "Distribua a sequência de slides em PDF quando não precisar das animações.",
     "pegadinha": "Animação atua em objeto. Transição atua na passagem entre slides.",
     "passo_mental": [
       "Identifique a unidade afetada",
@@ -6910,7 +6910,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Escolha a função pelo efeito.",
-    "exemplo_rapido": "Coloque dicas da fala no campo de notas para consultar durante a apresentação.",
+    "exemplo_rapido": "Arraste miniaturas para alterar a sequência dos slides.",
     "pegadinha": "Animação atua em objeto. Transição atua na passagem entre slides.",
     "passo_mental": [
       "Identifique a unidade afetada",
@@ -7000,7 +7000,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Escolha a função pelo efeito.",
-    "exemplo_rapido": "Distribua a sequência de slides em PDF quando não precisar das animações.",
+    "exemplo_rapido": "Coloque dicas da fala no campo de notas para consultar durante a apresentação.",
     "pegadinha": "Animação atua em objeto. Transição atua na passagem entre slides.",
     "passo_mental": [
       "Identifique a unidade afetada",
@@ -7090,7 +7090,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Escolha a função pelo efeito.",
-    "exemplo_rapido": "Uma apresentação pode combinar texto, gráficos e imagens.",
+    "exemplo_rapido": "Arraste miniaturas para alterar a sequência dos slides.",
     "pegadinha": "Animação atua em objeto. Transição atua na passagem entre slides.",
     "passo_mental": [
       "Identifique a unidade afetada",
@@ -7180,7 +7180,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Escolha a função pelo efeito.",
-    "exemplo_rapido": "Arraste miniaturas para alterar a sequência dos slides.",
+    "exemplo_rapido": "Fazer um título aparecer é animação. Dissolver entre slides é transição.",
     "pegadinha": "Animação atua em objeto. Transição atua na passagem entre slides.",
     "passo_mental": [
       "Identifique a unidade afetada",
@@ -7360,7 +7360,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Escolha o aplicativo pelo resultado.",
-    "exemplo_rapido": "Use fração e expoente para apresentar uma expressão em um documento.",
+    "exemplo_rapido": "Um fluxograma pode ser montado com caixas ligadas por setas.",
     "pegadinha": "Uma equação formatada para leitura não é uma célula calculada.",
     "passo_mental": [
       "Identifique a tarefa",
@@ -7450,7 +7450,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Escolha o aplicativo pelo resultado.",
-    "exemplo_rapido": "Um cadastro pode ter nome em texto e horário em lista de opções.",
+    "exemplo_rapido": "Um fluxograma pode ser montado com caixas ligadas por setas.",
     "pegadinha": "Uma equação formatada para leitura não é uma célula calculada.",
     "passo_mental": [
       "Identifique a tarefa",
@@ -7540,7 +7540,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Escolha o aplicativo pelo resultado.",
-    "exemplo_rapido": "Marque horário como obrigatório e deixe observações como campo opcional.",
+    "exemplo_rapido": "Use fração e expoente para apresentar uma expressão em um documento.",
     "pegadinha": "Uma equação formatada para leitura não é uma célula calculada.",
     "passo_mental": [
       "Identifique a tarefa",
@@ -7630,7 +7630,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Escolha o aplicativo pelo resultado.",
-    "exemplo_rapido": "Um fluxograma pode ser montado com caixas ligadas por setas.",
+    "exemplo_rapido": "Use fração e expoente para apresentar uma expressão em um documento.",
     "pegadinha": "Uma equação formatada para leitura não é uma célula calculada.",
     "passo_mental": [
       "Identifique a tarefa",
@@ -7900,7 +7900,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Escolha o aplicativo pelo resultado.",
-    "exemplo_rapido": "Marque horário como obrigatório e deixe observações como campo opcional.",
+    "exemplo_rapido": "Um cadastro pode ter nome em texto e horário em lista de opções.",
     "pegadinha": "Uma equação formatada para leitura não é uma célula calculada.",
     "passo_mental": [
       "Identifique a tarefa",
@@ -7990,7 +7990,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Escolha o aplicativo pelo resultado.",
-    "exemplo_rapido": "Um fluxograma pode ser montado com caixas ligadas por setas.",
+    "exemplo_rapido": "Marque horário como obrigatório e deixe observações como campo opcional.",
     "pegadinha": "Uma equação formatada para leitura não é uma célula calculada.",
     "passo_mental": [
       "Identifique a tarefa",
@@ -8080,7 +8080,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Escolha o aplicativo pelo resultado.",
-    "exemplo_rapido": "Use fração e expoente para apresentar uma expressão em um documento.",
+    "exemplo_rapido": "Um cadastro pode ter nome em texto e horário em lista de opções.",
     "pegadinha": "Uma equação formatada para leitura não é uma célula calculada.",
     "passo_mental": [
       "Identifique a tarefa",
@@ -8170,7 +8170,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Para pagamentos de 8, 10 e 12, o critério “>=10” dá soma 22 e contagem 2.",
+    "exemplo_rapido": "A1:A3 contém 2, 4 e 6. =SOMA(A1:A3) dá 12 e =MÉDIA(A1:A3) dá 4.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -8260,7 +8260,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Ao copiar =A1*$B$1 uma linha para baixo, obtém-se =A2*$B$1.",
+    "exemplo_rapido": "$A1 fixa a coluna A. A$1 fixa a linha 1.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -8350,7 +8350,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "$A1 fixa a coluna A. A$1 fixa a linha 1.",
+    "exemplo_rapido": "Filtre “Em análise” para ver os pedidos pendentes, sem excluí-los.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -8373,8 +8373,8 @@
     "numero": "1794",
     "categoria": "INFORMÁTICA · PLANILHAS E SLIDES",
     "titulo": "Aplicativos de escritório em assertivas · Efeitos visuais",
-    "subtitulo": "Planilhas, funções e gráficos",
-    "icone_principal": "database",
+    "subtitulo": "PowerPoint, Impress e Apresentações Google",
+    "icone_principal": "file-text",
     "conceito_chave": "I. Animação pode alterar a entrada de um objeto. II. Transição ocorre na troca entre slides. III. PDF estático preserva toda animação. Quais estão corretas?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
@@ -8382,17 +8382,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Identifique intervalo e objetivo"
+          "sub": "Identifique a unidade afetada"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Leia funções, operadores e referências"
+          "sub": "Compare slide, objeto e apresentação"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Faça a conta ou teste a cópia"
+          "sub": "Escolha a função pelo efeito"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -8400,10 +8400,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Relativa muda com a cópia.",
-        "Absoluta fixa linha e coluna.",
-        "Filtro restringe a visualização.",
-        "CSV tem separadores e limitações de formato."
+        "Tema ajuda a harmonizar o visual.",
+        "Layout organiza espaços.",
+        "Mestre afeta o padrão de vários slides.",
+        "Modo apresentador pode mostrar notas próprias."
       ]
     },
     "cards": [
@@ -8435,22 +8435,22 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "A exportação estática não mantém efeitos que dependem de tempo."
+        "texto": "I e II estão corretas. A animação afeta um objeto e a transição marca a mudança de slide. III é falsa porque o PDF estático não reproduz esses efeitos no tempo."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Filtre “Em análise” para ver os pedidos pendentes, sem excluí-los.",
-    "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
+    "como_cai": "Escolha a função pelo efeito.",
+    "exemplo_rapido": "Fazer um título aparecer é animação. Dissolver entre slides é transição.",
+    "pegadinha": "Animação atua em objeto. Transição atua na passagem entre slides.",
     "passo_mental": [
-      "Identifique intervalo e objetivo",
-      "Leia funções, operadores e referências",
-      "Faça a conta ou teste a cópia"
+      "Identifique a unidade afetada",
+      "Compare slide, objeto e apresentação",
+      "Escolha a função pelo efeito"
     ],
     "lembre_rapido": [
-      "Absoluta fixa linha e coluna.",
-      "Filtro restringe a visualização.",
-      "CSV tem separadores e limitações de formato."
+      "Layout organiza espaços.",
+      "Mestre afeta o padrão de vários slides.",
+      "Modo apresentador pode mostrar notas próprias."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -8463,8 +8463,8 @@
     "numero": "1795",
     "categoria": "INFORMÁTICA · PLANILHAS E SLIDES",
     "titulo": "Aplicativos de escritório em assertivas · Planejamento visual",
-    "subtitulo": "Planilhas, funções e gráficos",
-    "icone_principal": "database",
+    "subtitulo": "PowerPoint, Impress e Apresentações Google",
+    "icone_principal": "file-text",
     "conceito_chave": "I. Slide mestre é usado para padronizar elementos. II. Notas do apresentador são sempre projetadas. III. Tema pode definir cores e fontes. Quais estão corretas?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
@@ -8472,17 +8472,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Identifique intervalo e objetivo"
+          "sub": "Identifique a unidade afetada"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Leia funções, operadores e referências"
+          "sub": "Compare slide, objeto e apresentação"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Faça a conta ou teste a cópia"
+          "sub": "Escolha a função pelo efeito"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -8490,10 +8490,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Relativa muda com a cópia.",
-        "Absoluta fixa linha e coluna.",
-        "Filtro restringe a visualização.",
-        "CSV tem separadores e limitações de formato."
+        "Tema ajuda a harmonizar o visual.",
+        "Layout organiza espaços.",
+        "Mestre afeta o padrão de vários slides.",
+        "Modo apresentador pode mostrar notas próprias."
       ]
     },
     "cards": [
@@ -8529,18 +8529,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Na importação, confira delimitador, codificação e conversão de datas.",
-    "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
+    "como_cai": "Escolha a função pelo efeito.",
+    "exemplo_rapido": "Um cabeçalho repetido pode ser ajustado pelo mestre em editor compatível.",
+    "pegadinha": "Animação atua em objeto. Transição atua na passagem entre slides.",
     "passo_mental": [
-      "Identifique intervalo e objetivo",
-      "Leia funções, operadores e referências",
-      "Faça a conta ou teste a cópia"
+      "Identifique a unidade afetada",
+      "Compare slide, objeto e apresentação",
+      "Escolha a função pelo efeito"
     ],
     "lembre_rapido": [
-      "Absoluta fixa linha e coluna.",
-      "Filtro restringe a visualização.",
-      "CSV tem separadores e limitações de formato."
+      "Layout organiza espaços.",
+      "Mestre afeta o padrão de vários slides.",
+      "Modo apresentador pode mostrar notas próprias."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -8553,8 +8553,8 @@
     "numero": "1796",
     "categoria": "INFORMÁTICA · PLANILHAS E SLIDES",
     "titulo": "Aplicativos de escritório em assertivas · Desenho e cálculo",
-    "subtitulo": "Planilhas, funções e gráficos",
-    "icone_principal": "database",
+    "subtitulo": "Desenho, equações e formulários",
+    "icone_principal": "scale",
     "conceito_chave": "I. Uma equação inserida em documento é o mesmo que uma célula calculada. II. Draw pode usar formas vetoriais. III. Formulários coletam respostas. Quais estão corretas?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
@@ -8562,17 +8562,17 @@
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Identifique intervalo e objetivo"
+          "sub": "Identifique a tarefa"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Leia funções, operadores e referências"
+          "sub": "Separe desenho, notação e cálculo"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Faça a conta ou teste a cópia"
+          "sub": "Escolha o aplicativo pelo resultado"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -8580,10 +8580,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Relativa muda com a cópia.",
-        "Absoluta fixa linha e coluna.",
-        "Filtro restringe a visualização.",
-        "CSV tem separadores e limitações de formato."
+        "Desenho vetorial usa objetos e conectores.",
+        "Editor de equações compõe notação.",
+        "Formulário coleta respostas.",
+        "Campo obrigatório condiciona o envio."
       ]
     },
     "cards": [
@@ -8619,18 +8619,18 @@
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Use colunas para comparar setores e linhas para acompanhar meses.",
-    "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
+    "como_cai": "Escolha o aplicativo pelo resultado.",
+    "exemplo_rapido": "Use fração e expoente para apresentar uma expressão em um documento.",
+    "pegadinha": "Uma equação formatada para leitura não é uma célula calculada.",
     "passo_mental": [
-      "Identifique intervalo e objetivo",
-      "Leia funções, operadores e referências",
-      "Faça a conta ou teste a cópia"
+      "Identifique a tarefa",
+      "Separe desenho, notação e cálculo",
+      "Escolha o aplicativo pelo resultado"
     ],
     "lembre_rapido": [
-      "Absoluta fixa linha e coluna.",
-      "Filtro restringe a visualização.",
-      "CSV tem separadores e limitações de formato."
+      "Editor de equações compõe notação.",
+      "Formulário coleta respostas.",
+      "Campo obrigatório condiciona o envio."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -8800,7 +8800,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Se A1 vale 6 e B1 vale 4, =A1+B1*2 retorna 14.",
+    "exemplo_rapido": "Use colunas para comparar setores e linhas para acompanhar meses.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
@@ -8822,27 +8822,27 @@
   {
     "numero": "1799",
     "categoria": "INFORMÁTICA · PLANILHAS E SLIDES",
-    "titulo": "Aplicativos de escritório em assertivas · Informação e permissão",
-    "subtitulo": "Planilhas, funções e gráficos",
-    "icone_principal": "database",
-    "conceito_chave": "I. Filtrar uma planilha remove as permissões de edição dos usuários. II. Layout organiza elementos de um slide. III. Campo obrigatório pode validar o preenchimento antes do envio. Quais estão corretas?",
+    "titulo": "Aplicativos de escritório em assertivas · Validação em formulários",
+    "subtitulo": "Desenho, equações e formulários",
+    "icone_principal": "scale",
+    "conceito_chave": "I. Um campo obrigatório aceita sempre uma resposta em branco. II. Uma pergunta de seleção única limita a escolha a uma opção. III. Um formulário pode validar o preenchimento antes do envio. Quais estão corretas?",
     "fluxo_central": {
       "titulo": "Roteiro de resolução",
       "passos": [
         {
           "icone": "file-text",
           "titulo": "LEIA",
-          "sub": "Identifique intervalo e objetivo"
+          "sub": "Identifique a tarefa"
         },
         {
           "icone": "scale",
           "titulo": "ANALISE",
-          "sub": "Leia funções, operadores e referências"
+          "sub": "Separe desenho, notação e cálculo"
         },
         {
           "icone": "shield",
           "titulo": "CONFIRA",
-          "sub": "Faça a conta ou teste a cópia"
+          "sub": "Escolha o aplicativo pelo resultado"
         }
       ],
       "alerta_rodape": "Resolva antes de conferir o gabarito."
@@ -8850,10 +8850,10 @@
     "bloco_lateral": {
       "titulo": "DADOS E PISTAS",
       "itens": [
-        "Relativa muda com a cópia.",
-        "Absoluta fixa linha e coluna.",
-        "Filtro restringe a visualização.",
-        "CSV tem separadores e limitações de formato."
+        "Desenho vetorial usa objetos e conectores.",
+        "Editor de equações compõe notação.",
+        "Formulário coleta respostas.",
+        "Campo obrigatório condiciona o envio."
       ]
     },
     "cards": [
@@ -8885,22 +8885,22 @@
       {
         "titulo": "RESOLUÇÃO",
         "icone": "scale",
-        "texto": "O filtro de planilha controla a visualização, não permissões."
+        "texto": "O campo obrigatório exige uma resposta. A segunda afirmação descreve a seleção única e a terceira descreve a validação de preenchimento."
       }
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
-    "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "A1:A3 contém 2, 4 e 6. =SOMA(A1:A3) dá 12 e =MÉDIA(A1:A3) dá 4.",
-    "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
+    "como_cai": "Escolha o aplicativo pelo resultado.",
+    "exemplo_rapido": "Marque horário como obrigatório e deixe observações como campo opcional.",
+    "pegadinha": "Uma equação formatada para leitura não é uma célula calculada.",
     "passo_mental": [
-      "Identifique intervalo e objetivo",
-      "Leia funções, operadores e referências",
-      "Faça a conta ou teste a cópia"
+      "Identifique a tarefa",
+      "Separe desenho, notação e cálculo",
+      "Escolha o aplicativo pelo resultado"
     ],
     "lembre_rapido": [
-      "Absoluta fixa linha e coluna.",
-      "Filtro restringe a visualização.",
-      "CSV tem separadores e limitações de formato."
+      "Editor de equações compõe notação.",
+      "Formulário coleta respostas.",
+      "Campo obrigatório condiciona o envio."
     ],
     "para_fixar": [
       "Qual dado decide?",
@@ -8980,7 +8980,7 @@
     ],
     "faixa_destaque": "MARQUE A RESPOSTA E JUSTIFIQUE",
     "como_cai": "Faça a conta ou teste a cópia.",
-    "exemplo_rapido": "Para 4, 9 e 7, MÍNIMO retorna 4 e MÁXIMO retorna 9.",
+    "exemplo_rapido": "Para pagamentos de 8, 10 e 12, o critério “>=10” dá soma 22 e contagem 2.",
     "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
     "passo_mental": [
       "Identifique intervalo e objetivo",

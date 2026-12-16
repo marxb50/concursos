@@ -92,7 +92,7 @@ const ParnamirimFichasUI = (() => {
   const banco=pratica.indexar(catalogo);
   let diario=null;
   let host, aoNavegar, materia = 'portugues', busca = '', respostas = {}, leituras = {}, storageOk = true;
-  let refazendo = '';
+  let refazendo = '', buscaGlobal=false;
 
   function assuntoAtual() {
     const assuntos = catalogo[materia];
@@ -106,6 +106,7 @@ const ParnamirimFichasUI = (() => {
   function abrir(id, assunto) {
     if(!materias.includes(id))return;
     materia=id;
+    buscaGlobal=false;
     if(catalogo[id].has(assunto))ultimosAssuntos.set(id,assunto);
     ultimosAssuntos.set(id,assuntoAtual().id);
     busca='';
@@ -176,12 +177,8 @@ const ParnamirimFichasUI = (() => {
     return sugestao?.grupo;
   }
   function proximaMeta() {
-    const inicio=materias.indexOf(materia);
-    for (const id of materias.slice(inicio).concat(materias.slice(0,inicio))) {
-      const grupo=sugerir(id,id===materia?assuntoAtual():null);
-      if(grupo)return {id,grupo};
-    }
-    return null;
+    const grupo=sugerir(materia,assuntoAtual());
+    return grupo?{id:materia,grupo}:null;
   }
   function pendencias() {
     const erros=[], revisoes=[], vencidas=[], futuras=[], dia=pratica.hoje();
@@ -231,7 +228,7 @@ const ParnamirimFichasUI = (() => {
   function botaoSeguinte() {
     const prox=proximaMeta();
     if (!prox) return '<button class="pn-action" type="button" data-pnf-jump="pnf-revisoes">Ver minhas revisões ↑</button>';
-    const nome=prox.id!==materia ? ParnamirimFichasDados[prox.id].nome : prox.grupo.nome;
+      const nome=prox.grupo.nome;
     return `<button type="button" class="pn-action" data-pnf-next="${prox.grupo.id}" data-materia="${prox.id}">${progresso(prox.grupo).erros.length?'Retomar':'Próxima meta'} · ${e(nome)} →</button>`;
   }
   function botaoTreinar(grupo) {
@@ -292,7 +289,13 @@ const ParnamirimFichasUI = (() => {
     if(!consulta)return '';
     indiceBusca??=indexarBusca();
     const termos=consulta.split(/\s+/);
-    const encontrados=indiceBusca.filter(r=>termos.every(t=>r.chave.includes(t)));
+    const numero=consulta.match(/^(?:(ficha|atividade|questao)\s*)?#?0*(\d+)$/);
+    const encontrados=indiceBusca.filter(r=>{
+      if(!buscaGlobal&&r.id!==materia)return false;
+      if(!numero)return termos.every(t=>r.chave.includes(t));
+      return r.numero&&Number(r.numero)===Number(numero[2])&&
+        (!numero[1]||r.tipo===(numero[1]==='ficha'?'Ficha':'Atividade'));
+    });
     const peso=r=>{
       if(r.numero===consulta||normalizar(r.titulo)===consulta)return 0;
       if(r.tipo==='Meta')return (r.grupo.id==='planilhas-funcoes-e-graficos'&&['excel','calc'].includes(consulta))
@@ -301,7 +304,7 @@ const ParnamirimFichasUI = (() => {
     };
     const resultados=encontrados.map(r=>({...r,peso:peso(r)})).sort((a,b)=>a.peso-b.peso ||
       Number(b.id===materia)-Number(a.id===materia) || Number(a.numero||a.grupo.meta.ordem)-Number(b.numero||b.grupo.meta.ordem));
-    if(!resultados.length)return '<p role="status">Nenhum resultado nas três matérias. Tente uma palavra ou o número da ficha.</p>';
+    if(!resultados.length)return `<p role="status">Nenhum resultado ${buscaGlobal?'nas três matérias. Tente outro termo.':'em '+e(ParnamirimFichasDados[materia].nome)+'. Para ampliar a busca, marque “Todas as matérias”.'}</p>`;
     return `<p role="status">${resultados.length===1?'1 resultado':resultados.length+' resultados'}${resultados.length>30?' · Mostrando os 30 primeiros. Digite mais um termo para filtrar.':''}</p>
       <ul>${resultados.slice(0,30).map(({id,nome,grupo,tipo,titulo,item,numero})=>`<li><button type="button" data-pnf-result="${grupo.id}" data-materia="${id}" data-card="${tipo==='Ficha'?item.id:''}" data-question="${tipo==='Atividade'?item.id:''}">
         <small>${e(nome)} · ${e(grupo.nome)}</small><strong>${tipo} ${numero||grupo.meta.ordem} · ${e(titulo)}</strong></button></li>`).join('')}</ul>`;
@@ -431,17 +434,18 @@ const ParnamirimFichasUI = (() => {
     const atual = questoes.find(item=>item.id===selecao().questao) || ficha?.aplicacao || proxima || questoes.find(item=>!respostaDa(item)) || questoes[0];
     const indice = questoes.indexOf(atual);
     const rotulo=ficha?.aplicacao===atual?`Atividade da ficha ${ficha.ficha.numero}`:treino.includes(atual)?`Meta · Atividade ${indice+1} de ${treino.length}`:'Atividade extra';
-    const {titulo,dados,pistas}=pratica.separarApoio(atual.ficha);
+    const {titulo,dados}=pratica.separarApoio(atual.ficha);
+    const pista=atual.apoio?.ficha;
     return `<section class="pnf-training" aria-labelledby="pnf-training-title">
       <header class="pnf-section-heading"><h3 id="pnf-training-title" tabindex="-1">Atividades</h3><span>${acertos} de ${treino.length} ${treino.length===1?'acerto':'acertos'} na meta · ${questoes.filter(respostaDa).length} de ${questoes.length} no assunto</span></header>
       <div class="pnf-training-body">
         ${renderEscolha(questoes,atual,'questao')}
-        <h4 id="pnf-question-title" tabindex="-1"><small>${rotulo} · ${refazendo===atual.id?'Nova tentativa':'Questão autoral'}</small>${e(atual.ficha.titulo)}</h4>
+        <h4 id="pnf-question-title" tabindex="-1"><small>${e(ParnamirimFichasDados[materia].nome)} · ${rotulo} · ${refazendo===atual.id?'Nova tentativa':'Questão autoral'}</small>Atividade ${e(atual.ficha.numero)} · ${e(assunto.nome)}</h4>
         <p class="pnf-prompt">${e(atual.ficha.conceito_chave)}</p>
         ${renderBloco(titulo,dados)}
         ${renderQuestao(atual)}
-        <details class="pnf-dica"><summary>Ver pistas e roteiro de resolução</summary>${renderBloco('Pistas',pistas)}${renderProcesso(atual.ficha,'pnf-question-process')}</details>
-        ${respostaDa(atual)&&refazendo!==atual.id?`<details class="pnf-dica"><summary>Mais exemplos e dicas de prova</summary>${renderResumo(atual.ficha)}</details>`:`<p class="pnf-source">${e(atual.ficha.base_legal)}</p>`}
+        <details class="pnf-dica"><summary>Ver pistas e roteiro de resolução</summary>${pista?renderBloco('Ficha '+pista.numero+' · '+pista.titulo,[pista.conceito_chave]):''}${renderProcesso(atual.ficha,'pnf-question-process')}</details>
+        ${respostaDa(atual)&&refazendo!==atual.id&&atual.apoio?`<details class="pnf-dica"><summary>Revisar ficha ${e(atual.apoio.ficha.numero)} · ${e(atual.apoio.ficha.titulo)}</summary><p>${e(atual.apoio.ficha.conceito_chave)}</p>${renderResumo(atual.apoio.ficha)}</details>`:`<p class="pnf-source">${e(atual.ficha.base_legal)}</p>`}
         <div class="pnf-training-nav">
           <button type="button" data-pnf-training="${e(questoes[indice-1]?.id)}" ${indice===0?'disabled':''}>← Atividade anterior</button>
           <span>${indice+1} de ${questoes.length}</span>
@@ -493,7 +497,7 @@ const ParnamirimFichasUI = (() => {
     const fim=diario?.indice===6;
     const titulo=fim?'Treino concluído':diario?'Continuar treino':'Treino de hoje';
     const legenda=fim?detalhesDiario().filter(x=>x.acertou).length+' de 6 acertos · Ver resultado':
-      diario?diario.respostas.length+' de 6 respondidas':'6 questões · 2 por matéria';
+      diario?diario.respostas.length+' de 6 · Treino misto':'Treino misto · 2 por matéria';
     return `<button type="button" class="pnf-daily-open" data-pnf-daily="abrir" aria-haspopup="dialog" aria-controls="pnf-diario">
       <svg aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
         <rect x="5" y="5" width="22" height="23" rx="4"/><path d="M5 12h22M11 3v5M21 3v5M11 20l3 3 7-7"/></svg>
@@ -601,7 +605,8 @@ const ParnamirimFichasUI = (() => {
       <div class="pnf-subjects" role="group" aria-label="Escolher matéria">${renderMaterias()}</div>
       <div class="pnf-topic-picker">
         <label>Assunto<select id="pnf-assunto" data-pnf-subtopic>${assuntos.map(grupo=>`<option value="${grupo.id}" ${grupo===assunto?'selected':''}>${e(rotuloAssunto(grupo))}</option>`).join('')}</select></label>
-        <label>Buscar nas três matérias<input type="search" name="busca-parnamirim" data-pnf-search value="${e(busca)}" placeholder="Crase, juros, Excel ou número da ficha…" aria-controls="pnf-busca" autocomplete="off"></label>
+        <div><label>Buscar em <span data-pnf-escopo>${buscaGlobal?'todas as matérias':e(ParnamirimFichasDados[materia].nome)}</span><input type="search" name="busca-parnamirim" data-pnf-search value="${e(busca)}" placeholder="Assunto, ficha ou atividade…" aria-controls="pnf-busca" autocomplete="off"></label>
+        <label class="pnf-doubt"><input type="checkbox" data-pnf-global ${buscaGlobal?'checked':''}> Todas as matérias</label></div>
       </div>
       <div id="pnf-busca" class="pnf-search-results">${resultadosBusca()}</div>
       ${renderMeta(assunto,item)}
@@ -728,7 +733,11 @@ const ParnamirimFichasUI = (() => {
       if(dados.pnfResult){
         abrir(dados.materia||materia,dados.pnfResult);
         abrirFicha(dados.card||assuntoAtual().meta.ficha.id);
-        if(dados.question)selecao().questao=dados.question;
+        if(dados.question){
+          const apoio=banco.get(dados.question)?.apoio;
+          if(apoio)abrirFicha(apoio.id);
+          selecao().questao=dados.question;
+        }
         aoNavegar();
         redraw();
         irPara(dados.question?'pnf-training-title':dados.card?'pnf-title':'pnf-topic-title');
@@ -779,6 +788,12 @@ const ParnamirimFichasUI = (() => {
     });
     host.addEventListener('change',event=>{
       const campo=event.target;
+      if(campo.matches('[data-pnf-global]')){
+        buscaGlobal=campo.checked;
+        host.querySelector('[data-pnf-escopo]').textContent=buscaGlobal?'todas as matérias':ParnamirimFichasDados[materia].nome;
+        host.querySelector('#pnf-busca').innerHTML=resultadosBusca();
+        return;
+      }
       if(campo.dataset.pnfReason){
         const id=campo.dataset.pnfReason;
         campo.form.querySelector('.pnf-conselho').textContent=conselho(campo.value);

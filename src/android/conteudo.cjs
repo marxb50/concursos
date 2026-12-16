@@ -31,8 +31,7 @@ const banco={materias:ids.map(id=>({
         aplicacao:item.aplicacao?.ficha.numero||null,aula:item.aula?.[0]||null};
     });
     const questoes=grupo.questoes.map(item=>{
-      const f=item.ficha, apoio=grupo.meta.treino.includes(item)?grupo.meta.ficha:
-        grupo.teoria.find(ficha=>ficha.aplicacao===item);
+      const f=item.ficha, apoio=item.apoio;
       const {dados,pistas}=pratica.separarApoio(f);
       const correta='ABCD'.indexOf(f.cards.find(c=>c.titulo==='GABARITO').texto[0]);
       const comentario=f.cards.find(c=>c.titulo==='COMENTÁRIO'||c.titulo==='RESOLUÇÃO');

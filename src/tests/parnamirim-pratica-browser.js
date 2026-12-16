@@ -20,6 +20,9 @@ async page=>{
     await p.goto('http://127.0.0.1:8765/index.html#parnamirim');
     await conferirLargura();
     const campo=el('[data-pnf-search]');
+    await campo.fill('1701');
+    ok(await el('#pnf-busca [data-pnf-result]').count()===0,'Busca na matéria não mistura atividades');
+    await el('[data-pnf-global]').check();
     await campo.fill('excel');
     await campo.press('ArrowDown');
     ok(await el('#pnf-busca :focus').getAttribute('data-materia')==='informatica','Busca por Excel');
@@ -28,7 +31,8 @@ async page=>{
     await campo.fill('juros compostos');
     await campo.press('Enter');
     ok(await el('[data-pnf-item=ficha]').inputValue()==='matematica/1024','Busca entre matérias');
-    await campo.fill('1701');
+    await el('[data-pnf-global]').check();
+    await campo.fill('atividade 1701');
     await campo.press('Enter');
     ok(await el('[data-pnf-item=questao]').inputValue()==='informatica/1701','Buscar pelo número');
     ok(await el('.pnf-training-body > .pnf-side li').count()===4,'Células de planilha');
