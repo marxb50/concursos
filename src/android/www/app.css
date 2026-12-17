@@ -307,3 +307,7 @@ dialog::backdrop{background:#09253799}
  .hero-copy{width:62%}
  .subject .between small{font-size:.72rem}
 }
+.lesson-card h2{font-weight:950;line-height:1.22;margin:.35rem 0 .9rem;padding:.6rem .8rem;border-radius:.7rem;color:#fff;background:#142f59;border-bottom:4px solid #ffcf38}
+.lesson-notes{margin:0 -.35rem .7rem}
+.lesson-notes .fe-sheet{font-size:.98rem}
+.lesson-notes .fe-sheet .fe-body{font-size:.98em}

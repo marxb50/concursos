@@ -1,21 +1,29 @@
 # Rota Parnamirim para Android
 
-**[Baixar o APK 1.2.0 para Android](https://github.com/marxb50/concursos/releases/download/android-v1.2.0/Rota-Parnamirim.apk)** · [Ver versão e SHA-256](https://github.com/marxb50/concursos/releases/tag/android-v1.2.0) · [Auditoria](AUDITORIA.md)
+**[Baixar o APK 1.3.0 para Android](https://github.com/marxb50/concursos/releases/download/android-v1.3.0/Rota-Parnamirim.apk)** · [Ver versão e SHA-256](https://github.com/marxb50/concursos/releases/tag/android-v1.3.0) · [Auditoria](AUDITORIA.md)
 
 Se já usa uma versão anterior, instale a atualização por cima. Desinstalar ou limpar os dados pode apagar seu progresso. O histórico do site fica separado.
 
-<img src="previa/instalar.png" alt="QR Code para baixar o APK 1.2.0 no GitHub" width="196">
+<img src="previa/instalar.png" alt="QR Code para baixar o APK 1.3.0 no GitHub" width="196">
 
 Veja as telas no emulador Android 16 em [Início](previa/inicio.png), [Revisar agora](previa/revisar.png), [Jogo de pares](previa/pares.png), [Resultado](previa/resultado.png) e [Modo noturno](previa/noturno.png).
 
 ## Instalar no Galaxy S22
 
-1. No telefone, abra o link acima ou leia o QR Code na tela do computador. Confira se o download é da versão `android-v1.2.0` do repositório `marxb50/concursos` no GitHub.
+1. No telefone, abra o link acima ou leia o QR Code na tela do computador. Confira se o download é da versão `android-v1.3.0` do repositório `marxb50/concursos` no GitHub.
 2. No Galaxy, abra **Meus Arquivos → Downloads**, toque em **Rota-Parnamirim.apk** e escolha **Instalar** ou **Atualizar**.
 3. Se o Android solicitar autorização para instalar a partir de Meus Arquivos, confira o nome do arquivo e a origem antes de autorizar. Depois da instalação, você pode retirar essa autorização.
 4. Abra **Rota Parnamirim**. O aplicativo dispensa login. A primeira sessão já funciona offline.
 
 [Ajuda da Samsung sobre arquivos no Galaxy](https://www.samsung.com/br/support/mobile-devices/how-to-find-and-manage-files-on-your-samsung-galaxy-device/)
+
+## Fichas novas
+
+[Ver uma ficha no Android](previa/ficha.png) · [Ver a pegadinha e a videoaula](previa/ficha-video.png)
+
+As 1.500 questões levam a uma das 571 fichas de apoio. Abra a **lupa** na tela inicial e pesquise por uma ficha ou atividade. Experimente **2001** para pontuação, **2060** para temperatura ou **2069** para formatação condicional.
+
+Nas [71 fichas de aplicação](../auditoria-parnamirim/fichas.md), pense na resposta ao exemplo e toque em **Conferir explicação**. O quadro vermelho mostra a pegadinha. A faixa amarela resume o ponto principal. O link da videoaula abre o YouTube, e a seção de atividades leva à questão correspondente.
 
 ## Começar a estudar
 

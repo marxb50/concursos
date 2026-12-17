@@ -1,0 +1,848 @@
+[
+  {
+    "numero": "2060",
+    "categoria": "MATEMÁTICA · TEORIA",
+    "titulo": "Queda de temperatura passando pelo zero",
+    "subtitulo": "Porcentagem, juros e medidas",
+    "icone_principal": "file-text",
+    "conceito_chave": "A variação é a temperatura final menos a inicial. O tamanho da queda é o valor positivo dessa diferença em módulo.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Anote as temperaturas"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Calcule a diferença"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Verifique se a pergunta pede o módulo"
+        }
+      ],
+      "alerta_rodape": "Marque o zero e conte a distância."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Anote as temperaturas",
+        "Calcule a diferença",
+        "Verifique se a pergunta pede o módulo",
+        "Quanto caiu e qual foi a variação com sinal?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "De 6 °C para −2 °C, a variação é −2 − 6 = −8 °C."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "São 6 graus até zero e mais 2 abaixo de zero. A queda foi de 8 °C."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Quanto caiu e qual foi a variação com sinal?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "Se a pergunta pede quanto caiu, informe 8 °C. Se pede a variação com sinal, use −8 °C."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Marque o zero e conte a distância."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 1180 · Queda de temperatura passando pelo zero"
+      }
+    ],
+    "faixa_destaque": "Marque o zero e conte a distância.",
+    "como_cai": "Quanto caiu e qual foi a variação com sinal?",
+    "exemplo_rapido": "De 6 °C para −2 °C, a variação é −2 − 6 = −8 °C.",
+    "pegadinha": "Se a pergunta pede quanto caiu, informe 8 °C. Se pede a variação com sinal, use −8 °C.",
+    "passo_mental": [
+      "Anote as temperaturas",
+      "Calcule a diferença",
+      "Verifique se a pergunta pede o módulo"
+    ],
+    "lembre_rapido": [
+      "Marque o zero e conte a distância."
+    ],
+    "para_fixar": [
+      "Quanto caiu e qual foi a variação com sinal?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "1180",
+    "aula_youtube": [
+      "iJvdLqq3L4Q",
+      "Temperatura - Variação - Números inteiros - (7° Ano) Professor Wilton",
+      "Pra Tirar DEZ Professor Wilton",
+      "https://www.youtube.com/channel/UC0zV3LuT-Oacx0qK3dvRqFg",
+      283
+    ]
+  },
+  {
+    "numero": "2061",
+    "categoria": "MATEMÁTICA · TEORIA",
+    "titulo": "Produto nulo com três fatores",
+    "subtitulo": "Álgebra, equações e matrizes",
+    "icone_principal": "file-text",
+    "conceito_chave": "Um produto de números reais vale zero se pelo menos um dos fatores for zero.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Confirme o produto igual a zero"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Iguale cada fator a zero"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Confira as raízes na expressão"
+        }
+      ],
+      "alerta_rodape": "Um fator igual a zero já basta."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Confirme o produto igual a zero",
+        "Iguale cada fator a zero",
+        "Confira as raízes na expressão",
+        "Quando o produto se anula?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "Resolva (x + 2)(x − 4)(x − 7) = 0."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "De x + 2 = 0 vem −2. Os demais fatores dão 4 e 7. Cada valor zera o produto inteiro."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Quando o produto se anula?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "Não é preciso que todos os fatores sejam nulos ao mesmo tempo."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Um fator igual a zero já basta."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 1238 · Produto nulo com três fatores"
+      }
+    ],
+    "faixa_destaque": "Um fator igual a zero já basta.",
+    "como_cai": "Quando o produto se anula?",
+    "exemplo_rapido": "Resolva (x + 2)(x − 4)(x − 7) = 0.",
+    "pegadinha": "Não é preciso que todos os fatores sejam nulos ao mesmo tempo.",
+    "passo_mental": [
+      "Confirme o produto igual a zero",
+      "Iguale cada fator a zero",
+      "Confira as raízes na expressão"
+    ],
+    "lembre_rapido": [
+      "Um fator igual a zero já basta."
+    ],
+    "para_fixar": [
+      "Quando o produto se anula?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "1238",
+    "aula_youtube": [
+      "0ut3WewQW88",
+      "Equação produto igual a zero | Propriedade do produto nulo | Prof Rodrigo Ribeiro",
+      "Matemática do aluno - Prof. Rodrigo Ribeiro",
+      "https://www.youtube.com/channel/UCMUM7htFCzxSE4yvn1aQ2zg",
+      254
+    ]
+  },
+  {
+    "numero": "2062",
+    "categoria": "MATEMÁTICA · TEORIA",
+    "titulo": "Sinais das raízes na forma fatorada",
+    "subtitulo": "Álgebra, equações e matrizes",
+    "icone_principal": "file-text",
+    "conceito_chave": "Para achar a raiz de um fator linear, isole a incógnita na equação que iguala esse fator a zero.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Confirme o produto igual a zero"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Iguale cada fator a zero"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Confira as raízes na expressão"
+        }
+      ],
+      "alerta_rodape": "x + a zera em −a. x − a zera em a."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Confirme o produto igual a zero",
+        "Iguale cada fator a zero",
+        "Confira as raízes na expressão",
+        "Quando o produto se anula?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "Em (x + 6)(x − 3)(x − 8) = 0, teste o valor −6."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "O primeiro fator fica −6 + 6 = 0. Nos outros, x = 3 e x = 8 também anulam o produto."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Quando o produto se anula?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "Copiar os números com os sinais impressos nos parênteses inverte as raízes."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "x + a zera em −a. x − a zera em a."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 1239 · Sinais das raízes na forma fatorada"
+      }
+    ],
+    "faixa_destaque": "x + a zera em −a. x − a zera em a.",
+    "como_cai": "Quando o produto se anula?",
+    "exemplo_rapido": "Em (x + 6)(x − 3)(x − 8) = 0, teste o valor −6.",
+    "pegadinha": "Copiar os números com os sinais impressos nos parênteses inverte as raízes.",
+    "passo_mental": [
+      "Confirme o produto igual a zero",
+      "Iguale cada fator a zero",
+      "Confira as raízes na expressão"
+    ],
+    "lembre_rapido": [
+      "x + a zera em −a. x − a zera em a."
+    ],
+    "para_fixar": [
+      "Quando o produto se anula?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "1239",
+    "aula_youtube": [
+      "0ut3WewQW88",
+      "Equação produto igual a zero | Propriedade do produto nulo | Prof Rodrigo Ribeiro",
+      "Matemática do aluno - Prof. Rodrigo Ribeiro",
+      "https://www.youtube.com/channel/UCMUM7htFCzxSE4yvn1aQ2zg",
+      254
+    ]
+  },
+  {
+    "numero": "2063",
+    "categoria": "MATEMÁTICA · TEORIA",
+    "titulo": "Conjunto de soluções sem expandir",
+    "subtitulo": "Álgebra, equações e matrizes",
+    "icone_principal": "file-text",
+    "conceito_chave": "Se a equação já está fatorada e o lado direito é zero, reúna as raízes distintas de todos os fatores.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Confirme o produto igual a zero"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Iguale cada fator a zero"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Confira as raízes na expressão"
+        }
+      ],
+      "alerta_rodape": "Liste as raízes antes de simplificar."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Confirme o produto igual a zero",
+        "Iguale cada fator a zero",
+        "Confira as raízes na expressão",
+        "Quando o produto se anula?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "(x − 2)(x + 5)(x − 9) = 0 tem solução {−5, 2, 9}."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "Substitua cada candidato. Em todos os casos, pelo menos um parêntese se anula."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Quando o produto se anula?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "Dividir por um fator que contém x pode apagar uma solução. Dividir por x − 2, por exemplo, faria sumir a raiz 2."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Liste as raízes antes de simplificar."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 1240 · Conjunto de soluções sem expandir"
+      }
+    ],
+    "faixa_destaque": "Liste as raízes antes de simplificar.",
+    "como_cai": "Quando o produto se anula?",
+    "exemplo_rapido": "(x − 2)(x + 5)(x − 9) = 0 tem solução {−5, 2, 9}.",
+    "pegadinha": "Dividir por um fator que contém x pode apagar uma solução. Dividir por x − 2, por exemplo, faria sumir a raiz 2.",
+    "passo_mental": [
+      "Confirme o produto igual a zero",
+      "Iguale cada fator a zero",
+      "Confira as raízes na expressão"
+    ],
+    "lembre_rapido": [
+      "Liste as raízes antes de simplificar."
+    ],
+    "para_fixar": [
+      "Quando o produto se anula?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "1240",
+    "aula_youtube": [
+      "0ut3WewQW88",
+      "Equação produto igual a zero | Propriedade do produto nulo | Prof Rodrigo Ribeiro",
+      "Matemática do aluno - Prof. Rodrigo Ribeiro",
+      "https://www.youtube.com/channel/UCMUM7htFCzxSE4yvn1aQ2zg",
+      254
+    ]
+  },
+  {
+    "numero": "2064",
+    "categoria": "MATEMÁTICA · TEORIA",
+    "titulo": "Diagonal principal de matriz triangular",
+    "subtitulo": "Álgebra, equações e matrizes",
+    "icone_principal": "file-text",
+    "conceito_chave": "Uma matriz quadrada é triangular superior se todas as posições abaixo da diagonal principal forem zero. Seu determinante é o produto dos elementos da diagonal.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Verifique os zeros"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Localize a diagonal principal"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Multiplique seus elementos"
+        }
+      ],
+      "alerta_rodape": "Em cada linha, avance uma coluna."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Verifique os zeros",
+        "Localize a diagonal principal",
+        "Multiplique seus elementos",
+        "Quanto vale o determinante?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "Leia as linhas (2, 7, 4), (0, 3, 9) e (0, 0, 5)."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "Pegue o primeiro termo da primeira linha, o segundo da segunda e o terceiro da terceira. O produto é 2 × 3 × 5 = 30."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Quanto vale o determinante?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "Os números acima da diagonal não entram nesse produto. Primeiro confira os zeros abaixo."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Em cada linha, avance uma coluna."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 1267 · Diagonal principal de matriz triangular"
+      }
+    ],
+    "faixa_destaque": "Em cada linha, avance uma coluna.",
+    "como_cai": "Quanto vale o determinante?",
+    "exemplo_rapido": "Leia as linhas (2, 7, 4), (0, 3, 9) e (0, 0, 5).",
+    "pegadinha": "Os números acima da diagonal não entram nesse produto. Primeiro confira os zeros abaixo.",
+    "passo_mental": [
+      "Verifique os zeros",
+      "Localize a diagonal principal",
+      "Multiplique seus elementos"
+    ],
+    "lembre_rapido": [
+      "Em cada linha, avance uma coluna."
+    ],
+    "para_fixar": [
+      "Quanto vale o determinante?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "1267",
+    "aula_youtube": [
+      "PD8LWPVf66s",
+      "DETERMINANTE DE UMA MATRIZ TRIANGULAR",
+      "Prof. MURAKAMI - MATEMÁTICA RAPIDOLA",
+      "https://www.youtube.com/channel/UCoKv7o7GFD188FcTbhsx15w",
+      307
+    ]
+  },
+  {
+    "numero": "2065",
+    "categoria": "MATEMÁTICA · TEORIA",
+    "titulo": "Quais zeros anulam o determinante?",
+    "subtitulo": "Álgebra, equações e matrizes",
+    "icone_principal": "file-text",
+    "conceito_chave": "Em uma matriz triangular, um zero na diagonal principal torna o determinante nulo. Os zeros fora dela não bastam para isso.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Verifique os zeros"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Localize a diagonal principal"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Multiplique seus elementos"
+        }
+      ],
+      "alerta_rodape": "Localize o zero antes de tirar conclusões."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Verifique os zeros",
+        "Localize a diagonal principal",
+        "Multiplique seus elementos",
+        "Quanto vale o determinante?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "Linhas (4, 1, 6), (0, 2, 8) e (0, 0, 3)."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "A diagonal contém 4, 2 e 3. Apesar dos três zeros abaixo dela, o determinante é 24."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Quanto vale o determinante?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "Ter vários zeros não é o mesmo que ter uma linha inteira nula."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Localize o zero antes de tirar conclusões."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 1268 · Quais zeros anulam o determinante?"
+      }
+    ],
+    "faixa_destaque": "Localize o zero antes de tirar conclusões.",
+    "como_cai": "Quanto vale o determinante?",
+    "exemplo_rapido": "Linhas (4, 1, 6), (0, 2, 8) e (0, 0, 3).",
+    "pegadinha": "Ter vários zeros não é o mesmo que ter uma linha inteira nula.",
+    "passo_mental": [
+      "Verifique os zeros",
+      "Localize a diagonal principal",
+      "Multiplique seus elementos"
+    ],
+    "lembre_rapido": [
+      "Localize o zero antes de tirar conclusões."
+    ],
+    "para_fixar": [
+      "Quanto vale o determinante?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "1268",
+    "aula_youtube": [
+      "PD8LWPVf66s",
+      "DETERMINANTE DE UMA MATRIZ TRIANGULAR",
+      "Prof. MURAKAMI - MATEMÁTICA RAPIDOLA",
+      "https://www.youtube.com/channel/UCoKv7o7GFD188FcTbhsx15w",
+      307
+    ]
+  },
+  {
+    "numero": "2066",
+    "categoria": "MATEMÁTICA · TEORIA",
+    "titulo": "Produto da diagonal e ordem das operações",
+    "subtitulo": "Álgebra, equações e matrizes",
+    "icone_principal": "file-text",
+    "conceito_chave": "Em uma matriz triangular, o determinante multiplica os elementos da diagonal principal. A soma desses elementos é chamada de traço.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Verifique os zeros"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Localize a diagonal principal"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Multiplique seus elementos"
+        }
+      ],
+      "alerta_rodape": "Determinante triangular multiplica. Traço soma."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Verifique os zeros",
+        "Localize a diagonal principal",
+        "Multiplique seus elementos",
+        "Quanto vale o determinante?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "Linhas (5, 2, 1), (0, 4, 7) e (0, 0, 6)."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "O determinante vale 5 × 4 × 6 = 120. O traço vale 5 + 4 + 6 = 15."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Quanto vale o determinante?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "Uma diagonal fácil de enxergar não autoriza o atalho em toda matriz quadrada. Verifique se ela é triangular."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Determinante triangular multiplica. Traço soma."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 1269 · Produto da diagonal e ordem das operações"
+      }
+    ],
+    "faixa_destaque": "Determinante triangular multiplica. Traço soma.",
+    "como_cai": "Quanto vale o determinante?",
+    "exemplo_rapido": "Linhas (5, 2, 1), (0, 4, 7) e (0, 0, 6).",
+    "pegadinha": "Uma diagonal fácil de enxergar não autoriza o atalho em toda matriz quadrada. Verifique se ela é triangular.",
+    "passo_mental": [
+      "Verifique os zeros",
+      "Localize a diagonal principal",
+      "Multiplique seus elementos"
+    ],
+    "lembre_rapido": [
+      "Determinante triangular multiplica. Traço soma."
+    ],
+    "para_fixar": [
+      "Quanto vale o determinante?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "1269",
+    "aula_youtube": [
+      "PD8LWPVf66s",
+      "DETERMINANTE DE UMA MATRIZ TRIANGULAR",
+      "Prof. MURAKAMI - MATEMÁTICA RAPIDOLA",
+      "https://www.youtube.com/channel/UCoKv7o7GFD188FcTbhsx15w",
+      307
+    ]
+  },
+  {
+    "numero": "2067",
+    "categoria": "MATEMÁTICA · TEORIA",
+    "titulo": "Linhas proporcionais e determinante nulo",
+    "subtitulo": "Álgebra, equações e matrizes",
+    "icone_principal": "file-text",
+    "conceito_chave": "Se uma linha de uma matriz quadrada é múltipla de outra, há dependência linear e o determinante é zero.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Compare as linhas"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Teste o mesmo fator em cada coluna"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Conclua sobre o determinante"
+        }
+      ],
+      "alerta_rodape": "Compare as linhas inteiras antes de calcular."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Compare as linhas",
+        "Teste o mesmo fator em cada coluna",
+        "Conclua sobre o determinante",
+        "O que a relação entre as linhas permite concluir?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "Considere as linhas (2, 5) e (4, 10)."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "A segunda é o dobro da primeira. A conta confirma 2 × 10 − 5 × 4 = 0."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "O que a relação entre as linhas permite concluir?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "Um único par de entradas proporcionais não prova a relação. Confira todas as colunas das duas linhas."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Compare as linhas inteiras antes de calcular."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 1270 · Linhas proporcionais e determinante nulo"
+      }
+    ],
+    "faixa_destaque": "Compare as linhas inteiras antes de calcular.",
+    "como_cai": "O que a relação entre as linhas permite concluir?",
+    "exemplo_rapido": "Considere as linhas (2, 5) e (4, 10).",
+    "pegadinha": "Um único par de entradas proporcionais não prova a relação. Confira todas as colunas das duas linhas.",
+    "passo_mental": [
+      "Compare as linhas",
+      "Teste o mesmo fator em cada coluna",
+      "Conclua sobre o determinante"
+    ],
+    "lembre_rapido": [
+      "Compare as linhas inteiras antes de calcular."
+    ],
+    "para_fixar": [
+      "O que a relação entre as linhas permite concluir?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "1270",
+    "aula_youtube": [
+      "SFmv5zi9kqE",
+      "FÁCIL e RÁPIDO | PROPRIEDADES DOS DETERMINANTES",
+      "Dicasdemat Sandro Curió",
+      "https://www.youtube.com/channel/UCXBJ_Ef8qfYrwN5cY8W7ziA",
+      995
+    ]
+  },
+  {
+    "numero": "2068",
+    "categoria": "MATEMÁTICA · TEORIA",
+    "titulo": "O que define um paralelogramo?",
+    "subtitulo": "Geometria plana e espacial",
+    "icone_principal": "file-text",
+    "conceito_chave": "Um quadrilátero com os dois pares de lados opostos paralelos é um paralelogramo.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Marque os lados opostos"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Conte os pares paralelos"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Use apenas as condições dadas"
+        }
+      ],
+      "alerta_rodape": "Use só as propriedades garantidas."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Marque os lados opostos",
+        "Conte os pares paralelos",
+        "Use apenas as condições dadas",
+        "Qual classificação é garantida?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "Em ABCD, sabemos que AB é paralelo a CD e BC é paralelo a AD."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "As duas condições bastam para identificar a família dos paralelogramos."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Qual classificação é garantida?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "Não conclua que é um retângulo sem garantir ângulos retos, nem um losango sem garantir quatro lados iguais."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Use só as propriedades garantidas."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 1308 · O que define um paralelogramo?"
+      }
+    ],
+    "faixa_destaque": "Use só as propriedades garantidas.",
+    "como_cai": "Qual classificação é garantida?",
+    "exemplo_rapido": "Em ABCD, sabemos que AB é paralelo a CD e BC é paralelo a AD.",
+    "pegadinha": "Não conclua que é um retângulo sem garantir ângulos retos, nem um losango sem garantir quatro lados iguais.",
+    "passo_mental": [
+      "Marque os lados opostos",
+      "Conte os pares paralelos",
+      "Use apenas as condições dadas"
+    ],
+    "lembre_rapido": [
+      "Use só as propriedades garantidas."
+    ],
+    "para_fixar": [
+      "Qual classificação é garantida?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "1308",
+    "aula_youtube": [
+      "HQKz8YERA0c",
+      "⭕ Paralelogramos - GEOMETRIA PLANA (Aula 08)",
+      "Equaciona Com Paulo Pereira",
+      "https://www.youtube.com/channel/UCZLyNRqqp2MeFuwuZdbGDJw",
+      601
+    ]
+  }
+]

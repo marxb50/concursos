@@ -386,6 +386,27 @@ Qual data foi escolhida?
 
 Reveja a ficha 051.
 
+### Questão 415
+
+> Aos dez dias de maio, a comissão reuniu-se para definir o calendário de doações.
+>
+> Lia propôs duas datas. Após a votação, a comissão aprovou a primeira.
+>
+> Rui ficou responsável por avisar os voluntários até sexta-feira.
+>
+> Encerrada a reunião, os presentes aprovaram o registro.
+
+Qual tarefa Rui recebeu?
+
+- A) Transferir a data para maio.
+- B) Avisar os voluntários.
+- C) Redigir uma resenha.
+- D) Fazer outra votação.
+
+**Resposta B.** “Por avisar os voluntários” completa a atribuição.
+
+[Reveja a ficha 2007](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2007).
+
 ### Questão 423
 
 > Assunto: solicitação de nova via.
@@ -511,6 +532,27 @@ Para quem se recomenda a obra?
 **Resposta C.** O último trecho indica o perfil do leitor.
 
 Reveja a ficha 051.
+
+### Questão 470
+
+> Vizinhanças em silêncio reúne crônicas sobre sons que passam despercebidos.
+>
+> A autora descreve o barulho de uma chave no portão e de passos na escada.
+>
+> Os episódios são breves, mas o olhar atento faz deles histórias memoráveis.
+>
+> A leitura vale para quem gosta de descobrir detalhes do cotidiano.
+
+Qual expressão apresenta o público a que a avaliação se aplica?
+
+- A) Quem gosta de descobrir detalhes do cotidiano.
+- B) O portão que faz ruído.
+- C) A escada e seus degraus.
+- D) A autora que descreve a chave.
+
+**Resposta A.** A oração designa o leitor contemplado pela recomendação.
+
+[Reveja a ficha 2010](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2010).
 
 ### Questão 472
 
@@ -1694,6 +1736,8 @@ Leia “Os pais aguardaram na recepção. A \[equipe\] de atendimento negociou o
 
 **Resposta B.** A expressão introduz outro participante, distinto dos pais.
 
+[Reveja a ficha 2016](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2016).
+
 ### Questão 906
 
 > A equipe gravou depoimentos sobre antigas festas do bairro.
@@ -2286,6 +2330,8 @@ Leia o trecho “O evento mudou de dia, \[conforme prevê o calendário atualiza
 
 **Resposta D.** A mudança está de acordo com o calendário.
 
+[Reveja a ficha 2014](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2014).
+
 ### Questão 516
 
 Qual frase preserva a relação de sentido de “Acabaram as senhas. Portanto, o balcão encerrará a fila.”?
@@ -2361,6 +2407,8 @@ Em “O balcão abriu cedo, \[segundo\] previa a escala.”, qual opção substi
 - D) Conforme
 
 **Resposta D.** A abertura ocorreu de acordo com a escala.
+
+[Reveja a ficha 2015](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2015).
 
 ### Questão 525
 
@@ -3189,6 +3237,8 @@ Por que “contudo” aparece entre vírgulas?
 
 **Resposta A.** As vírgulas delimitam a inserção do conector adversativo.
 
+[Reveja a ficha 2001](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2001).
+
 ### Questão 329
 
 > Em dias de chuva, o pátio acumulava poças junto ao portão.
@@ -3249,6 +3299,8 @@ Qual a função das vírgulas em “A mudança, entretanto, só se justifica”?
 - D) Introduzir uma citação longa.
 
 **Resposta C.** O conector aparece inserido na oração.
+
+[Reveja a ficha 2005](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2005).
 
 ### Questão 398
 
@@ -3437,6 +3489,8 @@ Qual efeito tem a vírgula antes de “onde”?
 
 **Resposta D.** O trecho acrescenta a observação sobre a espera.
 
+[Reveja a ficha 2013](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2013).
+
 ### Questão 761
 
 Que função a vírgula, ou o par de vírgulas, tem na passagem “Rui, confirme o horário.”?
@@ -3513,6 +3567,8 @@ Que função a vírgula, ou o par de vírgulas, tem na passagem “Os livros, qu
 
 **Resposta D.** A oração acrescenta uma informação a todo o grupo referido.
 
+[Reveja a ficha 2027](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2027).
+
 ### Questão 767
 
 Que função a vírgula, ou o par de vírgulas, tem na passagem “Esse dado, porém, tem alcance limitado.”?
@@ -3523,6 +3579,8 @@ Que função a vírgula, ou o par de vírgulas, tem na passagem “Esse dado, po
 - D) Delimitar adjunto deslocado.
 
 **Resposta C.** O conector adversativo aparece inserido no período.
+
+[Reveja a ficha 2028](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2028).
 
 ### Questão 768
 
@@ -3613,6 +3671,8 @@ Escolha a pontuação que expressa a instrução. Informe que todas as fichas re
 
 **Resposta B.** A explicativa entre vírgulas abrange todo o grupo citado.
 
+[Reveja a ficha 2029](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2029).
+
 ### Questão 775
 
 Escolha a pontuação que expressa a instrução. Escreva “contudo” de forma intercalada depois do sujeito.
@@ -3623,6 +3683,8 @@ Escolha a pontuação que expressa a instrução. Escreva “contudo” de forma
 - D) A agenda contudo será, revista.
 
 **Resposta C.** O conector intercalado fica entre duas vírgulas.
+
+[Reveja a ficha 2030](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2030).
 
 ### Questão 776
 
@@ -3752,6 +3814,8 @@ Reveja a ficha 280.
 
 **Resposta B.** O trecho suplementar identifica a sala sem interromper o sentido básico.
 
+[Reveja a ficha 2031](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2031).
+
 ### Questão 786
 
 “A monitora disse: ‘A sala está pronta.’” Analise as aspas internas. Qual é a função desse sinal no trecho?
@@ -3762,6 +3826,8 @@ Reveja a ficha 280.
 - D) Indicam que o texto foi escrito no plural.
 
 **Resposta A.** A voz da monitora é reproduzida em palavras próprias.
+
+[Reveja a ficha 2032](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2032).
 
 ### Questão 787
 
@@ -3774,6 +3840,8 @@ Reveja a ficha 280.
 
 **Resposta C.** O elogio aparente se opõe à situação descrita.
 
+[Reveja a ficha 2033](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2033).
+
 ### Questão 788
 
 “Eu ia enviar a ficha, mas...” Analise as reticências. Qual é a função desse sinal no trecho?
@@ -3785,6 +3853,8 @@ Reveja a ficha 280.
 
 **Resposta B.** O fim fica em aberto.
 
+[Reveja a ficha 2034](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2034).
+
 ### Questão 789
 
 “Quando as inscrições terminam?” Analise a interrogação. Qual é a função desse sinal no trecho?
@@ -3795,6 +3865,8 @@ Reveja a ficha 280.
 - D) Abre discurso indireto livre.
 
 **Resposta A.** O enunciado solicita diretamente uma informação.
+
+[Reveja a ficha 2035](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2035).
 
 ### Questão 790
 
@@ -3827,6 +3899,8 @@ A que servem as vírgulas em “A transcrição, porém, facilitou…”?
 - D) Isolam o sujeito da oração.
 
 **Resposta A.** O advérbio conjuntivo aparece deslocado dentro da oração.
+
+[Reveja a ficha 2055](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2055).
 
 ### Questão 919
 
@@ -3888,6 +3962,8 @@ Que efeito tem a pontuação na terceira parte?
 - D) Separa o sujeito “Iara” de “brincou”.
 
 **Resposta C.** Aspas e vírgula enquadram a citação junto do verbo de fala.
+
+[Reveja a ficha 2056](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2056).
 
 ### Questão 946
 
@@ -4294,6 +4370,8 @@ Reveja a ficha 193.
 - D) Escreveram o folheto novamente, com ajustes.
 
 **Resposta D.** O prefixo re- sugere repetição da escrita.
+
+[Reveja a ficha 2058](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2058).
 
 ### Questão 997
 
@@ -5071,6 +5149,8 @@ Complete no tempo indicado e conforme a norma-padrão. Vossa Senhoria \_\_\_ o p
 
 **Resposta B.** O pronome de tratamento pede terceira pessoa do singular.
 
+[Reveja a ficha 2017](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2017).
+
 ### Questão 614
 
 Complete no tempo indicado e conforme a norma-padrão. Eu e Lia \_\_\_ o texto hoje. (revisar, presente)
@@ -5146,6 +5226,8 @@ Complete no tempo indicado e conforme a norma-padrão. Fui eu que \_\_\_ os hor�
 - D) organizou
 
 **Resposta A.** Com “que”, a forma concorda com o antecedente “eu”.
+
+[Reveja a ficha 2018](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2018).
 
 ### Questão 620
 
@@ -5248,6 +5330,8 @@ Complete no tempo indicado e conforme a norma-padrão. Mais de um servidor \_\_\
 - D) confere
 
 **Resposta A.** Na leitura distributiva apresentada, “mais de um” pede singular.
+
+[Reveja a ficha 2019](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2019).
 
 ### Questão 628
 
@@ -5703,6 +5787,8 @@ Escolha o termo que completa a construção solicitada. O resultado depende \_\_
 
 **Resposta B.** “Depender de” mais artigo a produz “da”.
 
+[Reveja a ficha 2020](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2020).
+
 ### Questão 670
 
 Escolha o termo que completa a construção solicitada. A equipe confia \_\_\_ resultado da conferência.
@@ -5713,6 +5799,8 @@ Escolha o termo que completa a construção solicitada. A equipe confia \_\_\_ r
 - D) do
 
 **Resposta B.** “Confiar em” com artigo o produz “no”.
+
+[Reveja a ficha 2021](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2021).
 
 ### Questão 671
 
@@ -5920,6 +6008,8 @@ Complete com a, as, à ou às. A oficina ocorrerá daqui \_\_\_ três dias.
 
 **Resposta A.** Em distância de tempo futuro, usa-se a.
 
+[Reveja a ficha 2022](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2022).
+
 ### Questão 687
 
 Complete com a, as, à ou às. Tomaram providências \_\_\_ tarde, durante esse turno.
@@ -6009,6 +6099,8 @@ Selecione a análise correta. “Entreguei o papel a minha colega” e “Entreg
 
 **Resposta B.** Antes de possessivo adjetivo feminino, o artigo e a fusão podem ser facultativos.
 
+[Reveja a ficha 2023](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2023).
+
 ### Questão 694
 
 Selecione a análise correta. “Fui a Brasília.” Qual teste é compatível com a leitura usual?
@@ -6020,6 +6112,8 @@ Selecione a análise correta. “Fui a Brasília.” Qual teste é compatível c
 
 **Resposta D.** O uso comum sem artigo após de também permite a sem fusão após ir.
 
+[Reveja a ficha 2024](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2024).
+
 ### Questão 695
 
 Selecione a análise correta. “Fui à Bahia.” Qual combinação explica a crase?
@@ -6030,6 +6124,8 @@ Selecione a análise correta. “Fui à Bahia.” Qual combinação explica a cr
 - D) Vou a + o Bahia.
 
 **Resposta B.** “Bahia” usualmente vem com artigo feminino nesse uso.
+
+[Reveja a ficha 2025](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2025).
 
 ### Questão 696
 
@@ -6080,6 +6176,8 @@ Selecione a análise correta. “Fui até a entrada” e “Fui até à entrada�
 - D) Apenas a segunda, pois até sempre exige crase.
 
 **Resposta A.** Após até, pode haver a preposição a adicional, com fusão ao artigo.
+
+[Reveja a ficha 2026](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2026).
 
 ### Questão 700
 
@@ -6158,25 +6256,6 @@ Em “é interceptada pelas copas”, quem realiza a ação?
 **Resposta B.** “Pelas copas” apresenta o agente da passiva.
 
 Reveja a ficha 220.
-
-### Questão 415
-
-> Aos dez dias de maio, a comissão reuniu-se para definir o calendário de doações.
->
-> Lia propôs duas datas. Após a votação, a comissão aprovou a primeira.
->
-> Rui ficou responsável por avisar os voluntários até sexta-feira.
->
-> Encerrada a reunião, os presentes aprovaram o registro.
-
-Qual tarefa Rui recebeu?
-
-- A) Transferir a data para maio.
-- B) Avisar os voluntários.
-- C) Redigir uma resenha.
-- D) Fazer outra votação.
-
-**Resposta B.** “Por avisar os voluntários” completa a atribuição.
 
 ### Questão 561
 
@@ -6565,25 +6644,6 @@ Em “explica em que situações existe empréstimo de material”, o que a ora�
 **Resposta B.** A oração contém o conteúdo explicado: em quais situações há empréstimo.
 
 Reveja a ficha 228.
-
-### Questão 470
-
-> Vizinhanças em silêncio reúne crônicas sobre sons que passam despercebidos.
->
-> A autora descreve o barulho de uma chave no portão e de passos na escada.
->
-> Os episódios são breves, mas o olhar atento faz deles histórias memoráveis.
->
-> A leitura vale para quem gosta de descobrir detalhes do cotidiano.
-
-Qual expressão apresenta o público a que a avaliação se aplica?
-
-- A) Quem gosta de descobrir detalhes do cotidiano.
-- B) O portão que faz ruído.
-- C) A escada e seus degraus.
-- D) A autora que descreve a chave.
-
-**Resposta A.** A oração designa o leitor contemplado pela recomendação.
 
 ### Questão 476
 
@@ -7786,6 +7846,8 @@ A explicação do terceiro trecho se baseia sobretudo em quê?
 
 **Resposta A.** A infiltração é relacionada à existência de espaços no solo.
 
+[Reveja a ficha 2002](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2002).
+
 ### Questão 344
 
 > No trecho sem árvores, o sol atinge toda a calçada ao meio-dia.
@@ -7804,6 +7866,8 @@ Qual cadeia explica a melhora possível?
 - D) O piso aquece mais, a energia some e as copas secam.
 
 **Resposta C.** O segundo e o terceiro trechos apresentam esse encadeamento.
+
+[Reveja a ficha 2004](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2004).
 
 ### Questão 364
 
@@ -8183,6 +8247,8 @@ Qual trecho expressa diretamente uma avaliação positiva dos episódios narrado
 
 **Resposta B.** O pronome “deles” retoma “episódios”. O adjetivo “memoráveis” revela a avaliação positiva do resenhista.
 
+[Reveja a ficha 2009](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2009).
+
 ### Questão 500
 
 > À redação, li a notícia sobre os novos pontos da linha do bairro.
@@ -8457,6 +8523,8 @@ Que traço ajuda a reconhecer uma crônica nesse exemplo?
 - D) Uma série de ordens sem narrador.
 
 **Resposta A.** O episódio comum ganha perspectiva subjetiva e bem-humorada.
+
+[Reveja a ficha 2012](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2012).
 
 ### Questão 491
 
@@ -9795,6 +9863,8 @@ Que efeito tem “por si só”?
 
 **Resposta D.** A expressão impede que o dado seja tomado como medida suficiente.
 
+[Reveja a ficha 2003](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2003).
+
 ### Questão 356
 
 > Uma unidade passou a entregar senhas para o dia inteiro logo cedo.
@@ -9834,6 +9904,8 @@ Que palavra pode substituir “só” em “só se justifica se houver equipe di
 - D) Somente.
 
 **Resposta D.** O advérbio restringe a justificativa à existência de equipe.
+
+[Reveja a ficha 2006](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2006).
 
 ### Questão 551
 
@@ -10364,6 +10436,8 @@ Que grafia preserva o padrão do prefixo “ex-” com sentido de anterioridade?
 
 **Resposta B.** O prefixo “ex-” com esse valor se escreve com hífen.
 
+[Reveja a ficha 2008](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2008).
+
 ### Questão 480
 
 > Abra a página de inscrição e selecione a atividade desejada.
@@ -10382,6 +10456,8 @@ Qual grafia identifica o símbolo dos campos?
 - D) Asterísquo.
 
 **Resposta C.** A forma padrão é “asterisco”, sem acento gráfico.
+
+[Reveja a ficha 2011](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2011).
 
 ### Questão 801
 
@@ -10758,6 +10834,8 @@ A coordenação confirmou que o aviso estava correto. Que verbo significa confir
 
 **Resposta D.** Ratificar significa confirmar algo já declarado. Retificar é fazer uma correção.
 
+[Reveja a ficha 2036](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2036).
+
 ### Questão 830
 
 Qual forma completa a frase no sentido indicado? O setor precisou \_\_\_ o nome que estava errado.
@@ -10768,6 +10846,8 @@ Qual forma completa a frase no sentido indicado? O setor precisou \_\_\_ o nome 
 - D) ressarcir
 
 **Resposta A.** Retificar é corrigir.
+
+[Reveja a ficha 2037](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2037).
 
 ### Questão 831
 
@@ -10780,6 +10860,8 @@ Qual forma completa a frase no sentido indicado? A equipe respondeu com \_\_\_, 
 
 **Resposta D.** Discrição indica reserva e cuidado.
 
+[Reveja a ficha 2038](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2038).
+
 ### Questão 832
 
 Qual forma completa a frase no sentido indicado? O mapa traz uma \_\_\_ detalhada das salas.
@@ -10790,6 +10872,8 @@ Qual forma completa a frase no sentido indicado? O mapa traz uma \_\_\_ detalhad
 - D) descrição
 
 **Resposta D.** Descrição apresenta características.
+
+[Reveja a ficha 2039](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2039).
 
 ### Questão 833
 
@@ -10802,6 +10886,8 @@ Qual forma completa a frase no sentido indicado? A turma vai \_\_\_ a consultar 
 
 **Resposta B.** Aprender indica adquirir conhecimento. Depois de “vai”, use infinitivo.
 
+[Reveja a ficha 2040](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2040).
+
 ### Questão 834
 
 Qual forma completa a frase no sentido indicado? Após decisão judicial, os agentes precisaram \_\_\_ a carga.
@@ -10812,6 +10898,8 @@ Qual forma completa a frase no sentido indicado? Após decisão judicial, os age
 - D) apreender
 
 **Resposta D.** Apreender significa tomar ou recolher sob autoridade.
+
+[Reveja a ficha 2041](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2041).
 
 ### Questão 835
 
@@ -10824,6 +10912,8 @@ Qual forma completa a frase no sentido indicado? O cabo tem três metros de \_\_
 
 **Resposta B.** Comprimento é medida de extensão.
 
+[Reveja a ficha 2042](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2042).
+
 ### Questão 836
 
 Qual forma completa a frase no sentido indicado? Joana enviou um \_\_\_ ao colega pela conquista.
@@ -10834,6 +10924,8 @@ Qual forma completa a frase no sentido indicado? Joana enviou um \_\_\_ ao coleg
 - D) comprimento
 
 **Resposta C.** Cumprimento pode significar saudação.
+
+[Reveja a ficha 2043](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2043).
 
 ### Questão 837
 
@@ -10846,6 +10938,8 @@ O segundo projeto seria melhor \_\_\_ respeitasse o custo estimado. Que palavra 
 
 **Resposta D.** A conjunção “se” introduz a condição de respeitar o custo estimado.
 
+[Reveja a ficha 2044](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2044).
+
 ### Questão 838
 
 Qual forma completa a frase no sentido indicado? Anote o protocolo, \_\_\_ talvez não encontre o pedido.
@@ -10856,6 +10950,8 @@ Qual forma completa a frase no sentido indicado? Anote o protocolo, \_\_\_ talve
 - D) senaõ
 
 **Resposta B.** “Senão” equivale a “caso contrário”.
+
+[Reveja a ficha 2045](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2045).
 
 ### Questão 839
 
@@ -10868,6 +10964,8 @@ Complete com a conjunção condicional “se” e a negação. \_\_\_ houver ret
 
 **Resposta B.** A construção combina a conjunção “se” com a negação “não”.
 
+[Reveja a ficha 2046](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2046).
+
 ### Questão 840
 
 Qual forma completa a frase no sentido indicado? O relatório trouxe uma \_\_\_ de possibilidades para reduzir o tempo.
@@ -10878,6 +10976,8 @@ Qual forma completa a frase no sentido indicado? O relatório trouxe uma \_\_\_ 
 - D) lisa
 
 **Resposta B.** Lista é uma série de itens. Listra é uma faixa estreita.
+
+[Reveja a ficha 2047](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2047).
 
 ### Questão 871
 
@@ -10929,6 +11029,8 @@ Selecione a grafia padrão para completar. O auxiliar atuou como \_\_\_ do guia.
 
 **Resposta C.** O prefixo co- une-se a autor.
 
+[Reveja a ficha 2050](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2050).
+
 ### Questão 875
 
 Selecione a grafia padrão para completar. A \_\_\_ fica próxima ao terminal.
@@ -10940,6 +11042,8 @@ Selecione a grafia padrão para completar. A \_\_\_ fica próxima ao terminal.
 
 **Resposta B.** O prefixo terminado em o se junta à base iniciada por e.
 
+[Reveja a ficha 2051](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2051).
+
 ### Questão 876
 
 Selecione a grafia padrão para completar. O \_\_\_ abriu a reunião.
@@ -10950,6 +11054,8 @@ Selecione a grafia padrão para completar. O \_\_\_ abriu a reunião.
 - D) vize-presidente
 
 **Resposta A.** Na formação com vice-, mantém-se o hífen.
+
+[Reveja a ficha 2052](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2052).
 
 ### Questão 877
 
@@ -10988,6 +11094,8 @@ Selecione a grafia padrão para completar. O portão permaneceu \_\_\_.
 
 **Resposta A.** O prefixo termina em i e a base começa em a.
 
+[Reveja a ficha 2053](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2053).
+
 ### Questão 880
 
 Selecione a grafia padrão para completar. A \_\_\_ da associação fez um depoimento.
@@ -10998,6 +11106,8 @@ Selecione a grafia padrão para completar. A \_\_\_ da associação fez um depoi
 - D) ex presidente
 
 **Resposta A.** “Ex-” com o valor de cargo anterior usa hífen.
+
+[Reveja a ficha 2054](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2054).
 
 ### Questão 960
 
@@ -11018,6 +11128,8 @@ Qual forma mantém a grafia padrão do verbo usado no final?
 
 **Resposta B.** A grafia é “comparecer”, com c antes de e.
 
+[Reveja a ficha 2057](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2057).
+
 ### Questão 990
 
 > A biblioteca distribuiu pequenos pacotes de sementes com instruções de plantio.
@@ -11036,6 +11148,8 @@ Qual forma mantém a escrita padrão do infinitivo?
 - D) Reescrever.
 
 **Resposta D.** Na formação do verbo do trecho, usa-se “reescrever”.
+
+[Reveja a ficha 2059](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2059).
 
 ## Tonicidade e acentuação
 
@@ -11357,6 +11471,8 @@ Qual forma completa corretamente a passagem? O \_\_\_ precisou ser remarcado.
 
 **Resposta A.** O encontro oo não leva circunflexo na grafia atual.
 
+[Reveja a ficha 2048](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2048).
+
 ### Questão 864
 
 Qual forma completa corretamente a passagem? Eles \_\_\_ crônicas antigas durante a aula.
@@ -11367,6 +11483,8 @@ Qual forma completa corretamente a passagem? Eles \_\_\_ crônicas antigas duran
 - D) léem
 
 **Resposta C.** A terceira pessoa do plural de “ler” ficou sem circunflexo.
+
+[Reveja a ficha 2049](https://marxb50.github.io/concursos/#parnamirim/estudo/portugues/ficha-2049).
 
 ### Questão 865
 

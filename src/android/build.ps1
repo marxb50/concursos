@@ -38,7 +38,7 @@ if (!(Test-Path -LiteralPath $passwordFile)) { throw 'Arquivo de senha da assina
 Copy-Item -Path (Join-Path $web '*') -Destination (Join-Path $work 'bundle/assets') -Recurse -Force
 & "$tools/aapt2.exe" compile --dir $res -o "$work/resources.zip"
 if ($LASTEXITCODE -ne 0) { throw 'Falha ao compilar recursos.' }
-& "$tools/aapt2.exe" link -I $platform --manifest "$androidRoot/nativo/AndroidManifest.xml" --java "$work/generated" --min-sdk-version 26 --target-sdk-version 36 --version-code 3 --version-name '1.2.0' -o "$work/unsigned.apk" "$work/resources.zip"
+& "$tools/aapt2.exe" link -I $platform --manifest "$androidRoot/nativo/AndroidManifest.xml" --java "$work/generated" --min-sdk-version 26 --target-sdk-version 36 --version-code 4 --version-name '1.3.0' -o "$work/unsigned.apk" "$work/resources.zip"
 if ($LASTEXITCODE -ne 0) { throw 'Falha ao empacotar recursos.' }
 & "$jdk/bin/javac.exe" -encoding UTF-8 -source 8 -target 8 -bootclasspath $platform -d "$work/classes" $src "$work/generated/br/com/memoriaviva/parnamirim/R.java"
 if ($LASTEXITCODE -ne 0) { throw 'Falha ao compilar Java.' }

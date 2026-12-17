@@ -162,7 +162,7 @@ const ProfessorCore = (() => {
       part('Conceito principal',ficha.conceito_chave),
       part('Exemplo',exemplo.texto),
       ...reflect('Qual pista do exemplo ajuda a aplicar a ideia da ficha?',pista.texto),
-      part('Compare com outro caso',tema.texto+'. '+comparacao.texto+' '+observacao.texto),
+      ficha.atividade?part('Para fixar',ficha.faixa_destaque):part('Compare com outro caso',tema.texto+'. '+comparacao.texto+' '+observacao.texto),
       part('Na hora da prova',ficha.pegadinha+' '+ficha.como_cai)
     ]);
   }

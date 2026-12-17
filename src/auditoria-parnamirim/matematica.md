@@ -753,6 +753,8 @@ A temperatura caiu de 4 °C para −5 °C. Qual é o tamanho da queda?
 
 **Resposta A.** A diferença na reta é 4 − (−5) = 9.
 
+[Reveja a ficha 2060](https://marxb50.github.io/concursos/#parnamirim/estudo/matematica/ficha-2060).
+
 ### Questão 1181
 
 Converta 0,2 m² para cm².
@@ -1507,6 +1509,8 @@ Quais soluções reais satisfazem (x + 9)(x − 12)(x − 15) = 0?
 
 **Resposta B.** Um produto é zero quando algum fator se anula. As raízes são −9, 12 e 15.
 
+[Reveja a ficha 2061](https://marxb50.github.io/concursos/#parnamirim/estudo/matematica/ficha-2061).
+
 ### Questão 1239
 
 Quais soluções reais satisfazem (x + 10)(x − 13)(x − 16) = 0?
@@ -1518,6 +1522,8 @@ Quais soluções reais satisfazem (x + 10)(x − 13)(x − 16) = 0?
 
 **Resposta C.** Um produto é zero quando algum fator se anula. As raízes são −10, 13 e 16.
 
+[Reveja a ficha 2062](https://marxb50.github.io/concursos/#parnamirim/estudo/matematica/ficha-2062).
+
 ### Questão 1240
 
 Quais soluções reais satisfazem (x + 11)(x − 14)(x − 17) = 0?
@@ -1528,6 +1534,8 @@ Quais soluções reais satisfazem (x + 11)(x − 14)(x − 17) = 0?
 - D) {−17, −14, 11}
 
 **Resposta C.** Um produto é zero quando algum fator se anula. As raízes são −11, 14 e 17.
+
+[Reveja a ficha 2063](https://marxb50.github.io/concursos/#parnamirim/estudo/matematica/ficha-2063).
 
 ### Questão 1241
 
@@ -2004,6 +2012,8 @@ Qual é o determinante da matriz triangular indicada nas três linhas?
 
 **Resposta A.** Em matriz triangular, multiplique os elementos da diagonal: 8 × 1 × 17 = 136.
 
+[Reveja a ficha 2064](https://marxb50.github.io/concursos/#parnamirim/estudo/matematica/ficha-2064).
+
 ### Questão 1268
 
 > Linha 1: (9, 5, 2)
@@ -2020,6 +2030,8 @@ Qual é o determinante da matriz triangular indicada nas três linhas?
 - D) 18
 
 **Resposta B.** Em matriz triangular, multiplique os elementos da diagonal: 9 × 2 × 19 = 342.
+
+[Reveja a ficha 2065](https://marxb50.github.io/concursos/#parnamirim/estudo/matematica/ficha-2065).
 
 ### Questão 1269
 
@@ -2038,6 +2050,8 @@ Qual é o determinante da matriz triangular indicada nas três linhas?
 
 **Resposta D.** Em matriz triangular, multiplique os elementos da diagonal: 10 × 3 × 21 = 630.
 
+[Reveja a ficha 2066](https://marxb50.github.io/concursos/#parnamirim/estudo/matematica/ficha-2066).
+
 ### Questão 1270
 
 Uma matriz quadrada tem a segunda linha igual ao triplo da primeira. Qual é o determinante?
@@ -2048,6 +2062,8 @@ Uma matriz quadrada tem a segunda linha igual ao triplo da primeira. Qual é o d
 - D) 0
 
 **Resposta D.** As duas linhas são linearmente dependentes. O determinante se anula.
+
+[Reveja a ficha 2067](https://marxb50.github.io/concursos/#parnamirim/estudo/matematica/ficha-2067).
 
 ## Perímetros, áreas e volumes
 
@@ -5368,6 +5384,8 @@ Um quadrilátero tem dois pares de lados opostos paralelos. O que se garante?
 - D) Tem apenas dois ângulos retos.
 
 **Resposta B.** A condição define paralelogramo. Os lados podem ter comprimentos diferentes.
+
+[Reveja a ficha 2068](https://marxb50.github.io/concursos/#parnamirim/estudo/matematica/ficha-2068).
 
 ### Questão 1309
 

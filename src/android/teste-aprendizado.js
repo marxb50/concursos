@@ -29,7 +29,9 @@ async page=>{
     click('back');click('tab:inicio');
     for(const g of grupos){
       click('materia:'+g.m);click('grupo:'+g.id);width();
-      ok(document.querySelectorAll('#aulas a').length===g.aulas.length&&g.aulas.length,'Aulas');
+      const aulas=g.aulas.filter(a=>!a.especifica||a.id===F[g.principal].aula);
+      const links=[...document.querySelectorAll('#aulas a')].map(a=>new URL(a.href).searchParams.get('v'));
+      ok(links.length===aulas.length&&aulas.length&&aulas.every(a=>links.includes(a.id)),'Aulas de '+g.id);
       click('marcar:fim');click('praticar:'+g.principal);
       for(const id of g.treino){
         ok(tela().j.ids[tela().j.i]===id,'Ordem da meta');

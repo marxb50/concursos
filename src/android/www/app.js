@@ -133,7 +133,7 @@ function busca(){
  return topbar(m?'Buscar em '+m.nome:'Buscar nas matérias')+`<main><label class="search">${icon('search')}<input type="search" aria-label="Busca" id="query" enterkeyhint="search" value="${e(t)}" placeholder="Assunto ou número…" autocomplete="off"></label>${m?bt('ampliar','Buscar em todas as matérias','plain wide'):''}<div id="matches">${resultados(t)}</div></main>`;
 }
 function aulas(g,f){
- const lista=g.aulas.slice().sort((a,b)=>Number(b.id===f.aula)-Number(a.id===f.aula));
+ const lista=g.aulas.filter(a=>!a.especifica||a.id===f.aula).sort((a,b)=>Number(b.id===f.aula)-Number(a.id===f.aula));
  return `<div id="aulas">${titulo('Aulas no YouTube')}<div class="list">${lista.map(a=>`<a class="row" href="https://www.youtube.com/watch?v=${a.id}"><span class="yt">${icon('video',24)}</span><span class="grow"><strong>${e(a.titulo)}</strong><small>${e(a.canal)} · ${Math.floor(a.segundos/60)} min</small></span>${icon('exit',17)}</a>`).join('')}</div><p class="note">Os vídeos abrem fora do app e precisam de internet.</p></div>`;
 }
 function listaFichas(g){
@@ -144,7 +144,6 @@ function ler(f){
  const ids=principal?g.treino:f.aplicacao?[f.aplicacao]:[];
  const n=ids.filter(acertou).length,feito=metaFeita(g);
  const proximo=m.assuntos.slice(g.ordem).find(x=>!metaFeita(x))||m.assuntos.find(x=>!metaFeita(x));
- const parte=(k,v)=>`<div class="expl"><b>${e(k)}</b><p>${e(v)}</p></div>`;
  return topbar(m.nome,mini('buscar','search','Buscar'))+`<main class="${m.id} lesson">
  <div class="over">ASSUNTO ${pad(g.ordem)} DE ${m.assuntos.length}</div>
  <h1>${e(g.nome)}</h1>
@@ -152,18 +151,14 @@ function ler(f){
  <article class="panel lesson-card">
  <div class="between"><span class="over">${principal?'FICHA DA META':'FICHA EXTRA'} · ${f.id}</span>${bt('favorita:'+f.id,icon('pin',21,S.favoritas[f.id]?'currentColor':'none'),'mini',S.favoritas[f.id]?'Remover dos favoritos':'Guardar nos favoritos')}</div>
  <h2>${e(f.titulo)}</h2>
- <p class="concept">${e(f.conceito)}</p>
- <div class="example">${parte('Exemplo',f.exemplo)}</div>
- <details><summary>Como resolver</summary>${f.passos.map((x,i)=>parte((i+1)+'. '+x.titulo,x.sub)).join('')}${parte('Na prova',f.comoCai)}${parte('Atenção',f.alerta)}</details>
- <details><summary>Mais exemplos e pegadinhas</summary>${f.cards.slice(1).map(c=>parte(c.titulo,c.texto)).join('')}${parte('Pegadinha',f.pegadinha)}</details>
- <details><summary>Para memorizar</summary>${parte(f.lateral.titulo,f.lateral.itens.join(' '))}${parte('Lembre destes pontos',f.lembrar.join(' · '))}</details>
+ <div class="lesson-notes">${FichaEstudo.render(f,g.aulas.find(a=>a.id===f.aula),e)}</div>
  <div class="pair read">${bt('marcar:lido',icon('review',18)+'<span>Lido<small>Rever depois</small></span>','choice '+(status==='lido'?'active':''))}${bt('marcar:fim',icon('ok',18)+'<span>Finalizado<small>Já entendi</small></span>','choice '+(status==='fim'?'active':''))}</div>
  <div class="between booknav">${bt('trocar:-1',icon('prev',17)+'Anterior','textbtn','Ficha anterior',ix===0)}${bt('lista:'+g.id,'Ver fichas','textbtn')}${bt('trocar:1','Próxima'+seta,'textbtn','Próxima ficha',ix===g.fichas.length-1)}</div>
  </article>
  <section id="atividades">
  ${titulo('Atividades',ids.length?tag('ok',n+'/'+ids.length):'')}
  <div class="panel">
- <b>${principal?e(g.objetivo):ids.length?'Aplique o que você leu':'Prática geral do assunto'}</b>
+ <b>${principal?e(g.objetivo):ids.length?'Atividade '+ids[0]+' desta ficha':'Prática geral do assunto'}</b>
  ${principal?`<p class="muted">${feito?'Meta concluída!':n===ids.length?'Finalize a ficha quando entender o conteúdo.':'Para concluir a meta, finalize a ficha e acerte '+(ids.length===1?'a questão.':'as '+ids.length+' questões.')}</p>`:''}
  ${bt('praticar:'+f.id,icon('game')+(ids.length?(n===ids.length?'Refazer ':'Praticar ')+qt(ids.length):'Treinar 5 questões'),'primary')}
  ${feito&&principal&&proximo?bt('grupo:'+proximo.id,'Próxima meta '+seta,'plain wide'):''}
@@ -271,7 +266,7 @@ function config(){
  <p>Agente Administrativo • Prefeitura de Parnamirim, RN</p>
  <p>Estudo independente baseado na prova de 2015. As questões do app são autorais. Confira o edital da sua seleção para saber o conteúdo exigido.</p>
  <p>As fichas e os treinos funcionam offline. O progresso fica neste app, neste aparelho. Desinstalar apaga os dados locais.</p>
- ${linkProva()}<small>Versão 1.2.0 · Fonte Nunito, SIL OFL 1.1</small></div></main>`;
+ ${linkProva()}<small>Versão 1.3.0 · Fonte Nunito, SIL OFL 1.1</small></div></main>`;
 }
 function pratica(j){
  const q=Q[j.ids[j.i]],m=M[q.m],r=j.feitas[j.i],sim=j.tipo==='sim',ultima=j.i===j.ids.length-1;

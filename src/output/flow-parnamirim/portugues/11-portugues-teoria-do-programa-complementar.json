@@ -1,0 +1,5548 @@
+[
+  {
+    "numero": "2001",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Contudo no meio da oração",
+    "subtitulo": "Pontuação e efeitos de sentido",
+    "icone_principal": "file-text",
+    "conceito_chave": "Quando interrompe a oração, o conector de oposição fica entre duas vírgulas.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Localize o conector"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Leia sem a intercalação"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Reponha as duas vírgulas"
+        }
+      ],
+      "alerta_rodape": "Retirou o conector, retirou o par."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Localize o conector",
+        "Leia sem a intercalação",
+        "Reponha as duas vírgulas",
+        "Qual é a frase sem o conector?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "A proposta, contudo, exige prazo."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "Retire “contudo”. Restam o sujeito “a proposta” e o predicado “exige prazo”."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Qual é a frase sem o conector?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "Uma vírgula solitária deixaria o sujeito separado do verbo."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Retirou o conector, retirou o par."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 309 · Contudo no meio da oração"
+      }
+    ],
+    "faixa_destaque": "Retirou o conector, retirou o par.",
+    "como_cai": "Qual é a frase sem o conector?",
+    "exemplo_rapido": "A proposta, contudo, exige prazo.",
+    "pegadinha": "Uma vírgula solitária deixaria o sujeito separado do verbo.",
+    "passo_mental": [
+      "Localize o conector",
+      "Leia sem a intercalação",
+      "Reponha as duas vírgulas"
+    ],
+    "lembre_rapido": [
+      "Retirou o conector, retirou o par."
+    ],
+    "para_fixar": [
+      "Qual é a frase sem o conector?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "309",
+    "aula_youtube": [
+      "A8T9whvEFCU",
+      "Conjunções adversativas e o uso da vírgula | Profª Jacqueline Vieira",
+      "Prof. Raphael Reis | O Mago da Redação",
+      "https://www.youtube.com/channel/UCWvQpiDDhWzYgmDr0zfGQIw",
+      95
+    ]
+  },
+  {
+    "numero": "2002",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "O motivo de um fenômeno",
+    "subtitulo": "Tipos e sequências de texto",
+    "icone_principal": "file-text",
+    "conceito_chave": "Uma explicação causal apresenta o fato e o motivo que permite compreendê-lo.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Reconheça o efeito"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Pergunte pelo motivo"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Confira a ordem dos fatos"
+        }
+      ],
+      "alerta_rodape": "Pergunte “por quê?” ao fato."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Reconheça o efeito",
+        "Pergunte pelo motivo",
+        "Confira a ordem dos fatos",
+        "Qual é a causa do resultado?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "O vidro embaçou porque o vapor se condensou."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "Pergunte por que o vidro embaçou. A condensação do vapor explica o embaçamento."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Qual é a causa do resultado?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "Um evento vir antes de outro não prova uma relação de causa."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Pergunte “por quê?” ao fato."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 322 · O motivo de um fenômeno"
+      }
+    ],
+    "faixa_destaque": "Pergunte “por quê?” ao fato.",
+    "como_cai": "Qual é a causa do resultado?",
+    "exemplo_rapido": "O vidro embaçou porque o vapor se condensou.",
+    "pegadinha": "Um evento vir antes de outro não prova uma relação de causa.",
+    "passo_mental": [
+      "Reconheça o efeito",
+      "Pergunte pelo motivo",
+      "Confira a ordem dos fatos"
+    ],
+    "lembre_rapido": [
+      "Pergunte “por quê?” ao fato."
+    ],
+    "para_fixar": [
+      "Qual é a causa do resultado?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "322",
+    "aula_youtube": [
+      "u3pbYzIJvCY",
+      "📌 Diferença entre Causa e Consequência [Prof. Alda]",
+      "Professora Alda",
+      "https://www.youtube.com/channel/UCNFDKRC5TN7crAeaiRTpQLg",
+      342
+    ]
+  },
+  {
+    "numero": "2003",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "O limite de “por si só”",
+    "subtitulo": "Advérbios, preposições, conjunções e interjeições",
+    "icone_principal": "file-text",
+    "conceito_chave": "A expressão põe em foco o que algo permite concluir quando considerado isoladamente.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Circule a expressão"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Verifique o que ela limita"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Teste “isoladamente”"
+        }
+      ],
+      "alerta_rodape": "Sozinho, esse dado basta?"
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Circule a expressão",
+        "Verifique o que ela limita",
+        "Teste “isoladamente”",
+        "Que conclusão o dado sozinho permite?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "A presença, por si só, não garante aprendizagem."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "Mesmo com presença, é preciso verificar o que foi aprendido."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Que conclusão o dado sozinho permite?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "O texto questiona a suficiência de uma condição. Ainda pode reconhecer sua importância."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Sozinho, esse dado basta?"
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 339 · O limite de “por si só”"
+      }
+    ],
+    "faixa_destaque": "Sozinho, esse dado basta?",
+    "como_cai": "Que conclusão o dado sozinho permite?",
+    "exemplo_rapido": "A presença, por si só, não garante aprendizagem.",
+    "pegadinha": "O texto questiona a suficiência de uma condição. Ainda pode reconhecer sua importância.",
+    "passo_mental": [
+      "Circule a expressão",
+      "Verifique o que ela limita",
+      "Teste “isoladamente”"
+    ],
+    "lembre_rapido": [
+      "Sozinho, esse dado basta?"
+    ],
+    "para_fixar": [
+      "Que conclusão o dado sozinho permite?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "339",
+    "aula_youtube": [
+      "7Nx278kkuYE",
+      "🟣 ADVÉRBIOS | Aula de Português para concursos, vestibulares, provas, ENEM",
+      "Português com Letícia",
+      "https://www.youtube.com/channel/UCEDl2m5gow0cca41kpvSfEQ",
+      559
+    ]
+  },
+  {
+    "numero": "2004",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Sequência de causas e efeitos",
+    "subtitulo": "Tipos e sequências de texto",
+    "icone_principal": "file-text",
+    "conceito_chave": "Um efeito pode se tornar a causa da etapa seguinte de uma explicação.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Reconheça o efeito"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Pergunte pelo motivo"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Confira a ordem dos fatos"
+        }
+      ],
+      "alerta_rodape": "A causa produz um efeito que explica o próximo."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Reconheça o efeito",
+        "Pergunte pelo motivo",
+        "Confira a ordem dos fatos",
+        "Qual é a causa do resultado?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "Choveu muito. O rio subiu. A ponte foi interditada por causa da cheia."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "A elevação do rio liga a chuva à interdição da ponte."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Qual é a causa do resultado?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "Preserve palavras como “pode”. Uma possibilidade não vira certeza na paráfrase."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "A causa produz um efeito que explica o próximo."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 344 · Sequência de causas e efeitos"
+      }
+    ],
+    "faixa_destaque": "A causa produz um efeito que explica o próximo.",
+    "como_cai": "Qual é a causa do resultado?",
+    "exemplo_rapido": "Choveu muito. O rio subiu. A ponte foi interditada por causa da cheia.",
+    "pegadinha": "Preserve palavras como “pode”. Uma possibilidade não vira certeza na paráfrase.",
+    "passo_mental": [
+      "Reconheça o efeito",
+      "Pergunte pelo motivo",
+      "Confira a ordem dos fatos"
+    ],
+    "lembre_rapido": [
+      "A causa produz um efeito que explica o próximo."
+    ],
+    "para_fixar": [
+      "Qual é a causa do resultado?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "344",
+    "aula_youtube": [
+      "u3pbYzIJvCY",
+      "📌 Diferença entre Causa e Consequência [Prof. Alda]",
+      "Professora Alda",
+      "https://www.youtube.com/channel/UCNFDKRC5TN7crAeaiRTpQLg",
+      342
+    ]
+  },
+  {
+    "numero": "2005",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Entretanto entre sujeito e verbo",
+    "subtitulo": "Pontuação e efeitos de sentido",
+    "icone_principal": "file-text",
+    "conceito_chave": "A intercalação de “entretanto” introduz um contraste e exige o isolamento do conector.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Localize o conector"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Leia sem a intercalação"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Reponha as duas vírgulas"
+        }
+      ],
+      "alerta_rodape": "Ache o sujeito e recupere o verbo."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Localize o conector",
+        "Leia sem a intercalação",
+        "Reponha as duas vírgulas",
+        "Qual é a frase sem o conector?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "O plano, entretanto, continua válido."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "“O plano continua válido” mostra onde começa e termina a intercalação."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Qual é a frase sem o conector?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "As vírgulas não indicam que se deva separar todo sujeito longo do verbo."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Ache o sujeito e recupere o verbo."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 378 · Entretanto entre sujeito e verbo"
+      }
+    ],
+    "faixa_destaque": "Ache o sujeito e recupere o verbo.",
+    "como_cai": "Qual é a frase sem o conector?",
+    "exemplo_rapido": "O plano, entretanto, continua válido.",
+    "pegadinha": "As vírgulas não indicam que se deva separar todo sujeito longo do verbo.",
+    "passo_mental": [
+      "Localize o conector",
+      "Leia sem a intercalação",
+      "Reponha as duas vírgulas"
+    ],
+    "lembre_rapido": [
+      "Ache o sujeito e recupere o verbo."
+    ],
+    "para_fixar": [
+      "Qual é a frase sem o conector?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "378",
+    "aula_youtube": [
+      "A8T9whvEFCU",
+      "Conjunções adversativas e o uso da vírgula | Profª Jacqueline Vieira",
+      "Prof. Raphael Reis | O Mago da Redação",
+      "https://www.youtube.com/channel/UCWvQpiDDhWzYgmDr0zfGQIw",
+      95
+    ]
+  },
+  {
+    "numero": "2006",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Só, somente ou sozinho?",
+    "subtitulo": "Advérbios, preposições, conjunções e interjeições",
+    "icone_principal": "file-text",
+    "conceito_chave": "Com valor de exclusão, “só” equivale a “apenas” e fica invariável. Como adjetivo, concorda com o nome.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Localize “só”"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Teste “somente” ou “sozinho”"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Confira a flexão"
+        }
+      ],
+      "alerta_rodape": "“Somente” é invariável. “Sozinho” pode ir ao plural."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Localize “só”",
+        "Teste “somente” ou “sozinho”",
+        "Confira a flexão",
+        "Que diferença a posição da palavra produz?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "Só as alunas saíram. As alunas saíram sós."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "Na primeira frase, apenas elas saíram. Na segunda, elas estavam sem companhia."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Que diferença a posição da palavra produz?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "O plural do substantivo próximo não determina sozinho a flexão de “só”."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "“Somente” é invariável. “Sozinho” pode ir ao plural."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 379 · Só, somente ou sozinho?"
+      }
+    ],
+    "faixa_destaque": "“Somente” é invariável. “Sozinho” pode ir ao plural.",
+    "como_cai": "Que diferença a posição da palavra produz?",
+    "exemplo_rapido": "Só as alunas saíram. As alunas saíram sós.",
+    "pegadinha": "O plural do substantivo próximo não determina sozinho a flexão de “só”.",
+    "passo_mental": [
+      "Localize “só”",
+      "Teste “somente” ou “sozinho”",
+      "Confira a flexão"
+    ],
+    "lembre_rapido": [
+      "“Somente” é invariável. “Sozinho” pode ir ao plural."
+    ],
+    "para_fixar": [
+      "Que diferença a posição da palavra produz?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "379",
+    "aula_youtube": [
+      "rbJrhPywhH8",
+      "Palavras Denotativas - Você sabe o que é isso?",
+      "Português para Sempre!",
+      "https://www.youtube.com/channel/UCdaSGS3TL71wZpt9iOgIowA",
+      366
+    ]
+  },
+  {
+    "numero": "2007",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Quem ficou responsável pela tarefa?",
+    "subtitulo": "Informação explícita e paráfrase",
+    "icone_principal": "file-text",
+    "conceito_chave": "Em atas e relatos, o responsável costuma aparecer ligado a uma ação e a um prazo.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Identifique o foco da pergunta"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Localize o trecho exato"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Verifique quem faz o quê"
+        }
+      ],
+      "alerta_rodape": "Separe quem propôs, quem executa e quando."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Identifique o foco da pergunta",
+        "Localize o trecho exato",
+        "Verifique quem faz o quê",
+        "Quem é a pessoa indicada no trecho?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "Bia sugeriu o curso. Davi ficou encarregado de reservar a sala até terça."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "Localize “Davi” e pergunte de que ficou encarregado. A ação é reservar a sala."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Quem é a pessoa indicada no trecho?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "Propor uma ideia e executá-la podem ser atribuições de pessoas diferentes."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Separe quem propôs, quem executa e quando."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 415 · Quem ficou responsável pela tarefa?"
+      }
+    ],
+    "faixa_destaque": "Separe quem propôs, quem executa e quando.",
+    "como_cai": "Quem é a pessoa indicada no trecho?",
+    "exemplo_rapido": "Bia sugeriu o curso. Davi ficou encarregado de reservar a sala até terça.",
+    "pegadinha": "Propor uma ideia e executá-la podem ser atribuições de pessoas diferentes.",
+    "passo_mental": [
+      "Identifique o foco da pergunta",
+      "Localize o trecho exato",
+      "Verifique quem faz o quê"
+    ],
+    "lembre_rapido": [
+      "Separe quem propôs, quem executa e quando."
+    ],
+    "para_fixar": [
+      "Quem é a pessoa indicada no trecho?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "415",
+    "aula_youtube": [
+      "QUh8ygBpnLE",
+      "Informações implícitas e explícitas - Leitura e interpretação de texto",
+      "Matérias para concursos",
+      "https://www.youtube.com/channel/UCIg8OZil1-L7zsZCHi_YySw",
+      683
+    ]
+  },
+  {
+    "numero": "2008",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Ex- com sentido de anterioridade",
+    "subtitulo": "Ortografia, grafia e hífen",
+    "icone_principal": "file-text",
+    "conceito_chave": "Use hífen depois de “ex-” quando a palavra designa alguém que deixou de ocupar certa função ou condição.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Separe o prefixo"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Confira o início da base"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Aplique a regra do prefixo"
+        }
+      ],
+      "alerta_rodape": "Se significa “antigo”, escreva ex-."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Separe o prefixo",
+        "Confira o início da base",
+        "Aplique a regra do prefixo",
+        "Como se unem os dois elementos?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "A ex-diretora reencontrou dois ex-colegas."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "“Ex” informa que a relação ficou no passado. O hífen permanece no plural."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Como se unem os dois elementos?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "Nem toda palavra que começa por “ex” traz esse prefixo. Compare com “exame”."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Se significa “antigo”, escreva ex-."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 440 · Ex- com sentido de anterioridade"
+      }
+    ],
+    "faixa_destaque": "Se significa “antigo”, escreva ex-.",
+    "como_cai": "Como se unem os dois elementos?",
+    "exemplo_rapido": "A ex-diretora reencontrou dois ex-colegas.",
+    "pegadinha": "Nem toda palavra que começa por “ex” traz esse prefixo. Compare com “exame”.",
+    "passo_mental": [
+      "Separe o prefixo",
+      "Confira o início da base",
+      "Aplique a regra do prefixo"
+    ],
+    "lembre_rapido": [
+      "Se significa “antigo”, escreva ex-."
+    ],
+    "para_fixar": [
+      "Como se unem os dois elementos?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "440",
+    "aula_youtube": [
+      "6k4_RdzpDic",
+      "Uso do HÍFEN – O que é Hífen? Quando Usar Hífen? (Regras do Novo Acordo Ortográfico)",
+      "Português sem Enrolação - Professora Lis",
+      "https://www.youtube.com/channel/UCJ5MVM0TffbfmvWyAQ3wzJQ",
+      541
+    ]
+  },
+  {
+    "numero": "2009",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Avaliação positiva na resenha",
+    "subtitulo": "Explicação e argumentação",
+    "icone_principal": "file-text",
+    "conceito_chave": "O autor da resenha pode apresentar dados e expressar seu julgamento sobre a obra.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Localize o dado"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Identifique o julgamento"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Separe as duas vozes se houver citação"
+        }
+      ],
+      "alerta_rodape": "Busque a palavra que expressa aprovação."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Localize o dado",
+        "Identifique o julgamento",
+        "Separe as duas vozes se houver citação",
+        "Qual palavra revela a avaliação?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "O volume tem dez contos e um final brilhante."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "A quantidade pode ser conferida. O adjetivo “brilhante” atribui valor ao final."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Qual palavra revela a avaliação?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "Uma opinião pode aparecer sem “eu acho” e até na mesma frase que um dado."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Busque a palavra que expressa aprovação."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 462 · Avaliação positiva na resenha"
+      }
+    ],
+    "faixa_destaque": "Busque a palavra que expressa aprovação.",
+    "como_cai": "Qual palavra revela a avaliação?",
+    "exemplo_rapido": "O volume tem dez contos e um final brilhante.",
+    "pegadinha": "Uma opinião pode aparecer sem “eu acho” e até na mesma frase que um dado.",
+    "passo_mental": [
+      "Localize o dado",
+      "Identifique o julgamento",
+      "Separe as duas vozes se houver citação"
+    ],
+    "lembre_rapido": [
+      "Busque a palavra que expressa aprovação."
+    ],
+    "para_fixar": [
+      "Qual palavra revela a avaliação?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "462",
+    "aula_youtube": [
+      "gCWVilDEMkY",
+      "FATO OU OPINIÃO: qual é a diferença? | Português | Explica do Zero | Profa. Mercedes Prado Bonorino",
+      "Curso Enem Gratuito",
+      "https://www.youtube.com/channel/UC_53VGoH_0XLFmYVpGMvhvg",
+      247
+    ]
+  },
+  {
+    "numero": "2010",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Quem é o público recomendado?",
+    "subtitulo": "Informação explícita e paráfrase",
+    "icone_principal": "file-text",
+    "conceito_chave": "Expressões como “para quem” podem delimitar os leitores a que se destina uma recomendação.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Identifique o foco da pergunta"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Localize o trecho exato"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Verifique quem faz o quê"
+        }
+      ],
+      "alerta_rodape": "Para quem a leitura vale a pena?"
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Identifique o foco da pergunta",
+        "Localize o trecho exato",
+        "Verifique quem faz o quê",
+        "Quem é a pessoa indicada no trecho?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "O guia é útil para quem está começando a pedalar."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "O segmento após “para” identifica ciclistas iniciantes como público do guia."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Quem é a pessoa indicada no trecho?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "Não confunda o autor do livro com as pessoas que podem gostar dele."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Para quem a leitura vale a pena?"
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 470 · Quem é o público recomendado?"
+      }
+    ],
+    "faixa_destaque": "Para quem a leitura vale a pena?",
+    "como_cai": "Quem é a pessoa indicada no trecho?",
+    "exemplo_rapido": "O guia é útil para quem está começando a pedalar.",
+    "pegadinha": "Não confunda o autor do livro com as pessoas que podem gostar dele.",
+    "passo_mental": [
+      "Identifique o foco da pergunta",
+      "Localize o trecho exato",
+      "Verifique quem faz o quê"
+    ],
+    "lembre_rapido": [
+      "Para quem a leitura vale a pena?"
+    ],
+    "para_fixar": [
+      "Quem é a pessoa indicada no trecho?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "470",
+    "aula_youtube": [
+      "QUh8ygBpnLE",
+      "Informações implícitas e explícitas - Leitura e interpretação de texto",
+      "Matérias para concursos",
+      "https://www.youtube.com/channel/UCIg8OZil1-L7zsZCHi_YySw",
+      683
+    ]
+  },
+  {
+    "numero": "2011",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "A escrita de asterisco",
+    "subtitulo": "Ortografia, grafia e hífen",
+    "icone_principal": "file-text",
+    "conceito_chave": "A palavra “asterisco” nomeia o sinal gráfico em forma de estrela, usado em chamadas e marcações.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Pronuncie a palavra"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Confira a sequência de letras"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Compare com a forma escrita"
+        }
+      ],
+      "alerta_rodape": "O final de asterisco é “risco”."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Pronuncie a palavra",
+        "Confira a sequência de letras",
+        "Compare com a forma escrita",
+        "Que detalhe da grafia merece atenção?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "Os campos com asterisco (*) são obrigatórios."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "Separe as sílabas “as-te-ris-co” e confira a ordem das letras finais."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Que detalhe da grafia merece atenção?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "Não troque o final “-isco” por “-ístico”. O símbolo leva um único t."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "O final de asterisco é “risco”."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 480 · A escrita de asterisco"
+      }
+    ],
+    "faixa_destaque": "O final de asterisco é “risco”.",
+    "como_cai": "Que detalhe da grafia merece atenção?",
+    "exemplo_rapido": "Os campos com asterisco (*) são obrigatórios.",
+    "pegadinha": "Não troque o final “-isco” por “-ístico”. O símbolo leva um único t.",
+    "passo_mental": [
+      "Pronuncie a palavra",
+      "Confira a sequência de letras",
+      "Compare com a forma escrita"
+    ],
+    "lembre_rapido": [
+      "O final de asterisco é “risco”."
+    ],
+    "para_fixar": [
+      "Que detalhe da grafia merece atenção?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "480",
+    "aula_youtube": [
+      "yMzzVuPIt0Q",
+      "CNU | Ortografia - [Professor Noslen] #concurso #concursopublico",
+      "Professor Noslen",
+      "https://www.youtube.com/channel/UCwSxSJqGpSRpEsq5-YUbM8g",
+      779
+    ]
+  },
+  {
+    "numero": "2012",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "O cotidiano na crônica",
+    "subtitulo": "Gêneros jornalísticos e digitais",
+    "icone_principal": "file-text",
+    "conceito_chave": "A crônica costuma partir de uma cena comum para construir uma observação pessoal, crítica ou bem-humorada.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Ache a situação comum"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Localize o olhar pessoal"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Observe o efeito no leitor"
+        }
+      ],
+      "alerta_rodape": "Cena cotidiana mais olhar do cronista."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Ache a situação comum",
+        "Localize o olhar pessoal",
+        "Observe o efeito no leitor",
+        "O que transforma o relato em uma observação pessoal?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "Uma fila de banco vira, aos olhos do narrador, um desfile de impaciência."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "A comparação revela um olhar subjetivo sobre uma situação corriqueira."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "O que transforma o relato em uma observação pessoal?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "Ser um texto curto ou aparecer no jornal não basta para identificar o gênero."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Cena cotidiana mais olhar do cronista."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 490 · O cotidiano na crônica"
+      }
+    ],
+    "faixa_destaque": "Cena cotidiana mais olhar do cronista.",
+    "como_cai": "O que transforma o relato em uma observação pessoal?",
+    "exemplo_rapido": "Uma fila de banco vira, aos olhos do narrador, um desfile de impaciência.",
+    "pegadinha": "Ser um texto curto ou aparecer no jornal não basta para identificar o gênero.",
+    "passo_mental": [
+      "Ache a situação comum",
+      "Localize o olhar pessoal",
+      "Observe o efeito no leitor"
+    ],
+    "lembre_rapido": [
+      "Cena cotidiana mais olhar do cronista."
+    ],
+    "para_fixar": [
+      "O que transforma o relato em uma observação pessoal?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "490",
+    "aula_youtube": [
+      "uuiJ16tl3Bo",
+      "CRÔNICA: CARACTERÍSTICAS – Gênero Textual - Aula 12 - Profa. Pamba",
+      "Professora Pamba",
+      "https://www.youtube.com/channel/UCeLQQcucUeqr9qsB1D8R12g",
+      911
+    ]
+  },
+  {
+    "numero": "2013",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Informação adicional com “onde”",
+    "subtitulo": "Pontuação e efeitos de sentido",
+    "icone_principal": "file-text",
+    "conceito_chave": "Quando o lugar já está identificado, uma oração iniciada por “onde” pode apenas acrescentar uma informação.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Ache o nome retomado"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Compare com e sem vírgulas"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Determine o alcance"
+        }
+      ],
+      "alerta_rodape": "O lugar já está identificado?"
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Ache o nome retomado",
+        "Compare com e sem vírgulas",
+        "Determine o alcance",
+        "O comentário vale para todos?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "Voltamos à Praça Central, onde o coral ensaiava."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "A praça já tem nome. O ensaio do coral aparece como comentário adicional."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "O comentário vale para todos?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "Em “a casa onde moro”, a oração pode identificar qual casa. A vírgula muda a leitura."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "O lugar já está identificado?"
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 499 · Informação adicional com “onde”"
+      }
+    ],
+    "faixa_destaque": "O lugar já está identificado?",
+    "como_cai": "O comentário vale para todos?",
+    "exemplo_rapido": "Voltamos à Praça Central, onde o coral ensaiava.",
+    "pegadinha": "Em “a casa onde moro”, a oração pode identificar qual casa. A vírgula muda a leitura.",
+    "passo_mental": [
+      "Ache o nome retomado",
+      "Compare com e sem vírgulas",
+      "Determine o alcance"
+    ],
+    "lembre_rapido": [
+      "O lugar já está identificado?"
+    ],
+    "para_fixar": [
+      "O comentário vale para todos?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "499",
+    "aula_youtube": [
+      "HQcPjCQ72bo",
+      "Orações Subordinadas Adjetivas [Prof Noslen]",
+      "Professor Noslen",
+      "https://www.youtube.com/channel/UCwSxSJqGpSRpEsq5-YUbM8g",
+      497
+    ]
+  },
+  {
+    "numero": "2014",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Conformidade entre duas orações",
+    "subtitulo": "Conectores e relações de sentido",
+    "icone_principal": "file-text",
+    "conceito_chave": "Uma oração conformativa informa o padrão, a instrução ou a fonte que orienta o fato principal.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Encontre as duas ações"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Identifique a fonte ou regra"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Teste “de acordo com”"
+        }
+      ],
+      "alerta_rodape": "Conforme equivale a “de acordo com o que”."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Encontre as duas ações",
+        "Identifique a fonte ou regra",
+        "Teste “de acordo com”",
+        "Que trecho informa o padrão seguido?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "O setor publicou o aviso conforme determina o regulamento."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "A publicação seguiu o que o regulamento exige."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Que trecho informa o padrão seguido?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "A fonte da orientação não é necessariamente a causa do fato."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Conforme equivale a “de acordo com o que”."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 510 · Conformidade entre duas orações"
+      }
+    ],
+    "faixa_destaque": "Conforme equivale a “de acordo com o que”.",
+    "como_cai": "Que trecho informa o padrão seguido?",
+    "exemplo_rapido": "O setor publicou o aviso conforme determina o regulamento.",
+    "pegadinha": "A fonte da orientação não é necessariamente a causa do fato.",
+    "passo_mental": [
+      "Encontre as duas ações",
+      "Identifique a fonte ou regra",
+      "Teste “de acordo com”"
+    ],
+    "lembre_rapido": [
+      "Conforme equivale a “de acordo com o que”."
+    ],
+    "para_fixar": [
+      "Que trecho informa o padrão seguido?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "510",
+    "aula_youtube": [
+      "YaD_G3tLP1M",
+      "Oração Subordinada Adverbial Conformativa [Prof. Noslen] #carecadesaber #professornoslen",
+      "Professor Noslen",
+      "https://www.youtube.com/channel/UCwSxSJqGpSRpEsq5-YUbM8g",
+      328
+    ]
+  },
+  {
+    "numero": "2015",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Segundo com valor de conformidade",
+    "subtitulo": "Conectores e relações de sentido",
+    "icone_principal": "file-text",
+    "conceito_chave": "“Segundo” pode ligar orações e indicar que um fato está de acordo com uma previsão ou declaração.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Encontre as duas ações"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Identifique a fonte ou regra"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Teste “de acordo com”"
+        }
+      ],
+      "alerta_rodape": "Teste a troca por “conforme”."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Encontre as duas ações",
+        "Identifique a fonte ou regra",
+        "Teste “de acordo com”",
+        "Que trecho informa o padrão seguido?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "A aula terminou cedo, segundo previa o cronograma."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "Troque por “conforme previa o cronograma”. A relação de sentido se mantém."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Que trecho informa o padrão seguido?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "Em “segundo colocado”, a mesma palavra indica posição na ordem."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Teste a troca por “conforme”."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 524 · Segundo com valor de conformidade"
+      }
+    ],
+    "faixa_destaque": "Teste a troca por “conforme”.",
+    "como_cai": "Que trecho informa o padrão seguido?",
+    "exemplo_rapido": "A aula terminou cedo, segundo previa o cronograma.",
+    "pegadinha": "Em “segundo colocado”, a mesma palavra indica posição na ordem.",
+    "passo_mental": [
+      "Encontre as duas ações",
+      "Identifique a fonte ou regra",
+      "Teste “de acordo com”"
+    ],
+    "lembre_rapido": [
+      "Teste a troca por “conforme”."
+    ],
+    "para_fixar": [
+      "Que trecho informa o padrão seguido?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "524",
+    "aula_youtube": [
+      "YaD_G3tLP1M",
+      "Oração Subordinada Adverbial Conformativa [Prof. Noslen] #carecadesaber #professornoslen",
+      "Professor Noslen",
+      "https://www.youtube.com/channel/UCwSxSJqGpSRpEsq5-YUbM8g",
+      328
+    ]
+  },
+  {
+    "numero": "2016",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Quando aparece um novo participante",
+    "subtitulo": "Referenciação e coesão",
+    "icone_principal": "file-text",
+    "conceito_chave": "Uma expressão nominal pode introduzir outro participante mesmo quando se refere à mesma cena.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Liste os nomes"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Associe cada ação ao agente"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Verifique se houve retomada"
+        }
+      ],
+      "alerta_rodape": "Atribua cada ação à pessoa certa."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Liste os nomes",
+        "Associe cada ação ao agente",
+        "Verifique se houve retomada",
+        "Quem praticou cada ação?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "Os clientes aguardavam. A gerente abriu a porta."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "Clientes aguardam e gerente abre. Os dois nomes apontam para pessoas distintas."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Quem praticou cada ação?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "O artigo definido pode apresentar alguém identificável pela situação, mesmo sem menção anterior."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Atribua cada ação à pessoa certa."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 550 · Quando aparece um novo participante"
+      }
+    ],
+    "faixa_destaque": "Atribua cada ação à pessoa certa.",
+    "como_cai": "Quem praticou cada ação?",
+    "exemplo_rapido": "Os clientes aguardavam. A gerente abriu a porta.",
+    "pegadinha": "O artigo definido pode apresentar alguém identificável pela situação, mesmo sem menção anterior.",
+    "passo_mental": [
+      "Liste os nomes",
+      "Associe cada ação ao agente",
+      "Verifique se houve retomada"
+    ],
+    "lembre_rapido": [
+      "Atribua cada ação à pessoa certa."
+    ],
+    "para_fixar": [
+      "Quem praticou cada ação?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "550",
+    "aula_youtube": [
+      "qaFvaBZgrx4",
+      "COESÃO REFERENCIAL",
+      "Gramática com Laércio",
+      "https://www.youtube.com/channel/UCIEZCspaePvF-VU7JENvNTw",
+      125
+    ]
+  },
+  {
+    "numero": "2017",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Concordância com Vossa Senhoria",
+    "subtitulo": "Concordância verbal",
+    "icone_principal": "file-text",
+    "conceito_chave": "O pronome de tratamento se dirige ao interlocutor, mas pede verbo na terceira pessoa.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Encontre o tratamento"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Defina pessoa e número"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Flexione o verbo"
+        }
+      ],
+      "alerta_rodape": "Um destinatário, verbo na terceira do singular."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Encontre o tratamento",
+        "Defina pessoa e número",
+        "Flexione o verbo",
+        "Como substituir o tratamento para testar o verbo?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "Vossa Senhoria receberá o documento hoje."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "Imagine “ela receberá” para conferir a pessoa verbal."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Como substituir o tratamento para testar o verbo?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "“Vossa” pode sugerir a flexão de “vós”. Evite “Vossa Senhoria recebereis”."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Um destinatário, verbo na terceira do singular."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 613 · Concordância com Vossa Senhoria"
+      }
+    ],
+    "faixa_destaque": "Um destinatário, verbo na terceira do singular.",
+    "como_cai": "Como substituir o tratamento para testar o verbo?",
+    "exemplo_rapido": "Vossa Senhoria receberá o documento hoje.",
+    "pegadinha": "“Vossa” pode sugerir a flexão de “vós”. Evite “Vossa Senhoria recebereis”.",
+    "passo_mental": [
+      "Encontre o tratamento",
+      "Defina pessoa e número",
+      "Flexione o verbo"
+    ],
+    "lembre_rapido": [
+      "Um destinatário, verbo na terceira do singular."
+    ],
+    "para_fixar": [
+      "Como substituir o tratamento para testar o verbo?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "613",
+    "aula_youtube": [
+      "6AJ-IMm_fvY",
+      "PRONOMES DE TRATAMENTO - Profa. Pamba",
+      "Professora Pamba",
+      "https://www.youtube.com/channel/UCeLQQcucUeqr9qsB1D8R12g",
+      563
+    ]
+  },
+  {
+    "numero": "2018",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Fui eu que fiz",
+    "subtitulo": "Concordância verbal",
+    "icone_principal": "file-text",
+    "conceito_chave": "Quando o relativo “que” é sujeito, o verbo concorda com o termo retomado pelo pronome.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Identifique o relativo"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Volte ao antecedente"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Confira a pessoa verbal"
+        }
+      ],
+      "alerta_rodape": "Eu que fiz. Nós que fizemos."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Identifique o relativo",
+        "Volte ao antecedente",
+        "Confira a pessoa verbal",
+        "Com que termo o verbo concorda?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "Fomos nós que enviamos o aviso."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "O antecedente de “que” é “nós”. A forma “enviamos” conserva essa pessoa."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Com que termo o verbo concorda?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "A construção com “quem” admite outra possibilidade de concordância. Verifique o relativo."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Eu que fiz. Nós que fizemos."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 619 · Fui eu que fiz"
+      }
+    ],
+    "faixa_destaque": "Eu que fiz. Nós que fizemos.",
+    "como_cai": "Com que termo o verbo concorda?",
+    "exemplo_rapido": "Fomos nós que enviamos o aviso.",
+    "pegadinha": "A construção com “quem” admite outra possibilidade de concordância. Verifique o relativo.",
+    "passo_mental": [
+      "Identifique o relativo",
+      "Volte ao antecedente",
+      "Confira a pessoa verbal"
+    ],
+    "lembre_rapido": [
+      "Eu que fiz. Nós que fizemos."
+    ],
+    "para_fixar": [
+      "Com que termo o verbo concorda?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "619",
+    "aula_youtube": [
+      "-4DyA2VGwCU",
+      "🟣 CONCORDÂNCIA VERBAL | Fui eu QUE FIZ? Quem fez? Foi eu? Não erre mais! | Português do Zero",
+      "Português com Letícia",
+      "https://www.youtube.com/channel/UCEDl2m5gow0cca41kpvSfEQ",
+      607
+    ]
+  },
+  {
+    "numero": "2019",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Mais de um e o singular",
+    "subtitulo": "Concordância verbal",
+    "icone_principal": "file-text",
+    "conceito_chave": "Em construções sem reciprocidade ou repetição da expressão, “mais de um” normalmente pede singular.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Localize o numeral"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Procure reciprocidade"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Verifique a flexão"
+        }
+      ],
+      "alerta_rodape": "Confira o numeral e o sentido da ação."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Localize o numeral",
+        "Procure reciprocidade",
+        "Verifique a flexão",
+        "Que relação existe entre os participantes?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "Mais de um candidato pediu revisão."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "O núcleo “candidato” está no singular e a ação é individual."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Que relação existe entre os participantes?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "Se houver reciprocidade, o plural pode ser necessário, como em “mais de um atleta se abraçaram”."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Confira o numeral e o sentido da ação."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 627 · Mais de um e o singular"
+      }
+    ],
+    "faixa_destaque": "Confira o numeral e o sentido da ação.",
+    "como_cai": "Que relação existe entre os participantes?",
+    "exemplo_rapido": "Mais de um candidato pediu revisão.",
+    "pegadinha": "Se houver reciprocidade, o plural pode ser necessário, como em “mais de um atleta se abraçaram”.",
+    "passo_mental": [
+      "Localize o numeral",
+      "Procure reciprocidade",
+      "Verifique a flexão"
+    ],
+    "lembre_rapido": [
+      "Confira o numeral e o sentido da ação."
+    ],
+    "para_fixar": [
+      "Que relação existe entre os participantes?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "627",
+    "aula_youtube": [
+      "oRth5cUbLkY",
+      "Concordância com uso de “mais de” e “menos de”",
+      "Português com Edson",
+      "https://www.youtube.com/channel/UCtK9hnvuDCu1_stzqhhzWhQ",
+      151
+    ]
+  },
+  {
+    "numero": "2020",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Depender de algo",
+    "subtitulo": "Regência e crase",
+    "icone_principal": "file-text",
+    "conceito_chave": "O verbo “depender” rege a preposição “de”. Ela pode se unir ao artigo do complemento.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Identifique o sentido do verbo"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Faça a pergunta com a preposição"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Verifique o artigo"
+        }
+      ],
+      "alerta_rodape": "Depender de. Depender da autorização."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Identifique o sentido do verbo",
+        "Faça a pergunta com a preposição",
+        "Verifique o artigo",
+        "Que preposição o verbo exige?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "O início depende da autorização."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "A pergunta “depende de quê?” recupera a preposição. De + a forma “da”."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Que preposição o verbo exige?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "O artigo de “a autorização” não ocupa o lugar da preposição exigida pelo verbo."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Depender de. Depender da autorização."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 669 · Depender de algo"
+      }
+    ],
+    "faixa_destaque": "Depender de. Depender da autorização.",
+    "como_cai": "Que preposição o verbo exige?",
+    "exemplo_rapido": "O início depende da autorização.",
+    "pegadinha": "O artigo de “a autorização” não ocupa o lugar da preposição exigida pelo verbo.",
+    "passo_mental": [
+      "Identifique o sentido do verbo",
+      "Faça a pergunta com a preposição",
+      "Verifique o artigo"
+    ],
+    "lembre_rapido": [
+      "Depender de. Depender da autorização."
+    ],
+    "para_fixar": [
+      "Que preposição o verbo exige?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "669",
+    "aula_youtube": [
+      "oziOOkwah2E",
+      "🟣 REGÊNCIA VERBAL || Aula de Português COMPLETA para concursos, vestibulares, provas, ENEM",
+      "Português com Letícia",
+      "https://www.youtube.com/channel/UCEDl2m5gow0cca41kpvSfEQ",
+      1526
+    ]
+  },
+  {
+    "numero": "2021",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Confiar em alguém ou em algo",
+    "subtitulo": "Regência e crase",
+    "icone_principal": "file-text",
+    "conceito_chave": "Quando significa depositar confiança, o verbo “confiar” seleciona a preposição “em”.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Identifique o sentido do verbo"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Faça a pergunta com a preposição"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Verifique o artigo"
+        }
+      ],
+      "alerta_rodape": "Quem acredita confia em."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Identifique o sentido do verbo",
+        "Faça a pergunta com a preposição",
+        "Verifique o artigo",
+        "Que preposição o verbo exige?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "A turma confia no professor."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "“Em” mais o artigo “o” produz “no”."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Que preposição o verbo exige?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "Em “confiei o livro à colega”, o verbo significa entregar aos cuidados de alguém. A construção muda."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Quem acredita confia em."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 670 · Confiar em alguém ou em algo"
+      }
+    ],
+    "faixa_destaque": "Quem acredita confia em.",
+    "como_cai": "Que preposição o verbo exige?",
+    "exemplo_rapido": "A turma confia no professor.",
+    "pegadinha": "Em “confiei o livro à colega”, o verbo significa entregar aos cuidados de alguém. A construção muda.",
+    "passo_mental": [
+      "Identifique o sentido do verbo",
+      "Faça a pergunta com a preposição",
+      "Verifique o artigo"
+    ],
+    "lembre_rapido": [
+      "Quem acredita confia em."
+    ],
+    "para_fixar": [
+      "Que preposição o verbo exige?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "670",
+    "aula_youtube": [
+      "oziOOkwah2E",
+      "🟣 REGÊNCIA VERBAL || Aula de Português COMPLETA para concursos, vestibulares, provas, ENEM",
+      "Português com Letícia",
+      "https://www.youtube.com/channel/UCEDl2m5gow0cca41kpvSfEQ",
+      1526
+    ]
+  },
+  {
+    "numero": "2022",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Prazo futuro com “daqui a”",
+    "subtitulo": "Regência e crase",
+    "icone_principal": "file-text",
+    "conceito_chave": "Para marcar um intervalo a partir de agora em direção ao futuro, use “daqui a”.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Marque o presente"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Veja a direção do intervalo"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Escolha a grafia"
+        }
+      ],
+      "alerta_rodape": "Passado com há. Futuro com a."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Marque o presente",
+        "Veja a direção do intervalo",
+        "Escolha a grafia",
+        "O intervalo aponta para onde?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "O resultado sairá daqui a cinco dias."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "Conte cinco dias para a frente. O “a” introduz o intervalo."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "O intervalo aponta para onde?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "“Há cinco dias” indica tempo decorrido. Antes do numeral em “daqui a cinco dias” não há crase."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Passado com há. Futuro com a."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 686 · Prazo futuro com “daqui a”"
+      }
+    ],
+    "faixa_destaque": "Passado com há. Futuro com a.",
+    "como_cai": "O intervalo aponta para onde?",
+    "exemplo_rapido": "O resultado sairá daqui a cinco dias.",
+    "pegadinha": "“Há cinco dias” indica tempo decorrido. Antes do numeral em “daqui a cinco dias” não há crase.",
+    "passo_mental": [
+      "Marque o presente",
+      "Veja a direção do intervalo",
+      "Escolha a grafia"
+    ],
+    "lembre_rapido": [
+      "Passado com há. Futuro com a."
+    ],
+    "para_fixar": [
+      "O intervalo aponta para onde?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "686",
+    "aula_youtube": [
+      "M4XnsiMMN6M",
+      "Quando usar “a”, “à” ou “há”? - Com Prof. Noslen",
+      "Professor Noslen",
+      "https://www.youtube.com/channel/UCwSxSJqGpSRpEsq5-YUbM8g",
+      503
+    ]
+  },
+  {
+    "numero": "2023",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Crase antes de possessivo feminino",
+    "subtitulo": "Regência e crase",
+    "icone_principal": "file-text",
+    "conceito_chave": "Antes de possessivo feminino singular que acompanha um substantivo, o artigo pode ser facultativo. Se a regência exige “a”, a crase acompanha a escolha do artigo.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Identifique a construção"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Separe preposição e artigo"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Teste as duas leituras"
+        }
+      ],
+      "alerta_rodape": "Confira se o nome acompanha o possessivo."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Identifique a construção",
+        "Separe preposição e artigo",
+        "Teste as duas leituras",
+        "O que justifica as duas grafias?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "Escrevi a sua irmã. Escrevi à sua irmã."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "Sem artigo, resta a preposição. Com artigo, a + a forma “à”."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "O que justifica as duas grafias?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "A regra não vale automaticamente quando o possessivo aparece sozinho em lugar do substantivo."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Confira se o nome acompanha o possessivo."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 693 · Crase antes de possessivo feminino"
+      }
+    ],
+    "faixa_destaque": "Confira se o nome acompanha o possessivo.",
+    "como_cai": "O que justifica as duas grafias?",
+    "exemplo_rapido": "Escrevi a sua irmã. Escrevi à sua irmã.",
+    "pegadinha": "A regra não vale automaticamente quando o possessivo aparece sozinho em lugar do substantivo.",
+    "passo_mental": [
+      "Identifique a construção",
+      "Separe preposição e artigo",
+      "Teste as duas leituras"
+    ],
+    "lembre_rapido": [
+      "Confira se o nome acompanha o possessivo."
+    ],
+    "para_fixar": [
+      "O que justifica as duas grafias?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "693",
+    "aula_youtube": [
+      "aAmCcPyLBgM",
+      "O USO FACULTATIVO DA CRASE - Professora Pamba",
+      "Professora Pamba",
+      "https://www.youtube.com/channel/UCeLQQcucUeqr9qsB1D8R12g",
+      381
+    ]
+  },
+  {
+    "numero": "2024",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Nome de lugar sem artigo",
+    "subtitulo": "Regência e crase",
+    "icone_principal": "file-text",
+    "conceito_chave": "Quando o nome de lugar dispensa artigo, a preposição de destino permanece sem acento grave.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Localize o destino"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Teste a volta com “de” ou “da”"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Confira a fusão"
+        }
+      ],
+      "alerta_rodape": "Volto de, vou a."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Localize o destino",
+        "Teste a volta com “de” ou “da”",
+        "Confira a fusão",
+        "Como ficaria a frase de volta?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "Vou a Natal e volto de Natal."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "A volta com “de” ajuda a reconhecer a ausência de artigo nesse uso."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Como ficaria a frase de volta?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "Uma especificação pode mudar o padrão, como em “à Natal de antigamente”."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Volto de, vou a."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 694 · Nome de lugar sem artigo"
+      }
+    ],
+    "faixa_destaque": "Volto de, vou a.",
+    "como_cai": "Como ficaria a frase de volta?",
+    "exemplo_rapido": "Vou a Natal e volto de Natal.",
+    "pegadinha": "Uma especificação pode mudar o padrão, como em “à Natal de antigamente”.",
+    "passo_mental": [
+      "Localize o destino",
+      "Teste a volta com “de” ou “da”",
+      "Confira a fusão"
+    ],
+    "lembre_rapido": [
+      "Volto de, vou a."
+    ],
+    "para_fixar": [
+      "Como ficaria a frase de volta?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "694",
+    "aula_youtube": [
+      "YnR7JE-ExnI",
+      "CRASE | Casos especiais - Nomes de lugar - Aula 3 | Português para concursos - Professor Andresan",
+      "Andresan Cursos e Concursos",
+      "https://www.youtube.com/channel/UCLpxSozYH7JdvhnSn-Sqq3w",
+      445
+    ]
+  },
+  {
+    "numero": "2025",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Nome de lugar com artigo",
+    "subtitulo": "Regência e crase",
+    "icone_principal": "file-text",
+    "conceito_chave": "Se o destino admite o artigo feminino “a” e o verbo exige a preposição “a”, ocorre crase.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Localize o destino"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Teste a volta com “de” ou “da”"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Confira a fusão"
+        }
+      ],
+      "alerta_rodape": "Volto da, vou à."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Localize o destino",
+        "Teste a volta com “de” ou “da”",
+        "Confira a fusão",
+        "Como ficaria a frase de volta?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "Vamos à Paraíba e voltamos da Paraíba."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "“Da” corresponde a “de + a” e revela a presença do artigo."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Como ficaria a frase de volta?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "O fato de o nome terminar em “a” não basta para decidir a grafia."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Volto da, vou à."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 695 · Nome de lugar com artigo"
+      }
+    ],
+    "faixa_destaque": "Volto da, vou à.",
+    "como_cai": "Como ficaria a frase de volta?",
+    "exemplo_rapido": "Vamos à Paraíba e voltamos da Paraíba.",
+    "pegadinha": "O fato de o nome terminar em “a” não basta para decidir a grafia.",
+    "passo_mental": [
+      "Localize o destino",
+      "Teste a volta com “de” ou “da”",
+      "Confira a fusão"
+    ],
+    "lembre_rapido": [
+      "Volto da, vou à."
+    ],
+    "para_fixar": [
+      "Como ficaria a frase de volta?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "695",
+    "aula_youtube": [
+      "YnR7JE-ExnI",
+      "CRASE | Casos especiais - Nomes de lugar - Aula 3 | Português para concursos - Professor Andresan",
+      "Andresan Cursos e Concursos",
+      "https://www.youtube.com/channel/UCLpxSozYH7JdvhnSn-Sqq3w",
+      445
+    ]
+  },
+  {
+    "numero": "2026",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Crase depois de “até”",
+    "subtitulo": "Regência e crase",
+    "icone_principal": "file-text",
+    "conceito_chave": "Em indicação de limite, pode-se empregar “até” ou “até a” antes de substantivo feminino com artigo.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Identifique a construção"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Separe preposição e artigo"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Teste as duas leituras"
+        }
+      ],
+      "alerta_rodape": "Primeiro confirme se há ideia de limite."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Identifique a construção",
+        "Separe preposição e artigo",
+        "Teste as duas leituras",
+        "O que justifica as duas grafias?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "Caminhei até a praça. Caminhei até à praça."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "Na segunda frase, o “a” que acompanha “até” se funde com o artigo de “praça”."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "O que justifica as duas grafias?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "Quando “até” significa “inclusive”, a análise é outra. Veja “até a diretora veio”."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Primeiro confirme se há ideia de limite."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 699 · Crase depois de “até”"
+      }
+    ],
+    "faixa_destaque": "Primeiro confirme se há ideia de limite.",
+    "como_cai": "O que justifica as duas grafias?",
+    "exemplo_rapido": "Caminhei até a praça. Caminhei até à praça.",
+    "pegadinha": "Quando “até” significa “inclusive”, a análise é outra. Veja “até a diretora veio”.",
+    "passo_mental": [
+      "Identifique a construção",
+      "Separe preposição e artigo",
+      "Teste as duas leituras"
+    ],
+    "lembre_rapido": [
+      "Primeiro confirme se há ideia de limite."
+    ],
+    "para_fixar": [
+      "O que justifica as duas grafias?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "699",
+    "aula_youtube": [
+      "aAmCcPyLBgM",
+      "O USO FACULTATIVO DA CRASE - Professora Pamba",
+      "Professora Pamba",
+      "https://www.youtube.com/channel/UCeLQQcucUeqr9qsB1D8R12g",
+      381
+    ]
+  },
+  {
+    "numero": "2027",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Explicação entre vírgulas",
+    "subtitulo": "Pontuação e efeitos de sentido",
+    "icone_principal": "file-text",
+    "conceito_chave": "A oração adjetiva explicativa comenta uma característica atribuída ao conjunto já identificado.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Ache o nome retomado"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Compare com e sem vírgulas"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Determine o alcance"
+        }
+      ],
+      "alerta_rodape": "Comente o grupo inteiro ou selecione uma parte."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Ache o nome retomado",
+        "Compare com e sem vírgulas",
+        "Determine o alcance",
+        "O comentário vale para todos?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "Os mapas, que estavam dobrados, couberam na pasta."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "A leitura natural é que todos os mapas mencionados estavam dobrados."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "O comentário vale para todos?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "Sem as vírgulas, “que estavam dobrados” pode selecionar só uma parte dos mapas."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Comente o grupo inteiro ou selecione uma parte."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 766 · Explicação entre vírgulas"
+      }
+    ],
+    "faixa_destaque": "Comente o grupo inteiro ou selecione uma parte.",
+    "como_cai": "O comentário vale para todos?",
+    "exemplo_rapido": "Os mapas, que estavam dobrados, couberam na pasta.",
+    "pegadinha": "Sem as vírgulas, “que estavam dobrados” pode selecionar só uma parte dos mapas.",
+    "passo_mental": [
+      "Ache o nome retomado",
+      "Compare com e sem vírgulas",
+      "Determine o alcance"
+    ],
+    "lembre_rapido": [
+      "Comente o grupo inteiro ou selecione uma parte."
+    ],
+    "para_fixar": [
+      "O comentário vale para todos?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "766",
+    "aula_youtube": [
+      "HQcPjCQ72bo",
+      "Orações Subordinadas Adjetivas [Prof Noslen]",
+      "Professor Noslen",
+      "https://www.youtube.com/channel/UCwSxSJqGpSRpEsq5-YUbM8g",
+      497
+    ]
+  },
+  {
+    "numero": "2028",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "A posição de “porém”",
+    "subtitulo": "Pontuação e efeitos de sentido",
+    "icone_principal": "file-text",
+    "conceito_chave": "A conjunção “porém” pode ocupar diferentes posições. Se vier intercalada, fica isolada por vírgulas.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Localize o conector"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Leia sem a intercalação"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Reponha as duas vírgulas"
+        }
+      ],
+      "alerta_rodape": "Oposição é o sentido. Intercalação é a posição."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Localize o conector",
+        "Leia sem a intercalação",
+        "Reponha as duas vírgulas",
+        "Qual é a frase sem o conector?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "O pedido foi aceito. O prazo, porém, mudou."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "O segundo fato contrasta com a expectativa criada pelo primeiro."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Qual é a frase sem o conector?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "A palavra “porém” não é o vocativo. Ninguém está sendo chamado."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Oposição é o sentido. Intercalação é a posição."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 767 · A posição de “porém”"
+      }
+    ],
+    "faixa_destaque": "Oposição é o sentido. Intercalação é a posição.",
+    "como_cai": "Qual é a frase sem o conector?",
+    "exemplo_rapido": "O pedido foi aceito. O prazo, porém, mudou.",
+    "pegadinha": "A palavra “porém” não é o vocativo. Ninguém está sendo chamado.",
+    "passo_mental": [
+      "Localize o conector",
+      "Leia sem a intercalação",
+      "Reponha as duas vírgulas"
+    ],
+    "lembre_rapido": [
+      "Oposição é o sentido. Intercalação é a posição."
+    ],
+    "para_fixar": [
+      "Qual é a frase sem o conector?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "767",
+    "aula_youtube": [
+      "A8T9whvEFCU",
+      "Conjunções adversativas e o uso da vírgula | Profª Jacqueline Vieira",
+      "Prof. Raphael Reis | O Mago da Redação",
+      "https://www.youtube.com/channel/UCWvQpiDDhWzYgmDr0zfGQIw",
+      95
+    ]
+  },
+  {
+    "numero": "2029",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Todos ou apenas alguns?",
+    "subtitulo": "Pontuação e efeitos de sentido",
+    "icone_principal": "file-text",
+    "conceito_chave": "A pontuação de uma oração adjetiva pode alterar o conjunto a que uma afirmação se aplica.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Ache o nome retomado"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Compare com e sem vírgulas"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Determine o alcance"
+        }
+      ],
+      "alerta_rodape": "Leia o comando e destaque “todos” ou “apenas”."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Ache o nome retomado",
+        "Compare com e sem vírgulas",
+        "Determine o alcance",
+        "O comentário vale para todos?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "Os crachás que têm foto serão aceitos."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "A ausência de vírgulas restringe a aceitação aos crachás com foto. Para atribuir foto a todos, use “Os crachás, que têm foto, serão aceitos”."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "O comentário vale para todos?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "Não adicione vírgulas apenas porque a leitura parece pedir uma pausa."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Leia o comando e destaque “todos” ou “apenas”."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 774 · Todos ou apenas alguns?"
+      }
+    ],
+    "faixa_destaque": "Leia o comando e destaque “todos” ou “apenas”.",
+    "como_cai": "O comentário vale para todos?",
+    "exemplo_rapido": "Os crachás que têm foto serão aceitos.",
+    "pegadinha": "Não adicione vírgulas apenas porque a leitura parece pedir uma pausa.",
+    "passo_mental": [
+      "Ache o nome retomado",
+      "Compare com e sem vírgulas",
+      "Determine o alcance"
+    ],
+    "lembre_rapido": [
+      "Leia o comando e destaque “todos” ou “apenas”."
+    ],
+    "para_fixar": [
+      "O comentário vale para todos?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "774",
+    "aula_youtube": [
+      "HQcPjCQ72bo",
+      "Orações Subordinadas Adjetivas [Prof Noslen]",
+      "Professor Noslen",
+      "https://www.youtube.com/channel/UCwSxSJqGpSRpEsq5-YUbM8g",
+      497
+    ]
+  },
+  {
+    "numero": "2030",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Deslocamento de “contudo”",
+    "subtitulo": "Pontuação e efeitos de sentido",
+    "icone_principal": "file-text",
+    "conceito_chave": "Deslocar a conjunção para dentro da oração altera a pontuação e preserva o contraste.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Localize o conector"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Leia sem a intercalação"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Reponha as duas vírgulas"
+        }
+      ],
+      "alerta_rodape": "Abriu uma intercalação, feche-a."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Localize o conector",
+        "Leia sem a intercalação",
+        "Reponha as duas vírgulas",
+        "Qual é a frase sem o conector?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "O dia amanheceu frio. A feira, contudo, abriu cedo."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "O conector entra entre “a feira” e “abriu”. Cada lado da inserção recebe uma vírgula."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Qual é a frase sem o conector?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "Evite “A feira, contudo abriu cedo”. Falta fechar a intercalação."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Abriu uma intercalação, feche-a."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 775 · Deslocamento de “contudo”"
+      }
+    ],
+    "faixa_destaque": "Abriu uma intercalação, feche-a.",
+    "como_cai": "Qual é a frase sem o conector?",
+    "exemplo_rapido": "O dia amanheceu frio. A feira, contudo, abriu cedo.",
+    "pegadinha": "Evite “A feira, contudo abriu cedo”. Falta fechar a intercalação.",
+    "passo_mental": [
+      "Localize o conector",
+      "Leia sem a intercalação",
+      "Reponha as duas vírgulas"
+    ],
+    "lembre_rapido": [
+      "Abriu uma intercalação, feche-a."
+    ],
+    "para_fixar": [
+      "Qual é a frase sem o conector?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "775",
+    "aula_youtube": [
+      "A8T9whvEFCU",
+      "Conjunções adversativas e o uso da vírgula | Profª Jacqueline Vieira",
+      "Prof. Raphael Reis | O Mago da Redação",
+      "https://www.youtube.com/channel/UCWvQpiDDhWzYgmDr0zfGQIw",
+      95
+    ]
+  },
+  {
+    "numero": "2031",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Parênteses e informação acessória",
+    "subtitulo": "Pontuação e efeitos de sentido",
+    "icone_principal": "file-text",
+    "conceito_chave": "Os parênteses separam do enunciado uma nota, uma explicação ou um comentário do autor.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Localize a inserção"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Leia a oração sem ela"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Identifique a informação extra"
+        }
+      ],
+      "alerta_rodape": "Retire o trecho e identifique o que ele acrescenta."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Localize a inserção",
+        "Leia a oração sem ela",
+        "Identifique a informação extra",
+        "O que mudaria se retirássemos os parênteses?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "O encontro anual (o terceiro do grupo) começa hoje."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "A frase “O encontro anual começa hoje” permanece completa sem o trecho inserido."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "O que mudaria se retirássemos os parênteses?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "Um comentário entre parênteses pode conter um dado útil para responder à questão."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Retire o trecho e identifique o que ele acrescenta."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 785 · Parênteses e informação acessória"
+      }
+    ],
+    "faixa_destaque": "Retire o trecho e identifique o que ele acrescenta.",
+    "como_cai": "O que mudaria se retirássemos os parênteses?",
+    "exemplo_rapido": "O encontro anual (o terceiro do grupo) começa hoje.",
+    "pegadinha": "Um comentário entre parênteses pode conter um dado útil para responder à questão.",
+    "passo_mental": [
+      "Localize a inserção",
+      "Leia a oração sem ela",
+      "Identifique a informação extra"
+    ],
+    "lembre_rapido": [
+      "Retire o trecho e identifique o que ele acrescenta."
+    ],
+    "para_fixar": [
+      "O que mudaria se retirássemos os parênteses?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "785",
+    "aula_youtube": [
+      "HwMYC5pFJGo",
+      "Pontuação - Aspas, travessão e parênteses [Prof Noslen]",
+      "Professor Noslen",
+      "https://www.youtube.com/channel/UCwSxSJqGpSRpEsq5-YUbM8g",
+      416
+    ]
+  },
+  {
+    "numero": "2032",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Aspas na reprodução de fala",
+    "subtitulo": "Pontuação e efeitos de sentido",
+    "icone_principal": "file-text",
+    "conceito_chave": "As aspas podem delimitar as palavras apresentadas como a fala exata de uma pessoa.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Identifique o falante"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Isole as palavras citadas"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Localize a voz do narrador"
+        }
+      ],
+      "alerta_rodape": "Quem fala dentro das aspas?"
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Identifique o falante",
+        "Isole as palavras citadas",
+        "Localize a voz do narrador",
+        "De quem são as palavras entre aspas?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "A guia informou: “Voltaremos às dez.”"
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "“Voltaremos” mantém a perspectiva da pessoa que falou."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "De quem são as palavras entre aspas?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "No discurso indireto, a fala se integra à frase do narrador e os pronomes e tempos podem mudar."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Quem fala dentro das aspas?"
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 786 · Aspas na reprodução de fala"
+      }
+    ],
+    "faixa_destaque": "Quem fala dentro das aspas?",
+    "como_cai": "De quem são as palavras entre aspas?",
+    "exemplo_rapido": "A guia informou: “Voltaremos às dez.”",
+    "pegadinha": "No discurso indireto, a fala se integra à frase do narrador e os pronomes e tempos podem mudar.",
+    "passo_mental": [
+      "Identifique o falante",
+      "Isole as palavras citadas",
+      "Localize a voz do narrador"
+    ],
+    "lembre_rapido": [
+      "Quem fala dentro das aspas?"
+    ],
+    "para_fixar": [
+      "De quem são as palavras entre aspas?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "786",
+    "aula_youtube": [
+      "HwMYC5pFJGo",
+      "Pontuação - Aspas, travessão e parênteses [Prof Noslen]",
+      "Professor Noslen",
+      "https://www.youtube.com/channel/UCwSxSJqGpSRpEsq5-YUbM8g",
+      416
+    ]
+  },
+  {
+    "numero": "2033",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Aspas com efeito de ironia",
+    "subtitulo": "Pontuação e efeitos de sentido",
+    "icone_principal": "file-text",
+    "conceito_chave": "A ironia surge quando o contexto leva a entender uma avaliação diferente daquela sugerida pelas palavras isoladas.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Leia o termo destacado"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Compare com a situação"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Reconheça a intenção"
+        }
+      ],
+      "alerta_rodape": "Compare a avaliação literal com a cena."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Leia o termo destacado",
+        "Compare com a situação",
+        "Reconheça a intenção",
+        "Que detalhe sugere ironia?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "“Que ‘organização’!”, comentou Léo, procurando o documento na pilha de papéis."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "A pilha desordenada contrasta com o elogio aparente e sugere uma crítica."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Que detalhe sugere ironia?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "Aspas também marcam citações. Procure indícios antes de concluir que há ironia."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Compare a avaliação literal com a cena."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 787 · Aspas com efeito de ironia"
+      }
+    ],
+    "faixa_destaque": "Compare a avaliação literal com a cena.",
+    "como_cai": "Que detalhe sugere ironia?",
+    "exemplo_rapido": "“Que ‘organização’!”, comentou Léo, procurando o documento na pilha de papéis.",
+    "pegadinha": "Aspas também marcam citações. Procure indícios antes de concluir que há ironia.",
+    "passo_mental": [
+      "Leia o termo destacado",
+      "Compare com a situação",
+      "Reconheça a intenção"
+    ],
+    "lembre_rapido": [
+      "Compare a avaliação literal com a cena."
+    ],
+    "para_fixar": [
+      "Que detalhe sugere ironia?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "787",
+    "aula_youtube": [
+      "ogi5LKStlfg",
+      "Aspas - pontuação",
+      "Professora Vilma Ribeiro",
+      "https://www.youtube.com/channel/UCQxYxduzEGb_YwmUtu3AQJg",
+      142
+    ]
+  },
+  {
+    "numero": "2034",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Reticências e sentido em aberto",
+    "subtitulo": "Pontuação e efeitos de sentido",
+    "icone_principal": "file-text",
+    "conceito_chave": "As reticências podem indicar dúvida, interrupção, hesitação ou continuação deixada a cargo do leitor.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Encontre a interrupção"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Veja o que ficou pendente"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Limite a inferência ao contexto"
+        }
+      ],
+      "alerta_rodape": "Identifique o que ficou em suspenso."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Encontre a interrupção",
+        "Veja o que ficou pendente",
+        "Limite a inferência ao contexto",
+        "O que as reticências sugerem?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "“Eu até explicaria, mas...”"
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "A conjunção anuncia uma ressalva que a pessoa deixa sem formular."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "O que as reticências sugerem?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "O sinal permite perceber a suspensão. Não autoriza inventar um único final obrigatório."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Identifique o que ficou em suspenso."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 788 · Reticências e sentido em aberto"
+      }
+    ],
+    "faixa_destaque": "Identifique o que ficou em suspenso.",
+    "como_cai": "O que as reticências sugerem?",
+    "exemplo_rapido": "“Eu até explicaria, mas...”",
+    "pegadinha": "O sinal permite perceber a suspensão. Não autoriza inventar um único final obrigatório.",
+    "passo_mental": [
+      "Encontre a interrupção",
+      "Veja o que ficou pendente",
+      "Limite a inferência ao contexto"
+    ],
+    "lembre_rapido": [
+      "Identifique o que ficou em suspenso."
+    ],
+    "para_fixar": [
+      "O que as reticências sugerem?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "788",
+    "aula_youtube": [
+      "_Q2f8HPn-ew",
+      "RETICÊNCIAS: como e quando usá-las? - PONTUAÇÃO #6",
+      "Prof. Fagner Araújo",
+      "https://www.youtube.com/channel/UCT4QypXu1Gtxa1CvDX0uUfw",
+      277
+    ]
+  },
+  {
+    "numero": "2035",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Interrogação direta e indireta",
+    "subtitulo": "Pontuação e efeitos de sentido",
+    "icone_principal": "file-text",
+    "conceito_chave": "Uma pergunta apresentada diretamente pede ponto de interrogação. Uma declaração que relata a dúvida pode terminar com ponto final.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Localize a dúvida"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Diferencie pergunta e relato"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Confira o sinal final"
+        }
+      ],
+      "alerta_rodape": "A frase pergunta ou relata uma pergunta?"
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Localize a dúvida",
+        "Diferencie pergunta e relato",
+        "Confira o sinal final",
+        "Qual frase pergunta diretamente?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "“Qual é o prazo?” e “Perguntei qual era o prazo.”"
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "Só no primeiro caso o enunciado inteiro funciona como pergunta."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Qual frase pergunta diretamente?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "A palavra “qual” também introduz interrogativas indiretas. Ela sozinha não decide a pontuação."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "A frase pergunta ou relata uma pergunta?"
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 789 · Interrogação direta e indireta"
+      }
+    ],
+    "faixa_destaque": "A frase pergunta ou relata uma pergunta?",
+    "como_cai": "Qual frase pergunta diretamente?",
+    "exemplo_rapido": "“Qual é o prazo?” e “Perguntei qual era o prazo.”",
+    "pegadinha": "A palavra “qual” também introduz interrogativas indiretas. Ela sozinha não decide a pontuação.",
+    "passo_mental": [
+      "Localize a dúvida",
+      "Diferencie pergunta e relato",
+      "Confira o sinal final"
+    ],
+    "lembre_rapido": [
+      "A frase pergunta ou relata uma pergunta?"
+    ],
+    "para_fixar": [
+      "Qual frase pergunta diretamente?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "789",
+    "aula_youtube": [
+      "5wAxNIzzo2I",
+      "Dois Pontos, Travessão, Ponto e Vírgula, Aspas, Parênteses, Reticências, Exclamação e Interrogação.",
+      "Projap Cursos Online",
+      "https://www.youtube.com/channel/UC3UfDRyVrdf3upsIL_tLdBA",
+      1781
+    ]
+  },
+  {
+    "numero": "2036",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Ratificar uma decisão",
+    "subtitulo": "Ortografia, grafia e hífen",
+    "icone_principal": "file-text",
+    "conceito_chave": "“Ratificar” significa confirmar ou reafirmar algo já declarado ou decidido.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Confira a informação anterior"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Verifique se houve mudança"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Escolha o verbo adequado"
+        }
+      ],
+      "alerta_rodape": "Ratificar é confirmar."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Confira a informação anterior",
+        "Verifique se houve mudança",
+        "Escolha o verbo adequado",
+        "Houve confirmação ou correção?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "O conselho ratificou o acordo firmado em maio."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "O acordo foi mantido e confirmado pelo conselho."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Houve confirmação ou correção?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "Se houve correção de um erro de escrita, o verbo esperado é “retificar”."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Ratificar é confirmar."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 829 · Ratificar uma decisão"
+      }
+    ],
+    "faixa_destaque": "Ratificar é confirmar.",
+    "como_cai": "Houve confirmação ou correção?",
+    "exemplo_rapido": "O conselho ratificou o acordo firmado em maio.",
+    "pegadinha": "Se houve correção de um erro de escrita, o verbo esperado é “retificar”.",
+    "passo_mental": [
+      "Confira a informação anterior",
+      "Verifique se houve mudança",
+      "Escolha o verbo adequado"
+    ],
+    "lembre_rapido": [
+      "Ratificar é confirmar."
+    ],
+    "para_fixar": [
+      "Houve confirmação ou correção?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "829",
+    "aula_youtube": [
+      "GF_9biripDQ",
+      "DICA OBJETIVA | Língua Portuguesa: Ratificar x Retificar - Prof. Marcelo Ribeiro.",
+      "Tribo Concursos",
+      "https://www.youtube.com/channel/UCU2ar87kwe2ZkNKB8-ctVtQ",
+      76
+    ]
+  },
+  {
+    "numero": "2037",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Retificar uma informação",
+    "subtitulo": "Ortografia, grafia e hífen",
+    "icone_principal": "file-text",
+    "conceito_chave": "“Retificar” significa corrigir ou emendar uma informação que apresenta erro.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Confira a informação anterior"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Verifique se houve mudança"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Escolha o verbo adequado"
+        }
+      ],
+      "alerta_rodape": "Uma retificação corrige."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Confira a informação anterior",
+        "Verifique se houve mudança",
+        "Escolha o verbo adequado",
+        "Houve confirmação ou correção?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "A escola retificou a data de início no edital."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "Uma nova data substituiu aquela publicada incorretamente."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Houve confirmação ou correção?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "Reafirmar uma data que já estava certa pede “ratificar”."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Uma retificação corrige."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 830 · Retificar uma informação"
+      }
+    ],
+    "faixa_destaque": "Uma retificação corrige.",
+    "como_cai": "Houve confirmação ou correção?",
+    "exemplo_rapido": "A escola retificou a data de início no edital.",
+    "pegadinha": "Reafirmar uma data que já estava certa pede “ratificar”.",
+    "passo_mental": [
+      "Confira a informação anterior",
+      "Verifique se houve mudança",
+      "Escolha o verbo adequado"
+    ],
+    "lembre_rapido": [
+      "Uma retificação corrige."
+    ],
+    "para_fixar": [
+      "Houve confirmação ou correção?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "830",
+    "aula_youtube": [
+      "GF_9biripDQ",
+      "DICA OBJETIVA | Língua Portuguesa: Ratificar x Retificar - Prof. Marcelo Ribeiro.",
+      "Tribo Concursos",
+      "https://www.youtube.com/channel/UCU2ar87kwe2ZkNKB8-ctVtQ",
+      76
+    ]
+  },
+  {
+    "numero": "2038",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Discrição na conduta",
+    "subtitulo": "Ortografia, grafia e hífen",
+    "icone_principal": "file-text",
+    "conceito_chave": "Discrição é a qualidade de quem age com reserva, prudência ou cuidado para evitar exposição.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Leia o contexto"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Defina o sentido pretendido"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Compare as duas grafias"
+        }
+      ],
+      "alerta_rodape": "A pessoa discreta age com discrição."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Leia o contexto",
+        "Defina o sentido pretendido",
+        "Compare as duas grafias",
+        "Qual é a pista de sentido?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "O atendente tratou o assunto com discrição."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "A frase descreve como o atendente agiu ao preservar a privacidade."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Qual é a pista de sentido?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "“Descrição” é a apresentação de características, como as de uma sala."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "A pessoa discreta age com discrição."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 831 · Discrição na conduta"
+      }
+    ],
+    "faixa_destaque": "A pessoa discreta age com discrição.",
+    "como_cai": "Qual é a pista de sentido?",
+    "exemplo_rapido": "O atendente tratou o assunto com discrição.",
+    "pegadinha": "“Descrição” é a apresentação de características, como as de uma sala.",
+    "passo_mental": [
+      "Leia o contexto",
+      "Defina o sentido pretendido",
+      "Compare as duas grafias"
+    ],
+    "lembre_rapido": [
+      "A pessoa discreta age com discrição."
+    ],
+    "para_fixar": [
+      "Qual é a pista de sentido?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "831",
+    "aula_youtube": [
+      "6qV8a59rxH8",
+      "Os 15 parônimos mais traiçoeiros!",
+      "Professor Sérgio Sofiati",
+      "https://www.youtube.com/channel/UCnccJWlcZ9dsm780h5Ud9Vg",
+      300
+    ]
+  },
+  {
+    "numero": "2039",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Descrição de características",
+    "subtitulo": "Ortografia, grafia e hífen",
+    "icone_principal": "file-text",
+    "conceito_chave": "Uma descrição apresenta traços, componentes ou propriedades de uma pessoa, lugar ou objeto.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Leia o contexto"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Defina o sentido pretendido"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Compare as duas grafias"
+        }
+      ],
+      "alerta_rodape": "Descrever produz uma descrição."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Leia o contexto",
+        "Defina o sentido pretendido",
+        "Compare as duas grafias",
+        "Qual é a pista de sentido?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "A descrição do prédio indica três entradas e um pátio."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "Entradas e pátio são características do lugar descrito."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Qual é a pista de sentido?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "O adjetivo “detalhada” pode ajudar a reconhecer a ideia de descrever, não a de agir com reserva."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Descrever produz uma descrição."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 832 · Descrição de características"
+      }
+    ],
+    "faixa_destaque": "Descrever produz uma descrição.",
+    "como_cai": "Qual é a pista de sentido?",
+    "exemplo_rapido": "A descrição do prédio indica três entradas e um pátio.",
+    "pegadinha": "O adjetivo “detalhada” pode ajudar a reconhecer a ideia de descrever, não a de agir com reserva.",
+    "passo_mental": [
+      "Leia o contexto",
+      "Defina o sentido pretendido",
+      "Compare as duas grafias"
+    ],
+    "lembre_rapido": [
+      "Descrever produz uma descrição."
+    ],
+    "para_fixar": [
+      "Qual é a pista de sentido?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "832",
+    "aula_youtube": [
+      "6qV8a59rxH8",
+      "Os 15 parônimos mais traiçoeiros!",
+      "Professor Sérgio Sofiati",
+      "https://www.youtube.com/channel/UCnccJWlcZ9dsm780h5Ud9Vg",
+      300
+    ]
+  },
+  {
+    "numero": "2040",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Aprender uma habilidade",
+    "subtitulo": "Ortografia, grafia e hífen",
+    "icone_principal": "file-text",
+    "conceito_chave": "Ao adquirir conhecimento ou desenvolver uma habilidade, usamos “aprender”.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Leia o contexto"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Defina o sentido pretendido"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Compare as duas grafias"
+        }
+      ],
+      "alerta_rodape": "Aprender a fazer algo."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Leia o contexto",
+        "Defina o sentido pretendido",
+        "Compare as duas grafias",
+        "Qual é a pista de sentido?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "A criança aprendeu a ler mapas."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "A construção “aprender a” seguida de infinitivo indica a habilidade adquirida."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Qual é a pista de sentido?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "“Apreender” pode significar captar uma ideia, mas o uso habitual para adquirir uma habilidade é “aprender a”."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Aprender a fazer algo."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 833 · Aprender uma habilidade"
+      }
+    ],
+    "faixa_destaque": "Aprender a fazer algo.",
+    "como_cai": "Qual é a pista de sentido?",
+    "exemplo_rapido": "A criança aprendeu a ler mapas.",
+    "pegadinha": "“Apreender” pode significar captar uma ideia, mas o uso habitual para adquirir uma habilidade é “aprender a”.",
+    "passo_mental": [
+      "Leia o contexto",
+      "Defina o sentido pretendido",
+      "Compare as duas grafias"
+    ],
+    "lembre_rapido": [
+      "Aprender a fazer algo."
+    ],
+    "para_fixar": [
+      "Qual é a pista de sentido?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "833",
+    "aula_youtube": [
+      "6qV8a59rxH8",
+      "Os 15 parônimos mais traiçoeiros!",
+      "Professor Sérgio Sofiati",
+      "https://www.youtube.com/channel/UCnccJWlcZ9dsm780h5Ud9Vg",
+      300
+    ]
+  },
+  {
+    "numero": "2041",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Apreender no sentido de recolher",
+    "subtitulo": "Ortografia, grafia e hífen",
+    "icone_principal": "file-text",
+    "conceito_chave": "“Apreender” pode significar recolher ou tomar posse de um objeto por determinação da autoridade competente.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Leia o contexto"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Defina o sentido pretendido"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Compare as duas grafias"
+        }
+      ],
+      "alerta_rodape": "Apreender mercadoria resulta em apreensão."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Leia o contexto",
+        "Defina o sentido pretendido",
+        "Compare as duas grafias",
+        "Qual é a pista de sentido?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "A fiscalização apreendeu a mercadoria."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "A mercadoria foi recolhida. A frase fala de uma apreensão."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Qual é a pista de sentido?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "Não reduza todos os usos de “apreender” a esse sentido. Também se pode apreender o significado de um poema."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Apreender mercadoria resulta em apreensão."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 834 · Apreender no sentido de recolher"
+      }
+    ],
+    "faixa_destaque": "Apreender mercadoria resulta em apreensão.",
+    "como_cai": "Qual é a pista de sentido?",
+    "exemplo_rapido": "A fiscalização apreendeu a mercadoria.",
+    "pegadinha": "Não reduza todos os usos de “apreender” a esse sentido. Também se pode apreender o significado de um poema.",
+    "passo_mental": [
+      "Leia o contexto",
+      "Defina o sentido pretendido",
+      "Compare as duas grafias"
+    ],
+    "lembre_rapido": [
+      "Apreender mercadoria resulta em apreensão."
+    ],
+    "para_fixar": [
+      "Qual é a pista de sentido?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "834",
+    "aula_youtube": [
+      "6qV8a59rxH8",
+      "Os 15 parônimos mais traiçoeiros!",
+      "Professor Sérgio Sofiati",
+      "https://www.youtube.com/channel/UCnccJWlcZ9dsm780h5Ud9Vg",
+      300
+    ]
+  },
+  {
+    "numero": "2042",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Comprimento como medida",
+    "subtitulo": "Ortografia, grafia e hífen",
+    "icone_principal": "file-text",
+    "conceito_chave": "“Comprimento” expressa uma extensão que pode ser medida de uma ponta à outra.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Leia o contexto"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Defina o sentido pretendido"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Compare as duas grafias"
+        }
+      ],
+      "alerta_rodape": "Comprido tem comprimento."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Leia o contexto",
+        "Defina o sentido pretendido",
+        "Compare as duas grafias",
+        "Qual é a pista de sentido?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "A mesa tem dois metros de comprimento."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "A unidade “metros” mostra que se trata de dimensão física."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Qual é a pista de sentido?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "“Cumprimento” com u pode ser uma saudação ou o ato de cumprir algo."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Comprido tem comprimento."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 835 · Comprimento como medida"
+      }
+    ],
+    "faixa_destaque": "Comprido tem comprimento.",
+    "como_cai": "Qual é a pista de sentido?",
+    "exemplo_rapido": "A mesa tem dois metros de comprimento.",
+    "pegadinha": "“Cumprimento” com u pode ser uma saudação ou o ato de cumprir algo.",
+    "passo_mental": [
+      "Leia o contexto",
+      "Defina o sentido pretendido",
+      "Compare as duas grafias"
+    ],
+    "lembre_rapido": [
+      "Comprido tem comprimento."
+    ],
+    "para_fixar": [
+      "Qual é a pista de sentido?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "835",
+    "aula_youtube": [
+      "6qV8a59rxH8",
+      "Os 15 parônimos mais traiçoeiros!",
+      "Professor Sérgio Sofiati",
+      "https://www.youtube.com/channel/UCnccJWlcZ9dsm780h5Ud9Vg",
+      300
+    ]
+  },
+  {
+    "numero": "2043",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Cumprimento como saudação",
+    "subtitulo": "Ortografia, grafia e hífen",
+    "icone_principal": "file-text",
+    "conceito_chave": "O substantivo “cumprimento” pode indicar um gesto de cortesia ou a execução de uma obrigação.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Leia o contexto"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Defina o sentido pretendido"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Compare as duas grafias"
+        }
+      ],
+      "alerta_rodape": "Quem cumprimenta envia um cumprimento."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Leia o contexto",
+        "Defina o sentido pretendido",
+        "Compare as duas grafias",
+        "Qual é a pista de sentido?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "Ana retribuiu o cumprimento com um aceno."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "A presença do aceno torna clara a ideia de saudação."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Qual é a pista de sentido?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "“Comprimento” com o é uma medida. O contexto de cortesia pede u."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Quem cumprimenta envia um cumprimento."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 836 · Cumprimento como saudação"
+      }
+    ],
+    "faixa_destaque": "Quem cumprimenta envia um cumprimento.",
+    "como_cai": "Qual é a pista de sentido?",
+    "exemplo_rapido": "Ana retribuiu o cumprimento com um aceno.",
+    "pegadinha": "“Comprimento” com o é uma medida. O contexto de cortesia pede u.",
+    "passo_mental": [
+      "Leia o contexto",
+      "Defina o sentido pretendido",
+      "Compare as duas grafias"
+    ],
+    "lembre_rapido": [
+      "Quem cumprimenta envia um cumprimento."
+    ],
+    "para_fixar": [
+      "Qual é a pista de sentido?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "836",
+    "aula_youtube": [
+      "6qV8a59rxH8",
+      "Os 15 parônimos mais traiçoeiros!",
+      "Professor Sérgio Sofiati",
+      "https://www.youtube.com/channel/UCnccJWlcZ9dsm780h5Ud9Vg",
+      300
+    ]
+  },
+  {
+    "numero": "2044",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Se como condição",
+    "subtitulo": "Ortografia, grafia e hífen",
+    "icone_principal": "file-text",
+    "conceito_chave": "O “se” condicional introduz uma hipótese da qual depende o resultado mencionado.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Identifique a hipótese"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Teste “caso” e “caso contrário”"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Observe o termo negado"
+        }
+      ],
+      "alerta_rodape": "Teste a troca por “caso” e ajuste o verbo."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Identifique a hipótese",
+        "Teste “caso” e “caso contrário”",
+        "Observe o termo negado",
+        "Qual substituição mantém o sentido?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "O projeto avançaria se recebesse apoio."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "Apoio é condição para o avanço. Pode-se reescrever “caso recebesse apoio”."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Qual substituição mantém o sentido?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "Não acrescente uma negação se a condição exigida for afirmativa."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Teste a troca por “caso” e ajuste o verbo."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 837 · Se como condição"
+      }
+    ],
+    "faixa_destaque": "Teste a troca por “caso” e ajuste o verbo.",
+    "como_cai": "Qual substituição mantém o sentido?",
+    "exemplo_rapido": "O projeto avançaria se recebesse apoio.",
+    "pegadinha": "Não acrescente uma negação se a condição exigida for afirmativa.",
+    "passo_mental": [
+      "Identifique a hipótese",
+      "Teste “caso” e “caso contrário”",
+      "Observe o termo negado"
+    ],
+    "lembre_rapido": [
+      "Teste a troca por “caso” e ajuste o verbo."
+    ],
+    "para_fixar": [
+      "Qual substituição mantém o sentido?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "837",
+    "aula_youtube": [
+      "EWQXhDWrpxk",
+      "Quando Usar SENÃO ou SE NÃO? Qual é a diferença?",
+      "Português sem Enrolação - Professora Lis",
+      "https://www.youtube.com/channel/UCJ5MVM0TffbfmvWyAQ3wzJQ",
+      297
+    ]
+  },
+  {
+    "numero": "2045",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Senão com sentido de alternativa",
+    "subtitulo": "Ortografia, grafia e hífen",
+    "icone_principal": "file-text",
+    "conceito_chave": "Escreva “senão” junto quando a ideia for “caso contrário”.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Identifique a hipótese"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Teste “caso” e “caso contrário”"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Observe o termo negado"
+        }
+      ],
+      "alerta_rodape": "Senão equivale aqui a “do contrário”."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Identifique a hipótese",
+        "Teste “caso” e “caso contrário”",
+        "Observe o termo negado",
+        "Qual substituição mantém o sentido?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "Salve o arquivo, senão perderá o trabalho."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "A segunda oração mostra o que pode ocorrer se a orientação anterior não for seguida."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Qual substituição mantém o sentido?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "A presença de um verbo depois de “senão” não obriga a separar a palavra."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Senão equivale aqui a “do contrário”."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 838 · Senão com sentido de alternativa"
+      }
+    ],
+    "faixa_destaque": "Senão equivale aqui a “do contrário”.",
+    "como_cai": "Qual substituição mantém o sentido?",
+    "exemplo_rapido": "Salve o arquivo, senão perderá o trabalho.",
+    "pegadinha": "A presença de um verbo depois de “senão” não obriga a separar a palavra.",
+    "passo_mental": [
+      "Identifique a hipótese",
+      "Teste “caso” e “caso contrário”",
+      "Observe o termo negado"
+    ],
+    "lembre_rapido": [
+      "Senão equivale aqui a “do contrário”."
+    ],
+    "para_fixar": [
+      "Qual substituição mantém o sentido?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "838",
+    "aula_youtube": [
+      "EWQXhDWrpxk",
+      "Quando Usar SENÃO ou SE NÃO? Qual é a diferença?",
+      "Português sem Enrolação - Professora Lis",
+      "https://www.youtube.com/channel/UCJ5MVM0TffbfmvWyAQ3wzJQ",
+      297
+    ]
+  },
+  {
+    "numero": "2046",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Se não em hipótese negativa",
+    "subtitulo": "Ortografia, grafia e hífen",
+    "icone_principal": "file-text",
+    "conceito_chave": "Quando “se” introduz uma condição e “não” nega o verbo dessa condição, as palavras ficam separadas.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Identifique a hipótese"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Teste “caso” e “caso contrário”"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Observe o termo negado"
+        }
+      ],
+      "alerta_rodape": "Se não equivale aqui a “caso não”."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Identifique a hipótese",
+        "Teste “caso” e “caso contrário”",
+        "Observe o termo negado",
+        "Qual substituição mantém o sentido?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "Se não chover, sairemos cedo."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "“Caso não chova” preserva a hipótese com negação."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Qual substituição mantém o sentido?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "A forma “senão” também pode expressar uma consequência. Confira se há uma condição completa."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Se não equivale aqui a “caso não”."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 839 · Se não em hipótese negativa"
+      }
+    ],
+    "faixa_destaque": "Se não equivale aqui a “caso não”.",
+    "como_cai": "Qual substituição mantém o sentido?",
+    "exemplo_rapido": "Se não chover, sairemos cedo.",
+    "pegadinha": "A forma “senão” também pode expressar uma consequência. Confira se há uma condição completa.",
+    "passo_mental": [
+      "Identifique a hipótese",
+      "Teste “caso” e “caso contrário”",
+      "Observe o termo negado"
+    ],
+    "lembre_rapido": [
+      "Se não equivale aqui a “caso não”."
+    ],
+    "para_fixar": [
+      "Qual substituição mantém o sentido?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "839",
+    "aula_youtube": [
+      "EWQXhDWrpxk",
+      "Quando Usar SENÃO ou SE NÃO? Qual é a diferença?",
+      "Português sem Enrolação - Professora Lis",
+      "https://www.youtube.com/channel/UCJ5MVM0TffbfmvWyAQ3wzJQ",
+      297
+    ]
+  },
+  {
+    "numero": "2047",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Lista ou listra?",
+    "subtitulo": "Ortografia, grafia e hífen",
+    "icone_principal": "file-text",
+    "conceito_chave": "Lista é uma relação de itens. Listra é uma faixa ou risco em uma superfície.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Leia o contexto"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Defina o sentido pretendido"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Compare as duas grafias"
+        }
+      ],
+      "alerta_rodape": "Itens entram na lista. Faixas são listras."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Leia o contexto",
+        "Defina o sentido pretendido",
+        "Compare as duas grafias",
+        "Qual é a pista de sentido?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "A lista de materiais estava num caderno de listras azuis."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "Materiais são enumerados. As faixas azuis descrevem o desenho do caderno."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Qual é a pista de sentido?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "As duas grafias existem. A questão pede o sentido apropriado à frase."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Itens entram na lista. Faixas são listras."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 840 · Lista ou listra?"
+      }
+    ],
+    "faixa_destaque": "Itens entram na lista. Faixas são listras.",
+    "como_cai": "Qual é a pista de sentido?",
+    "exemplo_rapido": "A lista de materiais estava num caderno de listras azuis.",
+    "pegadinha": "As duas grafias existem. A questão pede o sentido apropriado à frase.",
+    "passo_mental": [
+      "Leia o contexto",
+      "Defina o sentido pretendido",
+      "Compare as duas grafias"
+    ],
+    "lembre_rapido": [
+      "Itens entram na lista. Faixas são listras."
+    ],
+    "para_fixar": [
+      "Qual é a pista de sentido?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "840",
+    "aula_youtube": [
+      "6qV8a59rxH8",
+      "Os 15 parônimos mais traiçoeiros!",
+      "Professor Sérgio Sofiati",
+      "https://www.youtube.com/channel/UCnccJWlcZ9dsm780h5Ud9Vg",
+      300
+    ]
+  },
+  {
+    "numero": "2048",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "O encontro “oo” sem circunflexo",
+    "subtitulo": "Tonicidade e acentuação",
+    "icone_principal": "file-text",
+    "conceito_chave": "O Acordo Ortográfico eliminou o circunflexo das paroxítonas em “oo” nessa sequência.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Identifique o encontro de vogais"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Observe a sílaba tônica"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Confira a forma atual"
+        }
+      ],
+      "alerta_rodape": "Voo e enjoo mantêm “oo”."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Identifique o encontro de vogais",
+        "Observe a sílaba tônica",
+        "Confira a forma atual",
+        "O que mudou com o Acordo Ortográfico?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "O enjoo passou depois do pouso."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "Observe a repetição do o em “enjoo”. A sílaba tônica permanece a mesma."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "O que mudou com o Acordo Ortográfico?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "Não elimine o segundo o junto com o acento. A palavra conserva as duas vogais."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Voo e enjoo mantêm “oo”."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 863 · O encontro “oo” sem circunflexo"
+      }
+    ],
+    "faixa_destaque": "Voo e enjoo mantêm “oo”.",
+    "como_cai": "O que mudou com o Acordo Ortográfico?",
+    "exemplo_rapido": "O enjoo passou depois do pouso.",
+    "pegadinha": "Não elimine o segundo o junto com o acento. A palavra conserva as duas vogais.",
+    "passo_mental": [
+      "Identifique o encontro de vogais",
+      "Observe a sílaba tônica",
+      "Confira a forma atual"
+    ],
+    "lembre_rapido": [
+      "Voo e enjoo mantêm “oo”."
+    ],
+    "para_fixar": [
+      "O que mudou com o Acordo Ortográfico?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "863",
+    "aula_youtube": [
+      "ZBaQertLULo",
+      "Ortografia e Acentuação: O Novo Acordo Descomplicado 📝 | Português para Concursos #05",
+      "Enciclopédia Universo Incrível",
+      "https://www.youtube.com/channel/UCCMZKIPJyqsqqWAN8nkJzhA",
+      401
+    ]
+  },
+  {
+    "numero": "2049",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "O plural de ler sem acento",
+    "subtitulo": "Tonicidade e acentuação",
+    "icone_principal": "file-text",
+    "conceito_chave": "As formas plurais “leem”, “veem”, “creem” e “deem” são escritas sem circunflexo.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Observe a palavra de origem"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Compare as formas"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Confira vogais e acentos"
+        }
+      ],
+      "alerta_rodape": "Ele lê. Eles leem."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Observe a palavra de origem",
+        "Compare as formas",
+        "Confira vogais e acentos",
+        "Que letras permanecem na forma atual?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "Ela lê o mural. Elas leem o mural."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "A forma singular continua acentuada. No plural, aparecem dois “e” sem sinal gráfico."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Que letras permanecem na forma atual?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "“Têm” e “vêm”, de ter e vir, conservam o acento diferencial de plural."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Ele lê. Eles leem."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 864 · O plural de ler sem acento"
+      }
+    ],
+    "faixa_destaque": "Ele lê. Eles leem.",
+    "como_cai": "Que letras permanecem na forma atual?",
+    "exemplo_rapido": "Ela lê o mural. Elas leem o mural.",
+    "pegadinha": "“Têm” e “vêm”, de ter e vir, conservam o acento diferencial de plural.",
+    "passo_mental": [
+      "Observe a palavra de origem",
+      "Compare as formas",
+      "Confira vogais e acentos"
+    ],
+    "lembre_rapido": [
+      "Ele lê. Eles leem."
+    ],
+    "para_fixar": [
+      "Que letras permanecem na forma atual?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "864",
+    "aula_youtube": [
+      "qgR5kOpyIQc",
+      "🟣 NOVO ACORDO ORTOGRÁFICO: as principais mudanças! || Português do Zero",
+      "Português com Letícia",
+      "https://www.youtube.com/channel/UCEDl2m5gow0cca41kpvSfEQ",
+      1388
+    ]
+  },
+  {
+    "numero": "2050",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Co- em palavras como coautor",
+    "subtitulo": "Ortografia, grafia e hífen",
+    "icone_principal": "file-text",
+    "conceito_chave": "O prefixo “co-” geralmente se une à base sem hífen, inclusive quando ela começa por o.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Separe o prefixo"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Confira o início da base"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Aplique a regra do prefixo"
+        }
+      ],
+      "alerta_rodape": "Coautor, coedição, cooperação."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Separe o prefixo",
+        "Confira o início da base",
+        "Aplique a regra do prefixo",
+        "Como se unem os dois elementos?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "Duas equipes cooperaram na coautoria do projeto."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "Observe a junção em “cooperaram” e “coautoria”."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Como se unem os dois elementos?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "Evite aplicar de forma automática a regra das vogais iguais a “cooperar”."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Coautor, coedição, cooperação."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 874 · Co- em palavras como coautor"
+      }
+    ],
+    "faixa_destaque": "Coautor, coedição, cooperação.",
+    "como_cai": "Como se unem os dois elementos?",
+    "exemplo_rapido": "Duas equipes cooperaram na coautoria do projeto.",
+    "pegadinha": "Evite aplicar de forma automática a regra das vogais iguais a “cooperar”.",
+    "passo_mental": [
+      "Separe o prefixo",
+      "Confira o início da base",
+      "Aplique a regra do prefixo"
+    ],
+    "lembre_rapido": [
+      "Coautor, coedição, cooperação."
+    ],
+    "para_fixar": [
+      "Como se unem os dois elementos?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "874",
+    "aula_youtube": [
+      "6k4_RdzpDic",
+      "Uso do HÍFEN – O que é Hífen? Quando Usar Hífen? (Regras do Novo Acordo Ortográfico)",
+      "Português sem Enrolação - Professora Lis",
+      "https://www.youtube.com/channel/UCJ5MVM0TffbfmvWyAQ3wzJQ",
+      541
+    ]
+  },
+  {
+    "numero": "2051",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Auto- diante de vogal diferente",
+    "subtitulo": "Ortografia, grafia e hífen",
+    "icone_principal": "file-text",
+    "conceito_chave": "Em formações com “auto-”, se a palavra seguinte começa por vogal diferente de o, as partes se unem.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Separe o prefixo"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Confira o início da base"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Aplique a regra do prefixo"
+        }
+      ],
+      "alerta_rodape": "Compare a última vogal e a primeira."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Separe o prefixo",
+        "Confira o início da base",
+        "Aplique a regra do prefixo",
+        "Como se unem os dois elementos?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "A estudante fez uma autoavaliação."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "O prefixo termina em o e “avaliação” começa com a. A junção ocorre sem hífen."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Como se unem os dois elementos?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "Antes de o, a regra muda. Compare com “auto-observação”."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Compare a última vogal e a primeira."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 875 · Auto- diante de vogal diferente"
+      }
+    ],
+    "faixa_destaque": "Compare a última vogal e a primeira.",
+    "como_cai": "Como se unem os dois elementos?",
+    "exemplo_rapido": "A estudante fez uma autoavaliação.",
+    "pegadinha": "Antes de o, a regra muda. Compare com “auto-observação”.",
+    "passo_mental": [
+      "Separe o prefixo",
+      "Confira o início da base",
+      "Aplique a regra do prefixo"
+    ],
+    "lembre_rapido": [
+      "Compare a última vogal e a primeira."
+    ],
+    "para_fixar": [
+      "Como se unem os dois elementos?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "875",
+    "aula_youtube": [
+      "6k4_RdzpDic",
+      "Uso do HÍFEN – O que é Hífen? Quando Usar Hífen? (Regras do Novo Acordo Ortográfico)",
+      "Português sem Enrolação - Professora Lis",
+      "https://www.youtube.com/channel/UCJ5MVM0TffbfmvWyAQ3wzJQ",
+      541
+    ]
+  },
+  {
+    "numero": "2052",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "O hífen de vice-",
+    "subtitulo": "Ortografia, grafia e hífen",
+    "icone_principal": "file-text",
+    "conceito_chave": "O elemento “vice-” se liga por hífen ao nome do cargo ou da função que vem em seguida.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Separe o prefixo"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Confira o início da base"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Aplique a regra do prefixo"
+        }
+      ],
+      "alerta_rodape": "Vice- acompanha o cargo com hífen."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Separe o prefixo",
+        "Confira o início da base",
+        "Aplique a regra do prefixo",
+        "Como se unem os dois elementos?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "A vice-prefeita participou da sessão."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "A escrita conserva o hífen entre o elemento “vice” e o cargo."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Como se unem os dois elementos?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "A regra se mantém diante de vogal, como em “vice-almirante”."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Vice- acompanha o cargo com hífen."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 876 · O hífen de vice-"
+      }
+    ],
+    "faixa_destaque": "Vice- acompanha o cargo com hífen.",
+    "como_cai": "Como se unem os dois elementos?",
+    "exemplo_rapido": "A vice-prefeita participou da sessão.",
+    "pegadinha": "A regra se mantém diante de vogal, como em “vice-almirante”.",
+    "passo_mental": [
+      "Separe o prefixo",
+      "Confira o início da base",
+      "Aplique a regra do prefixo"
+    ],
+    "lembre_rapido": [
+      "Vice- acompanha o cargo com hífen."
+    ],
+    "para_fixar": [
+      "Como se unem os dois elementos?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "876",
+    "aula_youtube": [
+      "6k4_RdzpDic",
+      "Uso do HÍFEN – O que é Hífen? Quando Usar Hífen? (Regras do Novo Acordo Ortográfico)",
+      "Português sem Enrolação - Professora Lis",
+      "https://www.youtube.com/channel/UCJ5MVM0TffbfmvWyAQ3wzJQ",
+      541
+    ]
+  },
+  {
+    "numero": "2053",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Semi- e o encontro de vogais",
+    "subtitulo": "Ortografia, grafia e hífen",
+    "icone_principal": "file-text",
+    "conceito_chave": "O prefixo “semi-” se une diretamente a uma base iniciada por vogal diferente de i.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Separe o prefixo"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Confira o início da base"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Aplique a regra do prefixo"
+        }
+      ],
+      "alerta_rodape": "Semiárido se escreve junto."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Separe o prefixo",
+        "Confira o início da base",
+        "Aplique a regra do prefixo",
+        "Como se unem os dois elementos?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "A região tem clima semiárido."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "O i final do prefixo e o a inicial de “árido” são diferentes."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Como se unem os dois elementos?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "Antes de i, o hífen separa as vogais iguais, como em “semi-interno”."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Semiárido se escreve junto."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 879 · Semi- e o encontro de vogais"
+      }
+    ],
+    "faixa_destaque": "Semiárido se escreve junto.",
+    "como_cai": "Como se unem os dois elementos?",
+    "exemplo_rapido": "A região tem clima semiárido.",
+    "pegadinha": "Antes de i, o hífen separa as vogais iguais, como em “semi-interno”.",
+    "passo_mental": [
+      "Separe o prefixo",
+      "Confira o início da base",
+      "Aplique a regra do prefixo"
+    ],
+    "lembre_rapido": [
+      "Semiárido se escreve junto."
+    ],
+    "para_fixar": [
+      "Como se unem os dois elementos?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "879",
+    "aula_youtube": [
+      "6k4_RdzpDic",
+      "Uso do HÍFEN – O que é Hífen? Quando Usar Hífen? (Regras do Novo Acordo Ortográfico)",
+      "Português sem Enrolação - Professora Lis",
+      "https://www.youtube.com/channel/UCJ5MVM0TffbfmvWyAQ3wzJQ",
+      541
+    ]
+  },
+  {
+    "numero": "2054",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Ex- antes de cargos",
+    "subtitulo": "Ortografia, grafia e hífen",
+    "icone_principal": "file-text",
+    "conceito_chave": "“Ex-” indica que a pessoa já ocupou o cargo mencionado e exige hífen nessa formação.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Separe o prefixo"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Confira o início da base"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Aplique a regra do prefixo"
+        }
+      ],
+      "alerta_rodape": "Ex-diretor e ex-diretora levam hífen."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Separe o prefixo",
+        "Confira o início da base",
+        "Aplique a regra do prefixo",
+        "Como se unem os dois elementos?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "O ex-governador visitou a escola."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "A pessoa deixou o cargo. A condição anterior está marcada pelo prefixo."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Como se unem os dois elementos?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "A grafia não muda conforme o gênero de quem ocupava o cargo."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Ex-diretor e ex-diretora levam hífen."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 880 · Ex- antes de cargos"
+      }
+    ],
+    "faixa_destaque": "Ex-diretor e ex-diretora levam hífen.",
+    "como_cai": "Como se unem os dois elementos?",
+    "exemplo_rapido": "O ex-governador visitou a escola.",
+    "pegadinha": "A grafia não muda conforme o gênero de quem ocupava o cargo.",
+    "passo_mental": [
+      "Separe o prefixo",
+      "Confira o início da base",
+      "Aplique a regra do prefixo"
+    ],
+    "lembre_rapido": [
+      "Ex-diretor e ex-diretora levam hífen."
+    ],
+    "para_fixar": [
+      "Como se unem os dois elementos?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "880",
+    "aula_youtube": [
+      "6k4_RdzpDic",
+      "Uso do HÍFEN – O que é Hífen? Quando Usar Hífen? (Regras do Novo Acordo Ortográfico)",
+      "Português sem Enrolação - Professora Lis",
+      "https://www.youtube.com/channel/UCJ5MVM0TffbfmvWyAQ3wzJQ",
+      541
+    ]
+  },
+  {
+    "numero": "2055",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Contraste sem mudar a estrutura da frase",
+    "subtitulo": "Pontuação e efeitos de sentido",
+    "icone_principal": "file-text",
+    "conceito_chave": "Uma conjunção de oposição pode interromper a sequência da oração sem fazer parte do sujeito ou do predicado verbal.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Localize o conector"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Leia sem a intercalação"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Reponha as duas vírgulas"
+        }
+      ],
+      "alerta_rodape": "Retire para analisar. Reponha para interpretar."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Localize o conector",
+        "Leia sem a intercalação",
+        "Reponha as duas vírgulas",
+        "Qual é a frase sem o conector?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "O áudio falhou. O resumo, porém, ajudou."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "Leia “O resumo ajudou” para localizar a base da segunda oração. “Porém” liga as ideias por contraste."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Qual é a frase sem o conector?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "O termo intercalado não dá nome ao resumo nem o explica. Ele marca a oposição."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Retire para analisar. Reponha para interpretar."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 908 · Contraste sem mudar a estrutura da frase"
+      }
+    ],
+    "faixa_destaque": "Retire para analisar. Reponha para interpretar.",
+    "como_cai": "Qual é a frase sem o conector?",
+    "exemplo_rapido": "O áudio falhou. O resumo, porém, ajudou.",
+    "pegadinha": "O termo intercalado não dá nome ao resumo nem o explica. Ele marca a oposição.",
+    "passo_mental": [
+      "Localize o conector",
+      "Leia sem a intercalação",
+      "Reponha as duas vírgulas"
+    ],
+    "lembre_rapido": [
+      "Retire para analisar. Reponha para interpretar."
+    ],
+    "para_fixar": [
+      "Qual é a frase sem o conector?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "908",
+    "aula_youtube": [
+      "A8T9whvEFCU",
+      "Conjunções adversativas e o uso da vírgula | Profª Jacqueline Vieira",
+      "Prof. Raphael Reis | O Mago da Redação",
+      "https://www.youtube.com/channel/UCWvQpiDDhWzYgmDr0zfGQIw",
+      95
+    ]
+  },
+  {
+    "numero": "2056",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Fala seguida do verbo de dizer",
+    "subtitulo": "Pontuação e efeitos de sentido",
+    "icone_principal": "file-text",
+    "conceito_chave": "Quando uma fala declarativa vem antes de um verbo que a atribui a alguém, as aspas fecham a fala e a vírgula introduz a atribuição.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Identifique o falante"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Isole as palavras citadas"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Localize a voz do narrador"
+        }
+      ],
+      "alerta_rodape": "Separe o que foi dito de quem disse."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Identifique o falante",
+        "Isole as palavras citadas",
+        "Localize a voz do narrador",
+        "De quem são as palavras entre aspas?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "“O trem já chegou”, avisou o agente."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "O agente pronuncia a primeira parte. “Avisou o agente” pertence ao narrador."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "De quem são as palavras entre aspas?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "Evite colocar a atribuição dentro das aspas como se fizesse parte da fala."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Separe o que foi dito de quem disse."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 940 · Fala seguida do verbo de dizer"
+      }
+    ],
+    "faixa_destaque": "Separe o que foi dito de quem disse.",
+    "como_cai": "De quem são as palavras entre aspas?",
+    "exemplo_rapido": "“O trem já chegou”, avisou o agente.",
+    "pegadinha": "Evite colocar a atribuição dentro das aspas como se fizesse parte da fala.",
+    "passo_mental": [
+      "Identifique o falante",
+      "Isole as palavras citadas",
+      "Localize a voz do narrador"
+    ],
+    "lembre_rapido": [
+      "Separe o que foi dito de quem disse."
+    ],
+    "para_fixar": [
+      "De quem são as palavras entre aspas?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "940",
+    "aula_youtube": [
+      "HwMYC5pFJGo",
+      "Pontuação - Aspas, travessão e parênteses [Prof Noslen]",
+      "Professor Noslen",
+      "https://www.youtube.com/channel/UCwSxSJqGpSRpEsq5-YUbM8g",
+      416
+    ]
+  },
+  {
+    "numero": "2057",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Infinitivos terminados em -cer",
+    "subtitulo": "Ortografia, grafia e hífen",
+    "icone_principal": "file-text",
+    "conceito_chave": "O verbo “comparecer” conserva o c antes de e. Em outras formas da conjugação, pode aparecer ç antes de a ou o.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Pronuncie a palavra"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Confira a sequência de letras"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Compare com a forma escrita"
+        }
+      ],
+      "alerta_rodape": "C antes de e. Comparecer."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Pronuncie a palavra",
+        "Confira a sequência de letras",
+        "Compare com a forma escrita",
+        "Que detalhe da grafia merece atenção?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "É preciso comparecer. Espero que ele compareça."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "Observe o e em “comparecer” e o a em “compareça”. O som se mantém."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Que detalhe da grafia merece atenção?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "A forma “compareço” não justifica usar ç antes de e no infinitivo."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "C antes de e. Comparecer."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 960 · Infinitivos terminados em -cer"
+      }
+    ],
+    "faixa_destaque": "C antes de e. Comparecer.",
+    "como_cai": "Que detalhe da grafia merece atenção?",
+    "exemplo_rapido": "É preciso comparecer. Espero que ele compareça.",
+    "pegadinha": "A forma “compareço” não justifica usar ç antes de e no infinitivo.",
+    "passo_mental": [
+      "Pronuncie a palavra",
+      "Confira a sequência de letras",
+      "Compare com a forma escrita"
+    ],
+    "lembre_rapido": [
+      "C antes de e. Comparecer."
+    ],
+    "para_fixar": [
+      "Que detalhe da grafia merece atenção?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "960",
+    "aula_youtube": [
+      "yMzzVuPIt0Q",
+      "CNU | Ortografia - [Professor Noslen] #concurso #concursopublico",
+      "Professor Noslen",
+      "https://www.youtube.com/channel/UCwSxSJqGpSRpEsq5-YUbM8g",
+      779
+    ]
+  },
+  {
+    "numero": "2058",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "Re- com ideia de repetição",
+    "subtitulo": "Relações de sentido entre palavras",
+    "icone_principal": "file-text",
+    "conceito_chave": "Em verbos como “reler” e “reescrever”, o prefixo “re-” indica a realização de uma ação outra vez.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Isole o prefixo"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Recupere a palavra-base"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Compare os dois sentidos"
+        }
+      ],
+      "alerta_rodape": "Identifique a base e o sentido que o prefixo acrescenta."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Isole o prefixo",
+        "Recupere a palavra-base",
+        "Compare os dois sentidos",
+        "O que mudou no sentido do verbo?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "A revisora releu o relatório depois das alterações."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "Retire “re-” e observe a base “ler”. A nova leitura repete a ação."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "O que mudou no sentido do verbo?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "A repetição da ação não exige que o resultado seja idêntico ao anterior."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Identifique a base e o sentido que o prefixo acrescenta."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 984 · Re- com ideia de repetição"
+      }
+    ],
+    "faixa_destaque": "Identifique a base e o sentido que o prefixo acrescenta.",
+    "como_cai": "O que mudou no sentido do verbo?",
+    "exemplo_rapido": "A revisora releu o relatório depois das alterações.",
+    "pegadinha": "A repetição da ação não exige que o resultado seja idêntico ao anterior.",
+    "passo_mental": [
+      "Isole o prefixo",
+      "Recupere a palavra-base",
+      "Compare os dois sentidos"
+    ],
+    "lembre_rapido": [
+      "Identifique a base e o sentido que o prefixo acrescenta."
+    ],
+    "para_fixar": [
+      "O que mudou no sentido do verbo?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "984",
+    "aula_youtube": [
+      "5j0v65ofook",
+      "Derivação Prefixal e Sufixal x Derivação Parassintética [Prof. Noslen] #carecadesaber #gramática",
+      "Professor Noslen",
+      "https://www.youtube.com/channel/UCwSxSJqGpSRpEsq5-YUbM8g",
+      381
+    ]
+  },
+  {
+    "numero": "2059",
+    "categoria": "PORTUGUÊS · TEORIA",
+    "titulo": "A grafia de reescrever",
+    "subtitulo": "Ortografia, grafia e hífen",
+    "icone_principal": "file-text",
+    "conceito_chave": "O prefixo “re-” une-se a “escrever” sem hífen. Conservam-se o e final do prefixo e o inicial do verbo.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Observe a palavra de origem"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Compare as formas"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Confira vogais e acentos"
+        }
+      ],
+      "alerta_rodape": "Reescrever mantém os dois “e”."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Observe a palavra de origem",
+        "Compare as formas",
+        "Confira vogais e acentos",
+        "Que letras permanecem na forma atual?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "A turma vai reescrever a carta e reenviar o arquivo."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "Separe mentalmente re + escrever e re + enviar para contar as vogais."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Que letras permanecem na forma atual?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "A pronúncia rápida pode esconder uma vogal. A escrita conserva as duas."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Reescrever mantém os dois “e”."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 990 · A grafia de reescrever"
+      }
+    ],
+    "faixa_destaque": "Reescrever mantém os dois “e”.",
+    "como_cai": "Que letras permanecem na forma atual?",
+    "exemplo_rapido": "A turma vai reescrever a carta e reenviar o arquivo.",
+    "pegadinha": "A pronúncia rápida pode esconder uma vogal. A escrita conserva as duas.",
+    "passo_mental": [
+      "Observe a palavra de origem",
+      "Compare as formas",
+      "Confira vogais e acentos"
+    ],
+    "lembre_rapido": [
+      "Reescrever mantém os dois “e”."
+    ],
+    "para_fixar": [
+      "Que letras permanecem na forma atual?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "990",
+    "aula_youtube": [
+      "qgR5kOpyIQc",
+      "🟣 NOVO ACORDO ORTOGRÁFICO: as principais mudanças! || Português do Zero",
+      "Português com Letícia",
+      "https://www.youtube.com/channel/UCEDl2m5gow0cca41kpvSfEQ",
+      1388
+    ]
+  }
+]

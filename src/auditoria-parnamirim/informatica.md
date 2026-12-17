@@ -1609,6 +1609,8 @@ Destaque de vermelho valores negativos sem mudar os números gravados. Qual recu
 
 **Resposta D.** Uma regra de formatação muda a aparência diante de um critério.
 
+[Reveja a ficha 2069](https://marxb50.github.io/concursos/#parnamirim/estudo/informatica/ficha-2069).
+
 ### Questão 1760
 
 Ao preencher uma célula de status, o usuário deve escolher entre “Sim” e “Não”. Que recurso pode oferecer essa lista?
@@ -1619,6 +1621,8 @@ Ao preencher uma célula de status, o usuário deve escolher entre “Sim” e �
 - D) Zoom do navegador.
 
 **Resposta B.** A validação orienta ou restringe entradas conforme a configuração.
+
+[Reveja a ficha 2070](https://marxb50.github.io/concursos/#parnamirim/estudo/informatica/ficha-2070).
 
 ### Questão 1791
 
@@ -2864,6 +2868,8 @@ No acesso a uma conta de armazenamento em nuvem, qual recurso ajuda a impedir qu
 - D) Compartilhar a senha com todos os usuários do setor.
 
 **Resposta A.** A autenticação multifator combina fatores de tipos diferentes, como uma senha e a posse de um dispositivo autorizado.
+
+[Reveja a ficha 2071](https://marxb50.github.io/concursos/#parnamirim/estudo/informatica/ficha-2071).
 
 ### Questão 1945
 

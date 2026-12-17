@@ -10,7 +10,8 @@
     "/*__FONTES_CSS__*/": "fontes-central.css",
     "/*__ATIVIDADES_CSS__*/": "atividades.css",
     "/*__HISTORIAS_EXPANSION_CSS__*/": "historias-ampliadas.css",
-    "/*__PARNAMIRIM_CSS__*/": "parnamirim.css"
+    "/*__PARNAMIRIM_CSS__*/": "parnamirim.css",
+    "/*__FICHA_ESTUDO_CSS__*/": "android/www/ficha.css"
   },
   "scripts": {
     "/*__DATA__*/": "conteudo.js",
@@ -46,6 +47,7 @@
     "/*__PARNAMIRIM_QUESTOES__*/": "parnamirim-questoes.js",
     "/*__PARNAMIRIM_DETALHES__*/": "parnamirim-detalhes.js",
     "/*__PARNAMIRIM_FICHAS_DATA__*/": "parnamirim-fichas-dados.js",
+    "/*__FICHA_ESTUDO_JS__*/": "android/www/ficha.js",
     "/*__PARNAMIRIM_ROTEIRO__*/": "parnamirim-roteiro.js",
     "/*__PARNAMIRIM_PRATICA__*/": "parnamirim-pratica.js",
     "/*__PARNAMIRIM_FICHAS_UI__*/": "parnamirim-fichas-ui.js",

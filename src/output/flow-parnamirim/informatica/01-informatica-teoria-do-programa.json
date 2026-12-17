@@ -71,7 +71,7 @@
     "faixa_destaque": "SISTEMA OPERACIONAL",
     "como_cai": "Confira o efeito na origem e no destino.",
     "exemplo_rapido": "O edital cita Windows 7 e Ubuntu 12.04, além de versões posteriores.",
-    "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
+    "pegadinha": "Um aplicativo usa serviços do sistema operacional. Ele não é o próprio sistema.",
     "passo_mental": [
       "Identifique o objeto da operação",
       "Veja se é cópia, deslocamento ou acesso",
@@ -161,7 +161,7 @@
     "faixa_destaque": "ÁREA DE TRABALHO E JANELAS",
     "como_cai": "Confira o efeito na origem e no destino.",
     "exemplo_rapido": "Minimizar esconde a janela da área de trabalho e mantém o programa aberto.",
-    "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
+    "pegadinha": "Minimizar uma janela mantém a aplicação aberta.",
     "passo_mental": [
       "Identifique o objeto da operação",
       "Veja se é cópia, deslocamento ou acesso",
@@ -251,7 +251,7 @@
     "faixa_destaque": "GERENCIADOR DE ARQUIVOS",
     "como_cai": "Confira o efeito na origem e no destino.",
     "exemplo_rapido": "No Windows 7, a navegação por pastas pode ser feita no Windows Explorer.",
-    "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
+    "pegadinha": "O gerenciador organiza arquivos. Criar uma pasta não cria cópia dos documentos.",
     "passo_mental": [
       "Identifique o objeto da operação",
       "Veja se é cópia, deslocamento ou acesso",
@@ -341,7 +341,7 @@
     "faixa_destaque": "DIRETÓRIOS NO UBUNTU",
     "como_cai": "Confira o efeito na origem e no destino.",
     "exemplo_rapido": "/home/lia/Estudos é um caminho dentro do diretório de Lia.",
-    "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
+    "pegadinha": "No Ubuntu, a raiz / é diferente da pasta pessoal do usuário.",
     "passo_mental": [
       "Identifique o objeto da operação",
       "Veja se é cópia, deslocamento ou acesso",
@@ -431,7 +431,7 @@
     "faixa_destaque": "CAMINHO ABSOLUTO E RELATIVO",
     "como_cai": "Confira o efeito na origem e no destino.",
     "exemplo_rapido": "Com a pasta atual /home/lia, Estudos/prova.pdf aponta para /home/lia/Estudos/prova.pdf.",
-    "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
+    "pegadinha": "Um caminho relativo depende da pasta de partida.",
     "passo_mental": [
       "Identifique o objeto da operação",
       "Veja se é cópia, deslocamento ou acesso",
@@ -521,7 +521,7 @@
     "faixa_destaque": "COPIAR E MOVER ARQUIVOS",
     "como_cai": "Confira o efeito na origem e no destino.",
     "exemplo_rapido": "Copie um PDF para o pendrive quando quiser conservar também a versão da pasta.",
-    "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
+    "pegadinha": "Ao mover entre locais, o original deixa a origem após a operação bem-sucedida.",
     "passo_mental": [
       "Identifique o objeto da operação",
       "Veja se é cópia, deslocamento ou acesso",
@@ -611,7 +611,7 @@
     "faixa_destaque": "RENOMEAR E EXTENSÃO",
     "como_cai": "Confira o efeito na origem e no destino.",
     "exemplo_rapido": "Mudar relatorio.txt para relatorio.pdf continua deixando o conteúdo em texto simples.",
-    "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
+    "pegadinha": "Trocar a extensão no nome não converte o conteúdo para outro formato.",
     "passo_mental": [
       "Identifique o objeto da operação",
       "Veja se é cópia, deslocamento ou acesso",
@@ -701,7 +701,7 @@
     "faixa_destaque": "ARQUIVO E ATALHO",
     "como_cai": "Confira o efeito na origem e no destino.",
     "exemplo_rapido": "Remover um atalho da área de trabalho costuma deixar o arquivo original presente.",
-    "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
+    "pegadinha": "Excluir um atalho geralmente mantém o arquivo de destino.",
     "passo_mental": [
       "Identifique o objeto da operação",
       "Veja se é cópia, deslocamento ou acesso",
@@ -791,7 +791,7 @@
     "faixa_destaque": "LIXEIRA E EXCLUSÃO",
     "como_cai": "Confira o efeito na origem e no destino.",
     "exemplo_rapido": "Restaure uma pasta excluída para recuperá-la no caminho original.",
-    "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
+    "pegadinha": "Nem toda exclusão passa pela Lixeira. O local e o método importam.",
     "passo_mental": [
       "Identifique o objeto da operação",
       "Veja se é cópia, deslocamento ou acesso",
@@ -881,7 +881,7 @@
     "faixa_destaque": "ARQUIVO COMPACTADO",
     "como_cai": "Confira o efeito na origem e no destino.",
     "exemplo_rapido": "Uma pasta com textos pode ser reunida em estudos.zip para envio.",
-    "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
+    "pegadinha": "Compactar um arquivo não significa que ele esteja protegido por senha.",
     "passo_mental": [
       "Identifique o objeto da operação",
       "Veja se é cópia, deslocamento ou acesso",
@@ -971,7 +971,7 @@
     "faixa_destaque": "EXTRAÇÃO DE ARQUIVOS",
     "como_cai": "Confira o efeito na origem e no destino.",
     "exemplo_rapido": "Ao extrair estudos.zip, surgem os documentos contidos nele.",
-    "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
+    "pegadinha": "Abrir um ZIP para visualizar o conteúdo não extrai necessariamente todos os arquivos.",
     "passo_mental": [
       "Identifique o objeto da operação",
       "Veja se é cópia, deslocamento ou acesso",
@@ -1061,7 +1061,7 @@
     "faixa_destaque": "LEITURA, ESCRITA E EXECUÇÃO",
     "como_cai": "Confira o efeito na origem e no destino.",
     "exemplo_rapido": "Um usuário com leitura e sem escrita consegue consultar o arquivo sem salvar mudanças nele.",
-    "pegadinha": "Mudar a extensão no nome não converte o conteúdo.",
+    "pegadinha": "Poder ler um arquivo não garante permissão para modificá-lo.",
     "passo_mental": [
       "Identifique o objeto da operação",
       "Veja se é cópia, deslocamento ou acesso",
@@ -1151,7 +1151,7 @@
     "faixa_destaque": "WORD, WRITER E DOCUMENTOS GOOGLE",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
     "exemplo_rapido": "Uma carta pode ser redigida no Word, no Writer ou no Documentos Google.",
-    "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
+    "pegadinha": "O mesmo documento pode ter aparência diferente em editores distintos.",
     "passo_mental": [
       "Identifique a parte do documento",
       "Escolha a ferramenta que atua nessa parte",
@@ -1241,7 +1241,7 @@
     "faixa_destaque": "FORMATAÇÃO DE CARACTERES",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
     "exemplo_rapido": "Selecione o título e aplique negrito para diferenciá-lo.",
-    "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
+    "pegadinha": "Alterar a fonte do trecho não muda as margens da página.",
     "passo_mental": [
       "Identifique a parte do documento",
       "Escolha a ferramenta que atua nessa parte",
@@ -1331,7 +1331,7 @@
     "faixa_destaque": "FORMATAÇÃO DE PARÁGRAFO",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
     "exemplo_rapido": "Um texto justificado alinha as linhas às duas margens, conforme a regra do editor.",
-    "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
+    "pegadinha": "Recuo de parágrafo e margem da página afetam áreas diferentes.",
     "passo_mental": [
       "Identifique a parte do documento",
       "Escolha a ferramenta que atua nessa parte",
@@ -1421,7 +1421,7 @@
     "faixa_destaque": "ESTILOS NO EDITOR DE TEXTO",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
     "exemplo_rapido": "Aplicar “Título 1” a seções permite criar um sumário automático em editores compatíveis.",
-    "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
+    "pegadinha": "Uma aparência de título aplicada manualmente pode não entrar no sumário automático.",
     "passo_mental": [
       "Identifique a parte do documento",
       "Escolha a ferramenta que atua nessa parte",
@@ -1511,7 +1511,7 @@
     "faixa_destaque": "PÁGINAS, MARGENS E VISUALIZAÇÃO",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
     "exemplo_rapido": "Antes de imprimir, confira se o rodapé cabe dentro das margens.",
-    "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
+    "pegadinha": "A visualização de impressão depende do tamanho de papel configurado.",
     "passo_mental": [
       "Identifique a parte do documento",
       "Escolha a ferramenta que atua nessa parte",
@@ -1601,7 +1601,7 @@
     "faixa_destaque": "QUEBRA DE PÁGINA E QUEBRA DE LINHA",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
     "exemplo_rapido": "Insira quebra de página para começar um capítulo na página seguinte.",
-    "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
+    "pegadinha": "Uma quebra de linha mantém o parágrafo. Uma quebra de página muda a página.",
     "passo_mental": [
       "Identifique a parte do documento",
       "Escolha a ferramenta que atua nessa parte",
@@ -1691,7 +1691,7 @@
     "faixa_destaque": "LOCALIZAR E SUBSTITUIR",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
     "exemplo_rapido": "Busque “sala 1” e revise cada ocorrência antes de mudar para “sala 2”.",
-    "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
+    "pegadinha": "Substituir tudo sem conferir palavras inteiras pode alterar trechos indesejados.",
     "passo_mental": [
       "Identifique a parte do documento",
       "Escolha a ferramenta que atua nessa parte",
@@ -1781,7 +1781,7 @@
     "faixa_destaque": "REVISÃO E FORMATOS DE TEXTO",
     "como_cai": "Revise na prévia ou no arquivo salvo.",
     "exemplo_rapido": "Guarde a versão editável e exporte um PDF para leitura.",
-    "pegadinha": "Menus e atalhos podem variar conforme o editor e a versão.",
+    "pegadinha": "Ocultar as marcações de revisão não significa aceitar as alterações.",
     "passo_mental": [
       "Identifique a parte do documento",
       "Escolha a ferramenta que atua nessa parte",
@@ -1871,7 +1871,7 @@
     "faixa_destaque": "PASTA DE TRABALHO, PLANILHA E CÉLULA",
     "como_cai": "Faça a conta ou teste a cópia.",
     "exemplo_rapido": "Na planilha “Inscrições”, C4 está na coluna C e na linha 4.",
-    "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
+    "pegadinha": "Uma pasta de trabalho pode conter várias planilhas. A1 pode existir em todas elas.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
       "Leia funções, operadores e referências",
@@ -1961,7 +1961,7 @@
     "faixa_destaque": "FÓRMULAS E OPERADORES",
     "como_cai": "Faça a conta ou teste a cópia.",
     "exemplo_rapido": "Se A1 vale 6 e B1 vale 4, =A1+B1*2 retorna 14.",
-    "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
+    "pegadinha": "Sem parênteses, =2+3*4 resulta em 14, não em 20.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
       "Leia funções, operadores e referências",
@@ -2051,7 +2051,7 @@
     "faixa_destaque": "FUNÇÕES SOMA E MÉDIA",
     "como_cai": "Faça a conta ou teste a cópia.",
     "exemplo_rapido": "A1:A3 contém 2, 4 e 6. =SOMA(A1:A3) dá 12 e =MÉDIA(A1:A3) dá 4.",
-    "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
+    "pegadinha": "Em uma referência, a média ignora células vazias e considera zeros numéricos.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
       "Leia funções, operadores e referências",
@@ -2141,7 +2141,7 @@
     "faixa_destaque": "FUNÇÕES MÍNIMO E MÁXIMO",
     "como_cai": "Faça a conta ou teste a cópia.",
     "exemplo_rapido": "Para 4, 9 e 7, MÍNIMO retorna 4 e MÁXIMO retorna 9.",
-    "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
+    "pegadinha": "MÁXIMO devolve o maior valor, sem indicar por si só em que linha ele está.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
       "Leia funções, operadores e referências",
@@ -2231,7 +2231,7 @@
     "faixa_destaque": "CONT.NÚM E CONT.VALORES",
     "como_cai": "Faça a conta ou teste a cópia.",
     "exemplo_rapido": "Com 5, “pendente” e uma célula vazia, as contagens são 1 e 2.",
-    "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
+    "pegadinha": "CONT.NÚM conta números. CONT.VALORES também conta texto em células preenchidas.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
       "Leia funções, operadores e referências",
@@ -2321,7 +2321,7 @@
     "faixa_destaque": "FUNÇÃO SE",
     "como_cai": "Faça a conta ou teste a cópia.",
     "exemplo_rapido": "Se A1 é 7, =SE(A1>=7;\"Aprovado\";\"Revisar\") retorna Aprovado em configuração pt-BR usual.",
-    "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
+    "pegadinha": "Inverter os resultados verdadeiro e falso muda a decisão mesmo se o teste estiver correto.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
       "Leia funções, operadores e referências",
@@ -2411,7 +2411,7 @@
     "faixa_destaque": "SOMASE E CONT.SE",
     "como_cai": "Faça a conta ou teste a cópia.",
     "exemplo_rapido": "Para pagamentos de 8, 10 e 12, o critério “>=10” dá soma 22 e contagem 2.",
-    "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
+    "pegadinha": "CONT.SE conta ocorrências. SOMASE soma valores associados ao critério.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
       "Leia funções, operadores e referências",
@@ -2501,7 +2501,7 @@
     "faixa_destaque": "REFERÊNCIAS RELATIVAS E ABSOLUTAS",
     "como_cai": "Faça a conta ou teste a cópia.",
     "exemplo_rapido": "Ao copiar =A1*$B$1 uma linha para baixo, obtém-se =A2*$B$1.",
-    "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
+    "pegadinha": "Na cópia de uma fórmula, $A$1 conserva coluna e linha.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
       "Leia funções, operadores e referências",
@@ -2591,7 +2591,7 @@
     "faixa_destaque": "REFERÊNCIAS MISTAS",
     "como_cai": "Faça a conta ou teste a cópia.",
     "exemplo_rapido": "$A1 fixa a coluna A. A$1 fixa a linha 1.",
-    "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
+    "pegadinha": "Em $A1, só a coluna é fixa. Em A$1, só a linha é fixa.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
       "Leia funções, operadores e referências",
@@ -2681,7 +2681,7 @@
     "faixa_destaque": "CLASSIFICAÇÃO E FILTRO",
     "como_cai": "Faça a conta ou teste a cópia.",
     "exemplo_rapido": "Filtre “Em análise” para ver os pedidos pendentes, sem excluí-los.",
-    "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
+    "pegadinha": "Filtrar oculta linhas. Classificar muda a ordem. Mantenha as colunas do registro juntas.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
       "Leia funções, operadores e referências",
@@ -2771,7 +2771,7 @@
     "faixa_destaque": "CSV E DADOS DELIMITADOS",
     "como_cai": "Faça a conta ou teste a cópia.",
     "exemplo_rapido": "Na importação, confira delimitador, codificação e conversão de datas.",
-    "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
+    "pegadinha": "CSV não guarda várias abas, estilos e gráficos como uma pasta de trabalho.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
       "Leia funções, operadores e referências",
@@ -2861,7 +2861,7 @@
     "faixa_destaque": "GRÁFICOS EM PLANILHAS",
     "como_cai": "Faça a conta ou teste a cópia.",
     "exemplo_rapido": "Use colunas para comparar setores e linhas para acompanhar meses.",
-    "pegadinha": "A posição do cifrão indica exatamente o que fica fixo.",
+    "pegadinha": "Um gráfico pode omitir uma série se o intervalo de origem estiver incompleto.",
     "passo_mental": [
       "Identifique intervalo e objetivo",
       "Leia funções, operadores e referências",
@@ -2951,7 +2951,7 @@
     "faixa_destaque": "POWERPOINT, IMPRESS E APRESENTAÇÕES GOOGLE",
     "como_cai": "Escolha a função pelo efeito.",
     "exemplo_rapido": "Uma apresentação pode combinar texto, gráficos e imagens.",
-    "pegadinha": "Animação atua em objeto. Transição atua na passagem entre slides.",
+    "pegadinha": "Salvar em outro formato pode alterar fontes, efeitos e alinhamentos.",
     "passo_mental": [
       "Identifique a unidade afetada",
       "Compare slide, objeto e apresentação",
@@ -3041,7 +3041,7 @@
     "faixa_destaque": "MODOS DE VISUALIZAÇÃO DE SLIDES",
     "como_cai": "Escolha a função pelo efeito.",
     "exemplo_rapido": "Arraste miniaturas para alterar a sequência dos slides.",
-    "pegadinha": "Animação atua em objeto. Transição atua na passagem entre slides.",
+    "pegadinha": "Na classificação de slides, arrastar uma miniatura pode mudar a ordem da apresentação.",
     "passo_mental": [
       "Identifique a unidade afetada",
       "Compare slide, objeto e apresentação",
@@ -3131,7 +3131,7 @@
     "faixa_destaque": "LAYOUT, TEMA E SLIDE MESTRE",
     "como_cai": "Escolha a função pelo efeito.",
     "exemplo_rapido": "Um cabeçalho repetido pode ser ajustado pelo mestre em editor compatível.",
-    "pegadinha": "Animação atua em objeto. Transição atua na passagem entre slides.",
+    "pegadinha": "Alterar o tema não garante que toda formatação manual seja removida.",
     "passo_mental": [
       "Identifique a unidade afetada",
       "Compare slide, objeto e apresentação",
@@ -3221,7 +3221,7 @@
     "faixa_destaque": "ANIMAÇÃO E TRANSIÇÃO",
     "como_cai": "Escolha a função pelo efeito.",
     "exemplo_rapido": "Fazer um título aparecer é animação. Dissolver entre slides é transição.",
-    "pegadinha": "Animação atua em objeto. Transição atua na passagem entre slides.",
+    "pegadinha": "Transição ocorre na passagem entre slides. Animação atua sobre elementos.",
     "passo_mental": [
       "Identifique a unidade afetada",
       "Compare slide, objeto e apresentação",
@@ -3311,7 +3311,7 @@
     "faixa_destaque": "NOTAS DO APRESENTADOR",
     "como_cai": "Escolha a função pelo efeito.",
     "exemplo_rapido": "Coloque dicas da fala no campo de notas para consultar durante a apresentação.",
-    "pegadinha": "Animação atua em objeto. Transição atua na passagem entre slides.",
+    "pegadinha": "Notas do apresentador podem aparecer em impressão ou compartilhamento indevido da tela.",
     "passo_mental": [
       "Identifique a unidade afetada",
       "Compare slide, objeto e apresentação",
@@ -3401,7 +3401,7 @@
     "faixa_destaque": "EXPORTAR APRESENTAÇÃO PARA PDF",
     "como_cai": "Escolha a função pelo efeito.",
     "exemplo_rapido": "Distribua a sequência de slides em PDF quando não precisar das animações.",
-    "pegadinha": "Animação atua em objeto. Transição atua na passagem entre slides.",
+    "pegadinha": "Um PDF estático não reproduz transições temporizadas.",
     "passo_mental": [
       "Identifique a unidade afetada",
       "Compare slide, objeto e apresentação",
@@ -3491,7 +3491,7 @@
     "faixa_destaque": "DESENHO VETORIAL EM SUÍTE DE ESCRITÓRIO",
     "como_cai": "Escolha o aplicativo pelo resultado.",
     "exemplo_rapido": "Um fluxograma pode ser montado com caixas ligadas por setas.",
-    "pegadinha": "Uma equação formatada para leitura não é uma célula calculada.",
+    "pegadinha": "Ampliar uma imagem de pixels dentro de um desenho vetorial não a transforma em vetor.",
     "passo_mental": [
       "Identifique a tarefa",
       "Separe desenho, notação e cálculo",
@@ -3581,7 +3581,7 @@
     "faixa_destaque": "EDITOR DE EQUAÇÕES",
     "como_cai": "Escolha o aplicativo pelo resultado.",
     "exemplo_rapido": "Use fração e expoente para apresentar uma expressão em um documento.",
-    "pegadinha": "Uma equação formatada para leitura não é uma célula calculada.",
+    "pegadinha": "Digitar uma equação no editor de texto não equivale a executar uma fórmula da planilha.",
     "passo_mental": [
       "Identifique a tarefa",
       "Separe desenho, notação e cálculo",
@@ -3671,7 +3671,7 @@
     "faixa_destaque": "FORMULÁRIOS ELETRÔNICOS",
     "como_cai": "Escolha o aplicativo pelo resultado.",
     "exemplo_rapido": "Um cadastro pode ter nome em texto e horário em lista de opções.",
-    "pegadinha": "Uma equação formatada para leitura não é uma célula calculada.",
+    "pegadinha": "Aceitar uma resposta não garante que ela seja verdadeira.",
     "passo_mental": [
       "Identifique a tarefa",
       "Separe desenho, notação e cálculo",
@@ -3761,7 +3761,7 @@
     "faixa_destaque": "CAMPO OBRIGATÓRIO E COLETA DE RESPOSTAS",
     "como_cai": "Escolha o aplicativo pelo resultado.",
     "exemplo_rapido": "Marque horário como obrigatório e deixe observações como campo opcional.",
-    "pegadinha": "Uma equação formatada para leitura não é uma célula calculada.",
+    "pegadinha": "Campo obrigatório exige preenchimento, mas o formato pode depender de uma validação adicional.",
     "passo_mental": [
       "Identifique a tarefa",
       "Separe desenho, notação e cálculo",
@@ -3851,7 +3851,7 @@
     "faixa_destaque": "REDE DE COMPUTADORES",
     "como_cai": "Confira o alcance da conexão.",
     "exemplo_rapido": "Computadores da mesma unidade podem usar uma impressora em rede.",
-    "pegadinha": "Wi-Fi pode funcionar na rede local sem acesso externo.",
+    "pegadinha": "Computadores de uma rede local podem se comunicar sem acesso à internet.",
     "passo_mental": [
       "Localize origem e destino",
       "Identifique endereço, protocolo ou serviço",
@@ -3941,7 +3941,7 @@
     "faixa_destaque": "INTERNET E INTRANET",
     "como_cai": "Confira o alcance da conexão.",
     "exemplo_rapido": "O site aberto informa o público. A intranet pode conter um formulário interno.",
-    "pegadinha": "Wi-Fi pode funcionar na rede local sem acesso externo.",
+    "pegadinha": "Uma intranet pode usar navegador e tecnologias da web com acesso restrito.",
     "passo_mental": [
       "Localize origem e destino",
       "Identifique endereço, protocolo ou serviço",
@@ -4031,7 +4031,7 @@
     "faixa_destaque": "CLIENTE E SERVIDOR",
     "como_cai": "Confira o alcance da conexão.",
     "exemplo_rapido": "O navegador solicita uma página e o servidor envia a resposta.",
-    "pegadinha": "Wi-Fi pode funcionar na rede local sem acesso externo.",
+    "pegadinha": "Um mesmo equipamento pode atuar como cliente e servidor em serviços diferentes.",
     "passo_mental": [
       "Localize origem e destino",
       "Identifique endereço, protocolo ou serviço",
@@ -4121,7 +4121,7 @@
     "faixa_destaque": "ENDEREÇO IP E DNS",
     "como_cai": "Confira o alcance da conexão.",
     "exemplo_rapido": "Ao abrir um endereço de site, o sistema pode consultar o DNS.",
-    "pegadinha": "Wi-Fi pode funcionar na rede local sem acesso externo.",
+    "pegadinha": "Um nome de domínio pode estar associado a vários endereços IP.",
     "passo_mental": [
       "Localize origem e destino",
       "Identifique endereço, protocolo ou serviço",
@@ -4211,7 +4211,7 @@
     "faixa_destaque": "HTTP E HTTPS",
     "como_cai": "Confira o alcance da conexão.",
     "exemplo_rapido": "Uma página com HTTPS criptografa a conexão entre navegador e servidor.",
-    "pegadinha": "Wi-Fi pode funcionar na rede local sem acesso externo.",
+    "pegadinha": "O HTTPS protege a conexão, mas não garante que a oferta da página seja legítima.",
     "passo_mental": [
       "Localize origem e destino",
       "Identifique endereço, protocolo ou serviço",
@@ -4301,7 +4301,7 @@
     "faixa_destaque": "WI-FI E ACESSO À INTERNET",
     "como_cai": "Confira o alcance da conexão.",
     "exemplo_rapido": "O notebook pode acessar uma impressora via Wi-Fi quando a Internet externa está fora do ar.",
-    "pegadinha": "Wi-Fi pode funcionar na rede local sem acesso externo.",
+    "pegadinha": "Estar conectado ao Wi-Fi não garante acesso à internet.",
     "passo_mental": [
       "Localize origem e destino",
       "Identifique endereço, protocolo ou serviço",
@@ -4391,7 +4391,7 @@
     "faixa_destaque": "NAVEGADORES DO PROGRAMA DE 2015",
     "como_cai": "Confira quais dados locais mudam.",
     "exemplo_rapido": "Abrir uma página em uma aba é uma tarefa típica de navegador.",
-    "pegadinha": "Navegação privativa limita certos registros locais, mas não apaga registros externos.",
+    "pegadinha": "Diferencie os navegadores citados no programa histórico das opções atuais.",
     "passo_mental": [
       "Identifique a função pedida",
       "Separe página, navegador e buscador",
@@ -4481,7 +4481,7 @@
     "faixa_destaque": "ABAS E JANELAS",
     "como_cai": "Confira quais dados locais mudam.",
     "exemplo_rapido": "Abra duas páginas em abas diferentes na mesma janela.",
-    "pegadinha": "Navegação privativa limita certos registros locais, mas não apaga registros externos.",
+    "pegadinha": "Fechar uma aba não costuma fechar as outras abas da janela.",
     "passo_mental": [
       "Identifique a função pedida",
       "Separe página, navegador e buscador",
@@ -4571,7 +4571,7 @@
     "faixa_destaque": "ENDEREÇO, LINK E FAVORITO",
     "como_cai": "Confira quais dados locais mudam.",
     "exemplo_rapido": "Salve um portal nos favoritos para voltar a ele com menos passos.",
-    "pegadinha": "Navegação privativa limita certos registros locais, mas não apaga registros externos.",
+    "pegadinha": "Um favorito salva a referência da página. Não garante cópia para leitura offline.",
     "passo_mental": [
       "Identifique a função pedida",
       "Separe página, navegador e buscador",
@@ -4661,7 +4661,7 @@
     "faixa_destaque": "CACHE E COOKIES",
     "como_cai": "Confira quais dados locais mudam.",
     "exemplo_rapido": "Uma imagem pode vir do cache. Um cookie pode manter uma sessão ativa.",
-    "pegadinha": "Navegação privativa limita certos registros locais, mas não apaga registros externos.",
+    "pegadinha": "O cache pode guardar recursos da página. Cookies podem manter identificadores de sessão.",
     "passo_mental": [
       "Identifique a função pedida",
       "Separe página, navegador e buscador",
@@ -4751,7 +4751,7 @@
     "faixa_destaque": "HISTÓRICO E NAVEGAÇÃO PRIVATIVA",
     "como_cai": "Confira quais dados locais mudam.",
     "exemplo_rapido": "Ao encerrar a janela privativa, a navegação daquela sessão geralmente fica fora do histórico local.",
-    "pegadinha": "Navegação privativa limita certos registros locais, mas não apaga registros externos.",
+    "pegadinha": "Uma janela privativa não torna o usuário anônimo na rede.",
     "passo_mental": [
       "Identifique a função pedida",
       "Separe página, navegador e buscador",
@@ -4841,7 +4841,7 @@
     "faixa_destaque": "DOWNLOADS NO NAVEGADOR",
     "como_cai": "Confira quais dados locais mudam.",
     "exemplo_rapido": "Depois de baixar um PDF, use a opção de mostrar na pasta, se disponível.",
-    "pegadinha": "Navegação privativa limita certos registros locais, mas não apaga registros externos.",
+    "pegadinha": "Baixar o arquivo não significa que a instalação foi executada.",
     "passo_mental": [
       "Identifique a função pedida",
       "Separe página, navegador e buscador",
@@ -4931,7 +4931,7 @@
     "faixa_destaque": "CLIENTES OUTLOOK E THUNDERBIRD",
     "como_cai": "Diferencie entrega e leitura.",
     "exemplo_rapido": "O edital cita Microsoft Outlook 2007 e Mozilla Thunderbird 17, além de versões posteriores.",
-    "pegadinha": "Responder a todos pode incluir pessoas que não precisam da resposta.",
+    "pegadinha": "O cliente de e-mail não é necessariamente o provedor da conta.",
     "passo_mental": [
       "Identifique remetente e destinatários",
       "Confira o campo ou recurso de envio",
@@ -5021,7 +5021,7 @@
     "faixa_destaque": "PARA, CC E CCO",
     "como_cai": "Diferencie entrega e leitura.",
     "exemplo_rapido": "Use CCO numa circular quando os destinatários não devem ver os endereços uns dos outros.",
-    "pegadinha": "Responder a todos pode incluir pessoas que não precisam da resposta.",
+    "pegadinha": "CCO oculta o destinatário dos demais. Não cifra o conteúdo da mensagem.",
     "passo_mental": [
       "Identifique remetente e destinatários",
       "Confira o campo ou recurso de envio",
@@ -5111,7 +5111,7 @@
     "faixa_destaque": "RESPONDER, RESPONDER A TODOS E ENCAMINHAR",
     "como_cai": "Diferencie entrega e leitura.",
     "exemplo_rapido": "Para enviar a mensagem original a outra equipe, use encaminhar.",
-    "pegadinha": "Responder a todos pode incluir pessoas que não precisam da resposta.",
+    "pegadinha": "Responder a todos pode incluir destinatários em cópia. Confira os endereços antes do envio.",
     "passo_mental": [
       "Identifique remetente e destinatários",
       "Confira o campo ou recurso de envio",
@@ -5201,7 +5201,7 @@
     "faixa_destaque": "ANEXO E LINK COMPARTILHADO",
     "como_cai": "Diferencie entrega e leitura.",
     "exemplo_rapido": "Um PDF anexado pode ser lido após o download. Um link do Drive pode pedir acesso.",
-    "pegadinha": "Responder a todos pode incluir pessoas que não precisam da resposta.",
+    "pegadinha": "Quem recebe um link pode precisar de autorização para abrir o conteúdo.",
     "passo_mental": [
       "Identifique remetente e destinatários",
       "Confira o campo ou recurso de envio",
@@ -5291,7 +5291,7 @@
     "faixa_destaque": "SMTP, IMAP E POP",
     "como_cai": "Diferencie entrega e leitura.",
     "exemplo_rapido": "O IMAP mantém as pastas em sincronia em dispositivos conectados ao servidor.",
-    "pegadinha": "Responder a todos pode incluir pessoas que não precisam da resposta.",
+    "pegadinha": "SMTP é usado no envio. IMAP e POP são associados ao acesso às mensagens.",
     "passo_mental": [
       "Identifique remetente e destinatários",
       "Confira o campo ou recurso de envio",
@@ -5381,7 +5381,7 @@
     "faixa_destaque": "PASTAS E FILTROS DE E-MAIL",
     "como_cai": "Diferencie entrega e leitura.",
     "exemplo_rapido": "Uma regra pode mover os avisos de um remetente para uma pasta própria.",
-    "pegadinha": "Responder a todos pode incluir pessoas que não precisam da resposta.",
+    "pegadinha": "Uma regra pode mover uma mensagem recebida para outra pasta sem apagá-la.",
     "passo_mental": [
       "Identifique remetente e destinatários",
       "Confira o campo ou recurso de envio",
@@ -5471,7 +5471,7 @@
     "faixa_destaque": "RASCUNHO, CAIXA DE SAÍDA E ENVIADOS",
     "como_cai": "Diferencie entrega e leitura.",
     "exemplo_rapido": "Uma mensagem sem conexão pode aguardar na caixa de saída.",
-    "pegadinha": "Responder a todos pode incluir pessoas que não precisam da resposta.",
+    "pegadinha": "Uma mensagem na caixa de saída ainda pode estar aguardando envio.",
     "passo_mental": [
       "Identifique remetente e destinatários",
       "Confira o campo ou recurso de envio",
@@ -5561,7 +5561,7 @@
     "faixa_destaque": "SÍTIOS DE BUSCA NO PROGRAMA DE 2015",
     "como_cai": "Compare origem e recorte dos resultados.",
     "exemplo_rapido": "Digite palavras relevantes para recuperar páginas relacionadas a um assunto.",
-    "pegadinha": "A sintaxe pode variar entre mecanismos de busca.",
+    "pegadinha": "Diferencie o site de busca do programa usado para abrir esse site.",
     "passo_mental": [
       "Escolha palavras centrais",
       "Aplique o operador adequado",
@@ -5651,7 +5651,7 @@
     "faixa_destaque": "TERMOS DE BUSCA E REFINAMENTO",
     "como_cai": "Compare origem e recorte dos resultados.",
     "exemplo_rapido": "Troque “concurso” por “Parnamirim Agente Administrativo 2015 programa”.",
-    "pegadinha": "A sintaxe pode variar entre mecanismos de busca.",
+    "pegadinha": "O primeiro resultado pode ser um anúncio. Confira a fonte.",
     "passo_mental": [
       "Escolha palavras centrais",
       "Aplique o operador adequado",
@@ -5741,7 +5741,7 @@
     "faixa_destaque": "ASPAS E EXCLUSÃO DE TERMO",
     "como_cai": "Compare origem e recorte dos resultados.",
     "exemplo_rapido": "“agente administrativo” -estágio procura a expressão e tenta excluir estágio.",
-    "pegadinha": "A sintaxe pode variar entre mecanismos de busca.",
+    "pegadinha": "Em buscadores compatíveis, o sinal de exclusão deve ficar junto ao termo excluído.",
     "passo_mental": [
       "Escolha palavras centrais",
       "Aplique o operador adequado",
@@ -5831,7 +5831,7 @@
     "faixa_destaque": "BUSCA POR DOMÍNIO",
     "como_cai": "Compare origem e recorte dos resultados.",
     "exemplo_rapido": "site:ufrn.br Parnamirim restringe a pesquisa ao domínio informado.",
-    "pegadinha": "A sintaxe pode variar entre mecanismos de busca.",
+    "pegadinha": "Em site:exemplo.org, não insira espaço depois dos dois-pontos.",
     "passo_mental": [
       "Escolha palavras centrais",
       "Aplique o operador adequado",
@@ -5921,7 +5921,7 @@
     "faixa_destaque": "BUSCA POR TIPO DE ARQUIVO",
     "como_cai": "Compare origem e recorte dos resultados.",
     "exemplo_rapido": "filetype:pdf Parnamirim edital procura resultados em PDF.",
-    "pegadinha": "A sintaxe pode variar entre mecanismos de busca.",
+    "pegadinha": "Filtrar por PDF não garante que o documento encontrado seja oficial.",
     "passo_mental": [
       "Escolha palavras centrais",
       "Aplique o operador adequado",
@@ -6011,7 +6011,7 @@
     "faixa_destaque": "FACEBOOK: PERFIS, PÁGINAS E GRUPOS",
     "como_cai": "Confira quem pode ver e reutilizar.",
     "exemplo_rapido": "Uma instituição pode divulgar avisos em uma página e reunir participantes em um grupo.",
-    "pegadinha": "Ver um conteúdo não concede automaticamente permissão para reutilizá-lo.",
+    "pegadinha": "Um grupo com acesso restrito e uma página pública têm públicos diferentes.",
     "passo_mental": [
       "Diferencie perfil, canal, grupo e publicação",
       "Identifique a finalidade da plataforma",
@@ -6101,7 +6101,7 @@
     "faixa_destaque": "TWITTER NO MATERIAL DE 2015",
     "como_cai": "Confira quem pode ver e reutilizar.",
     "exemplo_rapido": "Publicar um aviso e repassar uma publicação são ações distintas nesse contexto.",
-    "pegadinha": "Ver um conteúdo não concede automaticamente permissão para reutilizá-lo.",
+    "pegadinha": "Use o contexto de 2015 para interpretar o nome do serviço na questão.",
     "passo_mental": [
       "Diferencie perfil, canal, grupo e publicação",
       "Identifique a finalidade da plataforma",
@@ -6191,7 +6191,7 @@
     "faixa_destaque": "LINKEDIN E REDE PROFISSIONAL",
     "como_cai": "Confira quem pode ver e reutilizar.",
     "exemplo_rapido": "Uma pessoa pode apresentar formação e experiência em seu perfil.",
-    "pegadinha": "Ver um conteúdo não concede automaticamente permissão para reutilizá-lo.",
+    "pegadinha": "Ter uma conexão profissional não confirma a veracidade de um currículo.",
     "passo_mental": [
       "Diferencie perfil, canal, grupo e publicação",
       "Identifique a finalidade da plataforma",
@@ -6281,7 +6281,7 @@
     "faixa_destaque": "ORKUT E GOOGLE+ NAS REFERÊNCIAS DE 2015",
     "como_cai": "Confira quem pode ver e reutilizar.",
     "exemplo_rapido": "Uma comunidade reúne pessoas em torno de um assunto comum.",
-    "pegadinha": "Ver um conteúdo não concede automaticamente permissão para reutilizá-lo.",
+    "pegadinha": "Uma ferramenta citada em edital histórico pode ter sido descontinuada.",
     "passo_mental": [
       "Diferencie perfil, canal, grupo e publicação",
       "Identifique a finalidade da plataforma",
@@ -6371,7 +6371,7 @@
     "faixa_destaque": "FLICKR E COMPARTILHAMENTO DE FOTOS",
     "como_cai": "Confira quem pode ver e reutilizar.",
     "exemplo_rapido": "Fotos podem ser agrupadas em álbuns por tema.",
-    "pegadinha": "Ver um conteúdo não concede automaticamente permissão para reutilizá-lo.",
+    "pegadinha": "Publicar uma imagem na rede não significa liberar todos os direitos de uso.",
     "passo_mental": [
       "Diferencie perfil, canal, grupo e publicação",
       "Identifique a finalidade da plataforma",
@@ -6461,7 +6461,7 @@
     "faixa_destaque": "YOUTUBE E PUBLICAÇÃO DE VÍDEO",
     "como_cai": "Confira quem pode ver e reutilizar.",
     "exemplo_rapido": "Uma playlist reúne aulas de um tema mesmo quando são vídeos distintos.",
-    "pegadinha": "Ver um conteúdo não concede automaticamente permissão para reutilizá-lo.",
+    "pegadinha": "Quem tem o link de um vídeo não listado pode repassá-lo. Privado e não listado são opções distintas.",
     "passo_mental": [
       "Diferencie perfil, canal, grupo e publicação",
       "Identifique a finalidade da plataforma",
@@ -6551,7 +6551,7 @@
     "faixa_destaque": "SKYPE E GOOGLE TALK NA REFERÊNCIA HISTÓRICA",
     "como_cai": "Escolha o recurso que atende à situação.",
     "exemplo_rapido": "Mensagens e chamadas permitem conversas entre contas conectadas ao serviço.",
-    "pegadinha": "Compartilhar a tela exibe uma janela. Enviar arquivo entrega cópia ou acesso.",
+    "pegadinha": "Uma questão sobre um serviço antigo pode cobrar a função que ele tinha à época.",
     "passo_mental": [
       "Separe mensagem, chamada e arquivo",
       "Identifique entrada ou saída de áudio e vídeo",
@@ -6641,7 +6641,7 @@
     "faixa_destaque": "COMUNICAÇÃO SÍNCRONA E ASSÍNCRONA",
     "como_cai": "Escolha o recurso que atende à situação.",
     "exemplo_rapido": "Uma chamada é síncrona. Uma mensagem lida horas depois é assíncrona.",
-    "pegadinha": "Compartilhar a tela exibe uma janela. Enviar arquivo entrega cópia ou acesso.",
+    "pegadinha": "Uma troca rápida de e-mails ainda permite respostas em momentos diferentes.",
     "passo_mental": [
       "Separe mensagem, chamada e arquivo",
       "Identifique entrada ou saída de áudio e vídeo",
@@ -6731,7 +6731,7 @@
     "faixa_destaque": "ÁUDIO, VÍDEO E DISPOSITIVOS DE ENTRADA",
     "como_cai": "Escolha o recurso que atende à situação.",
     "exemplo_rapido": "Se a outra pessoa não ouve você, verifique o microfone selecionado e o botão de mudo.",
-    "pegadinha": "Compartilhar a tela exibe uma janela. Enviar arquivo entrega cópia ou acesso.",
+    "pegadinha": "Um alto-falante reproduz som. Quem capta é o microfone.",
     "passo_mental": [
       "Separe mensagem, chamada e arquivo",
       "Identifique entrada ou saída de áudio e vídeo",
@@ -6821,7 +6821,7 @@
     "faixa_destaque": "COMPARTILHAR TELA E ENVIAR ARQUIVO",
     "como_cai": "Escolha o recurso que atende à situação.",
     "exemplo_rapido": "Em uma reunião, mostre a planilha pela tela e envie o arquivo quando necessário.",
-    "pegadinha": "Compartilhar a tela exibe uma janela. Enviar arquivo entrega cópia ou acesso.",
+    "pegadinha": "Compartilhar a tela pode expor notificações mesmo sem transferir um arquivo.",
     "passo_mental": [
       "Separe mensagem, chamada e arquivo",
       "Identifique entrada ou saída de áudio e vídeo",
@@ -6911,7 +6911,7 @@
     "faixa_destaque": "MALWARE COMO CATEGORIA",
     "como_cai": "Classifique a ameaça descrita.",
     "exemplo_rapido": "Vírus, worms e spyware são exemplos de malware.",
-    "pegadinha": "Malware é categoria mais ampla do que vírus.",
+    "pegadinha": "Malware é uma categoria ampla. Nem todo programa malicioso é vírus.",
     "passo_mental": [
       "Localize a pista do comportamento",
       "Compare o mecanismo com a finalidade",
@@ -7001,7 +7001,7 @@
     "faixa_destaque": "VÍRUS DE COMPUTADOR",
     "como_cai": "Classifique a ameaça descrita.",
     "exemplo_rapido": "Um arquivo infectado pode inserir código malicioso em outros arquivos ao ser aberto.",
-    "pegadinha": "Malware é categoria mais ampla do que vírus.",
+    "pegadinha": "A presença de código malicioso não implica que ele se replique infectando um arquivo hospedeiro.",
     "passo_mental": [
       "Localize a pista do comportamento",
       "Compare o mecanismo com a finalidade",
@@ -7091,7 +7091,7 @@
     "faixa_destaque": "WORM",
     "como_cai": "Classifique a ameaça descrita.",
     "exemplo_rapido": "Uma máquina infectada pode tentar contaminar outras sem compartilhar um arquivo manualmente.",
-    "pegadinha": "Malware é categoria mais ampla do que vírus.",
+    "pegadinha": "Um worm pode se propagar sem se anexar a outro programa.",
     "passo_mental": [
       "Localize a pista do comportamento",
       "Compare o mecanismo com a finalidade",
@@ -7181,7 +7181,7 @@
     "faixa_destaque": "SPYWARE",
     "como_cai": "Classifique a ameaça descrita.",
     "exemplo_rapido": "Um programa pode registrar hábitos de navegação de forma oculta.",
-    "pegadinha": "Malware é categoria mais ampla do que vírus.",
+    "pegadinha": "Coleta oculta de informações pode ocorrer sem sintomas visíveis para o usuário.",
     "passo_mental": [
       "Localize a pista do comportamento",
       "Compare o mecanismo com a finalidade",
@@ -7271,7 +7271,7 @@
     "faixa_destaque": "CAVALO DE TROIA",
     "como_cai": "Classifique a ameaça descrita.",
     "exemplo_rapido": "Um falso utilitário promete um recurso e instala software malicioso.",
-    "pegadinha": "Malware é categoria mais ampla do que vírus.",
+    "pegadinha": "Um programa que parece legítimo ainda pode esconder uma função maliciosa.",
     "passo_mental": [
       "Localize a pista do comportamento",
       "Compare o mecanismo com a finalidade",
@@ -7361,7 +7361,7 @@
     "faixa_destaque": "RANSOMWARE",
     "como_cai": "Classifique a ameaça descrita.",
     "exemplo_rapido": "Arquivos podem ficar cifrados e indisponíveis após uma infecção.",
-    "pegadinha": "Malware é categoria mais ampla do que vírus.",
+    "pegadinha": "Pagar um resgate não garante a recuperação dos arquivos.",
     "passo_mental": [
       "Localize a pista do comportamento",
       "Compare o mecanismo com a finalidade",
@@ -7451,7 +7451,7 @@
     "faixa_destaque": "ADWARE E SOFTWARE INDESEJADO",
     "como_cai": "Classifique a ameaça descrita.",
     "exemplo_rapido": "Um pacote instalado sem consentimento abre anúncios e muda configurações do navegador.",
-    "pegadinha": "Malware é categoria mais ampla do que vírus.",
+    "pegadinha": "Uma propaganda isolada no navegador não prova infecção por adware.",
     "passo_mental": [
       "Localize a pista do comportamento",
       "Compare o mecanismo com a finalidade",
@@ -7541,7 +7541,7 @@
     "faixa_destaque": "PHISHING",
     "como_cai": "Classifique a ameaça descrita.",
     "exemplo_rapido": "Uma mensagem imita a central de atendimento para pedir senha por um link.",
-    "pegadinha": "Malware é categoria mais ampla do que vírus.",
+    "pegadinha": "Nome e logotipo conhecidos podem ser imitados. Confira a origem do pedido.",
     "passo_mental": [
       "Localize a pista do comportamento",
       "Compare o mecanismo com a finalidade",
@@ -7631,7 +7631,7 @@
     "faixa_destaque": "ANTIVÍRUS",
     "como_cai": "Confirme o efeito observado.",
     "exemplo_rapido": "Uma verificação pode detectar um arquivo suspeito e enviá-lo para quarentena.",
-    "pegadinha": "Quarentena isola um arquivo e não equivale a restaurar dados.",
+    "pegadinha": "Uma verificação sem alertas não garante ausência de ameaças.",
     "passo_mental": [
       "Identifique se o caso trata de tráfego ou arquivo",
       "Escolha o controle correspondente",
@@ -7721,7 +7721,7 @@
     "faixa_destaque": "AVG E MICROSOFT SECURITY ESSENTIALS",
     "como_cai": "Confirme o efeito observado.",
     "exemplo_rapido": "Uma tarefa típica de antivírus é verificar um arquivo recebido.",
-    "pegadinha": "Quarentena isola um arquivo e não equivale a restaurar dados.",
+    "pegadinha": "Programas citados no edital antigo não devem ser presumidos atuais ou compatíveis com todo sistema.",
     "passo_mental": [
       "Identifique se o caso trata de tráfego ou arquivo",
       "Escolha o controle correspondente",
@@ -7811,7 +7811,7 @@
     "faixa_destaque": "FIREWALL DO WINDOWS",
     "como_cai": "Confirme o efeito observado.",
     "exemplo_rapido": "Uma regra pode impedir conexões de entrada para um programa.",
-    "pegadinha": "Quarentena isola um arquivo e não equivale a restaurar dados.",
+    "pegadinha": "Filtrar tráfego de rede e examinar arquivos por malware são funções diferentes.",
     "passo_mental": [
       "Identifique se o caso trata de tráfego ou arquivo",
       "Escolha o controle correspondente",
@@ -7901,7 +7901,7 @@
     "faixa_destaque": "ANTIVÍRUS E FIREWALL EM CONJUNTO",
     "como_cai": "Confirme o efeito observado.",
     "exemplo_rapido": "O firewall pode bloquear uma conexão. O antivírus pode detectar código malicioso em um arquivo.",
-    "pegadinha": "Quarentena isola um arquivo e não equivale a restaurar dados.",
+    "pegadinha": "Ativar o firewall não substitui a atualização do antivírus.",
     "passo_mental": [
       "Identifique se o caso trata de tráfego ou arquivo",
       "Escolha o controle correspondente",
@@ -7991,7 +7991,7 @@
     "faixa_destaque": "ATUALIZAÇÕES E QUARENTENA",
     "como_cai": "Confirme o efeito observado.",
     "exemplo_rapido": "Depois de detectar um arquivo, o antivírus pode restringir seu acesso sem apagá-lo imediatamente.",
-    "pegadinha": "Quarentena isola um arquivo e não equivale a restaurar dados.",
+    "pegadinha": "Mover para quarentena isola o item e não equivale a apagá-lo definitivamente.",
     "passo_mental": [
       "Identifique se o caso trata de tráfego ou arquivo",
       "Escolha o controle correspondente",
@@ -8081,7 +8081,7 @@
     "faixa_destaque": "BACKUP E RESTAURAÇÃO",
     "como_cai": "Teste a restauração em local separado.",
     "exemplo_rapido": "Depois de perder uma planilha, recupere uma versão salva no backup.",
-    "pegadinha": "Sincronizar arquivos e fazer cópia independente cobrem falhas diferentes.",
+    "pegadinha": "Criar a cópia e recuperar os dados a partir dela são operações distintas.",
     "passo_mental": [
       "Identifique o ponto de recuperação",
       "Selecione a cópia e o destino",
@@ -8171,7 +8171,7 @@
     "faixa_destaque": "BACKUP COMPLETO",
     "como_cai": "Teste a restauração em local separado.",
     "exemplo_rapido": "Uma cópia semanal abrange todas as pastas de trabalho escolhidas.",
-    "pegadinha": "Sincronizar arquivos e fazer cópia independente cobrem falhas diferentes.",
+    "pegadinha": "Um backup completo inclui o conjunto escolhido. Não presume cópia de todo dispositivo.",
     "passo_mental": [
       "Identifique o ponto de recuperação",
       "Selecione a cópia e o destino",
@@ -8261,7 +8261,7 @@
     "faixa_destaque": "BACKUP INCREMENTAL",
     "como_cai": "Teste a restauração em local separado.",
     "exemplo_rapido": "Após a cópia completa de domingo, a rotina diária guarda apenas as mudanças desde a última execução.",
-    "pegadinha": "Sincronizar arquivos e fazer cópia independente cobrem falhas diferentes.",
+    "pegadinha": "No modelo incremental tradicional, a restauração pode exigir toda a cadeia desde a cópia completa.",
     "passo_mental": [
       "Identifique o ponto de recuperação",
       "Selecione a cópia e o destino",
@@ -8351,7 +8351,7 @@
     "faixa_destaque": "BACKUP DIFERENCIAL",
     "como_cai": "Teste a restauração em local separado.",
     "exemplo_rapido": "Se houve cópia completa domingo, a diferencial de terça inclui as alterações desde domingo.",
-    "pegadinha": "Sincronizar arquivos e fazer cópia independente cobrem falhas diferentes.",
+    "pegadinha": "O diferencial acumula mudanças desde o último completo. Não recomeça após cada diferencial.",
     "passo_mental": [
       "Identifique o ponto de recuperação",
       "Selecione a cópia e o destino",
@@ -8441,7 +8441,7 @@
     "faixa_destaque": "CÓPIAS NO WINDOWS E NO UBUNTU",
     "como_cai": "Teste a restauração em local separado.",
     "exemplo_rapido": "No cenário do edital, configure uma cópia das pastas de trabalho em destino separado.",
-    "pegadinha": "Sincronizar arquivos e fazer cópia independente cobrem falhas diferentes.",
+    "pegadinha": "Uma cópia na mesma unidade pode se perder junto com o original se a unidade falhar.",
     "passo_mental": [
       "Identifique o ponto de recuperação",
       "Selecione a cópia e o destino",
@@ -8531,7 +8531,7 @@
     "faixa_destaque": "TESTE DE RESTAURAÇÃO",
     "como_cai": "Teste a restauração em local separado.",
     "exemplo_rapido": "Restaure um documento de teste em outra pasta e confira se abre.",
-    "pegadinha": "Sincronizar arquivos e fazer cópia independente cobrem falhas diferentes.",
+    "pegadinha": "A mensagem de backup concluído não prova que os arquivos poderão ser restaurados.",
     "passo_mental": [
       "Identifique o ponto de recuperação",
       "Selecione a cópia e o destino",
@@ -8621,7 +8621,7 @@
     "faixa_destaque": "DROPBOX, GOOGLE DRIVE E SKYDRIVE",
     "como_cai": "Teste quem acessa e o que pode fazer.",
     "exemplo_rapido": "Um documento pode ser enviado ao serviço e acessado por uma conta autorizada.",
-    "pegadinha": "Uma exclusão local pode se propagar pela sincronização.",
+    "pegadinha": "O nome histórico do serviço pode ter mudado. Identifique sua função de armazenamento.",
     "passo_mental": [
       "Identifique o local e o proprietário",
       "Confira permissão e sincronização",
@@ -8711,7 +8711,7 @@
     "faixa_destaque": "UPLOAD, DOWNLOAD E ACESSO OFFLINE",
     "como_cai": "Teste quem acessa e o que pode fazer.",
     "exemplo_rapido": "Baixe um PDF antes de ficar sem conexão para lê-lo localmente.",
-    "pegadinha": "Uma exclusão local pode se propagar pela sincronização.",
+    "pegadinha": "Um arquivo apenas online pode aparecer na lista local sem estar disponível offline.",
     "passo_mental": [
       "Identifique o local e o proprietário",
       "Confira permissão e sincronização",
@@ -8801,7 +8801,7 @@
     "faixa_destaque": "SINCRONIZAÇÃO EM NUVEM",
     "como_cai": "Teste quem acessa e o que pode fazer.",
     "exemplo_rapido": "Um arquivo alterado em um computador pode aparecer atualizado no outro.",
-    "pegadinha": "Uma exclusão local pode se propagar pela sincronização.",
+    "pegadinha": "A sincronização também pode propagar exclusões. Mantenha uma cópia independente.",
     "passo_mental": [
       "Identifique o local e o proprietário",
       "Confira permissão e sincronização",
@@ -8891,7 +8891,7 @@
     "faixa_destaque": "PERMISSÕES DE COMPARTILHAMENTO",
     "como_cai": "Teste quem acessa e o que pode fazer.",
     "exemplo_rapido": "Envie uma ficha para leitura com permissão de visualização.",
-    "pegadinha": "Uma exclusão local pode se propagar pela sincronização.",
+    "pegadinha": "Permissão para visualizar não garante direito de editar ou redistribuir.",
     "passo_mental": [
       "Identifique o local e o proprietário",
       "Confira permissão e sincronização",
@@ -8981,7 +8981,7 @@
     "faixa_destaque": "HISTÓRICO DE VERSÕES E CÓPIA INDEPENDENTE",
     "como_cai": "Teste quem acessa e o que pode fazer.",
     "exemplo_rapido": "Após uma edição errada, procure a versão anterior ou uma cópia independente.",
-    "pegadinha": "Uma exclusão local pode se propagar pela sincronização.",
+    "pegadinha": "O histórico do serviço pode ter prazo de retenção. Confira se existe cópia fora da conta.",
     "passo_mental": [
       "Identifique o local e o proprietário",
       "Confira permissão e sincronização",

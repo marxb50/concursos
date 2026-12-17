@@ -1,5 +1,9 @@
 # Parnamirim · aulas e provas
 
+Em 17 de dezembro de 2026, o estudo guiado recebeu [71 fichas com 37 videoaulas](auditoria-parnamirim/fichas.md). O índice leva ao exemplo de cada ficha, ao gabarito da atividade e ao vídeo correspondente.
+
+## Acervo das trilhas históricas
+
 Em 4 de dezembro de 2026, foram selecionadas **164 aulas para 121 conteúdos**. Os vídeos duram até **29 min 59 s**, com mediana de 12 min 22 s. Cada conteúdo tem de uma a três aulas. As complementares cobrem pontos diferentes do mesmo assunto. A aula de Struts 2 está identificada como sendo em inglês.
 
 ## Editais e provas

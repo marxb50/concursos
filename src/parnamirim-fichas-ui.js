@@ -107,6 +107,16 @@ const ParnamirimFichasUI = (() => {
     if(!materias.includes(id))return;
     materia=id;
     buscaGlobal=false;
+    const numero=/^ficha-(\d{1,4})$/.exec(assunto)?.[1]?.padStart(3,'0');
+    const destino=numero&&[...catalogo[id].values()].find(g=>g.teoria.some(t=>t.ficha.numero===numero));
+    if(destino){
+      ultimosAssuntos.set(id,destino.id);
+      busca='';
+      abrirFicha(id+'/'+numero);
+      salvar();
+      requestAnimationFrame(()=>irPara('pnf-title'));
+      return;
+    }
     if(catalogo[id].has(assunto))ultimosAssuntos.set(id,assunto);
     ultimosAssuntos.set(id,assuntoAtual().id);
     busca='';
@@ -239,7 +249,7 @@ const ParnamirimFichasUI = (() => {
   }
   function botaoAplicacao(item) {
     if(!item.aplicacao)return '<button class="pn-action" type="button" data-pnf-jump="pnf-training-title">Atividades do assunto ↓</button>';
-    const texto=respostaDa(item.aplicacao)?'Refazer atividade':'Praticar esta ficha';
+    const texto=(respostaDa(item.aplicacao)?'Refazer atividade ':'Praticar atividade ')+item.aplicacao.ficha.numero;
     return `<button type="button" class="pn-action" data-pnf-apply="${item.aplicacao.id}">${texto} →</button>`;
   }
   function renderMeta(grupo,item) {
@@ -335,14 +345,8 @@ const ParnamirimFichasUI = (() => {
     const fluxo=ficha.fluxo_central;
     return `<section class="pnf-process" aria-labelledby="${id}"><h4 id="${id}">${e(fluxo.titulo)}</h4><ol>${fluxo.passos.map((passo,i)=>`<li><span aria-hidden="true">${i+1}</span><div><strong>${e(passo.titulo)}</strong><p>${e(passo.sub)}</p></div></li>`).join('')}</ol><p class="pnf-tip">${e(fluxo.alerta_rodape)}</p></section>`;
   }
-  function renderLateral(ficha) {
-    return renderBloco(ficha.bloco_lateral.titulo,ficha.bloco_lateral.itens);
-  }
   function renderBloco(titulo,itens) {
     return itens.length?`<aside class="pnf-side"><h4>${e(titulo)}</h4><ul>${itens.map(item=>`<li>${e(item)}</li>`).join('')}</ul></aside>`:'';
-  }
-  function renderTeoria(ficha) {
-    return `<section class="pnf-example-grid" aria-label="Exemplos e pistas">${ficha.cards.map((card,i)=>`<article class="pnf-example"><span class="pnf-example-n">${String(i+1).padStart(2,'0')}</span><h4>${e(card.titulo)}</h4><div class="pnf-example-body"><span class="pnf-mini-icon" aria-hidden="true">${['✎','⌁','✳','▤','↗','✓'][i]}</span><p>${e(card.texto)}</p></div></article>`).join('')}</section>`;
   }
   function cardDe(ficha,titulo) { return ficha.cards.find(card=>card.titulo===titulo); }
   function conselho(motivo) {
@@ -404,18 +408,6 @@ const ParnamirimFichasUI = (() => {
         ${noDiario?`<div class="pnf-after"><span>${acerto?'':'Questão salva em Minhas revisões.'}</span><button class="pn-action" type="button" data-pnf-daily="avancar">${diario.indice===diario.ids.length-1?'Ver resultado':'Próxima questão'} →</button></div>`:renderDepoisDaQuestao(item)}</section>`:''}
     </form>`;
   }
-  function renderResumo(ficha) {
-    const completar=(valores)=>`<ul>${valores.map(valor=>`<li>${e(valor)}</li>`).join('')}</ul>`;
-    return `<div class="pnf-summary-grid">
-      <article class="pnf-summary-card pnf-how"><h4>COMO CAI</h4><p>${e(ficha.como_cai)}</p></article>
-      <article class="pnf-summary-card pnf-example-fast"><h4>EXEMPLO RÁPIDO</h4><p>${e(ficha.exemplo_rapido)}</p></article>
-      <article class="pnf-summary-card pnf-trap"><h4>PEGADINHA</h4><p>${e(ficha.pegadinha)}</p></article>
-      <article class="pnf-summary-card"><h4>PASSO MENTAL</h4>${completar(ficha.passo_mental)}</article>
-      <article class="pnf-summary-card"><h4>LEMBRE RÁPIDO</h4>${completar(ficha.lembre_rapido)}</article>
-    </div>
-    <div class="pnf-fix"><strong>Para fixar</strong>${ficha.para_fixar.map(pergunta=>`<span><i aria-hidden="true"></i>${e(pergunta)}</span>`).join('')}</div>
-    <p class="pnf-source">${e(ficha.base_legal)}</p>`;
-  }
   function renderProgresso(item, rodape=false) {
     const estado = situacaoDo(item);
     return `<div class="pnf-reading-state">
@@ -445,7 +437,7 @@ const ParnamirimFichasUI = (() => {
         ${renderBloco(titulo,dados)}
         ${renderQuestao(atual)}
         <details class="pnf-dica"><summary>Ver pistas e roteiro de resolução</summary>${pista?renderBloco('Ficha '+pista.numero+' · '+pista.titulo,[pista.conceito_chave]):''}${renderProcesso(atual.ficha,'pnf-question-process')}</details>
-        ${respostaDa(atual)&&refazendo!==atual.id&&atual.apoio?`<details class="pnf-dica"><summary>Revisar ficha ${e(atual.apoio.ficha.numero)} · ${e(atual.apoio.ficha.titulo)}</summary><p>${e(atual.apoio.ficha.conceito_chave)}</p>${renderResumo(atual.apoio.ficha)}</details>`:`<p class="pnf-source">${e(atual.ficha.base_legal)}</p>`}
+        ${respostaDa(atual)&&refazendo!==atual.id&&atual.apoio?`<details class="pnf-dica"><summary>Revisar ficha ${e(atual.apoio.ficha.numero)} · ${e(atual.apoio.ficha.titulo)}</summary>${material(atual.apoio)}</details>`:`<p class="pnf-source">${e(atual.ficha.base_legal)}</p>`}
         <div class="pnf-training-nav">
           <button type="button" data-pnf-training="${e(questoes[indice-1]?.id)}" ${indice===0?'disabled':''}>← Atividade anterior</button>
           <span>${indice+1} de ${questoes.length}</span>
@@ -453,6 +445,13 @@ const ParnamirimFichasUI = (() => {
         </div>
       </div>
     </section>`;
+  }
+  function material(item) {
+    const f=item.ficha;
+    const [id,titulo,canal,,segundos]=item.aula||[];
+    return FichaEstudo.render({conceito:f.conceito_chave,exemplo:f.exemplo_rapido,passos:f.fluxo_central.passos,
+      cards:f.cards,pegadinha:f.pegadinha,comoCai:f.como_cai,lembrar:f.lembre_rapido,
+      lateral:f.bloco_lateral,perguntas:f.para_fixar},id?{id,titulo,canal,segundos}:null,e,true);
   }
   function renderFicha(item,indice,total) {
     const ficha=item.ficha, grupo=assuntoAtual(), daMeta=grupo.meta.ficha===item;
@@ -464,13 +463,8 @@ const ParnamirimFichasUI = (() => {
     return `<article class="pnf-card" aria-labelledby="pnf-title">
       <div class="pnf-card-heading"><div><p>${daMeta?'Ficha da meta':'Ficha extra'} · ${e(ficha.numero)} · ${e(grupo.nome)}</p><h4 id="pnf-title" tabindex="-1">${e(ficha.titulo)}</h4></div>${ProfessorUI.button('ficha-parnamirim',item.id)}</div>
       ${renderProgresso(item)}
-      <div class="pnf-top-grid">
-        <section class="pnf-concept"><span>CONCEITO-CHAVE</span><p>${e(ficha.conceito_chave)}</p></section>
-        ${renderProcesso(ficha)}
-        ${renderLateral(ficha)}
-      </div>
-      ${renderTeoria(ficha)}
-      <details class="pnf-more"><summary>Resumo, pegadinhas e perguntas para fixar</summary>${renderResumo(ficha)}</details>
+      <div class="pnf-notes">${material(item)}</div>
+      <p class="pnf-source">${e(ficha.base_legal)}</p>
       ${renderProgresso(item,true)}
       <div class="pnf-bottom-nav">
         <button type="button" data-pnf-ficha="-1" ${indice===0?'disabled':''}>← Ficha anterior</button>
@@ -481,9 +475,9 @@ const ParnamirimFichasUI = (() => {
   }
   function renderAulas(assunto,item) {
     const destaque=item?.aula;
-    const aulas=destaque?[destaque,...assunto.aulas.filter(a=>a!==destaque)]:assunto.aulas;
+    const aulas=destaque?[destaque,...assunto.aulas.filter(a=>a[0]!==destaque[0])]:assunto.aulas;
     return `<section class="pnf-aulas" aria-labelledby="pnf-aulas-title">
-      <header class="pnf-section-heading"><h3 id="pnf-aulas-title" tabindex="-1">Aulas no YouTube</h3><span>${assunto.aulas.length} ${assunto.aulas.length===1?'aula':'aulas'}</span></header>
+      <header class="pnf-section-heading"><h3 id="pnf-aulas-title" tabindex="-1">Aulas no YouTube</h3><span>${aulas.length} ${aulas.length===1?'aula':'aulas'}</span></header>
       <ul>${aulas.map(([id,titulo,canal,,segundos])=>`<li><a href="https://www.youtube.com/watch?v=${e(id)}" target="_blank" rel="noopener noreferrer">${id===destaque?.[0]?`<span>Para a ficha ${item.ficha.numero}</span>`:''}<strong>${e(titulo)} ↗</strong><small>${e(canal)} · ${Math.floor(segundos/60)} min ${String(segundos%60).padStart(2,'0')} s</small></a></li>`).join('')}</ul>
     </section>`;
   }

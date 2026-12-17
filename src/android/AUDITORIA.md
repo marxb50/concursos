@@ -1,5 +1,15 @@
 # Auditoria do Rota Parnamirim
 
+## Versão 1.3.0 · 17 de dezembro de 2026
+
+As 1.500 atividades agora têm uma ficha da mesma disciplina e do mesmo assunto. O [índice das 71 novas fichas](../auditoria-parnamirim/fichas.md) inclui os links do YouTube. Consulte o [relatório completo](../auditoria-parnamirim/README.md).
+
+- O teste percorreu 571 fichas, 71 pares novos de ficha e atividade e as 6.000 escolhas do banco. O vídeo destacado em cada ficha nova é o primeiro na lista de aulas. As aulas específicas das outras fichas não aparecem nessa lista.
+- No emulador Android 16, a instalação sobre a versão 1.2.0 preservou os 18 XP e a missão em andamento. A busca por 2069 abriu a ficha sobre formatação condicional. O teste não usou um Galaxy S22 físico.
+- A compilação usa o código 4 e o mesmo certificado de assinatura da versão anterior. O [APK e o SHA-256](https://github.com/marxb50/concursos/releases/tag/android-v1.3.0) acompanham a publicação.
+
+Para testar os links, sirva `dist/` em `127.0.0.1:8765` e `android/www/` em `127.0.0.1:8779`. Na sessão de Playwright descrita abaixo, rode também `playwright-cli -s=rota run-code --filename=tests/parnamirim-fichas-browser.js`.
+
 ## Versão 1.2.0 · 16 de dezembro de 2026
 
 Consulte os [três gabaritos comentados e a revisão do banco](../auditoria-parnamirim/README.md) ou o [guia de instalação](LEIA-ME.md).

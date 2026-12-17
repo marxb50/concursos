@@ -4,11 +4,11 @@ Aplicativo de estudo com histórias, mapas e professora virtual.
 
 **Site:** https://marxb50.github.io/concursos/
 
-**[Baixar Rota Parnamirim para Android](https://github.com/marxb50/concursos/releases/download/android-v1.2.0/Rota-Parnamirim.apk)** · [Guia de instalação e QR Code](src/android/LEIA-ME.md) · [Auditoria da versão 1.2.0](src/android/AUDITORIA.md)
+**[Baixar Rota Parnamirim para Android](https://github.com/marxb50/concursos/releases/download/android-v1.3.0/Rota-Parnamirim.apk)** · [Guia de instalação e QR Code](src/android/LEIA-ME.md) · [Auditoria da versão 1.3.0](src/android/AUDITORIA.md)
 
 Em [Parnamirim](https://marxb50.github.io/concursos/#parnamirim), use **Treino de hoje** para responder a seis questões, duas de cada matéria. O treino prioriza erros e revisões agendadas. O resultado indica o material para reforçar cada assunto.
 
-O estudo guiado reúne 55 metas, 500 fichas e 1.500 questões autorais de Português, Matemática e Informática. Ao escolher uma matéria, você busca e avança dentro dela. Marque **Todas as matérias** para ampliar a busca. Veja os [gabaritos comentados e o relatório de revisão](src/auditoria-parnamirim/README.md). [Guia de uso](src/README.md#estudo-guiado-de-parnamirim) · [Provas de referência e aulas](src/PARNAMIRIM_YOUTUBE.md).
+O estudo guiado reúne 55 metas, 571 fichas e 1.500 questões autorais de Português, Matemática e Informática. Ao escolher uma matéria, você busca e avança dentro dela. Marque **Todas as matérias** para ampliar a busca. Veja o [índice das 71 fichas novas com videoaulas](src/auditoria-parnamirim/fichas.md) e os [gabaritos comentados e o relatório de revisão](src/auditoria-parnamirim/README.md). [Guia de uso](src/README.md#estudo-guiado-de-parnamirim) · [Provas de referência e aulas](src/PARNAMIRIM_YOUTUBE.md).
 
 A interface se adapta automaticamente à largura disponível: celular, tablet e computador. Os controles também consideram interação por toque. O programa usa o visual claro Caderno. Não há cadastro; posição, atividades e revisão ficam no navegador.
 

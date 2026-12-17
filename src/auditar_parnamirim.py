@@ -12,6 +12,11 @@ FAIXAS = {
     'matematica': (1001, 1101, 1500),
     'informatica': (1501, 1601, 2000),
 }
+COMPLEMENTARES = {
+    'portugues': range(2001, 2060),
+    'matematica': range(2060, 2069),
+    'informatica': range(2069, 2072),
+}
 
 
 def ler_json(arquivo):
@@ -40,9 +45,9 @@ def carregar(materia, arquivos, lotes):
         for f in dados:
             n = int(f['numero'])
             conferir(f['numero'] == f'{n:03}' and n not in banco, f'numeração {n}')
-            conferir(lote['tipo'] == ('teoria' if n < primeira else 'questoes'), f'tipo {n}')
+            conferir(lote['tipo'] == ('questoes' if primeira <= n <= ultima else 'teoria'), f'tipo {n}')
             banco[n] = f
-    conferir(set(banco) == set(range(inicio, ultima + 1)), f'faixa de {materia}')
+    conferir(set(banco) == set(range(inicio, ultima + 1)) | set(COMPLEMENTARES[materia]), f'faixa de {materia}')
     return banco
 
 
@@ -60,7 +65,7 @@ def conferir_questao(q, f, fichas):
     conferir(cards[4]['texto'] == 'ABCD'[k] + ' · ' + opcoes[k], f'letra ou resposta {n}')
     conferir(cards[5]['titulo'] in ('COMENTÁRIO', 'RESOLUÇÃO') and q['comentario'].strip()
              and cards[5]['texto'] == q['comentario'], f'explicação {n}')
-    conferir(q['apoio'] is None or q['apoio'] in fichas, f'apoio {n}')
+    conferir(q['apoio'] in fichas, f'apoio {n}')
     if 1101 <= n <= 1500 or 1701 <= n <= 1750:
         esperado = resolver(n, q['enunciado'], q['contexto'], opcoes)
         conferir(esperado == opcoes[k], f'cálculo {n}, esperado {esperado}')
@@ -81,6 +86,7 @@ def conferir_materia(m, banco):
     inicio, primeira, ultima = FAIXAS[m['id']]
     vistos = set()
     apoios = 0
+    extras = COMPLEMENTARES[m['id']]
     for grupo in m['assuntos']:
         fichas = {f['id'] for f in grupo['fichas']}
         questoes = {q['id'] for q in grupo['questoes']}
@@ -94,7 +100,18 @@ def conferir_materia(m, banco):
             conferir(f['subtitulo'] == grupo['nome'] and f['titulo'] == item['titulo'], f'assunto {n}')
         for item in grupo['fichas']:
             n = int(item['id'])
-            conferir(inicio <= n < primeira and item['aplicacao'] in questoes | {None}, f'ficha {n}')
+            conferir((inicio <= n < primeira or n in extras) and item['aplicacao'] in questoes | {None}, f'ficha {n}')
+            conferir(item['pegadinha'] == banco[n]['pegadinha'] and item['pegadinha'].strip(), f'pegadinha {n}')
+            if n in extras:
+                qid = banco[n]['atividade']
+                conferir(qid == item['aplicacao'] and any(
+                    q['id'] == qid and q['apoio'] == item['id'] for q in grupo['questoes']
+                ), f'ida e volta na ficha {n}')
+                vid, titulo, canal, _, segundos = banco[n]['aula_youtube']
+                conferir(vid == item['aula'] and re.fullmatch(r'[\w-]{11}', vid) and 0 < segundos < 1800 and any(
+                    (a['id'], a['titulo'], a['canal'], a['segundos']) == (vid, titulo, canal, segundos)
+                    for a in grupo['aulas']
+                ), f'YouTube na ficha {n}')
             conferir(item['exemplo'] == banco[n]['cards'][0]['texto'] == banco[n]['exemplo_rapido'],
                      f'exemplo {n}')
         for q in grupo['questoes']:
@@ -103,11 +120,32 @@ def conferir_materia(m, banco):
             conferir_questao(q, banco[n], fichas)
             apoios += int(bool(q['apoio']))
     conferir(vistos == set(banco), f"cobertura de {m['nome']}")
-    print(f"{m['nome']} · {primeira-inicio} fichas · {ultima-primeira+1} questões · {apoios} apoios diretos")
+    print(f"{m['nome']} · {primeira-inicio+len(extras)} fichas · {ultima-primeira+1} questões · {apoios} apoios diretos")
 
 
 def md(texto):
     return re.sub(r'([\\`*_<>[\]$|~])', r'\\\1', texto)
+
+
+def indice(materias):
+    linhas = ['# 71 fichas de aplicação', '',
+              'Escolha uma ficha para estudar no site. A atividade aparece abaixo da teoria. '
+              'No Android 1.3.0, toque na lupa da tela inicial e digite o número da ficha.', '',
+              'Cada aula abre no YouTube e requer internet. A teoria e os exercícios ficam no aplicativo.', '']
+    for materia in materias:
+        mid = materia['id']
+        linhas += ['## ' + materia['nome'], '', '| Ficha e tema | Atividade | Videoaula |',
+                   '| --- | --- | --- |']
+        pares = [(f, next(a for a in g['aulas'] if a['id'] == f['aula']))
+                 for g in materia['assuntos'] for f in g['fichas'] if int(f['id']) in COMPLEMENTARES[mid]]
+        for f, a in sorted(pares, key=lambda par: par[0]['id']):
+            n, q = f['id'], f['aplicacao']
+            url = f'https://marxb50.github.io/concursos/#parnamirim/estudo/{mid}/ficha-{n}'
+            minutos, segundos = divmod(a['segundos'], 60)
+            linhas.append(f"| [{n} · {md(f['titulo'])}]({url}) | [{q}]({mid}.md#questão-{q}) | "
+                          f"[{md(a['canal'])} · {minutos} min {segundos:02} s](https://www.youtube.com/watch?v={a['id']}) |")
+        linhas.append('')
+    (BASE / 'auditoria-parnamirim' / 'fichas.md').write_bytes('\n'.join(linhas).encode('utf-8'))
 
 
 def exportar(m):
@@ -127,7 +165,10 @@ def exportar(m):
             for i, opcao in enumerate(q['opcoes']):
                 linhas.append(f"- {'ABCD'[i]}) {md(opcao)}")
             linhas += ['', f"**Resposta {'ABCD'[k]}.** " + md(q['comentario']), '']
-            if q['apoio']:
+            if int(q['apoio']) in COMPLEMENTARES[m['id']]:
+                url = f"https://marxb50.github.io/concursos/#parnamirim/estudo/{m['id']}/ficha-{q['apoio']}"
+                linhas += [f"[Reveja a ficha {q['apoio']}]({url}).", '']
+            else:
                 linhas += [f"Reveja a ficha {q['apoio']}.", '']
     pasta = BASE / 'auditoria-parnamirim'
     pasta.mkdir(exist_ok=True)
@@ -149,7 +190,10 @@ def main():
     if args.exportar:
         for m in materias:
             exportar(m)
-    print('OK · 1.500 questões · 500 fichas · 400 verificações de Matemática e 51 de planilhas')
+        indice(materias)
+    alertas = [f['pegadinha'] for m in materias for g in m['assuntos'] for f in g['fichas']]
+    conferir(len(set(alertas)) == 571, 'alertas repetidos')
+    print('OK · 1.500 questões · 571 fichas · 400 verificações de Matemática e 51 de planilhas')
 
 
 if __name__ == '__main__':

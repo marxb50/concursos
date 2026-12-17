@@ -1,0 +1,284 @@
+[
+  {
+    "numero": "2069",
+    "categoria": "INFORMÁTICA · TEORIA",
+    "titulo": "Formatação condicional na planilha",
+    "subtitulo": "Planilhas, funções e gráficos",
+    "icone_principal": "file-text",
+    "conceito_chave": "A formatação condicional muda a aparência das células que atendem a uma regra, preservando o conteúdo armazenado.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Identifique o intervalo"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Defina a condição"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Confira o valor no limite"
+        }
+      ],
+      "alerta_rodape": "Destacar valores é mudar a aparência."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Identifique o intervalo",
+        "Defina a condição",
+        "Confira o valor no limite",
+        "O que acontece aos valores 3 e 5?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "Para realçar prazos inferiores a 5 dias, selecione o intervalo e aplique uma regra “menor que 5” com fundo amarelo."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "O valor 3 ganha cor, o 5 fica de fora. As fórmulas continuam usando os valores numéricos."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "O que acontece aos valores 3 e 5?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "Um filtro oculta linhas. A formatação condicional deixa os dados visíveis e destaca os que cumprem a regra."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Destacar valores é mudar a aparência."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 1759 · Formatação condicional na planilha"
+      }
+    ],
+    "faixa_destaque": "Destacar valores é mudar a aparência.",
+    "como_cai": "O que acontece aos valores 3 e 5?",
+    "exemplo_rapido": "Para realçar prazos inferiores a 5 dias, selecione o intervalo e aplique uma regra “menor que 5” com fundo amarelo.",
+    "pegadinha": "Um filtro oculta linhas. A formatação condicional deixa os dados visíveis e destaca os que cumprem a regra.",
+    "passo_mental": [
+      "Identifique o intervalo",
+      "Defina a condição",
+      "Confira o valor no limite"
+    ],
+    "lembre_rapido": [
+      "Destacar valores é mudar a aparência."
+    ],
+    "para_fixar": [
+      "O que acontece aos valores 3 e 5?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "1759",
+    "aula_youtube": [
+      "xa-O4123N-Q",
+      "Como Fazer Formatação Condicional no Excel em 2022?",
+      "Curso de Excel Online",
+      "https://www.youtube.com/channel/UCBgYMaTBbXgaP5YsEDoShTg",
+      876
+    ]
+  },
+  {
+    "numero": "2070",
+    "categoria": "INFORMÁTICA · TEORIA",
+    "titulo": "Validação de dados por lista",
+    "subtitulo": "Planilhas, funções e gráficos",
+    "icone_principal": "file-text",
+    "conceito_chave": "A validação de dados permite apresentar opções de entrada em uma lista suspensa e restringir a digitação conforme a configuração.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Defina as opções válidas"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Configure a lista"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Teste uma entrada fora da lista"
+        }
+      ],
+      "alerta_rodape": "Para controlar a entrada, valide."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Defina as opções válidas",
+        "Configure a lista",
+        "Teste uma entrada fora da lista",
+        "Como limitar as escolhas na célula?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "Uma coluna de pedidos admite “Aberto”, “Em análise” ou “Fechado”."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "Crie uma validação do tipo lista com as três opções e configure a rejeição para impedir a digitação de outros estados."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Como limitar as escolhas na célula?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "A seta de filtro muda quais linhas aparecem. A lista de validação orienta o que entra na célula."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Para controlar a entrada, valide."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 1760 · Validação de dados por lista"
+      }
+    ],
+    "faixa_destaque": "Para controlar a entrada, valide.",
+    "como_cai": "Como limitar as escolhas na célula?",
+    "exemplo_rapido": "Uma coluna de pedidos admite “Aberto”, “Em análise” ou “Fechado”.",
+    "pegadinha": "A seta de filtro muda quais linhas aparecem. A lista de validação orienta o que entra na célula.",
+    "passo_mental": [
+      "Defina as opções válidas",
+      "Configure a lista",
+      "Teste uma entrada fora da lista"
+    ],
+    "lembre_rapido": [
+      "Para controlar a entrada, valide."
+    ],
+    "para_fixar": [
+      "Como limitar as escolhas na célula?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "1760",
+    "aula_youtube": [
+      "90mhogArk5A",
+      "Como Criar Lista Suspensa no Excel | Lista de Opções, Itens | Atualiza Automaticamente",
+      "Excelente João",
+      "https://www.youtube.com/channel/UCdsG3oYcpaxIZNm_Vy_nMxA",
+      467
+    ]
+  },
+  {
+    "numero": "2071",
+    "categoria": "INFORMÁTICA · TEORIA",
+    "titulo": "Autenticação multifator na nuvem",
+    "subtitulo": "Nuvem, versões e permissões",
+    "icone_principal": "file-text",
+    "conceito_chave": "A autenticação multifator exige comprovações de categorias diferentes, como algo que você sabe, algo que possui ou uma característica biométrica.",
+    "fluxo_central": {
+      "titulo": "Passo mental",
+      "passos": [
+        {
+          "icone": "file-text",
+          "titulo": "LEIA",
+          "sub": "Identifique as etapas"
+        },
+        {
+          "icone": "scale",
+          "titulo": "ANALISE",
+          "sub": "Classifique os fatores"
+        },
+        {
+          "icone": "shield",
+          "titulo": "CONFIRA",
+          "sub": "Verifique se as categorias diferem"
+        }
+      ],
+      "alerta_rodape": "Conte categorias diferentes, não apenas telas."
+    },
+    "bloco_lateral": {
+      "titulo": "REVISÃO ATIVA",
+      "itens": [
+        "Identifique as etapas",
+        "Classifique os fatores",
+        "Verifique se as categorias diferem",
+        "Quais categorias estão presentes?"
+      ]
+    },
+    "cards": [
+      {
+        "titulo": "EXEMPLO GUIADO",
+        "icone": "file-text",
+        "texto": "Para entrar na conta, a pessoa informa uma senha e confirma o acesso no aplicativo de um aparelho vinculado."
+      },
+      {
+        "titulo": "EXPLICAÇÃO",
+        "icone": "scale",
+        "texto": "A senha comprova conhecimento. A confirmação no aparelho vinculado comprova posse."
+      },
+      {
+        "titulo": "PENSE ANTES DE VER",
+        "icone": "globe",
+        "texto": "Quais categorias estão presentes?"
+      },
+      {
+        "titulo": "CUIDADO COM A PEGADINHA",
+        "icone": "shield",
+        "texto": "Senha e PIN são dois segredos da mesma categoria. Duas etapas não garantem dois fatores distintos."
+      },
+      {
+        "titulo": "PARA FIXAR",
+        "icone": "file-text",
+        "texto": "Conte categorias diferentes, não apenas telas."
+      },
+      {
+        "titulo": "APLICAÇÃO",
+        "icone": "scale",
+        "texto": "Atividade 1918 · Autenticação multifator na nuvem"
+      }
+    ],
+    "faixa_destaque": "Conte categorias diferentes, não apenas telas.",
+    "como_cai": "Quais categorias estão presentes?",
+    "exemplo_rapido": "Para entrar na conta, a pessoa informa uma senha e confirma o acesso no aplicativo de um aparelho vinculado.",
+    "pegadinha": "Senha e PIN são dois segredos da mesma categoria. Duas etapas não garantem dois fatores distintos.",
+    "passo_mental": [
+      "Identifique as etapas",
+      "Classifique os fatores",
+      "Verifique se as categorias diferem"
+    ],
+    "lembre_rapido": [
+      "Conte categorias diferentes, não apenas telas."
+    ],
+    "para_fixar": [
+      "Quais categorias estão presentes?"
+    ],
+    "base_legal": "Parnamirim · Material autoral de revisão",
+    "atividade": "1918",
+    "aula_youtube": [
+      "apvrjmYOzq8",
+      "O que é MFA? A autenticação multifator. #segurançadainformação #concursospúblicos #informatica",
+      "Dicionário de Informática",
+      "https://www.youtube.com/channel/UCSP-Zyx0O16EdOMrt8EfP7g",
+      279
+    ]
+  }
+]

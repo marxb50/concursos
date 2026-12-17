@@ -71,7 +71,7 @@
     "faixa_destaque": "FRASE, ORAÇÃO E PERÍODO",
     "como_cai": "Classifique o predicado.",
     "exemplo_rapido": "“Atenção!” é frase sem verbo. “A equipe chegou.” é período simples.",
-    "pegadinha": "A expressão plural próxima do verbo pode ser um complemento.",
+    "pegadinha": "Uma frase pode comunicar uma ideia sem ter verbo.",
     "passo_mental": [
       "Localize o núcleo verbal",
       "Procure o sujeito quando houver",
@@ -161,7 +161,7 @@
     "faixa_destaque": "ORAÇÃO COM LOCUÇÃO VERBAL",
     "como_cai": "Classifique o predicado.",
     "exemplo_rapido": "“A equipe vai entregar as fichas.” Há uma oração.",
-    "pegadinha": "A expressão plural próxima do verbo pode ser um complemento.",
+    "pegadinha": "Auxiliar e verbo principal de uma locução formam um só núcleo verbal.",
     "passo_mental": [
       "Localize o núcleo verbal",
       "Procure o sujeito quando houver",
@@ -251,7 +251,7 @@
     "faixa_destaque": "SUJEITO SIMPLES",
     "como_cai": "Classifique o predicado.",
     "exemplo_rapido": "“Os livros novos chegaram.” Núcleo: livros.",
-    "pegadinha": "A expressão plural próxima do verbo pode ser um complemento.",
+    "pegadinha": "Um sujeito com vários termos pode ter um único núcleo.",
     "passo_mental": [
       "Localize o núcleo verbal",
       "Procure o sujeito quando houver",
@@ -341,7 +341,7 @@
     "faixa_destaque": "SUJEITO COMPOSTO",
     "como_cai": "Classifique o predicado.",
     "exemplo_rapido": "“Rui e Lia chegaram.” Núcleos: Rui e Lia.",
-    "pegadinha": "A expressão plural próxima do verbo pode ser um complemento.",
+    "pegadinha": "Dois substantivos no enunciado não garantem que ambos sejam núcleos do sujeito.",
     "passo_mental": [
       "Localize o núcleo verbal",
       "Procure o sujeito quando houver",
@@ -431,7 +431,7 @@
     "faixa_destaque": "SUJEITO OCULTO",
     "como_cai": "Classifique o predicado.",
     "exemplo_rapido": "“Chegamos cedo.” Sujeito recuperado: nós.",
-    "pegadinha": "A expressão plural próxima do verbo pode ser um complemento.",
+    "pegadinha": "O sujeito oculto pode ser identificado pela flexão ou pelo contexto.",
     "passo_mental": [
       "Localize o núcleo verbal",
       "Procure o sujeito quando houver",
@@ -521,7 +521,7 @@
     "faixa_destaque": "SUJEITO INDETERMINADO",
     "como_cai": "Classifique o predicado.",
     "exemplo_rapido": "“Bateram à porta.” A frase isolada deixa o agente indefinido.",
-    "pegadinha": "A expressão plural próxima do verbo pode ser um complemento.",
+    "pegadinha": "A terceira pessoa do plural pode retomar um grupo já mencionado.",
     "passo_mental": [
       "Localize o núcleo verbal",
       "Procure o sujeito quando houver",
@@ -611,7 +611,7 @@
     "faixa_destaque": "ORAÇÃO SEM SUJEITO",
     "como_cai": "Classifique o predicado.",
     "exemplo_rapido": "“Havia vinte livros na caixa.”",
-    "pegadinha": "A expressão plural próxima do verbo pode ser um complemento.",
+    "pegadinha": "“Houve dúvidas” não tem sujeito. Em “existiram dúvidas”, dúvidas é sujeito.",
     "passo_mental": [
       "Localize o núcleo verbal",
       "Procure o sujeito quando houver",
@@ -701,7 +701,7 @@
     "faixa_destaque": "PREDICADO VERBAL",
     "como_cai": "Classifique o predicado.",
     "exemplo_rapido": "“A equipe concluiu a tarefa.”",
-    "pegadinha": "A expressão plural próxima do verbo pode ser um complemento.",
+    "pegadinha": "Um verbo de ação pode vir acompanhado de uma característica do sujeito. Verifique se há outro núcleo.",
     "passo_mental": [
       "Localize o núcleo verbal",
       "Procure o sujeito quando houver",
@@ -791,7 +791,7 @@
     "faixa_destaque": "PREDICADO NOMINAL",
     "como_cai": "Classifique o predicado.",
     "exemplo_rapido": "“O relatório está pronto.”",
-    "pegadinha": "A expressão plural próxima do verbo pode ser um complemento.",
+    "pegadinha": "“Estar” pode indicar lugar em vez de ligar o sujeito a uma característica.",
     "passo_mental": [
       "Localize o núcleo verbal",
       "Procure o sujeito quando houver",
@@ -881,7 +881,7 @@
     "faixa_destaque": "PREDICADO VERBO-NOMINAL",
     "como_cai": "Classifique o predicado.",
     "exemplo_rapido": "“Os visitantes saíram satisfeitos.”",
-    "pegadinha": "A expressão plural próxima do verbo pode ser um complemento.",
+    "pegadinha": "Em “chegaram cansados”, há uma ação e um estado atribuído ao sujeito.",
     "passo_mental": [
       "Localize o núcleo verbal",
       "Procure o sujeito quando houver",
@@ -971,7 +971,7 @@
     "faixa_destaque": "OBJETO DIRETO",
     "como_cai": "Nomeie a função no contexto.",
     "exemplo_rapido": "“Lia revisou a planilha.” “A planilha” é objeto direto.",
-    "pegadinha": "A presença da preposição não basta para classificar o termo.",
+    "pegadinha": "Um objeto direto pode, em certos usos, vir preposicionado.",
     "passo_mental": [
       "Localize o termo regente",
       "Veja se o termo completa ou caracteriza",
@@ -1061,7 +1061,7 @@
     "faixa_destaque": "OBJETO INDIRETO",
     "como_cai": "Nomeie a função no contexto.",
     "exemplo_rapido": "“A equipe precisa de apoio.”",
-    "pegadinha": "A presença da preposição não basta para classificar o termo.",
+    "pegadinha": "Nem todo termo com preposição completa um verbo.",
     "passo_mental": [
       "Localize o termo regente",
       "Veja se o termo completa ou caracteriza",
@@ -1151,7 +1151,7 @@
     "faixa_destaque": "COMPLEMENTO NOMINAL",
     "como_cai": "Nomeie a função no contexto.",
     "exemplo_rapido": "“Favorável à proposta.” “À proposta” completa “favorável”.",
-    "pegadinha": "A presença da preposição não basta para classificar o termo.",
+    "pegadinha": "Confira se o termo completa um nome, adjetivo ou advérbio em vez de um verbo.",
     "passo_mental": [
       "Localize o termo regente",
       "Veja se o termo completa ou caracteriza",
@@ -1241,7 +1241,7 @@
     "faixa_destaque": "ADJUNTO ADNOMINAL",
     "como_cai": "Nomeie a função no contexto.",
     "exemplo_rapido": "“Os três livros novos da sala.” “Novos” caracteriza “livros”.",
-    "pegadinha": "A presença da preposição não basta para classificar o termo.",
+    "pegadinha": "Em “livro de Ana”, a posse caracteriza o substantivo.",
     "passo_mental": [
       "Localize o termo regente",
       "Veja se o termo completa ou caracteriza",
@@ -1331,7 +1331,7 @@
     "faixa_destaque": "ADJUNTO ADVERBIAL",
     "como_cai": "Nomeie a função no contexto.",
     "exemplo_rapido": "“A equipe voltou pela manhã.”",
-    "pegadinha": "A presença da preposição não basta para classificar o termo.",
+    "pegadinha": "Uma expressão de tempo pode aparecer no início ou no fim da oração.",
     "passo_mental": [
       "Localize o termo regente",
       "Veja se o termo completa ou caracteriza",
@@ -1421,7 +1421,7 @@
     "faixa_destaque": "APOSTO EXPLICATIVO",
     "como_cai": "Nomeie a função no contexto.",
     "exemplo_rapido": "“Rui, supervisor da sala, aprovou a agenda.”",
-    "pegadinha": "A presença da preposição não basta para classificar o termo.",
+    "pegadinha": "O aposto explica outro termo. O vocativo chama alguém.",
     "passo_mental": [
       "Localize o termo regente",
       "Veja se o termo completa ou caracteriza",
@@ -1511,7 +1511,7 @@
     "faixa_destaque": "VOCATIVO",
     "como_cai": "Nomeie a função no contexto.",
     "exemplo_rapido": "“Lia, confira o prazo.”",
-    "pegadinha": "A presença da preposição não basta para classificar o termo.",
+    "pegadinha": "Em “Ana, venha”, Ana é a pessoa chamada, não o sujeito expresso de “venha”.",
     "passo_mental": [
       "Localize o termo regente",
       "Veja se o termo completa ou caracteriza",
@@ -1601,7 +1601,7 @@
     "faixa_destaque": "PREDICATIVO DO SUJEITO",
     "como_cai": "Nomeie a função no contexto.",
     "exemplo_rapido": "“As salas ficaram vazias.”",
-    "pegadinha": "A presença da preposição não basta para classificar o termo.",
+    "pegadinha": "O predicativo pode indicar estado passageiro, como em “ela chegou cansada”.",
     "passo_mental": [
       "Localize o termo regente",
       "Veja se o termo completa ou caracteriza",
@@ -1691,7 +1691,7 @@
     "faixa_destaque": "PREDICATIVO DO OBJETO",
     "como_cai": "Nomeie a função no contexto.",
     "exemplo_rapido": "“A comissão considerou o prazo suficiente.”",
-    "pegadinha": "A presença da preposição não basta para classificar o termo.",
+    "pegadinha": "Em “achei a prova fácil”, fácil caracteriza o objeto “a prova”.",
     "passo_mental": [
       "Localize o termo regente",
       "Veja se o termo completa ou caracteriza",
@@ -1781,7 +1781,7 @@
     "faixa_destaque": "AGENTE DA PASSIVA",
     "como_cai": "Nomeie a função no contexto.",
     "exemplo_rapido": "“O relatório foi revisado pela equipe.”",
-    "pegadinha": "A presença da preposição não basta para classificar o termo.",
+    "pegadinha": "Na passiva, quem executa a ação pode aparecer introduzido por “por”.",
     "passo_mental": [
       "Localize o termo regente",
       "Veja se o termo completa ou caracteriza",
@@ -1871,7 +1871,7 @@
     "faixa_destaque": "COORDENAÇÃO ASSINDÉTICA",
     "como_cai": "Determine relação e função.",
     "exemplo_rapido": "“Abriu o arquivo, leu o texto, salvou a cópia.”",
-    "pegadinha": "“Que” pode introduzir uma subordinada sem retomar um antecedente.",
+    "pegadinha": "A ausência de conjunção não elimina a relação de sentido entre orações.",
     "passo_mental": [
       "Marque as formas verbais",
       "Separe as orações",
@@ -1961,7 +1961,7 @@
     "faixa_destaque": "COORDENAÇÃO ADITIVA",
     "como_cai": "Determine relação e função.",
     "exemplo_rapido": "“Leu o aviso e confirmou a data.”",
-    "pegadinha": "“Que” pode introduzir uma subordinada sem retomar um antecedente.",
+    "pegadinha": "“E” também pode marcar contraste em certos contextos.",
     "passo_mental": [
       "Marque as formas verbais",
       "Separe as orações",
@@ -2051,7 +2051,7 @@
     "faixa_destaque": "COORDENAÇÃO ADVERSATIVA",
     "como_cai": "Determine relação e função.",
     "exemplo_rapido": "“O sistema abriu, mas a tela ficou vazia.”",
-    "pegadinha": "“Que” pode introduzir uma subordinada sem retomar um antecedente.",
+    "pegadinha": "O segundo fato pode contrariar apenas uma expectativa criada pelo primeiro.",
     "passo_mental": [
       "Marque as formas verbais",
       "Separe as orações",
@@ -2141,7 +2141,7 @@
     "faixa_destaque": "COORDENAÇÃO ALTERNATIVA",
     "como_cai": "Determine relação e função.",
     "exemplo_rapido": "“Ou você envia hoje, ou entrega pessoalmente amanhã.”",
-    "pegadinha": "“Que” pode introduzir uma subordinada sem retomar um antecedente.",
+    "pegadinha": "A alternância pode permitir as duas opções. Procure o que o contexto exclui.",
     "passo_mental": [
       "Marque as formas verbais",
       "Separe as orações",
@@ -2231,7 +2231,7 @@
     "faixa_destaque": "COORDENAÇÃO CONCLUSIVA",
     "como_cai": "Determine relação e função.",
     "exemplo_rapido": "“As senhas terminaram, logo a turma está cheia.”",
-    "pegadinha": "“Que” pode introduzir uma subordinada sem retomar um antecedente.",
+    "pegadinha": "“Pois” deslocado para depois do verbo pode ter valor conclusivo.",
     "passo_mental": [
       "Marque as formas verbais",
       "Separe as orações",
@@ -2321,7 +2321,7 @@
     "faixa_destaque": "COORDENAÇÃO EXPLICATIVA",
     "como_cai": "Determine relação e função.",
     "exemplo_rapido": "“Feche a janela, pois está chovendo.”",
-    "pegadinha": "“Que” pode introduzir uma subordinada sem retomar um antecedente.",
+    "pegadinha": "Uma justificativa para uma ordem não é necessariamente a causa de um fato.",
     "passo_mental": [
       "Marque as formas verbais",
       "Separe as orações",
@@ -2411,7 +2411,7 @@
     "faixa_destaque": "SUBORDINADA SUBSTANTIVA SUBJETIVA",
     "como_cai": "Determine relação e função.",
     "exemplo_rapido": "“É necessário que todos assinem.”",
-    "pegadinha": "“Que” pode introduzir uma subordinada sem retomar um antecedente.",
+    "pegadinha": "Em “é preciso que estudem”, a oração inteira funciona como sujeito.",
     "passo_mental": [
       "Marque as formas verbais",
       "Separe as orações",
@@ -2501,7 +2501,7 @@
     "faixa_destaque": "SUBORDINADA SUBSTANTIVA OBJETIVA DIRETA",
     "como_cai": "Determine relação e função.",
     "exemplo_rapido": "“Espero que a equipe confirme o prazo.”",
-    "pegadinha": "“Que” pode introduzir uma subordinada sem retomar um antecedente.",
+    "pegadinha": "Substituir a oração por “isso” é só o começo. Descubra a função desse termo.",
     "passo_mental": [
       "Marque as formas verbais",
       "Separe as orações",
@@ -2591,7 +2591,7 @@
     "faixa_destaque": "SUBORDINADA SUBSTANTIVA OBJETIVA INDIRETA",
     "como_cai": "Determine relação e função.",
     "exemplo_rapido": "“Insisto em que a ficha seja enviada hoje.”",
-    "pegadinha": "“Que” pode introduzir uma subordinada sem retomar um antecedente.",
+    "pegadinha": "A preposição pode ser exigida pelo verbo da oração principal.",
     "passo_mental": [
       "Marque as formas verbais",
       "Separe as orações",
@@ -2681,7 +2681,7 @@
     "faixa_destaque": "SUBORDINADAS COMPLETIVA, PREDICATIVA E APOSITIVA",
     "como_cai": "Determine relação e função.",
     "exemplo_rapido": "“Tenho certeza de que vem.” “Meu desejo é que venha.” “Só peço isto: que venha.”",
-    "pegadinha": "“Que” pode introduzir uma subordinada sem retomar um antecedente.",
+    "pegadinha": "Depois de dois-pontos, uma oração pode explicar um nome anterior e funcionar como aposto.",
     "passo_mental": [
       "Marque as formas verbais",
       "Separe as orações",
@@ -2771,7 +2771,7 @@
     "faixa_destaque": "SUBORDINADA ADJETIVA RESTRITIVA",
     "como_cai": "Compare o efeito da pontuação.",
     "exemplo_rapido": "“Os candidatos que estudaram passaram.”",
-    "pegadinha": "A vírgula pode mudar a leitura restritiva para explicativa.",
+    "pegadinha": "Sem vírgulas, a oração pode restringir o conjunto a que a frase se refere.",
     "passo_mental": [
       "Separe oração principal e dependente",
       "Identifique o vínculo",
@@ -2861,7 +2861,7 @@
     "faixa_destaque": "SUBORDINADA ADJETIVA EXPLICATIVA",
     "como_cai": "Compare o efeito da pontuação.",
     "exemplo_rapido": "“Os candidatos, que estudaram, passaram.”",
-    "pegadinha": "A vírgula pode mudar a leitura restritiva para explicativa.",
+    "pegadinha": "Tirar as vírgulas pode converter explicação em restrição.",
     "passo_mental": [
       "Separe oração principal e dependente",
       "Identifique o vínculo",
@@ -2951,7 +2951,7 @@
     "faixa_destaque": "SUBORDINADA ADVERBIAL CAUSAL",
     "como_cai": "Compare o efeito da pontuação.",
     "exemplo_rapido": "“A sala fechou porque faltou energia.”",
-    "pegadinha": "A vírgula pode mudar a leitura restritiva para explicativa.",
+    "pegadinha": "O motivo do acontecimento pode vir antes ou depois da oração principal.",
     "passo_mental": [
       "Separe oração principal e dependente",
       "Identifique o vínculo",
@@ -3041,7 +3041,7 @@
     "faixa_destaque": "SUBORDINADA ADVERBIAL CONCESSIVA",
     "como_cai": "Compare o efeito da pontuação.",
     "exemplo_rapido": "“Ainda que chova, o curso será mantido.”",
-    "pegadinha": "A vírgula pode mudar a leitura restritiva para explicativa.",
+    "pegadinha": "O obstáculo indicado por “embora” não impediu a realização do fato.",
     "passo_mental": [
       "Separe oração principal e dependente",
       "Identifique o vínculo",
@@ -3131,7 +3131,7 @@
     "faixa_destaque": "SUBORDINADA ADVERBIAL CONDICIONAL",
     "como_cai": "Compare o efeito da pontuação.",
     "exemplo_rapido": "“Caso sobre tempo, revisaremos a ata.”",
-    "pegadinha": "A vírgula pode mudar a leitura restritiva para explicativa.",
+    "pegadinha": "Uma condição ainda não cumprida não deve ser lida como um fato.",
     "passo_mental": [
       "Separe oração principal e dependente",
       "Identifique o vínculo",
@@ -3221,7 +3221,7 @@
     "faixa_destaque": "SUBORDINADA ADVERBIAL CONSECUTIVA",
     "como_cai": "Compare o efeito da pontuação.",
     "exemplo_rapido": "“A sala estava tão cheia que faltaram cadeiras.”",
-    "pegadinha": "A vírgula pode mudar a leitura restritiva para explicativa.",
+    "pegadinha": "“Tão... que” liga uma intensidade ao efeito produzido.",
     "passo_mental": [
       "Separe oração principal e dependente",
       "Identifique o vínculo",
@@ -3311,7 +3311,7 @@
     "faixa_destaque": "SUBORDINADA ADVERBIAL TEMPORAL",
     "como_cai": "Compare o efeito da pontuação.",
     "exemplo_rapido": "“Quando o ônibus chegou, a turma embarcou.”",
-    "pegadinha": "A vírgula pode mudar a leitura restritiva para explicativa.",
+    "pegadinha": "“Quando” também pode introduzir uma pergunta. Examine o período.",
     "passo_mental": [
       "Separe oração principal e dependente",
       "Identifique o vínculo",
@@ -3401,7 +3401,7 @@
     "faixa_destaque": "SUBORDINADA ADVERBIAL FINAL",
     "como_cai": "Compare o efeito da pontuação.",
     "exemplo_rapido": "“Ele falou baixo para que a turma pudesse ler.”",
-    "pegadinha": "A vírgula pode mudar a leitura restritiva para explicativa.",
+    "pegadinha": "Finalidade designa o que se pretende alcançar. O resultado pode ser outro.",
     "passo_mental": [
       "Separe oração principal e dependente",
       "Identifique o vínculo",
@@ -3491,7 +3491,7 @@
     "faixa_destaque": "SUBORDINADA ADVERBIAL PROPORCIONAL",
     "como_cai": "Compare o efeito da pontuação.",
     "exemplo_rapido": "“À medida que treinava, ganhava confiança.”",
-    "pegadinha": "A vírgula pode mudar a leitura restritiva para explicativa.",
+    "pegadinha": "“À medida que” indica proporção. “Na medida em que” pode indicar causa.",
     "passo_mental": [
       "Separe oração principal e dependente",
       "Identifique o vínculo",
@@ -3581,7 +3581,7 @@
     "faixa_destaque": "COMPARAÇÃO E CONFORMIDADE",
     "como_cai": "Compare o efeito da pontuação.",
     "exemplo_rapido": "“Lê mais do que eu leio.” “Revisou o texto conforme combinamos.”",
-    "pegadinha": "A vírgula pode mudar a leitura restritiva para explicativa.",
+    "pegadinha": "“Como” pode expressar semelhança ou conformidade com uma orientação.",
     "passo_mental": [
       "Separe oração principal e dependente",
       "Identifique o vínculo",
@@ -3671,7 +3671,7 @@
     "faixa_destaque": "SUJEITO DEPOIS DO VERBO",
     "como_cai": "Verifique as construções impessoais.",
     "exemplo_rapido": "“Chegaram as encomendas.”",
-    "pegadinha": "O núcleo do sujeito pode estar distante do verbo.",
+    "pegadinha": "“Faltam duas páginas” tem sujeito plural mesmo depois do verbo.",
     "passo_mental": [
       "Isole o verbo",
       "Localize o núcleo que controla a flexão",
@@ -3761,7 +3761,7 @@
     "faixa_destaque": "SUJEITO COMPOSTO ANTES DO VERBO",
     "como_cai": "Verifique as construções impessoais.",
     "exemplo_rapido": "“O livro e a pasta sumiram.”",
-    "pegadinha": "O núcleo do sujeito pode estar distante do verbo.",
+    "pegadinha": "Dois núcleos ligados por “e” normalmente pedem plural. Observe casos de equivalência.",
     "passo_mental": [
       "Isole o verbo",
       "Localize o núcleo que controla a flexão",
@@ -3851,7 +3851,7 @@
     "faixa_destaque": "NÚCLEO LONGE DO VERBO",
     "como_cai": "Verifique as construções impessoais.",
     "exemplo_rapido": "“A lista de materiais mudou.”",
-    "pegadinha": "O núcleo do sujeito pode estar distante do verbo.",
+    "pegadinha": "A palavra próxima ao verbo pode estar dentro de um complemento do sujeito.",
     "passo_mental": [
       "Isole o verbo",
       "Localize o núcleo que controla a flexão",
@@ -3941,7 +3941,7 @@
     "faixa_destaque": "“HAVER” COM SENTIDO DE EXISTIR",
     "como_cai": "Verifique as construções impessoais.",
     "exemplo_rapido": "“Havia duas vagas.” “Deve haver duas vagas.”",
-    "pegadinha": "O núcleo do sujeito pode estar distante do verbo.",
+    "pegadinha": "“Havia vagas” continua no singular mesmo com o termo seguinte no plural.",
     "passo_mental": [
       "Isole o verbo",
       "Localize o núcleo que controla a flexão",
@@ -4031,7 +4031,7 @@
     "faixa_destaque": "“EXISTIR” COM SUJEITO PLURAL",
     "como_cai": "Verifique as construções impessoais.",
     "exemplo_rapido": "“Existem duas vagas.” “Devem existir duas vagas.”",
-    "pegadinha": "O núcleo do sujeito pode estar distante do verbo.",
+    "pegadinha": "“Existem vagas” tem sujeito plural. A regra do haver impessoal não se aplica.",
     "passo_mental": [
       "Isole o verbo",
       "Localize o núcleo que controla a flexão",
@@ -4121,7 +4121,7 @@
     "faixa_destaque": "“FAZER” INDICANDO TEMPO DECORRIDO",
     "como_cai": "Verifique as construções impessoais.",
     "exemplo_rapido": "“Faz dois meses que a sala fechou.”",
-    "pegadinha": "O núcleo do sujeito pode estar distante do verbo.",
+    "pegadinha": "Em “deve fazer dois anos”, o auxiliar também fica no singular.",
     "passo_mental": [
       "Isole o verbo",
       "Localize o núcleo que controla a flexão",
@@ -4211,7 +4211,7 @@
     "faixa_destaque": "“SE” APASSIVADOR",
     "como_cai": "Verifique as construções impessoais.",
     "exemplo_rapido": "“Vendem-se livros.” Equivale a “Livros são vendidos.”",
-    "pegadinha": "O núcleo do sujeito pode estar distante do verbo.",
+    "pegadinha": "“Vendem-se casas” equivale a “casas são vendidas”. Confira o plural.",
     "passo_mental": [
       "Isole o verbo",
       "Localize o núcleo que controla a flexão",
@@ -4301,7 +4301,7 @@
     "faixa_destaque": "“SE” QUE INDETERMINA O SUJEITO",
     "como_cai": "Verifique as construções impessoais.",
     "exemplo_rapido": "“Precisa-se de voluntários.”",
-    "pegadinha": "O núcleo do sujeito pode estar distante do verbo.",
+    "pegadinha": "“Precisa-se de atendentes” não permite a passiva “atendentes são precisados” nesse sentido.",
     "passo_mental": [
       "Isole o verbo",
       "Localize o núcleo que controla a flexão",
@@ -4391,7 +4391,7 @@
     "faixa_destaque": "EXPRESSÃO PARTITIVA",
     "como_cai": "Verifique as construções impessoais.",
     "exemplo_rapido": "“A maioria dos alunos chegou.” “A maioria dos alunos chegaram.”",
-    "pegadinha": "O núcleo do sujeito pode estar distante do verbo.",
+    "pegadinha": "Com “a maioria dos alunos”, pode haver concordância com maioria ou alunos.",
     "passo_mental": [
       "Isole o verbo",
       "Localize o núcleo que controla a flexão",
@@ -4481,7 +4481,7 @@
     "faixa_destaque": "VERBO “SER” NAS HORAS",
     "como_cai": "Verifique as construções impessoais.",
     "exemplo_rapido": "“É uma hora.” “São duas horas.”",
-    "pegadinha": "O núcleo do sujeito pode estar distante do verbo.",
+    "pegadinha": "“É uma hora” e “são duas horas” pedem flexões diferentes.",
     "passo_mental": [
       "Isole o verbo",
       "Localize o núcleo que controla a flexão",
@@ -4571,7 +4571,7 @@
     "faixa_destaque": "ARTIGO, SUBSTANTIVO E ADJETIVO",
     "como_cai": "Compare gênero, número e classe.",
     "exemplo_rapido": "“As fichas amarelas.”",
-    "pegadinha": "Palavras como “meio” podem variar conforme a função.",
+    "pegadinha": "Confira o núcleo antes de fazer o adjetivo concordar com o termo mais próximo.",
     "passo_mental": [
       "Localize o substantivo",
       "Identifique os termos que o acompanham",
@@ -4661,7 +4661,7 @@
     "faixa_destaque": "ADJETIVO PARA NOMES DE GÊNEROS DIFERENTES",
     "como_cai": "Compare gênero, número e classe.",
     "exemplo_rapido": "“Recebemos carta e envelope lacrados.”",
-    "pegadinha": "Palavras como “meio” podem variar conforme a função.",
+    "pegadinha": "Um adjetivo posposto pode concordar por atração em certos casos. Não descarte essa leitura de imediato.",
     "passo_mental": [
       "Localize o substantivo",
       "Identifique os termos que o acompanham",
@@ -4751,7 +4751,7 @@
     "faixa_destaque": "“ANEXO” E “EM ANEXO”",
     "como_cai": "Compare gênero, número e classe.",
     "exemplo_rapido": "“As fotos seguem anexas.” “As fotos seguem em anexo.”",
-    "pegadinha": "Palavras como “meio” podem variar conforme a função.",
+    "pegadinha": "“Seguem anexas as fotos” admite flexão. “Seguem em anexo as fotos” mantém a locução.",
     "passo_mental": [
       "Localize o substantivo",
       "Identifique os termos que o acompanham",
@@ -4841,7 +4841,7 @@
     "faixa_destaque": "“OBRIGADO” E QUEM FALA",
     "como_cai": "Compare gênero, número e classe.",
     "exemplo_rapido": "Lia diz “obrigada” e Rui diz “obrigado”.",
-    "pegadinha": "Palavras como “meio” podem variar conforme a função.",
+    "pegadinha": "A concordância de “obrigado” acompanha quem agradece, não quem recebe o agradecimento.",
     "passo_mental": [
       "Localize o substantivo",
       "Identifique os termos que o acompanham",
@@ -4931,7 +4931,7 @@
     "faixa_destaque": "“MEIO” NUMERAL E ADVÉRBIO",
     "como_cai": "Compare gênero, número e classe.",
     "exemplo_rapido": "“Meia garrafa.” “Ela estava meio cansada.”",
-    "pegadinha": "Palavras como “meio” podem variar conforme a função.",
+    "pegadinha": "“Meia hora” indica metade. Em “meio cansada”, o advérbio não varia.",
     "passo_mental": [
       "Localize o substantivo",
       "Identifique os termos que o acompanham",
@@ -5021,7 +5021,7 @@
     "faixa_destaque": "“BASTANTE” EM DOIS USOS",
     "como_cai": "Compare gênero, número e classe.",
     "exemplo_rapido": "“Bastantes vagas.” “Vagas bastante disputadas.”",
-    "pegadinha": "Palavras como “meio” podem variar conforme a função.",
+    "pegadinha": "“Bastantes razões” admite plural. “Bastante úteis” mantém o advérbio invariável.",
     "passo_mental": [
       "Localize o substantivo",
       "Identifique os termos que o acompanham",
@@ -5111,7 +5111,7 @@
     "faixa_destaque": "“MESMO” EM DOIS USOS",
     "como_cai": "Compare gênero, número e classe.",
     "exemplo_rapido": "“Elas mesmas revisaram.” “Elas revisaram mesmo.”",
-    "pegadinha": "Palavras como “meio” podem variar conforme a função.",
+    "pegadinha": "“Elas mesmas” tem reforço flexionado. “Elas vieram mesmo” tem advérbio.",
     "passo_mental": [
       "Localize o substantivo",
       "Identifique os termos que o acompanham",
@@ -5201,7 +5201,7 @@
     "faixa_destaque": "“SÓ” EM DOIS USOS",
     "como_cai": "Compare gênero, número e classe.",
     "exemplo_rapido": "“Ficaram sós.” “Só elas ficaram.”",
-    "pegadinha": "Palavras como “meio” podem variar conforme a função.",
+    "pegadinha": "“Elas ficaram sós” indica ausência de companhia. “Só elas” restringe o grupo.",
     "passo_mental": [
       "Localize o substantivo",
       "Identifique os termos que o acompanham",
@@ -5291,7 +5291,7 @@
     "faixa_destaque": "“MENOS” INVARIÁVEL",
     "como_cai": "Compare gênero, número e classe.",
     "exemplo_rapido": "“Menos fichas” e “menos tempo”.",
-    "pegadinha": "Palavras como “meio” podem variar conforme a função.",
+    "pegadinha": "A forma “menas” não integra a norma-padrão.",
     "passo_mental": [
       "Localize o substantivo",
       "Identifique os termos que o acompanham",
@@ -5381,7 +5381,7 @@
     "faixa_destaque": "“É PROIBIDO” E O TERMO DETERMINADO",
     "como_cai": "Compare gênero, número e classe.",
     "exemplo_rapido": "“É proibida a entrada.” “É proibido fumar.”",
-    "pegadinha": "Palavras como “meio” podem variar conforme a função.",
+    "pegadinha": "Compare “É proibido entrada” com “É proibida a entrada”. O artigo altera a concordância.",
     "passo_mental": [
       "Localize o substantivo",
       "Identifique os termos que o acompanham",
@@ -5471,7 +5471,7 @@
     "faixa_destaque": "REGÊNCIA DE “ASSISTIR”",
     "como_cai": "Verifique o artigo ou demonstrativo.",
     "exemplo_rapido": "“Assistimos à aula.”",
-    "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
+    "pegadinha": "No sentido de ver, a regência tradicional pede “assistir ao filme”. Ajudar alguém é outro uso.",
     "passo_mental": [
       "Identifique o termo que rege",
       "Reconstrua a preposição pedida",
@@ -5561,7 +5561,7 @@
     "faixa_destaque": "REGÊNCIA DE “ASPIRAR”",
     "como_cai": "Verifique o artigo ou demonstrativo.",
     "exemplo_rapido": "“Aspira ao cargo.” “Aspirou o ar.”",
-    "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
+    "pegadinha": "Aspirar o ar é inalar. Aspirar ao cargo é desejar ocupá-lo.",
     "passo_mental": [
       "Identifique o termo que rege",
       "Reconstrua a preposição pedida",
@@ -5651,7 +5651,7 @@
     "faixa_destaque": "REGÊNCIA DE “PREFERIR”",
     "como_cai": "Verifique o artigo ou demonstrativo.",
     "exemplo_rapido": "“Prefiro a leitura à espera.”",
-    "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
+    "pegadinha": "Na construção padrão, prefira uma coisa a outra. Evite “preferir mais”.",
     "passo_mental": [
       "Identifique o termo que rege",
       "Reconstrua a preposição pedida",
@@ -5741,7 +5741,7 @@
     "faixa_destaque": "REGÊNCIA DE “OBEDECER” E “REFERIR-SE”",
     "como_cai": "Verifique o artigo ou demonstrativo.",
     "exemplo_rapido": "“Obedeceu às regras e se referiu aos prazos.”",
-    "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
+    "pegadinha": "“Obedecer à regra” e “referir-se à regra” combinam preposição e artigo.",
     "passo_mental": [
       "Identifique o termo que rege",
       "Reconstrua a preposição pedida",
@@ -5831,7 +5831,7 @@
     "faixa_destaque": "REGÊNCIA DE “INFORMAR”",
     "como_cai": "Verifique o artigo ou demonstrativo.",
     "exemplo_rapido": "“Informei o horário à turma.” “Informei a turma do horário.”",
-    "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
+    "pegadinha": "Informe o fato ao leitor ou informe o leitor do fato. Não misture as duas estruturas.",
     "passo_mental": [
       "Identifique o termo que rege",
       "Reconstrua a preposição pedida",
@@ -5921,7 +5921,7 @@
     "faixa_destaque": "REGÊNCIA NOMINAL",
     "como_cai": "Verifique o artigo ou demonstrativo.",
     "exemplo_rapido": "“Necessidade de ajuda” e “favorável à ideia”.",
-    "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
+    "pegadinha": "Um adjetivo também pode exigir preposição, como em “favorável a”.",
     "passo_mental": [
       "Identifique o termo que rege",
       "Reconstrua a preposição pedida",
@@ -6011,7 +6011,7 @@
     "faixa_destaque": "CRASE E TESTE DO MASCULINO",
     "como_cai": "Verifique o artigo ou demonstrativo.",
     "exemplo_rapido": "“Foi à escola.” No masculino: “Foi ao colégio.”",
-    "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
+    "pegadinha": "Troque o nome feminino por um masculino com artigo equivalente. Uma troca inadequada invalida o teste.",
     "passo_mental": [
       "Identifique o termo que rege",
       "Reconstrua a preposição pedida",
@@ -6101,7 +6101,7 @@
     "faixa_destaque": "CRASE NAS HORAS",
     "como_cai": "Verifique o artigo ou demonstrativo.",
     "exemplo_rapido": "“A sessão começa às 14h.” “Chegou às duas horas.”",
-    "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
+    "pegadinha": "Em “das 8h às 10h” há crase. Em “de 8h a 10h”, mantenha o paralelismo.",
     "passo_mental": [
       "Identifique o termo que rege",
       "Reconstrua a preposição pedida",
@@ -6191,7 +6191,7 @@
     "faixa_destaque": "CRASE ANTES DE VERBO E EM LOCUÇÕES",
     "como_cai": "Verifique o artigo ou demonstrativo.",
     "exemplo_rapido": "“Começou a ler.” “Saiu às pressas.”",
-    "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
+    "pegadinha": "Antes do infinitivo em “a partir”, há só preposição.",
     "passo_mental": [
       "Identifique o termo que rege",
       "Reconstrua a preposição pedida",
@@ -6281,7 +6281,7 @@
     "faixa_destaque": "CRASE COM DEMONSTRATIVOS",
     "como_cai": "Verifique o artigo ou demonstrativo.",
     "exemplo_rapido": "“Refiro-me àquela página.”",
-    "pegadinha": "Um substantivo feminino pode aparecer sem artigo definido.",
+    "pegadinha": "Em “referi-me àquele caso”, o acento ocorre mesmo diante de um nome masculino.",
     "passo_mental": [
       "Identifique o termo que rege",
       "Reconstrua a preposição pedida",
@@ -6371,7 +6371,7 @@
     "faixa_destaque": "VÍRGULA ENTRE SUJEITO E VERBO",
     "como_cai": "Teste a mudança de sentido.",
     "exemplo_rapido": "“A equipe concluiu o relatório.”",
-    "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
+    "pegadinha": "Um sujeito longo continua ligado ao verbo sem vírgula isolada.",
     "passo_mental": [
       "Reconheça a função do segmento",
       "Delimite o que se separa",
@@ -6461,7 +6461,7 @@
     "faixa_destaque": "VÍRGULA ENTRE VERBO E OBJETO",
     "como_cai": "Teste a mudança de sentido.",
     "exemplo_rapido": "“O setor conferiu os formulários.”",
-    "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
+    "pegadinha": "Um trecho intercalado entre o verbo e o objeto precisa ter os dois limites marcados.",
     "passo_mental": [
       "Reconheça a função do segmento",
       "Delimite o que se separa",
@@ -6551,7 +6551,7 @@
     "faixa_destaque": "VÍRGULA EM ENUMERAÇÃO",
     "como_cai": "Teste a mudança de sentido.",
     "exemplo_rapido": "“Traga lápis, borracha e papel.”",
-    "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
+    "pegadinha": "Em uma lista simples, normalmente não se usa vírgula antes do último “e”.",
     "passo_mental": [
       "Reconheça a função do segmento",
       "Delimite o que se separa",
@@ -6641,7 +6641,7 @@
     "faixa_destaque": "VÍRGULA NO CHAMAMENTO",
     "como_cai": "Teste a mudança de sentido.",
     "exemplo_rapido": "“Envie a ficha, Lia.”",
-    "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
+    "pegadinha": "“Vamos comer, crianças” contém um chamamento. Retirar a vírgula muda a leitura.",
     "passo_mental": [
       "Reconheça a função do segmento",
       "Delimite o que se separa",
@@ -6731,7 +6731,7 @@
     "faixa_destaque": "VÍRGULAS NO APOSTO",
     "como_cai": "Teste a mudança de sentido.",
     "exemplo_rapido": "“A sala 2, a maior do prédio, receberá a turma.”",
-    "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
+    "pegadinha": "Um aposto que identifica qual pessoa está em foco pode dispensar vírgulas.",
     "passo_mental": [
       "Reconheça a função do segmento",
       "Delimite o que se separa",
@@ -6821,7 +6821,7 @@
     "faixa_destaque": "VÍRGULA COM ADJUNTO INICIAL LONGO",
     "como_cai": "Teste a mudança de sentido.",
     "exemplo_rapido": "“Durante toda a manhã de segunda-feira, a equipe revisou os cadastros.”",
-    "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
+    "pegadinha": "Um adjunto inicial curto pode admitir vírgula facultativa. Considere a extensão e a clareza.",
     "passo_mental": [
       "Reconheça a função do segmento",
       "Delimite o que se separa",
@@ -6911,7 +6911,7 @@
     "faixa_destaque": "VÍRGULA ANTES DE “MAS”",
     "como_cai": "Teste a mudança de sentido.",
     "exemplo_rapido": "“Li a ficha, mas esqueci a data.”",
-    "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
+    "pegadinha": "Em “mas também”, o valor pode ser aditivo. Identifique a construção inteira.",
     "passo_mental": [
       "Reconheça a função do segmento",
       "Delimite o que se separa",
@@ -7001,7 +7001,7 @@
     "faixa_destaque": "PONTO E VÍRGULA",
     "como_cai": "Teste a mudança de sentido.",
     "exemplo_rapido": "“Lia, da manhã, leu os nomes; Rui, da tarde, conferiu as datas.”",
-    "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
+    "pegadinha": "O ponto e vírgula pode separar itens que já contêm vírgulas internas.",
     "passo_mental": [
       "Reconheça a função do segmento",
       "Delimite o que se separa",
@@ -7091,7 +7091,7 @@
     "faixa_destaque": "DOIS-PONTOS",
     "como_cai": "Teste a mudança de sentido.",
     "exemplo_rapido": "“Traga dois itens: lápis e papel.”",
-    "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
+    "pegadinha": "Dois-pontos também podem introduzir uma explicação ou uma fala.",
     "passo_mental": [
       "Reconheça a função do segmento",
       "Delimite o que se separa",
@@ -7181,7 +7181,7 @@
     "faixa_destaque": "TRAVESSÕES EM TRECHO INTERCALADO",
     "como_cai": "Teste a mudança de sentido.",
     "exemplo_rapido": "“A equipe — ainda sem internet — concluiu o cadastro.”",
-    "pegadinha": "A pausa na leitura por si só não justifica vírgula.",
+    "pegadinha": "Se a oração continua depois da inserção, confira onde o segundo travessão a encerra.",
     "passo_mental": [
       "Reconheça a função do segmento",
       "Delimite o que se separa",
@@ -7271,7 +7271,7 @@
     "faixa_destaque": "“POR QUE” E “PORQUE”",
     "como_cai": "Confirme a grafia escolhida.",
     "exemplo_rapido": "“Por que saiu?” “Saí porque anoiteceu.”",
-    "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
+    "pegadinha": "Uma pergunta indireta também pode pedir “por que” separado.",
     "passo_mental": [
       "Leia o sentido da frase",
       "Identifique a forma adequada",
@@ -7361,7 +7361,7 @@
     "faixa_destaque": "“POR QUÊ” E “PORQUÊ”",
     "como_cai": "Confirme a grafia escolhida.",
     "exemplo_rapido": "“Saiu por quê?” “Explique o porquê da saída.”",
-    "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
+    "pegadinha": "O artigo em “o porquê” indica substantivo. No fim da pergunta, use “por quê?”.",
     "passo_mental": [
       "Leia o sentido da frase",
       "Identifique a forma adequada",
@@ -7451,7 +7451,7 @@
     "faixa_destaque": "“HÁ” E “A” NA EXPRESSÃO DE TEMPO",
     "como_cai": "Confirme a grafia escolhida.",
     "exemplo_rapido": "“Chegou há dois dias.” “Chegará daqui a dois dias.”",
-    "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
+    "pegadinha": "“Há dois anos atrás” repete a indicação de passado.",
     "passo_mental": [
       "Leia o sentido da frase",
       "Identifique a forma adequada",
@@ -7541,7 +7541,7 @@
     "faixa_destaque": "“MAL” E “MAU”",
     "como_cai": "Confirme a grafia escolhida.",
     "exemplo_rapido": "“Dormiu mal.” “Teve um mau dia.”",
-    "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
+    "pegadinha": "Se o contrário for “bem”, teste “mal”. Se for “bom”, teste “mau”.",
     "passo_mental": [
       "Leia o sentido da frase",
       "Identifique a forma adequada",
@@ -7631,7 +7631,7 @@
     "faixa_destaque": "“MAS” E “MAIS”",
     "como_cai": "Confirme a grafia escolhida.",
     "exemplo_rapido": "“Queria mais tempo, mas precisei sair.”",
-    "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
+    "pegadinha": "“Mas” pode opor ideias. “Mais” indica acréscimo ou intensidade.",
     "passo_mental": [
       "Leia o sentido da frase",
       "Identifique a forma adequada",
@@ -7721,7 +7721,7 @@
     "faixa_destaque": "“ONDE” E “AONDE”",
     "como_cai": "Confirme a grafia escolhida.",
     "exemplo_rapido": "“Onde mora?” “Aonde você vai?”",
-    "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
+    "pegadinha": "O movimento sozinho não determina “aonde”. Verifique se o verbo exige a preposição a.",
     "passo_mental": [
       "Leia o sentido da frase",
       "Identifique a forma adequada",
@@ -7811,7 +7811,7 @@
     "faixa_destaque": "“SEÇÃO”, “SESSÃO” E “CESSÃO”",
     "como_cai": "Confirme a grafia escolhida.",
     "exemplo_rapido": "“Seção do jornal”, “sessão de cinema”, “cessão de uso”.",
-    "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
+    "pegadinha": "Sessão de cinema, seção de livros e cessão de direitos têm sentidos distintos.",
     "passo_mental": [
       "Leia o sentido da frase",
       "Identifique a forma adequada",
@@ -7901,7 +7901,7 @@
     "faixa_destaque": "“ACERCA DE” E “A CERCA DE”",
     "como_cai": "Confirme a grafia escolhida.",
     "exemplo_rapido": "“Falou acerca do tema.” “Mora a cerca de dois quilômetros.”",
-    "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
+    "pegadinha": "“Acerca de” introduz assunto. “A cerca de” pode indicar distância aproximada.",
     "passo_mental": [
       "Leia o sentido da frase",
       "Identifique a forma adequada",
@@ -7991,7 +7991,7 @@
     "faixa_destaque": "HÍFEN COM VOGAL INICIAL IGUAL",
     "como_cai": "Confirme a grafia escolhida.",
     "exemplo_rapido": "“Anti-inflamatório” e “micro-ondas”.",
-    "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
+    "pegadinha": "Confira a exceção de “cooperar” antes de aplicar a regra das vogais iguais.",
     "passo_mental": [
       "Leia o sentido da frase",
       "Identifique a forma adequada",
@@ -8081,7 +8081,7 @@
     "faixa_destaque": "PREFIXO E DUPLICAÇÃO DE R OU S",
     "como_cai": "Confirme a grafia escolhida.",
     "exemplo_rapido": "“Antirracista” e “minissaia”.",
-    "pegadinha": "Palavras de som próximo podem ter usos e grafias diferentes.",
+    "pegadinha": "Em “antissocial” e “antirracista”, há duplicação. Verifique antes se o prefixo termina em vogal.",
     "passo_mental": [
       "Leia o sentido da frase",
       "Identifique a forma adequada",
@@ -8171,7 +8171,7 @@
     "faixa_destaque": "SÍLABA TÔNICA",
     "como_cai": "Aplique a regra da terminação.",
     "exemplo_rapido": "“Ca-fé” é oxítona. “Me-sa” é paroxítona. “Mú-si-ca” é proparoxítona.",
-    "pegadinha": "A sílaba mais forte nem sempre recebe acento gráfico.",
+    "pegadinha": "Uma palavra tônica pode não ter acento gráfico.",
     "passo_mental": [
       "Separe as sílabas",
       "Localize a sílaba tônica",
@@ -8261,7 +8261,7 @@
     "faixa_destaque": "ACENTO NAS OXÍTONAS",
     "como_cai": "Aplique a regra da terminação.",
     "exemplo_rapido": "“Sofá”, “café”, “avô”, “também”, “parabéns”.",
-    "pegadinha": "A sílaba mais forte nem sempre recebe acento gráfico.",
+    "pegadinha": "A sílaba final tônica não basta. Confira também a terminação da palavra.",
     "passo_mental": [
       "Separe as sílabas",
       "Localize a sílaba tônica",
@@ -8351,7 +8351,7 @@
     "faixa_destaque": "ACENTO NAS PAROXÍTONAS",
     "como_cai": "Aplique a regra da terminação.",
     "exemplo_rapido": "“Fácil”, “açúcar”, “hífen”, “tórax”.",
-    "pegadinha": "A sílaba mais forte nem sempre recebe acento gráfico.",
+    "pegadinha": "Uma paroxítona terminada em a, como “casa”, normalmente não recebe acento.",
     "passo_mental": [
       "Separe as sílabas",
       "Localize a sílaba tônica",
@@ -8441,7 +8441,7 @@
     "faixa_destaque": "PROPAROXÍTONAS",
     "como_cai": "Aplique a regra da terminação.",
     "exemplo_rapido": "“Público”, “médico”, “lâmpada”.",
-    "pegadinha": "A sílaba mais forte nem sempre recebe acento gráfico.",
+    "pegadinha": "Conte a partir da última sílaba. A tônica da proparoxítona é a terceira de trás para a frente.",
     "passo_mental": [
       "Separe as sílabas",
       "Localize a sílaba tônica",
@@ -8531,7 +8531,7 @@
     "faixa_destaque": "MONOSSÍLABOS TÔNICOS",
     "como_cai": "Aplique a regra da terminação.",
     "exemplo_rapido": "“Pá”, “pés”, “só”, “nós”.",
-    "pegadinha": "A sílaba mais forte nem sempre recebe acento gráfico.",
+    "pegadinha": "Um monossílabo átono não segue a regra de acentuação dos tônicos.",
     "passo_mental": [
       "Separe as sílabas",
       "Localize a sílaba tônica",
@@ -8621,7 +8621,7 @@
     "faixa_destaque": "HIATO COM I OU U TÔNICO",
     "como_cai": "Aplique a regra da terminação.",
     "exemplo_rapido": "“Sa-í-da”, “ba-ú”, “pa-ís”.",
-    "pegadinha": "A sílaba mais forte nem sempre recebe acento gráfico.",
+    "pegadinha": "Antes de “nh”, o i de “rainha” não recebe o acento de “saída”.",
     "passo_mental": [
       "Separe as sílabas",
       "Localize a sílaba tônica",
@@ -8711,7 +8711,7 @@
     "faixa_destaque": "DITONGO ABERTO",
     "como_cai": "Aplique a regra da terminação.",
     "exemplo_rapido": "“Herói” e “papéis”. “Heroico” e “ideia”.",
-    "pegadinha": "A sílaba mais forte nem sempre recebe acento gráfico.",
+    "pegadinha": "“Ideia” perdeu o acento, mas “herói” continua acentuado.",
     "passo_mental": [
       "Separe as sílabas",
       "Localize a sílaba tônica",
@@ -8801,7 +8801,7 @@
     "faixa_destaque": "ACENTO DIFERENCIAL EM “PÔDE” E “PÔR”",
     "como_cai": "Aplique a regra da terminação.",
     "exemplo_rapido": "“Ontem pôde. Hoje pode.” “Vou pôr o livro por ali.”",
-    "pegadinha": "A sílaba mais forte nem sempre recebe acento gráfico.",
+    "pegadinha": "“Pôde” indica passado. “Pode” indica presente. “Pôr” é verbo e “por” é preposição.",
     "passo_mental": [
       "Separe as sílabas",
       "Localize a sílaba tônica",
@@ -8891,7 +8891,7 @@
     "faixa_destaque": "“TÊM” E “VÊM” NO PLURAL",
     "como_cai": "Aplique a regra da terminação.",
     "exemplo_rapido": "“Ela tem. Elas têm.” “Ele vem. Eles vêm.”",
-    "pegadinha": "A sílaba mais forte nem sempre recebe acento gráfico.",
+    "pegadinha": "Não confunda “vêm”, de vir, com “veem”, de ver.",
     "passo_mental": [
       "Separe as sílabas",
       "Localize a sílaba tônica",
@@ -8981,7 +8981,7 @@
     "faixa_destaque": "TREMA E ORTOGRAFIA ATUAL",
     "como_cai": "Aplique a regra da terminação.",
     "exemplo_rapido": "“Frequente”, “linguiça” e “Müller”.",
-    "pegadinha": "A sílaba mais forte nem sempre recebe acento gráfico.",
+    "pegadinha": "A retirada do trema em “linguiça” não eliminou o som do u.",
     "passo_mental": [
       "Separe as sílabas",
       "Localize a sílaba tônica",

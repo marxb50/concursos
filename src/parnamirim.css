@@ -340,3 +340,11 @@ body:has(#pnf-diario[open]){overflow:hidden}
   .pnf-more>summary{display:none}
   .pnf-more::details-content{content-visibility:visible}
 }
+.pnf-notes{margin:.3rem .95rem .75rem}
+.pnf-card .pnf-card-heading{background:#132f57;color:#fff;border-bottom:5px solid #ffcf38;padding:1rem 1.15rem}
+.pnf-card .pnf-card-heading p{color:#d7eaff;font-weight:650}
+.pnf-card .pnf-card-heading h4{font:800 clamp(1.33rem,2.3vw,1.97rem)/1.17 var(--sans,system-ui,sans-serif);letter-spacing:-.02em;color:white}
+.pnf-card .pnf-reading-state{margin-bottom:.35rem}
+.pnf-card>.pnf-source{font-size:.76rem;margin:0 .95rem .55rem;color:var(--pn-subtle)}
+.pnf-dica .fe-sheet{margin-top:.55rem}
+@media(max-width:590px){.pnf-notes{margin:.2rem .52rem .6rem}.pnf-card .pnf-card-heading{padding:.8rem}}
